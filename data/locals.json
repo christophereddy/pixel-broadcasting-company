@@ -31,15 +31,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
+    "temp": 57,
     "cond": "A Few Clouds",
-    "wind": "W 6 mph",
-    "humidity": 68,
-    "obs": "28 Nov 08:52 am EST"
+    "wind": "W 8 mph",
+    "humidity": 37,
+    "obs": "28 Nov 11:52 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 61,
      "text": "Sunny, with a high near 61. Southwest wind 5 to 10 mph, with gusts as high as 15 mph. "
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -111,18 +111,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
-    "cond": "A Few Clouds",
-    "wind": "W 14 mph, gusts to 22 mph",
-    "humidity": 66,
-    "obs": "28 Nov 08:54 am EST"
+    "temp": 50,
+    "cond": "Mostly Cloudy",
+    "wind": "W 13 mph, gusts to 22 mph",
+    "humidity": 57,
+    "obs": "28 Nov 11:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 51,
-     "text": "Increasing clouds, with a high near 51. West wind 10 to 13 mph, with gusts as high as 23 mph. "
+     "text": "Partly sunny, with a high near 51. West wind 10 to 13 mph, with gusts as high as 23 mph. "
     },
     {
      "name": "Tonight",
@@ -168,7 +168,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -259,18 +259,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Mostly Cloudy",
-    "wind": "SW 9 mph, gusts to 20 mph",
-    "humidity": 73,
-    "obs": "28 Nov 07:53 am CST"
+    "temp": 50,
+    "cond": "A Few Clouds",
+    "wind": "SW 12 mph",
+    "humidity": 63,
+    "obs": "28 Nov 10:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
-     "temp": 52,
-     "text": "A slight chance of sprinkles before 9am.  Sunny, with a high near 52. Southwest wind 10 to 15 mph, with gusts as high as 25 mph. "
+     "temp": 51,
+     "text": "Sunny, with a high near 51. Southwest wind 10 to 15 mph, with gusts as high as 25 mph. "
     },
     {
      "name": "Tonight",
@@ -316,7 +316,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -340,30 +340,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 51,
     "cond": "Mostly Cloudy",
-    "wind": "W 7 mph",
-    "humidity": 43,
-    "obs": "28 Nov 05:58 am MST"
+    "wind": "SE 6 mph",
+    "humidity": 38,
+    "obs": "28 Nov 08:58 am MST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
-     "temp": 54,
-     "text": "A chance of rain showers between 11am and 2pm, then snow showers.  Temperature rising to near 54 by noon, then falling to around 34 during the remainder of the day. Windy, with a south wind 9 to 14 mph becoming north northeast 21 to 26 mph in the afternoon. Winds could gust as high as 43 mph.  Chance of precipitation is 80%. Total daytime snow accumulation of less than a half inch possible. "
+     "temp": 56,
+     "text": "A chance of rain showers between noon and 2pm, then snow showers likely.  Patchy blowing dust between 1pm and 3pm. Mostly cloudy, with a temperature rising to near 56 by noon, then falling to around 33 during the remainder of the day. Windy, with a southwest wind 10 to 20 mph becoming northwest 22 to 32 mph. Winds could gust as high as 48 mph.  Chance of precipitation is 70%. Total daytime snow accumulation of less than a half inch possible. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 23,
-     "text": "A 40 percent chance of snow showers before 8pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 23. North wind 5 to 10 mph becoming light and variable. Winds could gust as high as 17 mph.  New snow accumulation of less than a half inch possible. "
+     "temp": 22,
+     "text": "A 30 percent chance of snow showers, mainly before 7pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 22. North wind 9 to 14 mph becoming light and variable. Winds could gust as high as 22 mph.  New snow accumulation of less than a half inch possible. "
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 51,
-     "text": "Mostly sunny, with a high near 51. South southwest wind around 6 mph becoming calm  in the afternoon. "
+     "temp": 50,
+     "text": "Increasing clouds, with a high near 50. South wind 5 to 7 mph becoming calm  in the afternoon. "
     },
     {
      "name": "Sunday Night",
@@ -397,7 +397,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -420,6 +420,17 @@
   },
   "local": [
    {
+    "h": "King tides test California's El Niño preparations",
+    "b": "Crews are building a temporary wall to protect the San Clemente rail corridor as storms batter the coast.",
+    "date": "2026-11-28",
+    "publisher": "LAist",
+    "title": "El Niño-fueled king tides batter California’s coast — what is the state doing about it?",
+    "url": "https://laist.com/news/climate-environment/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it",
+    "published": "2026-11-28T16:50:27Z",
+    "updated": "2026-11-28T16:50:27Z",
+    "gathered": "2026-11-28T17:12:38Z"
+   },
+   {
     "h": "Complaint: City attorney used tax dollars on court penalty",
     "b": "Hydee Feldstein Soto repaid the city $1,000 a day after LAist requested records on the sanctions.",
     "date": "2026-11-27",
@@ -440,10 +451,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 59,
-    "wind": "NW 1 mph",
-    "humidity": 56,
-    "obs": "28 Nov 06:10 AM PST"
+    "temp": 64,
+    "wind": "Calm",
+    "humidity": 47,
+    "obs": "28 Nov 08:45 AM PST"
    },
    "periods": [
     {
@@ -496,9 +507,21 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "los-angeles-ca",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Vinyl culture thrives in Long Beach",
+    "b": "Record shop owners say younger listeners are driving a comeback for physical media.",
+    "date": "2026-11-28",
+    "publisher": "LAist",
+    "title": "Vinyl culture is thriving in Long Beach. These record shop owners explain why",
+    "url": "https://laist.com/news/los-angeles-activities/vinyl-culture-is-thriving-in-long-beach-these-record-shop-owners-explain-why",
+    "published": "2026-11-28T16:16:09Z",
+    "updated": "2026-11-28T16:16:09Z",
+    "gathered": "2026-11-28T17:12:38Z"
+   }
+  ]
  },
  {
   "location": {
@@ -507,6 +530,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "100th Macy's parade steps off after delay",
+    "b": "Balloons flew under clear skies, with more than 3.5 million spectators expected after the first-ever postponement.",
+    "date": "2026-11-28",
+    "publisher": "Gothamist",
+    "title": "100th Macy's Thanksgiving Day Parade steps off in Manhattan after postponement",
+    "url": "https://gothamist.com/news/100th-macys-thanksgiving-day-parade-steps-off-in-manhattan-after-postponement",
+    "published": "2026-11-28T15:52:40Z",
+    "gathered": "2026-11-28T17:12:38Z"
+   },
    {
     "h": "Lenape tribe opposes Wilf family's NJ housing plan",
     "b": "The Ramapough Lenape Nation says the nearly 500-apartment project would destroy sacred artifacts.",
@@ -601,15 +634,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 50,
     "cond": "Overcast",
-    "wind": "W 6 mph",
-    "humidity": 68,
-    "obs": "28 Nov 08:51 am EST"
+    "wind": "W 10 mph, gusts to 22 mph",
+    "humidity": 57,
+    "obs": "28 Nov 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 52,
      "text": "Partly sunny, with a high near 52. West wind 15 to 18 mph, with gusts as high as 29 mph. "
@@ -658,9 +691,20 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "new-york-city",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Prospect Park's Ravine recovers two years after fire",
+    "b": "A restoration project has brought the scorched forest back so parkgoers can hardly tell it burned.",
+    "date": "2026-11-28",
+    "publisher": "Gothamist",
+    "title": "Prospect Park forest makes miraculous recovery 2 years after fire",
+    "url": "https://gothamist.com/news/prospect-park-forest-makes-miraculous-recovery-2-years-after-fire",
+    "published": "2026-11-28T16:00:58Z",
+    "gathered": "2026-11-28T17:12:38Z"
+   }
+  ]
  },
  {
   "slug": "paris-france",
@@ -670,6 +714,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Paris airport unions call Christmas strike",
+    "b": "ADP workers at CDG and Orly plan to walk out from Dec. 17 to 20, threatening holiday travel.",
+    "date": "2026-11-28",
+    "publisher": "The Local France",
+    "title": "Paris airport worker unions call for strike at start of Christmas holidays",
+    "url": "https://www.thelocal.fr/20261128/paris-airport-worker-unions-call-for-strike-at-start-of-christmas-holidays",
+    "published": "2026-11-28T15:22:49Z",
+    "updated": "2026-11-28T15:22:50Z",
+    "gathered": "2026-11-28T17:12:38Z"
+   },
    {
     "h": "Channel sole stocks collapse, alarming French fishers",
     "b": "The emblematic flatfish has mysteriously vanished from the eastern Channel, worrying Normandy fishermen and chefs.",
@@ -730,7 +785,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "goodnews": []
  },
  {
@@ -755,17 +810,17 @@
   "weather": {
    "now": {
     "temp": 45,
-    "cond": "Clear",
-    "wind": "NE 3 mph",
+    "cond": "Mist",
+    "wind": "Calm",
     "humidity": 100,
-    "obs": "28 Nov 05:55 AM PST"
+    "obs": "28 Nov 09:05 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 49,
-     "text": "Mostly cloudy, with a high near 49. Calm wind becoming northeast around 5 mph in the afternoon. "
+     "text": "Mostly cloudy, with a high near 49. North wind 3 to 5 mph. "
     },
     {
      "name": "Tonight",
@@ -811,7 +866,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-28T17:12:00Z",
+  "updatedAt": "2026-11-28T20:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
