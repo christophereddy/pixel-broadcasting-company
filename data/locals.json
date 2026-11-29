@@ -8,21 +8,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Partly Cloudy",
-    "wind": "Calm",
-    "humidity": 86,
-    "obs": "29 Nov 02:52 am EST"
+    "temp": 41,
+    "cond": "Mostly Cloudy",
+    "wind": "SE 7 mph",
+    "humidity": 93,
+    "obs": "29 Nov 06:52 am EST"
    },
    "periods": [
     {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 63,
      "text": "Showers likely, mainly after 4pm.  Partly sunny, with a high near 63. South wind 5 to 10 mph increasing to 10 to 15 mph in the afternoon. Winds could gust as high as 35 mph.  Chance of precipitation is 60%."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 47,
      "text": "Showers, mainly before 10pm.  Low around 47. South wind around 15 mph becoming northwest after midnight. Winds could gust as high as 35 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
@@ -43,7 +43,7 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 58,
-     "text": "Sunny, with a high near 58."
+     "text": "Sunny, with a high near 58. Southeast wind around 5 mph. "
     },
     {
      "name": "Tuesday Night",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,21 +78,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 47,
-    "cond": "Partly Cloudy",
-    "wind": "W 15 mph, gusts to 23 mph",
-    "humidity": 71,
-    "obs": "29 Nov 01:54 am EST"
+    "temp": 44,
+    "cond": "A Few Clouds",
+    "wind": "W 3 mph",
+    "humidity": 73,
+    "obs": "29 Nov 06:54 am EST"
    },
    "periods": [
     {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 55,
      "text": "Increasing clouds, with a high near 55. West wind 3 to 8 mph. "
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 43,
      "text": "Rain likely, mainly after 5am.  Increasing clouds, with a low around 43. South wind 3 to 7 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible. "
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -193,48 +193,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Overcast",
-    "wind": "S 3 mph",
-    "humidity": 85,
-    "obs": "29 Nov 01:53 am CST"
+    "temp": 45,
+    "cond": "Light Rain",
+    "wind": "Calm",
+    "humidity": 93,
+    "obs": "29 Nov 05:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 42,
-     "text": "Rain likely, mainly after 3am.  Cloudy, with a low around 42. Southwest wind 5 to 10 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible. "
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
-     "temp": 47,
-     "text": "Rain, mainly before 4pm.  High near 47. Breezy, with a northwest wind 5 to 10 mph becoming north 15 to 20 mph in the afternoon. Winds could gust as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+     "temp": 46,
+     "text": "Rain.  High near 46. Breezy, with a northwest wind 5 to 10 mph becoming north 15 to 20 mph in the afternoon. Winds could gust as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 30,
-     "text": "A 40 percent chance of rain before 8pm.  Mostly cloudy, then gradually becoming mostly clear, with a low around 30. Blustery, with a northwest wind 15 to 25 mph, with gusts as high as 35 mph. "
+     "temp": 31,
+     "text": "A 40 percent chance of rain before 8pm.  Cloudy during the early evening, then gradual clearing, with a low around 31. Blustery, with a northwest wind 15 to 25 mph, with gusts as high as 35 mph. "
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 38,
-     "text": "Sunny, with a high near 38. Northwest wind 5 to 15 mph. "
+     "temp": 40,
+     "text": "Sunny, with a high near 40. Northwest wind 5 to 15 mph. "
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Partly cloudy, with a low around 31. South wind 5 to 10 mph. "
+     "text": "Increasing clouds, with a low around 31. South wind 5 to 10 mph. "
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 44,
-     "text": "Partly sunny, with a high near 44."
+     "temp": 46,
+     "text": "Partly sunny, with a high near 46. South wind 10 to 15 mph. "
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 38,
+     "text": "Partly cloudy, with a low around 38."
     }
    ]
   },
@@ -250,7 +250,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -263,27 +263,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 25,
-    "cond": "Partly Cloudy",
-    "wind": "SW 3 mph",
+    "temp": 20,
+    "cond": "Fair",
+    "wind": "S 9 mph",
     "humidity": 79,
-    "obs": "28 Nov 23:58 pm MST"
+    "obs": "29 Nov 04:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 22,
-     "text": "Mostly clear, with a low around 22. Calm wind becoming south southwest around 5 mph. "
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 50,
      "text": "Mostly sunny, with a high near 50. South wind 3 to 7 mph. "
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 29,
      "text": "Mostly cloudy, with a low around 29. South southwest wind around 5 mph. "
@@ -304,7 +298,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 57,
-     "text": "Mostly sunny, with a high near 57."
+     "text": "Mostly sunny, with a high near 57. South southwest wind around 5 mph becoming calm. "
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 30,
+     "text": "Partly cloudy, with a low around 30."
     }
    ]
   },
@@ -320,7 +320,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -356,26 +356,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "wind": "N 3 mph",
-    "humidity": 66,
-    "obs": "28 Nov 10:55 PM PST"
+    "temp": 58,
+    "wind": "Calm",
+    "humidity": 57,
+    "obs": "29 Nov 04:10 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 57,
-     "text": "Mostly cloudy, with a low around 57. Calm wind becoming east northeast around 5 mph. "
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 75,
      "text": "Partly sunny, with a high near 75. East northeast wind around 5 mph becoming southwest in the afternoon. "
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 59,
      "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 59. Southwest wind around 5 mph becoming calm  in the evening.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible. "
@@ -396,7 +390,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 65,
-     "text": "Rain and possibly a thunderstorm.  High near 65. Chance of precipitation is 100%."
+     "text": "Rain and possibly a thunderstorm.  High near 65. Southeast wind 10 to 15 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible. "
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 52,
+     "text": "Rain.  Low around 52. Chance of precipitation is 90%."
     }
    ]
   },
@@ -412,7 +412,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -488,21 +488,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 45,
     "cond": "Fair",
-    "wind": "W 9 mph",
-    "humidity": 52,
-    "obs": "29 Nov 02:51 am EST"
+    "wind": "Calm",
+    "humidity": 58,
+    "obs": "29 Nov 06:51 am EST"
    },
    "periods": [
     {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 57,
      "text": "Increasing clouds, with a high near 57. West wind around 8 mph becoming south in the afternoon. "
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 53,
      "text": "Rain, mainly after 1am.  Temperature rising to around 56 by 2am. South wind 9 to 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
@@ -523,7 +523,7 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 48,
-     "text": "Sunny, with a high near 48."
+     "text": "Sunny, with a high near 48. Northwest wind 5 to 10 mph. "
     },
     {
      "name": "Tuesday Night",
@@ -545,7 +545,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -583,11 +583,7 @@
     "h": "Paris airport unions call Christmas strike",
     "b": "Two unions at Paris airports operator ADP filed notice for a walkout from Dec. 17 to 20, threatening holiday travel.",
     "date": "2026-11-28",
-    "publisher": "The Local France",
-    "title": "Paris airport worker unions call for strike at start of Christmas holidays",
     "url": "https://www.thelocal.fr/20261128/paris-airport-worker-unions-call-for-strike-at-start-of-christmas-holidays",
-    "published": "2026-11-28T15:22:49Z",
-    "updated": "2026-11-28T15:22:50Z",
     "gathered": "2026-11-28T17:12:38Z"
    },
    {
@@ -621,7 +617,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "goodnews": []
  },
  {
@@ -645,19 +641,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Mostly Cloudy",
+    "temp": 45,
+    "cond": "Overcast",
     "wind": "Calm",
-    "humidity": 85,
-    "obs": "28 Nov 11:53 PM PST"
+    "humidity": 93,
+    "obs": "29 Nov 04:00 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 44,
-     "text": "Cloudy, with a steady temperature around 44. North wind around 6 mph. "
-    },
     {
      "name": "Sunday",
      "kind": "high",
@@ -687,6 +677,12 @@
      "kind": "high",
      "temp": 50,
      "text": "A 40 percent chance of rain, mainly before 10am.  Mostly cloudy, with a high near 50."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 40,
+     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 40."
     }
    ]
   },
@@ -702,7 +698,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T11:11:00Z",
+  "updatedAt": "2026-11-29T14:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
