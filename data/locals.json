@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 56,
+    "temp": 48,
     "cond": "A Few Clouds",
-    "wind": "SW 6 mph",
-    "humidity": 47,
-    "obs": "28 Nov 17:52 pm EST"
+    "wind": "SW 5 mph",
+    "humidity": 68,
+    "obs": "28 Nov 21:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Mostly clear, with a low around 41. Southwest wind around 5 mph becoming calm  in the evening. "
+     "text": "Partly cloudy, with a low around 41. South wind around 5 mph becoming calm. "
     },
     {
      "name": "Sunday",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,11 +78,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 49,
-    "cond": "Mostly Cloudy",
-    "wind": "W 12 mph, gusts to 24 mph",
-    "humidity": 64,
-    "obs": "28 Nov 17:54 pm EST"
+    "temp": 48,
+    "cond": "Partly Cloudy",
+    "wind": "W 16 mph, gusts to 23 mph",
+    "humidity": 68,
+    "obs": "28 Nov 21:54 pm EST"
    },
    "periods": [
     {
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -193,18 +193,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "A Few Clouds",
-    "wind": "W 7 mph",
-    "humidity": 68,
-    "obs": "28 Nov 16:53 pm CST"
+    "temp": 44,
+    "cond": "Mostly Cloudy",
+    "wind": "SW 5 mph",
+    "humidity": 83,
+    "obs": "28 Nov 20:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 42,
-     "text": "Rain likely, mainly after 3am.  Increasing clouds, with a low around 42. Southwest wind 5 to 10 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "Rain likely, mainly after 3am.  Mostly cloudy, with a low around 42. Southwest wind around 5 mph, with gusts as high as 10 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Sunday",
@@ -250,7 +250,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -264,17 +264,17 @@
   "weather": {
    "now": {
     "temp": 31,
-    "cond": "Light Snow Fog/Mist and Windy",
-    "wind": "N 28 mph, gusts to 36 mph",
-    "humidity": 90,
-    "obs": "28 Nov 14:58 pm MST"
+    "cond": "Overcast",
+    "wind": "N 18 mph",
+    "humidity": 72,
+    "obs": "28 Nov 18:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 22,
-     "text": "A 30 percent chance of snow showers, mainly before 7pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 22. North wind 9 to 14 mph becoming light and variable. Winds could gust as high as 22 mph.  New snow accumulation of less than a half inch possible. "
+     "text": "A 20 percent chance of snow showers before 8pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 22. North wind 9 to 14 mph becoming light and variable. Winds could gust as high as 22 mph. "
     },
     {
      "name": "Sunday",
@@ -298,7 +298,7 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Partly cloudy, with a low around 32."
+     "text": "Partly cloudy, with a low around 32. Southwest wind around 5 mph. "
     },
     {
      "name": "Tuesday",
@@ -320,7 +320,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -356,10 +356,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 72,
-    "wind": "SE 2 mph",
-    "humidity": 42,
-    "obs": "28 Nov 02:55 PM PST"
+    "temp": 60,
+    "wind": "NW 4 mph",
+    "humidity": 63,
+    "obs": "28 Nov 06:55 PM PST"
    },
    "periods": [
     {
@@ -390,7 +390,7 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 56,
-     "text": "A chance of showers, then rain and possibly a thunderstorm after 10pm.  Low around 56. Chance of precipitation is 90%."
+     "text": "A chance of showers, then rain and possibly a thunderstorm after 10pm.  Low around 56. South southeast wind 5 to 10 mph.  Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible. "
     },
     {
      "name": "Tuesday",
@@ -412,7 +412,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -488,18 +488,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 49,
+    "temp": 48,
     "cond": "Fair",
-    "wind": "SW 14 mph, gusts to 22 mph",
-    "humidity": 61,
-    "obs": "28 Nov 17:51 pm EST"
+    "wind": "W 6 mph, gusts to 21 mph",
+    "humidity": 56,
+    "obs": "28 Nov 21:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 44,
-     "text": "Mostly clear, with a low around 44. West wind 10 to 15 mph. "
+     "text": "Clear, with a low around 44. West wind 10 to 14 mph. "
     },
     {
      "name": "Sunday",
@@ -545,7 +545,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -618,7 +618,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "goodnews": []
  },
  {
@@ -627,14 +627,26 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "E-scooter crash survivors still struggle a year later",
+    "b": "A UW study of Harborview patients found lasting social effects; fewer than 10% wore helmets.",
+    "date": "2026-11-28",
+    "publisher": "KUOW",
+    "title": "Surviving an e-scooter crash is just the beginning. A year later, patients still struggle, UW study finds",
+    "url": "https://www.kuow.org/health-care/2026-11-28/surviving-an-e-scooter-crash-is-just-the-beginning-a-year-later-patients-still-struggle-uw-study-finds",
+    "published": "2026-11-28T23:13:28Z",
+    "updated": "2026-11-28T23:18:56Z",
+    "gathered": "2026-11-29T03:09:38Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Partly Cloudy",
-    "wind": "NE 4 mph",
-    "humidity": 82,
-    "obs": "28 Nov 02:53 PM PST"
+    "temp": 46,
+    "cond": "Clear",
+    "wind": "Calm",
+    "humidity": 85,
+    "obs": "28 Nov 06:53 PM PST"
    },
    "periods": [
     {
@@ -687,7 +699,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T02:11:00Z",
+  "updatedAt": "2026-11-29T05:12:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
