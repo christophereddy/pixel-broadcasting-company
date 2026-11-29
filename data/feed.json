@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T05:12:00Z",
+ "updatedAt": "2026-11-29T08:12:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -16,6 +16,16 @@
    "gathered": "2026-11-29T03:09:38Z"
   },
   {
+   "h": "China insists on 'reunification' after Taiwan vote",
+   "b": "Beijing's Taiwan Affairs Office said political changes on the island cannot stop unification.",
+   "date": "2026-11-29",
+   "place": "Beijing, China",
+   "publisher": "Al Jazeera",
+   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+   "gathered": "2026-11-29T05:12:25Z"
+  },
+  {
    "h": "Iran warns Iraq not to be Trump's 'instrument'",
    "b": "Tehran objected as Baghdad tightens border controls in a crackdown on oil smuggling.",
    "date": "2026-11-28",
@@ -30,8 +40,6 @@
    "b": "Russian drones killed civilians across Ukraine while Kyiv struck refineries in Rostov, Samara and Bashkortostan.",
    "date": "2026-11-28",
    "place": "Kyiv, Ukraine",
-   "publisher": "Al Jazeera",
-   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
    "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
    "gathered": "2026-11-28T21:50:06Z"
   },
@@ -148,6 +156,28 @@
  ],
  "international": [
   {
+   "h": "European nations urge Palestinian Authority elections",
+   "b": "France, the UK and six others called for votes in the first three months of 2027.",
+   "date": "2026-11-29",
+   "place": "Ramallah, West Bank",
+   "tz": "Asia/Hebron",
+   "publisher": "Al Jazeera",
+   "title": "Eight European countries call on Palestinian Authority to hold elections",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections",
+   "gathered": "2026-11-29T05:12:25Z"
+  },
+  {
+   "h": "Spain votes as far right eyes a role in government",
+   "b": "Sunday's snap election could bring the far right into national government for the first time since Franco.",
+   "date": "2026-11-29",
+   "place": "Madrid, Spain",
+   "tz": "Europe/Madrid",
+   "publisher": "Al Jazeera",
+   "title": "Spain votes as far right eyes first government role in half a century",
+   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century",
+   "gathered": "2026-11-29T05:12:25Z"
+  },
+  {
    "h": "Thousands of men rally in Vienna against violence toward women",
    "b": "About 2,500 people joined the protest outside parliament, holding signs reading 'Patriarchy kills'.",
    "date": "2026-11-28",
@@ -175,8 +205,6 @@
    "date": "2026-11-28",
    "place": "Asunción, Paraguay",
    "tz": "America/Asuncion",
-   "publisher": "Al Jazeera",
-   "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
    "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure",
    "gathered": "2026-11-28T21:50:06Z"
   },
@@ -216,17 +244,6 @@
    "place": "San José, Costa Rica",
    "tz": "America/Costa_Rica",
    "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict",
-   "gathered": "2026-11-28T11:11:54Z"
-  },
-  {
-   "h": "Spain votes Sunday on Sánchez's eight years",
-   "b": "The snap election, fought over housing and immigration, is framed as a referendum on the prime minister.",
-   "date": "2026-11-28",
-   "place": "Madrid, Spain",
-   "tz": "Europe/Madrid",
-   "publisher": "Al Jazeera",
-   "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-   "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
    "gathered": "2026-11-28T11:11:54Z"
   }
  ],
@@ -360,18 +377,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 48,
+   "temp": 47,
    "cond": "Fair",
-   "wind": "W 6 mph, gusts to 21 mph",
-   "humidity": 56,
-   "obs": "28 Nov 21:51 pm EST"
+   "wind": "W 3 mph",
+   "humidity": 52,
+   "obs": "28 Nov 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
-    "temp": 44,
-    "text": "Clear, with a low around 44. West wind 10 to 14 mph. "
+    "temp": 47,
+    "text": "Clear, with a steady temperature around 47. West wind 10 to 13 mph. "
    },
    {
     "name": "Sunday",
