@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Partly Cloudy",
-    "wind": "NW 16 mph, gusts to 26 mph",
-    "humidity": 80,
-    "obs": "30 Nov 05:52 am EST"
+    "temp": 49,
+    "cond": "Mostly Cloudy",
+    "wind": "NW 15 mph",
+    "humidity": 71,
+    "obs": "30 Nov 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 54,
-     "text": "Mostly cloudy, with a high near 54. Northwest wind around 10 mph, with gusts as high as 20 mph. "
+     "text": "Partly sunny, with a high near 54. Northwest wind around 10 mph, with gusts as high as 20 mph. "
     },
     {
      "name": "Tonight",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -75,21 +75,31 @@
    "short": "BOS",
    "tz": "America/New_York"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Tommy DeVito leads Patriots to win over Chargers",
+    "b": "Far from home, the backup quarterback showed again on Sunday that he can be a super sub for New England.",
+    "date": "2026-11-30",
+    "publisher": "WBUR",
+    "title": "Patriots QB Tommy DeVito burnishes his credentials as a super sub with win over Chargers",
+    "url": "https://www.wbur.org/news/2026/11/30/patriots-chargers-tommy-devito-backup",
+    "gathered": "2026-11-30T14:16:31Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 51,
+    "temp": 55,
     "cond": "Light Rain",
-    "wind": "SE 18 mph",
-    "humidity": 89,
-    "obs": "30 Nov 05:54 am EST"
+    "wind": "S 16 mph",
+    "humidity": 93,
+    "obs": "30 Nov 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 59,
-     "text": "Rain, mainly before 11am.  Patchy fog before noon. High near 59. Southeast wind 9 to 14 mph becoming west in the afternoon. Winds could gust as high as 34 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
+     "text": "Rain, mainly before 11am.  Patchy fog before noon. High near 59. Southeast wind 10 to 14 mph becoming west in the afternoon. Winds could gust as high as 34 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
     },
     {
      "name": "Tonight",
@@ -135,7 +145,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -155,14 +165,26 @@
    "short": "CHI",
    "tz": "America/Chicago"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Park District weighs future of Northerly Island venue",
+    "b": "After a study criticized its Live Nation deal, and with the Bears eyeing an exit from Soldier Field, the Chicago Park District is assessing the concert site's viability.",
+    "date": "2026-11-30",
+    "publisher": "WBEZ",
+    "title": "Chicago Parks weighs future of Northerly Island concert venue after questions over Live Nation deal",
+    "url": "https://www.wbez.org/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
+    "published": "2026-11-30T11:35:00Z",
+    "updated": "2026-11-30T11:35:01Z",
+    "gathered": "2026-11-30T14:16:31Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "A Few Clouds",
-    "wind": "NW 7 mph",
-    "humidity": 69,
-    "obs": "30 Nov 04:53 am CST"
+    "temp": 36,
+    "cond": "Mostly Cloudy",
+    "wind": "W 5 mph",
+    "humidity": 67,
+    "obs": "30 Nov 07:53 am CST"
    },
    "periods": [
     {
@@ -215,7 +237,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -238,16 +260,22 @@
    }
   ],
   "weather": {
-   "now": null,
+   "now": {
+    "temp": 37,
+    "cond": "Mostly Cloudy",
+    "wind": "W 3 mph",
+    "humidity": 43,
+    "obs": "30 Nov 05:58 am MST"
+   },
    "periods": [
     {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 61,
      "text": "Partly sunny, with a high near 61. South southwest wind around 5 mph becoming light and variable. "
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 31,
      "text": "Mostly cloudy, with a low around 31. South southwest wind around 6 mph. "
@@ -268,7 +296,7 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 57,
-     "text": "Partly sunny, with a high near 57."
+     "text": "Partly sunny, with a high near 57. Southwest wind around 5 mph becoming calm. "
     },
     {
      "name": "Wednesday Night",
@@ -290,7 +318,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -301,6 +329,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "DWP managers seek overtime for Palisades Fire work",
+    "b": "A city legal memo obtained by LAist shows a nearly two-year dispute over millions of dollars in overtime for Department of Water and Power managers.",
+    "date": "2026-11-30",
+    "publisher": "LAist",
+    "title": "Should DWP managers making over $400,000 a year be entitled to overtime? They think so",
+    "url": "https://laist.com/news/climate-environment/ladwp-managers-overtime-palisades-fire-conflict-interest",
+    "published": "2026-11-30T13:00:00Z",
+    "updated": "2026-11-30T13:00:03Z",
+    "gathered": "2026-11-30T14:16:31Z"
+   },
    {
     "h": "New insurance chief plans state-run wildfire coverage",
     "b": "Commissioner-elect Jane Kim campaigned on overhauling California's troubled homeowner insurance market.",
@@ -321,20 +360,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
-    "wind": "Calm",
-    "humidity": 81,
-    "obs": "30 Nov 02:05 AM PST"
+    "temp": 61,
+    "wind": "SE 2 mph",
+    "humidity": 96,
+    "obs": "30 Nov 06:10 AM PST"
    },
    "periods": [
     {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 70,
      "text": "Rain likely, mainly before 10am.  Cloudy, with a high near 70. East southeast wind around 5 mph becoming south in the afternoon.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible. "
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 57,
      "text": "A chance of rain, then rain and possibly a thunderstorm after 10pm.  Low around 57. Southeast wind around 5 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible. "
@@ -355,7 +394,7 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 70,
-     "text": "Sunny, with a high near 70."
+     "text": "Sunny, with a high near 70. North wind around 5 mph becoming south southwest in the afternoon. "
     },
     {
      "name": "Wednesday Night",
@@ -377,7 +416,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -388,6 +427,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Police name man killed in Queens triple shooting",
+    "b": "David Emilio Acosta Vasquez, 21, of Harlem was killed Saturday in Jackson Heights; police released images of a person of interest and say two others are expected to survive.",
+    "date": "2026-11-30",
+    "publisher": "Gothamist",
+    "title": "Police ID 21-year-old killed in Queens triple shooting, release person of interest",
+    "url": "https://gothamist.com/news/police-id-21-year-old-killed-in-queens-triple-shooting-release-person-of-interest",
+    "published": "2026-11-30T12:38:47Z",
+    "gathered": "2026-11-30T14:16:31Z"
+   },
    {
     "h": "NYC changes Code Blue tactics after finding few at-risk homeless",
     "b": "Outreach workers found only 15% of the 350 most vulnerable homeless New Yorkers on cold nights last winter; the Mamdani administration is revamping its approach.",
@@ -401,18 +450,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
-    "cond": "Light Rain",
-    "wind": "W 7 mph",
-    "humidity": 93,
-    "obs": "30 Nov 05:51 am EST"
+    "temp": 54,
+    "cond": "Overcast",
+    "wind": "W 6 mph",
+    "humidity": 90,
+    "obs": "30 Nov 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 59,
-     "text": "Rain, mainly before 9am.  High near 59. Breezy, with a south wind 14 to 22 mph becoming northwest in the afternoon. Winds could gust as high as 39 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible. "
+     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, then gradually becoming sunny, with a temperature rising to near 59 by noon, then falling to around 54 during the remainder of the day. Breezy, with a southwest wind 14 to 22 mph becoming northwest in the afternoon. Winds could gust as high as 39 mph. "
     },
     {
      "name": "Tonight",
@@ -458,9 +507,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "new-york-city",
   "goodnews": [
+   {
+    "h": "Parks' 44th wreath exhibit opens in Central Park",
+    "b": "Wreaths made from gloves, spray paint cans and even electrical wiring are on view free at the Arsenal Gallery on weekdays through Jan. 7.",
+    "date": "2026-11-30",
+    "publisher": "Gothamist",
+    "title": "New York City Parks’ 44th annual wreath interpretation exhibit opens",
+    "url": "https://gothamist.com/news/new-york-city-parks-44th-annual-wreath-interpretation-exhibit-opens",
+    "published": "2026-11-30T11:00:53Z",
+    "gathered": "2026-11-30T14:16:31Z"
+   },
    {
     "h": "Flushing burial ground paved over by Moses gets funding",
     "b": "The Quaker-founded cemetery, resting place for up to 1,000 people, will get repairs and upkeep money.",
@@ -482,6 +541,17 @@
   },
   "local": [
    {
+    "h": "Sarkozy found guilty on appeal in Libya funding case",
+    "b": "A Paris appeals court convicted the former president of criminal conspiracy over seeking illegal Libyan financing for his 2007 campaign.",
+    "date": "2026-11-30",
+    "publisher": "The Local France",
+    "title": "France ex-president Sarkozy found guilty of seeking Libya financing",
+    "url": "https://www.thelocal.fr/20261130/france-ex-president-sarkozy-found-guilty-of-seeking-libya-financing",
+    "published": "2026-11-30T13:45:21Z",
+    "updated": "2026-11-30T13:45:22Z",
+    "gathered": "2026-11-30T14:16:31Z"
+   },
+   {
     "h": "December tax deadlines for France residents",
     "b": "Second-home owners face a Nov. 30 deadline to sign up for direct debit of the taxe d'habitation, which is due Dec. 15.",
     "date": "2026-11-30",
@@ -491,17 +561,6 @@
     "published": "2026-11-30T10:52:34Z",
     "updated": "2026-11-30T10:52:35Z",
     "gathered": "2026-11-30T11:12:18Z"
-   },
-   {
-    "h": "Court rules today on Sarkozy's Libya funding appeal",
-    "b": "A Paris court rules Monday on former president Nicolas Sarkozy's appeal over illegal Libyan campaign financing; prosecutors have asked for a seven-year sentence.",
-    "date": "2026-11-30",
-    "publisher": "The Local France",
-    "title": "French court to rule on ex-president Sarkozy's appeal",
-    "url": "https://www.thelocal.fr/20261130/french-court-to-rule-on-ex-president-sarkozys-appeal",
-    "published": "2026-11-30T07:29:22Z",
-    "updated": "2026-11-30T07:29:23Z",
-    "gathered": "2026-11-30T08:12:17Z"
    },
    {
     "h": "Clashes outside billionaire-funded banquet in Biarritz",
@@ -527,7 +586,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "goodnews": []
  },
  {
@@ -551,21 +610,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Partly Cloudy",
-    "wind": "Calm",
-    "humidity": 95,
-    "obs": "30 Nov 02:53 AM PST"
+    "temp": 46,
+    "cond": "Rain",
+    "wind": "N 3 mph",
+    "humidity": 100,
+    "obs": "30 Nov 06:05 AM PST"
    },
    "periods": [
     {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 52,
-     "text": "Rain, mainly after 7am.  High near 52. Breezy, with an east southeast wind 14 to 22 mph becoming south in the afternoon. Winds could gust as high as 31 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+     "text": "Rain, mainly after 7am.  High near 52. Breezy, with an east northeast wind 10 to 15 mph becoming south 17 to 22 mph in the afternoon. Winds could gust as high as 31 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 46,
      "text": "Rain.  Low around 46. Breezy, with a south southwest wind 15 to 25 mph, with gusts as high as 36 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible. "
@@ -586,7 +645,7 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 48,
-     "text": "Mostly cloudy, with a high near 48."
+     "text": "Mostly cloudy, with a high near 48. Light southeast wind. "
     },
     {
      "name": "Wednesday Night",
@@ -608,7 +667,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T14:14:00Z",
+  "updatedAt": "2026-11-30T17:12:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
