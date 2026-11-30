@@ -5,14 +5,26 @@
    "short": "ATL",
    "tz": "America/New_York"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Two Georgia GOP House members challenge their losses",
+    "b": "Reps. Soo Hong and Bill Hitchens filed election contests after Democrats won enough seats to take a slim majority in the state House in January.",
+    "date": "2026-11-30",
+    "publisher": "WABE",
+    "title": "Two Georgia GOP House lawmakers are challenging losses",
+    "url": "https://www.wabe.org/two-georgia-gop-house-lawmakers-are-challenging-losses/",
+    "published": "2026-11-30T15:33:34Z",
+    "updated": "2026-11-30T15:33:37Z",
+    "gathered": "2026-11-30T17:12:10Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 49,
+    "temp": 53,
     "cond": "Mostly Cloudy",
-    "wind": "NW 15 mph",
-    "humidity": 71,
-    "obs": "30 Nov 08:52 am EST"
+    "wind": "NW 16 mph",
+    "humidity": 59,
+    "obs": "30 Nov 11:52 am EST"
    },
    "periods": [
     {
@@ -65,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -88,36 +100,36 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "cond": "Light Rain",
-    "wind": "S 16 mph",
+    "temp": 56,
+    "cond": "Light Rain Fog/Mist",
+    "wind": "SW 13 mph",
     "humidity": 93,
-    "obs": "30 Nov 08:54 am EST"
+    "obs": "30 Nov 11:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 59,
-     "text": "Rain, mainly before 11am.  Patchy fog before noon. High near 59. Southeast wind 10 to 14 mph becoming west in the afternoon. Winds could gust as high as 34 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+     "temp": 62,
+     "text": "Partly sunny, with a high near 62. Breezy, with a west wind 17 to 20 mph, with gusts as high as 37 mph. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 33,
-     "text": "Mostly clear, with a low around 33. Northwest wind 9 to 11 mph, with gusts as high as 30 mph. "
+     "temp": 35,
+     "text": "Mostly clear, with a low around 35. Breezy, with a west wind 15 to 22 mph, with gusts as high as 40 mph. "
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 44,
-     "text": "Sunny, with a high near 44. Northwest wind 6 to 10 mph. "
+     "temp": 47,
+     "text": "Sunny, with a high near 47. Northwest wind 10 to 15 mph. "
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 30,
-     "text": "Partly cloudy, with a low around 30. Light northwest wind. "
+     "temp": 32,
+     "text": "Partly cloudy, with a low around 32. Northwest wind 3 to 8 mph. "
     },
     {
      "name": "Wednesday",
@@ -145,7 +157,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -180,18 +192,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 39,
     "cond": "Mostly Cloudy",
-    "wind": "W 5 mph",
-    "humidity": 67,
-    "obs": "30 Nov 07:53 am CST"
+    "wind": "W 6 mph",
+    "humidity": 55,
+    "obs": "30 Nov 10:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 43,
-     "text": "Mostly sunny, with a high near 43. West northwest wind 5 to 10 mph. "
+     "text": "Mostly sunny, with a high near 43. West wind 5 to 10 mph. "
     },
     {
      "name": "Tonight",
@@ -237,7 +249,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -261,11 +273,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Mostly Cloudy",
-    "wind": "W 3 mph",
-    "humidity": 43,
-    "obs": "30 Nov 05:58 am MST"
+    "temp": 41,
+    "cond": "Partly Cloudy",
+    "wind": "Calm",
+    "humidity": 35,
+    "obs": "30 Nov 08:58 am MST"
    },
    "periods": [
     {
@@ -318,7 +330,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -329,6 +341,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "'Strong and dangerous' winter storm heads for SoCal",
+    "b": "The heaviest rain is expected Tuesday under a flood watch, and Mayor Karen Bass is urging Angelenos to work from home and stay off the roads.",
+    "date": "2026-11-30",
+    "publisher": "LAist",
+    "title": "'Strong and dangerous winter storm' is rolling into SoCal. What you need to know",
+    "url": "https://laist.com/news/climate-environment/storm-el-nino-flood-watch",
+    "published": "2026-11-30T15:25:18Z",
+    "updated": "2026-11-30T16:33:31Z",
+    "gathered": "2026-11-30T17:12:10Z"
+   },
    {
     "h": "DWP managers seek overtime for Palisades Fire work",
     "b": "A city legal memo obtained by LAist shows a nearly two-year dispute over millions of dollars in overtime for Department of Water and Power managers.",
@@ -344,10 +367,7 @@
     "h": "New insurance chief plans state-run wildfire coverage",
     "b": "Commissioner-elect Jane Kim campaigned on overhauling California's troubled homeowner insurance market.",
     "date": "2026-11-29",
-    "publisher": "PBS NewsHour",
-    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
     "url": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
-    "published": "2026-11-29T18:43:58Z",
     "gathered": "2026-11-29T20:47:37Z"
    },
    {
@@ -360,17 +380,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 61,
+    "temp": 62,
     "wind": "SE 2 mph",
-    "humidity": 96,
-    "obs": "30 Nov 06:10 AM PST"
+    "humidity": 95,
+    "obs": "30 Nov 08:55 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 70,
-     "text": "Rain likely, mainly before 10am.  Cloudy, with a high near 70. East southeast wind around 5 mph becoming south in the afternoon.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible. "
+     "text": "Rain likely, mainly before 10am.  Cloudy, with a high near 70. East southeast wind around 5 mph becoming south in the afternoon.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Tonight",
@@ -416,7 +436,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -427,6 +447,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Hochul's partial kratom ban leaves many products on shelves",
+    "b": "Starting in February, vendors face fines up to $1,000 for selling some concentrated kratom products, while others stay legal.",
+    "date": "2026-11-30",
+    "publisher": "Gothamist",
+    "title": "Hochul's partial kratom ban leaves plenty of products on NYC shelves",
+    "url": "https://gothamist.com/news/hochuls-partial-kratom-ban-leaves-plenty-of-products-on-nyc-shelves",
+    "published": "2026-11-30T16:00:59Z",
+    "gathered": "2026-11-30T17:12:10Z"
+   },
+   {
+    "h": "Advocates seek probe after teen dies in juvenile detention",
+    "b": "A 15-year-old died at the Crossroads Juvenile Center in Brownsville on Saturday, the first detainee death at either of the city's secure detention centers.",
+    "date": "2026-11-30",
+    "publisher": "Gothamist",
+    "title": "Advocates call for accountability after death of 15-year-old in juvenile detention",
+    "url": "https://gothamist.com/news/advocates-call-for-accountability-after-death-of-15-year-old-in-juvenile-detention",
+    "published": "2026-11-30T16:49:19Z",
+    "gathered": "2026-11-30T17:12:10Z"
+   },
    {
     "h": "Police name man killed in Queens triple shooting",
     "b": "David Emilio Acosta Vasquez, 21, of Harlem was killed Saturday in Jackson Heights; police released images of a person of interest and say two others are expected to survive.",
@@ -450,18 +490,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
+    "temp": 57,
     "cond": "Overcast",
-    "wind": "W 6 mph",
-    "humidity": 90,
-    "obs": "30 Nov 08:51 am EST"
+    "wind": "SW 8 mph",
+    "humidity": 74,
+    "obs": "30 Nov 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 59,
-     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, then gradually becoming sunny, with a temperature rising to near 59 by noon, then falling to around 54 during the remainder of the day. Breezy, with a southwest wind 14 to 22 mph becoming northwest in the afternoon. Winds could gust as high as 39 mph. "
+     "text": "Mostly sunny, with a temperature falling to around 54 by 5pm. Breezy, with a northwest wind 17 to 22 mph, with gusts as high as 39 mph. "
     },
     {
      "name": "Tonight",
@@ -507,7 +547,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -541,25 +581,30 @@
   },
   "local": [
    {
-    "h": "Sarkozy found guilty on appeal in Libya funding case",
-    "b": "A Paris appeals court convicted the former president of criminal conspiracy over seeking illegal Libyan financing for his 2007 campaign.",
+    "h": "French Senate votes to raise residency and citizenship fees",
+    "b": "An amendment to the 2027 budget adopted Saturday would make several immigration and nationality procedures more expensive for foreigners in France.",
     "date": "2026-11-30",
     "publisher": "The Local France",
-    "title": "France ex-president Sarkozy found guilty of seeking Libya financing",
-    "url": "https://www.thelocal.fr/20261130/france-ex-president-sarkozy-found-guilty-of-seeking-libya-financing",
-    "published": "2026-11-30T13:45:21Z",
-    "updated": "2026-11-30T13:45:22Z",
-    "gathered": "2026-11-30T14:16:31Z"
+    "title": "French Senate votes to hike residency permit and citizenship application fees",
+    "url": "https://www.thelocal.fr/20261130/french-senate-votes-to-hike-residency-permit-and-citizenship-application-fees",
+    "published": "2026-11-30T16:09:51Z",
+    "updated": "2026-11-30T16:09:52Z",
+    "gathered": "2026-11-30T17:12:10Z"
+   },
+   {
+    "h": "Court upholds Sarkozy's five-year sentence",
+    "b": "A Paris appeals court upheld the former president's conviction for criminal conspiracy over Libyan campaign funding and will still rule on other charges, including corruption.",
+    "date": "2026-11-30",
+    "publisher": "Al Jazeera",
+    "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+    "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
+    "gathered": "2026-11-30T17:12:10Z"
    },
    {
     "h": "December tax deadlines for France residents",
     "b": "Second-home owners face a Nov. 30 deadline to sign up for direct debit of the taxe d'habitation, which is due Dec. 15.",
     "date": "2026-11-30",
-    "publisher": "The Local France",
-    "title": "The December 2026 French tax deadlines you need to remember",
     "url": "https://www.thelocal.fr/20261130/the-december-2026-french-tax-deadlines-you-need-to-remember",
-    "published": "2026-11-30T10:52:34Z",
-    "updated": "2026-11-30T10:52:35Z",
     "gathered": "2026-11-30T11:12:18Z"
    },
    {
@@ -586,8 +631,20 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
-  "goodnews": []
+  "updatedAt": "2026-11-30T20:11:00Z",
+  "goodnews": [
+   {
+    "h": "Direct Berlin-Paris trains return Dec. 13",
+    "b": "Deutsche Bahn and SNCF will again run one direct daily high-speed train between the two capitals, ending months of changes at Frankfurt or Mannheim.",
+    "date": "2026-11-30",
+    "publisher": "The Local France",
+    "title": "Direct rail service between Berlin and Paris to return from mid-December",
+    "url": "https://www.thelocal.fr/20261130/direct-rail-service-between-berlin-and-paris-returns-from-mid-december",
+    "published": "2026-11-30T15:36:39Z",
+    "updated": "2026-11-30T15:36:40Z",
+    "gathered": "2026-11-30T17:12:10Z"
+   }
+  ]
  },
  {
   "location": {
@@ -601,27 +658,27 @@
     "b": "Councilmember Rob Saka announced his reelection bid Monday, the same day school board president Gina Topp said she will challenge him in District 1.",
     "date": "2026-11-30",
     "publisher": "KUOW",
-    "title": "Seattle’s 2027 election season kicks off with two West Seattle candidates",
+    "title": "Seattle’s 2027 election season kicks off with 2 West Seattle candidates",
     "url": "https://www.kuow.org/elections/2026-11-30/seattles-2027-election-season-kicks-off-with-two-west-seattle-candidates",
     "published": "2026-11-30T11:00:00Z",
-    "updated": "2026-11-30T11:01:07Z",
+    "updated": "2026-11-30T17:11:59Z",
     "gathered": "2026-11-30T11:12:18Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Rain",
-    "wind": "N 3 mph",
-    "humidity": 100,
-    "obs": "30 Nov 06:05 AM PST"
+    "temp": 48,
+    "cond": "light rain,mist",
+    "wind": "Calm",
+    "humidity": 92,
+    "obs": "30 Nov 08:53 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 52,
-     "text": "Rain, mainly after 7am.  High near 52. Breezy, with an east northeast wind 10 to 15 mph becoming south 17 to 22 mph in the afternoon. Winds could gust as high as 31 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+     "text": "Rain.  High near 52. Breezy, with an east wind 14 to 22 mph becoming south in the afternoon. Winds could gust as high as 31 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
     },
     {
      "name": "Tonight",
@@ -667,7 +724,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-30T17:12:00Z",
+  "updatedAt": "2026-11-30T20:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
