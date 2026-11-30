@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 56,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "S 12 mph",
+    "temp": 59,
+    "cond": "Overcast",
+    "wind": "S 14 mph",
     "humidity": 93,
-    "obs": "29 Nov 14:52 pm EST"
+    "obs": "29 Nov 17:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 46,
-     "text": "Showers, mainly before 11pm.  Low around 46. South wind around 15 mph becoming west after midnight. Winds could gust as high as 35 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
+     "text": "Showers, mainly before 11pm.  Low around 46. South wind 15 to 20 mph becoming west after midnight. Winds could gust as high as 35 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
     },
     {
      "name": "Monday",
@@ -43,7 +43,7 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 40,
-     "text": "Mostly clear, with a low around 40."
+     "text": "Mostly clear, with a low around 40. East wind around 5 mph. "
     },
     {
      "name": "Wednesday",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,11 +78,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 56,
+    "temp": 52,
     "cond": "Partly Cloudy",
-    "wind": "W 12 mph, gusts to 17 mph",
-    "humidity": 51,
-    "obs": "29 Nov 14:54 pm EST"
+    "wind": "SW 6 mph",
+    "humidity": 57,
+    "obs": "29 Nov 17:54 pm EST"
    },
    "periods": [
     {
@@ -112,8 +112,8 @@
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 31,
-     "text": "Partly cloudy, with a low around 31. Light northwest wind. "
+     "temp": 33,
+     "text": "Partly cloudy, with a low around 33. Light northwest wind. "
     },
     {
      "name": "Wednesday",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -145,67 +145,16 @@
    "short": "CHI",
    "tz": "America/Chicago"
   },
-  "local": [
-   {
-    "h": "Soul Train Awards debut in Chicago",
-    "b": "Common, Chance the Rapper and Chaka Khan headlined a show that celebrated Chicago talent and history.",
-    "date": "2026-11-28",
-    "publisher": "WBEZ",
-    "title": "Soul Train Awards show debuts in Chicago with Chance the Rapper, Common and Chaka Khan",
-    "url": "https://www.wbez.org/movies-tv/2026/11/28/soul-train-awards-telecast-chicago-common-chaka-khan-common-chance-harris-theater",
-    "published": "2026-11-28T11:35:00Z",
-    "updated": "2026-11-28T11:35:01Z",
-    "gathered": "2026-11-28T14:26:25Z"
-   },
-   {
-    "h": "Overnight parking ban returns with higher fees",
-    "b": "From Dec. 1, violators on 107 miles of streets face a $250 tow plus $50 a day in storage.",
-    "date": "2026-11-28",
-    "publisher": "WBEZ",
-    "title": "Chicago's winter overnight parking ban returns Tuesday night. How much a violation could cost",
-    "url": "https://www.wbez.org/weather/2026/11/28/chicagos-winter-overnight-parking-ban-returns-tuesday-night-with-higher-fees",
-    "published": "2026-11-28T12:00:00Z",
-    "updated": "2026-11-28T12:00:21Z",
-    "gathered": "2026-11-28T14:26:25Z"
-   },
-   {
-    "h": "Revie Sorey, Bears guard who blocked for Payton, dies at 73",
-    "b": "He spent his life after football helping at-risk kids.",
-    "date": "2026-11-28",
-    "publisher": "WBEZ",
-    "title": "Revie Sorey, Bears guard who blocked for Payton and dedicated his life to helping at-risk kids, dies at 73",
-    "url": "https://www.wbez.org/sports/2026/11/28/revie-sorey-bears-guard-blocked-walter-payton-dedicated-life-helping-at-risk-kids-dies-73",
-    "published": "2026-11-28T12:00:00Z",
-    "updated": "2026-11-28T12:00:19Z",
-    "gathered": "2026-11-28T14:26:25Z"
-   },
-   {
-    "h": "Man, 56, critical after Chicago Lawn gunfight",
-    "b": "Police said he was standing near a car when a group began shooting at each other Friday afternoon.",
-    "date": "2026-11-28",
-    "publisher": "WBEZ",
-    "title": "Man shot in head multiple times during Chicago Lawn gunfight",
-    "url": "https://www.wbez.org/news/2026/11/27/man-shot-in-head-multiple-times-during-chicago-lawn-gunfight",
-    "published": "2026-11-28T01:36:01Z",
-    "updated": "2026-11-28T01:36:01Z",
-    "gathered": "2026-11-28T04:52:33Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 45,
     "cond": "Overcast",
-    "wind": "N 12 mph",
-    "humidity": 86,
-    "obs": "29 Nov 13:53 pm CST"
+    "wind": "N 15 mph",
+    "humidity": 83,
+    "obs": "29 Nov 16:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "A 50 percent chance of rain.  Cloudy, with a high near 47. North wind around 15 mph, with gusts as high as 25 mph. "
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -235,6 +184,12 @@
      "kind": "low",
      "temp": 37,
      "text": "Partly cloudy, with a low around 37."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 53,
+     "text": "Mostly sunny, with a high near 53."
     }
    ]
   },
@@ -250,7 +205,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -263,19 +218,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 51,
+    "temp": 47,
     "cond": "Mostly Cloudy",
-    "wind": "S 15 mph",
-    "humidity": 23,
-    "obs": "29 Nov 12:58 pm MST"
+    "wind": "S 8 mph",
+    "humidity": 29,
+    "obs": "29 Nov 14:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "Mostly sunny, with a high near 50. South southeast wind around 6 mph. "
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -304,7 +253,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Partly cloudy, with a low around 31."
+     "text": "Partly cloudy, with a low around 31. Light and variable wind. "
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 57,
+     "text": "Partly sunny, with a high near 57."
     }
    ]
   },
@@ -320,7 +275,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -351,44 +306,16 @@
     "published": "2026-11-29T12:00:00Z",
     "updated": "2026-11-29T14:11:43Z",
     "gathered": "2026-11-29T14:12:00Z"
-   },
-   {
-    "h": "5.0 earthquake shakes Southern California",
-    "b": "A 5.0 off the South Bay and a 4.6 two hours later were felt from Lancaster to San Diego County.",
-    "date": "2026-11-28",
-    "publisher": "LAist",
-    "title": "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks",
-    "url": "https://laist.com/news/climate-environment/earthquake-off-manhattan-beach",
-    "published": "2026-11-28T17:40:37Z",
-    "updated": "2026-11-28T20:05:46Z",
-    "gathered": "2026-11-28T21:50:06Z"
-   },
-   {
-    "h": "King tides test California's El Niño preparations",
-    "b": "Crews are building a temporary wall to protect the San Clemente rail corridor as storms batter the coast.",
-    "date": "2026-11-28",
-    "publisher": "LAist",
-    "title": "El Niño-fueled king tides batter California’s coast — what is the state doing about it?",
-    "url": "https://laist.com/news/climate-environment/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it",
-    "published": "2026-11-28T16:50:27Z",
-    "updated": "2026-11-28T16:50:27Z",
-    "gathered": "2026-11-28T17:12:38Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 71,
-    "wind": "Calm",
-    "humidity": 49,
-    "obs": "29 Nov 11:20 AM PST"
+    "temp": 70,
+    "wind": "NE 1 mph",
+    "humidity": 65,
+    "obs": "29 Nov 02:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 75,
-     "text": "Partly sunny, with a high near 75. Southwest wind around 5 mph. "
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -418,6 +345,12 @@
      "kind": "low",
      "temp": 53,
      "text": "Rain.  Low around 53. Chance of precipitation is 100%."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 70,
+     "text": "Sunny, with a high near 70."
     }
    ]
   },
@@ -433,20 +366,9 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "los-angeles-ca",
-  "goodnews": [
-   {
-    "h": "Vinyl culture thrives in Long Beach",
-    "b": "Record shop owners say younger listeners are driving a comeback for physical media.",
-    "date": "2026-11-28",
-    "publisher": "LAist",
-    "title": "Vinyl culture is thriving in Long Beach. These record shop owners explain why",
-    "url": "https://laist.com/news/los-angeles-activities/vinyl-culture-is-thriving-in-long-beach-these-record-shop-owners-explain-why",
-    "published": "2026-11-28T16:16:09Z",
-    "gathered": "2026-11-28T17:12:38Z"
-   }
-  ]
+  "goodnews": []
  },
  {
   "location": {
@@ -454,65 +376,14 @@
    "short": "NYC",
    "tz": "America/New_York"
   },
-  "local": [
-   {
-    "h": "Senate Democrats scramble after Stewart-Cousins' death",
-    "b": "The majority leader was set to begin a fifth term in January; the conference must now pick a successor.",
-    "date": "2026-11-28",
-    "publisher": "Gothamist",
-    "title": "NY Senate Leader Andrea Stewart-Cousins' death leaves Dems scrambling to figure out what's next",
-    "url": "https://gothamist.com/news/ny-senate-leader-andrea-stewart-cousins-death-leaves-dems-scrambling-to-figure-out-whats-next",
-    "published": "2026-11-28T18:09:01Z",
-    "gathered": "2026-11-28T21:50:06Z"
-   },
-   {
-    "h": "100th Macy's parade steps off after delay",
-    "b": "Balloons flew under clear skies, with more than 3.5 million spectators expected after the first-ever postponement.",
-    "date": "2026-11-28",
-    "publisher": "Gothamist",
-    "title": "100th Macy's Thanksgiving Day Parade steps off in Manhattan after postponement",
-    "url": "https://gothamist.com/news/100th-macys-thanksgiving-day-parade-steps-off-in-manhattan-after-postponement",
-    "published": "2026-11-28T15:52:40Z",
-    "gathered": "2026-11-28T17:12:38Z"
-   },
-   {
-    "h": "Lenape tribe opposes Wilf family's NJ housing plan",
-    "b": "The Ramapough Lenape Nation says the nearly 500-apartment project would destroy sacred artifacts.",
-    "date": "2026-11-28",
-    "publisher": "Gothamist",
-    "title": "Lenape tribe says NFL owner's NJ development plan would destroy sacred artifacts",
-    "url": "https://gothamist.com/news/lenape-tribe-says-nfl-owners-nj-development-plan-would-destroy-sacred-artifacts",
-    "published": "2026-11-28T13:00:49Z",
-    "gathered": "2026-11-28T14:26:25Z"
-   },
-   {
-    "h": "1 in 9 NYC storefronts sits vacant, comptroller says",
-    "b": "Manhattan and Brooklyn exceed the citywide average, and the city launched a dashboard to track vacancies.",
-    "date": "2026-11-28",
-    "publisher": "Gothamist",
-    "title": "The number of vacant NYC storefronts is growing, report says",
-    "url": "https://gothamist.com/news/the-number-of-vacant-nyc-storefronts-is-growing-report-says",
-    "published": "2026-11-28T14:00:46Z",
-    "gathered": "2026-11-28T14:26:25Z"
-   },
-   {
-    "h": "Mamdani recovering after Achilles surgery",
-    "b": "The mayor is resting at Gracie Mansion and expected to fully recover, his spokesperson said.",
-    "date": "2026-11-28",
-    "publisher": "Gothamist",
-    "title": "Mamdani recovering after surgery to repair torn Achilles",
-    "url": "https://gothamist.com/news/mamdani-recovering-after-surgery-to-repair-torn-achilles",
-    "published": "2026-11-28T00:09:00Z",
-    "gathered": "2026-11-28T04:52:33Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 56,
+    "temp": 54,
     "cond": "Fair",
-    "wind": "W 3 mph",
-    "humidity": 47,
-    "obs": "29 Nov 14:51 pm EST"
+    "wind": "Calm",
+    "humidity": 53,
+    "obs": "29 Nov 17:51 pm EST"
    },
    "periods": [
     {
@@ -565,7 +436,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -577,16 +448,6 @@
     "url": "https://gothamist.com/news/flushing-burial-ground-once-paved-over-by-robert-moses-to-receive-major-funding-for-update",
     "published": "2026-11-29T18:35:16Z",
     "gathered": "2026-11-29T20:47:37Z"
-   },
-   {
-    "h": "Prospect Park's Ravine recovers two years after fire",
-    "b": "A restoration project has brought the scorched forest back so parkgoers can hardly tell it burned.",
-    "date": "2026-11-28",
-    "publisher": "Gothamist",
-    "title": "Prospect Park forest makes miraculous recovery 2 years after fire",
-    "url": "https://gothamist.com/news/prospect-park-forest-makes-miraculous-recovery-2-years-after-fire",
-    "published": "2026-11-28T16:00:58Z",
-    "gathered": "2026-11-28T17:12:38Z"
    }
   ]
  },
@@ -602,33 +463,8 @@
     "h": "Clashes outside billionaire-funded banquet in Biarritz",
     "b": "At least a dozen people were hurt as antifascist protesters faced police at an event financed by Pierre-Édouard Stérin.",
     "date": "2026-11-29",
-    "publisher": "The Local France",
-    "title": "Clashes break out outside banquet financed by conservative French billionaire",
     "url": "https://www.thelocal.fr/20261129/clashes-break-out-outside-banquet-financed-by-conservative-french-billionaire",
-    "published": "2026-11-29T07:52:03Z",
-    "updated": "2026-11-29T07:52:04Z",
     "gathered": "2026-11-29T08:12:24Z"
-   },
-   {
-    "h": "Paris airport unions call Christmas strike",
-    "b": "Two unions at Paris airports operator ADP filed notice for a walkout from Dec. 17 to 20, threatening holiday travel.",
-    "date": "2026-11-28",
-    "url": "https://www.thelocal.fr/20261128/paris-airport-worker-unions-call-for-strike-at-start-of-christmas-holidays",
-    "gathered": "2026-11-28T17:12:38Z"
-   },
-   {
-    "h": "Channel sole stocks collapse, alarming French fishers",
-    "b": "The emblematic flatfish has mysteriously vanished from the eastern Channel, worrying Normandy fishermen and chefs.",
-    "date": "2026-11-28",
-    "url": "https://www.thelocal.fr/20261128/france-faces-sole-fish-crisis-as-channel-stocks-collapse",
-    "gathered": "2026-11-28T11:11:54Z"
-   },
-   {
-    "h": "Mélenchon demands 'overhaul' of French-German ties",
-    "b": "The hard-left candidate, polling second for April, criticized Germany's economic dominance during a Berlin visit.",
-    "date": "2026-11-28",
-    "url": "https://www.thelocal.fr/20261128/french-far-left-leader-demands-overhaul-of-german-ties",
-    "gathered": "2026-11-28T04:52:33Z"
    }
   ],
   "weather": {
@@ -647,7 +483,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "goodnews": []
  },
  {
@@ -656,30 +492,16 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [
-   {
-    "h": "E-scooter crash survivors still struggle a year later",
-    "b": "A UW study of Harborview patients found lasting social effects; fewer than 10% wore helmets.",
-    "date": "2026-11-28",
-    "url": "https://www.kuow.org/health-care/2026-11-28/surviving-an-e-scooter-crash-is-just-the-beginning-a-year-later-patients-still-struggle-uw-study-finds",
-    "gathered": "2026-11-29T03:09:38Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Rain",
-    "wind": "NW 3 mph",
-    "humidity": 81,
-    "obs": "29 Nov 12:35 PM PST"
+    "temp": 49,
+    "cond": "light rain,mist",
+    "wind": "Calm",
+    "humidity": 89,
+    "obs": "29 Nov 02:53 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Rain.  High near 49. Light northeast wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -709,6 +531,12 @@
      "kind": "low",
      "temp": 39,
      "text": "Mostly cloudy, with a low around 39."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 49,
+     "text": "Mostly cloudy, with a high near 49."
     }
    ]
   },
@@ -724,7 +552,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-11-29T23:11:00Z",
+  "updatedAt": "2026-11-30T02:13:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
