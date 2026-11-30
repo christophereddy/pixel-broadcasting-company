@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T05:11:00Z",
+ "updatedAt": "2026-11-30T08:12:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -7,13 +7,23 @@
  },
  "world": [
   {
-   "h": "LIVE: Tanker on fire in Hormuz as fighting in Yemen continues",
-   "b": "Iran's navy says a tanker hit a mine and caught fire, while fighting goes on in Yemen.",
-   "date": "2026-11-29",
+   "h": "LIVE: US says it destroyed Iranian mine-laying vessel in Hormuz",
+   "b": "Al Jazeera's live coverage of the US-Israel war on Iran, as Tehran says there has been no progress in talks with the US.",
+   "date": "2026-11-30",
    "publisher": "Al Jazeera",
-   "title": "Iran war updates: IRGC claims third ‘violating’ tanker hit mine near Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
-   "gathered": "2026-11-29T03:09:38Z"
+   "title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+   "gathered": "2026-11-30T05:11:49Z"
+  },
+  {
+   "h": "Iran says two-day plan to reopen Hormuz still on the table",
+   "b": "Foreign Minister Abbas Araghchi said Iran would reopen the Strait of Hormuz within two days if the US meets its terms, as Iran's navy claimed three oil tankers hit mines in the strait.",
+   "date": "2026-11-30",
+   "place": "Tehran, Iran",
+   "publisher": "Al Jazeera",
+   "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+   "gathered": "2026-11-30T05:11:49Z"
   },
   {
    "h": "Israel approves first foreign stabilization troops for Gaza",
@@ -87,8 +97,6 @@
    "h": "SpaceX denies Iran used Starlink in attacks on US",
    "b": "SpaceX called a Washington Post report that Iran used its Starlink service in retaliatory attacks on U.S. forces \"patently false\" and demanded a retraction and an apology.",
    "date": "2026-11-29",
-   "publisher": "Al Jazeera",
-   "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
    "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
    "gathered": "2026-11-29T23:11:52Z"
   },
@@ -150,6 +158,28 @@
  ],
  "international": [
   {
+   "h": "PNG leader says he closed Taiwan office to win China's UN backing",
+   "b": "Prime Minister James Marape said he shut Taiwan's trade office to secure China's support at the UN Security Council as he faces an independence push from Bougainville.",
+   "date": "2026-11-30",
+   "place": "Port Moresby, Papua New Guinea",
+   "tz": "Pacific/Port_Moresby",
+   "publisher": "Al Jazeera",
+   "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+   "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing",
+   "gathered": "2026-11-30T05:11:49Z"
+  },
+  {
+   "h": "Spain swings right as Vox comes within reach of power",
+   "b": "With nearly all votes counted, the People's Party was projected to win 134 seats and Vox 52, putting them within reach of unseating Prime Minister Pedro Sanchez.",
+   "date": "2026-11-30",
+   "place": "Madrid, Spain",
+   "tz": "Europe/Madrid",
+   "publisher": "Al Jazeera",
+   "title": "Spain swings right as Vox comes within reach of power",
+   "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+   "gathered": "2026-11-30T05:11:49Z"
+  },
+  {
    "h": "Myanmar nationalists protest UN court's genocide ruling",
    "b": "Hundreds of activists led by Buddhist monks marched in Bago against the International Court of Justice ruling that Myanmar committed genocide against the Rohingya.",
    "date": "2026-11-30",
@@ -177,18 +207,7 @@
    "date": "2026-11-29",
    "place": "Port-au-Prince, Haiti",
    "tz": "America/Port-au-Prince",
-   "publisher": "Al Jazeera",
-   "title": "Bukele threatens Haitian gang members if they do not surrender",
    "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
-   "gathered": "2026-11-29T23:11:52Z"
-  },
-  {
-   "h": "Spain's right and far right on course for majority",
-   "b": "With 92 percent of the vote counted, the People's Party was projected to win about 134 seats and Vox 53, enough to form a coalition and end Pedro Sanchez's eight years in power.",
-   "date": "2026-11-29",
-   "place": "Madrid, Spain",
-   "tz": "Europe/Madrid",
-   "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
    "gathered": "2026-11-29T23:11:52Z"
   },
   {
@@ -322,17 +341,18 @@
  "local": [],
  "weather": {
   "now": {
-   "temp": 52,
+   "temp": 54,
    "cond": "Fair",
-   "humidity": 72,
-   "obs": "29 Nov 21:51 pm EST"
+   "wind": "SE 7 mph",
+   "humidity": 80,
+   "obs": "29 Nov 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 54,
-    "text": "Rain after 1am.  Temperature rising to around 57 by 2am. South wind 8 to 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
+    "text": "Rain after 1am.  Low around 54. South wind 15 to 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
    },
    {
     "name": "Monday",
