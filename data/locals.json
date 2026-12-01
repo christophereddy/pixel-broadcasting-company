@@ -32,20 +32,20 @@
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Mostly Cloudy",
-    "wind": "E 5 mph",
+    "cond": "Partly Cloudy",
+    "wind": "E 8 mph",
     "humidity": 82,
-    "obs": "1 Dec 02:52 am EST"
+    "obs": "1 Dec 04:52 am EST"
    },
    "periods": [
     {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 59,
      "text": "Sunny, with a high near 59. Southeast wind around 5 mph. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 39,
      "text": "Clear, with a low around 39. East wind around 5 mph becoming calm. "
@@ -66,7 +66,7 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 64,
-     "text": "Partly sunny, with a high near 64."
+     "text": "Partly sunny, with a high near 64. Southeast wind around 5 mph. "
     },
     {
      "name": "Thursday Night",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -99,6 +99,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Charlestown High's program for students with disabilities faces closure",
+    "b": "Students who gained independence at the school could lose it as the district weighs closing it.",
+    "date": "2026-12-01",
+    "publisher": "WBUR",
+    "title": "At Charlestown High, students with disabilities found independence. Now their school may close",
+    "url": "https://www.wbur.org/news/2026/12/01/disabilities-charlestown-boston-students-closure",
+    "gathered": "2026-12-01T11:11:41Z"
+   },
    {
     "h": "Massachusetts unveils redesigned driver's license",
     "b": "Gov. Maura Healey's new design swaps the State House drawing for icons representing regions across the state.",
@@ -129,48 +138,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Fair",
-    "wind": "W 12 mph",
-    "humidity": 51,
-    "obs": "1 Dec 02:54 am EST"
+    "temp": 38,
+    "cond": "A Few Clouds",
+    "wind": "NW 9 mph",
+    "humidity": 55,
+    "obs": "1 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
-     "temp": 47,
-     "text": "Sunny, with a high near 47. Northwest wind 10 to 15 mph. "
+     "temp": 43,
+     "text": "Sunny, with a high near 43. Northwest wind 7 to 11 mph, with gusts as high as 21 mph. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 32,
-     "text": "Partly cloudy, with a low around 32. Northwest wind 3 to 8 mph. "
+     "temp": 30,
+     "text": "Increasing clouds, with a low around 30. Northwest wind 5 to 7 mph becoming calm  in the evening. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 46,
-     "text": "Sunny, with a high near 46. Light and variable wind. "
+     "temp": 45,
+     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 45. Light and variable wind. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 33,
-     "text": "Mostly clear, with a low around 33. Light southwest wind. "
+     "temp": 32,
+     "text": "Mostly clear, with a low around 32. Light southwest wind. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 56,
-     "text": "Mostly sunny, with a high near 56. Southwest wind 5 to 9 mph. "
+     "temp": 55,
+     "text": "Mostly sunny, with a high near 55. Southwest wind 5 to 9 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 44,
-     "text": "Mostly cloudy, with a low around 44. Southwest wind 7 to 10 mph, with gusts as high as 20 mph. "
+     "temp": 43,
+     "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 8 mph. "
     }
    ]
   },
@@ -186,15 +195,13 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
     "h": "Sharon jazz musician's tune becomes a TikTok hit",
     "b": "\"Sunset in Girona\" by saxophonist Noah Preminger and guitarist Max Light has been used in more than 100 million TikTok videos.",
     "date": "2026-11-30",
-    "publisher": "WBUR",
-    "title": "How a Mass. musician’s jazz tune became an improbable TikTok hit",
     "url": "https://www.wbur.org/news/2026/11/30/massachusetts-jazz-sunset-girona-tiktok",
     "gathered": "2026-11-30T11:12:18Z"
    }
@@ -232,27 +239,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "Partly Cloudy",
-    "wind": "S 5 mph",
-    "humidity": 85,
-    "obs": "1 Dec 01:53 am CST"
+    "temp": 33,
+    "cond": "Overcast",
+    "wind": "S 6 mph",
+    "humidity": 82,
+    "obs": "1 Dec 04:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 34,
-     "text": "Mostly cloudy, with a low around 34. South wind 5 to 10 mph. "
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 48,
      "text": "Partly sunny, with a high near 48. South wind around 10 mph, with gusts as high as 15 mph. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 38,
      "text": "Partly cloudy, with a low around 38. South wind 5 to 10 mph. "
@@ -273,7 +274,13 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 56,
-     "text": "Mostly cloudy, with a high near 56."
+     "text": "Mostly cloudy, with a high near 56. South southwest wind 5 to 10 mph becoming southeast in the afternoon. "
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 48,
+     "text": "A slight chance of showers before midnight, then rain after midnight.  Low around 48. Chance of precipitation is 80%."
     }
    ]
   },
@@ -289,7 +296,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -313,27 +320,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "A Few Clouds",
-    "wind": "E 12 mph",
-    "humidity": 40,
-    "obs": "30 Nov 22:58 pm MST"
+    "temp": 39,
+    "cond": "Fair",
+    "wind": "E 7 mph",
+    "humidity": 38,
+    "obs": "1 Dec 01:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 32,
-     "text": "Mostly cloudy, with a low around 32. South southwest wind around 6 mph. "
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 57,
      "text": "Mostly cloudy, then gradually becoming sunny, with a high near 57. South southwest wind around 5 mph becoming calm  in the afternoon. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 31,
      "text": "Increasing clouds, with a low around 31. Calm wind becoming south southwest around 5 mph in the evening. "
@@ -348,13 +349,19 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Rain, possibly mixed with snow showers after 11pm, becoming all rain showers after 2am.  Low around 31. Blustery, with a north northwest wind 5 to 15 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%."
+     "text": "Rain, possibly mixed with snow showers after 11pm, becoming all rain showers after 2am.  Low around 31. Blustery, with a north northwest wind 5 to 15 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 45,
-     "text": "Rain, possibly mixed with snow showers, mainly before 11am.  High near 45. Chance of precipitation is 80%."
+     "text": "Rain, possibly mixed with snow showers, mainly before 11am.  High near 45. North wind 5 to 10 mph becoming light and variable  in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 80%."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 26,
+     "text": "Partly cloudy, with a low around 26."
     }
    ]
   },
@@ -370,7 +377,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -424,18 +431,12 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
-    "wind": "S 2 mph",
-    "humidity": 95,
-    "obs": "30 Nov 11:55 PM PST"
+    "temp": 62,
+    "wind": "SE 4 mph",
+    "humidity": 94,
+    "obs": "01 Dec 02:55 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 59,
-     "text": "Rain and possibly a thunderstorm.  Low around 59. South southeast wind around 10 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible. "
-    },
     {
      "name": "Tuesday",
      "kind": "high",
@@ -465,6 +466,12 @@
      "kind": "high",
      "temp": 67,
      "text": "A 40 percent chance of rain after 10am.  Mostly cloudy, with a high near 67."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 53,
+     "text": "A 50 percent chance of rain.  Mostly cloudy, with a low around 53."
     }
    ]
   },
@@ -480,7 +487,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -503,6 +510,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mamdani administration plans cuts for shrinking schools",
+    "b": "Officials have begun presenting a plan to cut budgets at schools with declining enrollment, three people told Gothamist.",
+    "date": "2026-12-01",
+    "publisher": "Gothamist",
+    "title": "Mamdani administration plans NYC school budget cuts as enrollment shrinks, sources say",
+    "url": "https://gothamist.com/news/mamdani-administration-plans-nyc-school-budget-cuts-as-enrollment-shrinks-sources-say",
+    "published": "2026-12-01T11:00:50Z",
+    "gathered": "2026-12-01T11:11:41Z"
+   },
    {
     "h": "Landmarks panel to weigh fate of West Park Presbyterian",
     "b": "The commission is expected to vote Tuesday on the church's hardship claim, a first step toward lifting protections so the 135-year-old building can be sold and demolished.",
@@ -568,21 +585,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Mostly Cloudy",
-    "wind": "Calm",
+    "temp": 44,
+    "cond": "Overcast",
+    "wind": "W 6 mph",
     "humidity": 49,
-    "obs": "1 Dec 02:51 am EST"
+    "obs": "1 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
-     "text": "Increasing clouds, with a high near 51. West wind 6 to 14 mph. "
+     "text": "Increasing clouds, with a high near 51. Northwest wind 6 to 13 mph. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 38,
      "text": "Cloudy, then gradual clearing toward daybreak, with a low around 38. Northwest wind 3 to 5 mph. "
@@ -603,7 +620,7 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 58,
-     "text": "Mostly sunny, with a high near 58."
+     "text": "Mostly sunny, with a high near 58. Southwest wind 6 to 9 mph. "
     },
     {
      "name": "Thursday Night",
@@ -625,7 +642,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -658,6 +675,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Paris Navigo annual pass to top €1,000 in 2027",
+    "b": "Île-de-France Mobilités announced fare increases for January, to be voted on by its board Dec. 9.",
+    "date": "2026-12-01",
+    "publisher": "The Local France",
+    "title": "'€1,000 for an annual pass': How Paris transport prices will rise in 2027",
+    "url": "https://www.thelocal.fr/20261201/e1000-for-an-annual-pass-how-paris-transport-prices-will-rise-in-2027",
+    "published": "2026-12-01T09:01:51Z",
+    "updated": "2026-12-01T09:01:51Z",
+    "gathered": "2026-12-01T11:11:41Z"
+   },
    {
     "h": "Macron tells Trump not to interfere in French election",
     "b": "Macron told Politico the US leader should stay out of the race, in which Trump-praised Marine Le Pen leads polls for April's first round.",
@@ -718,17 +746,13 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "goodnews": [
    {
     "h": "Direct Berlin-Paris trains return Dec. 13",
     "b": "Deutsche Bahn and SNCF will again run one direct daily high-speed train between the two capitals, ending months of changes at Frankfurt or Mannheim.",
     "date": "2026-11-30",
-    "publisher": "The Local France",
-    "title": "Direct rail service between Berlin and Paris to return from mid-December",
     "url": "https://www.thelocal.fr/20261130/direct-rail-service-between-berlin-and-paris-returns-from-mid-december",
-    "published": "2026-11-30T15:36:39Z",
-    "updated": "2026-11-30T15:36:40Z",
     "gathered": "2026-11-30T17:12:10Z"
    }
   ]
@@ -757,19 +781,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
+    "temp": 51,
     "cond": "Overcast",
-    "wind": "S 16 mph",
-    "humidity": 71,
-    "obs": "30 Nov 11:53 PM PST"
+    "wind": "S 13 mph",
+    "humidity": 76,
+    "obs": "01 Dec 02:53 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 50,
-     "text": "A 20 percent chance of rain.  Cloudy, with a steady temperature around 50. South wind 15 to 17 mph, with gusts as high as 26 mph. "
-    },
     {
      "name": "Tuesday",
      "kind": "high",
@@ -799,6 +817,12 @@
      "kind": "high",
      "temp": 47,
      "text": "Rain, mainly before 10am.  High near 47. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 42,
+     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 42."
     }
    ]
   },
@@ -814,18 +838,14 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T11:11:00Z",
+  "updatedAt": "2026-12-01T14:13:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
     "h": "El Niño brings brown pelicans to Puget Sound",
     "b": "Birdwatchers from Olympia to the San Juan Islands have spotted dozens of the giant seabirds, usually seen on the outer coast, since Thanksgiving.",
     "date": "2026-12-01",
-    "publisher": "KUOW",
-    "title": "El Niño brings surprise guests to Northwest Thanksgiving: pelicans",
     "url": "https://www.kuow.org/environment/2026-11-30/el-nino-brings-surprise-guests-to-northwest-thanksgiving-pelicans",
-    "published": "2026-12-01T01:17:06Z",
-    "updated": "2026-12-01T01:34:27Z",
     "gathered": "2026-12-01T04:52:06Z"
    }
   ]
