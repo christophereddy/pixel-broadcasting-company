@@ -31,48 +31,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "A Few Clouds",
-    "wind": "E 13 mph",
-    "humidity": 71,
-    "obs": "1 Dec 08:52 am EST"
+    "temp": 62,
+    "cond": "Fair",
+    "wind": "E 8 mph",
+    "humidity": 44,
+    "obs": "1 Dec 14:52 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
-     "kind": "high",
-     "temp": 59,
-     "text": "Sunny, with a high near 59. Southeast wind around 5 mph. "
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 39,
-     "text": "Clear, with a low around 39. East wind around 5 mph becoming calm. "
+     "temp": 40,
+     "text": "Clear, with a low around 40. East wind around 5 mph becoming calm. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 62,
-     "text": "Sunny, with a high near 62. Calm wind becoming east around 5 mph. "
+     "temp": 63,
+     "text": "Mostly sunny, with a high near 63. Calm wind becoming east around 5 mph. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 43,
-     "text": "Mostly cloudy, with a low around 43. Calm wind becoming east around 5 mph. "
+     "temp": 44,
+     "text": "Mostly cloudy, with a low around 44. Calm wind becoming east around 5 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 64,
-     "text": "Partly sunny, with a high near 64. Southeast wind around 5 mph. "
+     "temp": 65,
+     "text": "Partly sunny, with a high near 65. Southeast wind around 5 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 54,
-     "text": "A 30 percent chance of showers and thunderstorms after 1am.  Mostly cloudy, with a low around 54."
+     "temp": 56,
+     "text": "A 40 percent chance of showers after 1am.  Cloudy, with a low around 56."
+    },
+    {
+     "name": "Friday",
+     "kind": "high",
+     "temp": 71,
+     "text": "Showers and possibly a thunderstorm.  High near 71. Chance of precipitation is 90%."
     }
    ]
   },
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -99,6 +99,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Recall effort against Lawrence mayor falls short",
+    "b": "Organizers failed to collect the 7,079 signatures needed to force a recall of indicted Mayor Brian DePeña.",
+    "date": "2026-12-01",
+    "publisher": "WBUR",
+    "title": "Efforts to recall indicted Lawrence mayor falls short, according to organizers",
+    "url": "https://www.wbur.org/news/2026/12/01/recall-efforts-indicted-lawrence-mayor-fails",
+    "gathered": "2026-12-01T20:11:30Z"
+   },
    {
     "h": "Lawmakers reach deal on school cellphone ban",
     "b": "Negotiators agreed on a \"bell-to-bell\" phone ban during the school day and limits on addictive social media platforms for kids and teens.",
@@ -112,8 +121,6 @@
     "h": "Charlestown High, where students with disabilities thrived, may close",
     "b": "Students with disabilities who found independence at the Charlestown school could lose it if the school closes, WBUR reports.",
     "date": "2026-12-01",
-    "publisher": "WBUR",
-    "title": "At Charlestown High, students with disabilities found independence. Now their school may close",
     "url": "https://www.wbur.org/news/2026/12/01/disabilities-charlestown-boston-students-closure",
     "gathered": "2026-12-01T11:11:41Z"
    },
@@ -141,36 +148,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 44,
     "cond": "A Few Clouds",
-    "wind": "NW 8 mph",
-    "humidity": 50,
-    "obs": "1 Dec 07:54 am EST"
+    "wind": "NW 10 mph",
+    "humidity": 30,
+    "obs": "1 Dec 14:54 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
-     "kind": "high",
-     "temp": 43,
-     "text": "Sunny, with a high near 43. Northwest wind 7 to 11 mph. "
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 30,
-     "text": "Increasing clouds, with a low around 30. Northwest wind 5 to 7 mph becoming calm  in the evening. "
+     "temp": 31,
+     "text": "Increasing clouds, with a low around 31. Northwest wind around 5 mph becoming calm  in the evening. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 45,
-     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 45. Light and variable wind. "
+     "temp": 44,
+     "text": "Cloudy through mid morning, then gradual clearing, with a high near 44. Light and variable wind. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32. Light southwest wind. "
+     "text": "Increasing clouds, with a low around 32. Light southwest wind. "
     },
     {
      "name": "Thursday",
@@ -183,6 +184,12 @@
      "kind": "low",
      "temp": 43,
      "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 8 mph. "
+    },
+    {
+     "name": "Friday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Partly sunny, with a high near 54. Light and variable wind becoming northwest around 5 mph. "
     }
    ]
   },
@@ -198,7 +205,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -218,6 +225,17 @@
   },
   "local": [
    {
+    "h": "CTA to overhaul Logan Square Blue Line station",
+    "b": "Work starts Dec. 10 on a new canopy with better weather protection and lighting; the main stairway and escalator will close during construction.",
+    "date": "2026-12-01",
+    "publisher": "WBEZ",
+    "title": "Blue Line’s Logan Square station to get overhaul",
+    "url": "https://www.wbez.org/transportation/2026/12/01/blue-lines-logan-square-station-to-get-facelift-cta-says",
+    "published": "2026-12-01T16:13:45Z",
+    "updated": "2026-12-01T16:13:45Z",
+    "gathered": "2026-12-01T20:11:30Z"
+   },
+   {
     "h": "Illinois ACA premiums forecast to rise 14% in 2027",
     "b": "The increase is smaller than this year's, but enrollment in Get Covered Illinois plans has dropped 26%.",
     "date": "2026-12-01",
@@ -232,11 +250,7 @@
     "h": "Cook County courts still disrupted after cyber incident",
     "b": "Four days after online recordkeeping went offline on Thanksgiving, officials have said little about the cause or when it will end.",
     "date": "2026-11-30",
-    "publisher": "WBEZ",
-    "title": "Cook County courts still snarled after 'cybersecurity incident' on Thanksgiving",
     "url": "https://www.wbez.org/politics/2026/11/30/cook-county-court-cybersecurity-hack",
-    "published": "2026-11-30T22:50:25Z",
-    "updated": "2026-11-30T22:50:25Z",
     "gathered": "2026-11-30T23:12:06Z"
    },
    {
@@ -249,18 +263,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Overcast",
-    "wind": "S 8 mph",
-    "humidity": 82,
-    "obs": "1 Dec 07:53 am CST"
+    "temp": 45,
+    "cond": "Mostly Cloudy",
+    "wind": "S 9 mph, gusts to 24 mph",
+    "humidity": 63,
+    "obs": "1 Dec 13:53 pm CST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 48,
-     "text": "Partly sunny, with a high near 48. South wind around 10 mph, with gusts as high as 15 mph. "
+     "temp": 45,
+     "text": "Mostly sunny, with a high near 45. South wind around 10 mph, with gusts as high as 15 mph. "
     },
     {
      "name": "Tonight",
@@ -271,26 +285,26 @@
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 54,
-     "text": "Mostly sunny, with a high near 54. South wind 5 to 10 mph. "
+     "temp": 52,
+     "text": "Partly sunny, with a high near 52. South wind 5 to 10 mph. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 47,
-     "text": "Mostly cloudy, with a low around 47. South southwest wind 10 to 15 mph. "
+     "text": "Mostly cloudy, with a low around 47. South wind around 10 mph, with gusts as high as 15 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 56,
-     "text": "Mostly cloudy, with a high near 56. South southwest wind 5 to 10 mph becoming southeast in the afternoon. "
+     "temp": 57,
+     "text": "Mostly cloudy, with a high near 57. South southwest wind 5 to 10 mph becoming southeast in the afternoon. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 48,
-     "text": "A slight chance of showers before midnight, then rain after midnight.  Low around 48. Chance of precipitation is 80%."
+     "temp": 50,
+     "text": "Rain after midnight.  Low around 50. Chance of precipitation is 90%."
     }
    ]
   },
@@ -306,7 +320,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -330,48 +344,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 57,
     "cond": "Mostly Cloudy",
-    "wind": "S 10 mph",
-    "humidity": 39,
-    "obs": "1 Dec 05:58 am MST"
+    "wind": "NW 6 mph",
+    "humidity": 22,
+    "obs": "1 Dec 11:58 am MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 57,
-     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 57. South southwest wind around 5 mph becoming calm  in the afternoon. "
+     "text": "Mostly sunny, with a high near 57. North wind 3 to 5 mph. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 31,
-     "text": "Increasing clouds, with a low around 31. Calm wind becoming south southwest around 5 mph in the evening. "
+     "temp": 33,
+     "text": "Increasing clouds, with a low around 33. Southwest wind 3 to 5 mph. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 57,
-     "text": "Increasing clouds, with a high near 57. Calm wind becoming north around 5 mph in the afternoon. "
+     "temp": 56,
+     "text": "Partly sunny, with a high near 56. Calm wind becoming north around 5 mph in the afternoon. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 31,
-     "text": "Rain, possibly mixed with snow showers after 11pm, becoming all rain showers after 2am.  Low around 31. Blustery, with a north northwest wind 5 to 15 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
+     "temp": 35,
+     "text": "A slight chance of rain showers before 11pm, then rain and snow showers.  Low around 35. North wind 5 to 13 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 45,
-     "text": "Rain, possibly mixed with snow showers, mainly before 11am.  High near 45. North wind 5 to 10 mph becoming light and variable  in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 80%."
+     "text": "Rain, possibly mixed with snow showers before 2pm, then a slight chance of rain showers.  High near 45. North wind 5 to 10 mph becoming light and variable  in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 80%."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 26,
-     "text": "Partly cloudy, with a low around 26."
+     "temp": 27,
+     "text": "Mostly clear, with a low around 27."
     }
    ]
   },
@@ -387,7 +401,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -440,17 +454,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 64,
-    "wind": "S 4 mph",
-    "humidity": 91,
-    "obs": "01 Dec 06:10 AM PST"
+    "temp": 61,
+    "wind": "SE 4 mph",
+    "humidity": 90,
+    "obs": "01 Dec 11:55 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm.  High near 64. Breezy, with a southeast wind 15 to 25 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible. "
+     "text": "Rain and possibly a thunderstorm.  High near 64. Breezy, with a southeast wind 15 to 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible. "
     },
     {
      "name": "Tonight",
@@ -462,7 +476,7 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 69,
-     "text": "A 20 percent chance of rain before 10am.  Sunny, with a high near 69. West northwest wind around 5 mph becoming south in the afternoon. "
+     "text": "A 20 percent chance of rain before 10am.  Mostly sunny, with a high near 69. West northwest wind around 5 mph becoming south in the afternoon. "
     },
     {
      "name": "Wednesday Night",
@@ -480,7 +494,7 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 53,
-     "text": "A 50 percent chance of rain.  Mostly cloudy, with a low around 53."
+     "text": "Rain likely, mainly between 10pm and 4am.  Mostly cloudy, with a low around 53. Chance of precipitation is 70%."
     }
    ]
   },
@@ -496,7 +510,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -519,6 +533,37 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "All three teens arrested in killing of Javits Frimpong",
+    "b": "Police arrested a 17-year-old and an 18-year-old in the October shooting of the 15-year-old as he walked to school in the Bronx.",
+    "date": "2026-12-01",
+    "publisher": "Gothamist",
+    "title": "All 3 teens arrested in connection with the murder of 15-year-old Javits Frimpong, NYPD says",
+    "url": "https://gothamist.com/news/2nd-teen-arrested-in-connection-with-the-murder-of-15-year-old-javits-frimpong-nypd-says",
+    "published": "2026-12-01T17:09:00Z",
+    "updated": "2026-12-01T18:22:00Z",
+    "gathered": "2026-12-01T20:11:30Z"
+   },
+   {
+    "h": "State AG to investigate NYC youth detention after teen's death",
+    "b": "Letitia James's office will probe conditions in city facilities after 15-year-old Omari Harrell died in custody over the weekend.",
+    "date": "2026-12-01",
+    "publisher": "Gothamist",
+    "title": "NY attorney general to investigate NYC youth detention after 15-year-old dies in custody",
+    "url": "https://gothamist.com/news/ny-attorney-general-to-investigate-youth-detention-after-15-year-old-dies-in-custody",
+    "published": "2026-12-01T16:52:00Z",
+    "gathered": "2026-12-01T20:11:30Z"
+   },
+   {
+    "h": "Landmarks panel grants hardship status to West Park Presbyterian",
+    "b": "The 7-2 vote starts a months-long search for a buyer; if none is found, church leaders could move ahead with plans to sell for demolition.",
+    "date": "2026-12-01",
+    "publisher": "Gothamist",
+    "title": "NYC landmarks panel OKs 'hardship' status for West Park Presbyterian Church",
+    "url": "https://gothamist.com/news/nyc-landmarks-panel-oks-hardship-status-for-west-park-presbyterian-church",
+    "published": "2026-12-01T18:25:25Z",
+    "gathered": "2026-12-01T20:11:30Z"
+   },
    {
     "h": "Queens and Bronx need more bike lanes, report says",
     "b": "The Center for an Urban Future found cycling, e-bike and scooter use rose tenfold in parts of Queens from 2014 to 2024.",
@@ -550,24 +595,13 @@
     "gathered": "2026-12-01T11:11:41Z"
    },
    {
-    "h": "Landmarks panel to weigh fate of West Park Presbyterian",
-    "b": "The commission is expected to vote Tuesday on the church's hardship claim, a first step toward lifting protections so the 135-year-old building can be sold and demolished.",
-    "date": "2026-11-30",
-    "publisher": "Gothamist",
-    "title": "NYC panel eyes key vote on iconic West Park Presbyterian Church",
-    "url": "https://gothamist.com/news/nyc-panel-eyes-key-vote-on-iconic-west-park-presbyterian-church",
-    "published": "2026-11-30T22:15:12Z",
-    "gathered": "2026-11-30T23:12:06Z"
-   },
-   {
     "h": "76-year-old man dies in city jail custody",
     "b": "Alan Dixon died in the Bellevue Hospital prison ward; the correction commissioner said the death will be investigated.",
     "date": "2026-11-30",
     "publisher": "Gothamist",
     "title": "76-year-old man dies in NYC correction department custody",
     "url": "https://gothamist.com/news/76-year-old-man-dies-in-nyc-correction-department-custody",
-    "published": "2026-11-30T19:31:00Z",
-    "updated": "2026-11-30T23:08:00Z",
+    "published": "2026-11-30T23:08:00Z",
     "gathered": "2026-11-30T20:12:02Z"
    },
    {
@@ -578,16 +612,6 @@
     "title": "Hochul's partial kratom ban leaves plenty of products on NYC shelves",
     "url": "https://gothamist.com/news/hochuls-partial-kratom-ban-leaves-plenty-of-products-on-nyc-shelves",
     "published": "2026-11-30T16:00:59Z",
-    "gathered": "2026-11-30T17:12:10Z"
-   },
-   {
-    "h": "Advocates seek probe after teen dies in juvenile detention",
-    "b": "A 15-year-old died at the Crossroads Juvenile Center in Brownsville on Saturday, the first detainee death at either of the city's secure detention centers.",
-    "date": "2026-11-30",
-    "publisher": "Gothamist",
-    "title": "Advocates call for accountability after death of 15-year-old in juvenile detention",
-    "url": "https://gothamist.com/news/advocates-call-for-accountability-after-death-of-15-year-old-in-juvenile-detention",
-    "published": "2026-11-30T19:10:00Z",
     "gathered": "2026-11-30T17:12:10Z"
    },
    {
@@ -613,48 +637,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph",
-    "humidity": 49,
-    "obs": "1 Dec 08:51 am EST"
+    "temp": 49,
+    "cond": "Fair",
+    "wind": "W 3 mph",
+    "humidity": 39,
+    "obs": "1 Dec 14:51 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
-     "kind": "high",
-     "temp": 51,
-     "text": "Mostly sunny, with a high near 51. West wind 6 to 13 mph. "
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 38,
-     "text": "Cloudy, then gradual clearing toward daybreak, with a low around 38. Northwest wind 3 to 5 mph. "
+     "temp": 40,
+     "text": "Cloudy, then gradually becoming partly cloudy, with a low around 40. North wind 3 to 6 mph. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 50,
-     "text": "Sunny, with a high near 50. Calm wind becoming southwest around 6 mph in the afternoon. "
+     "text": "Sunny, with a high near 50. Calm wind becoming southwest around 5 mph in the afternoon. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 40,
-     "text": "Mostly clear, with a low around 40. West wind around 5 mph. "
+     "temp": 42,
+     "text": "Partly cloudy, with a low around 42. Southwest wind 3 to 6 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 58,
-     "text": "Mostly sunny, with a high near 58. Southwest wind 6 to 9 mph. "
+     "temp": 56,
+     "text": "Mostly sunny, with a high near 56. Southwest wind 6 to 9 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 46,
-     "text": "Partly cloudy, with a low around 46."
+     "temp": 48,
+     "text": "Partly cloudy, with a low around 48. Southwest wind 7 to 10 mph. "
+    },
+    {
+     "name": "Friday",
+     "kind": "high",
+     "temp": 59,
+     "text": "A 30 percent chance of rain after 1pm.  Partly sunny, with a high near 59."
     }
    ]
   },
@@ -670,7 +694,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -704,6 +728,17 @@
   },
   "local": [
    {
+    "h": "Family joins search for American missing in Nice",
+    "b": "Jacob Kent, 43, of Georgia was last heard from Nov. 13 while visiting the French Riviera.",
+    "date": "2026-12-01",
+    "publisher": "The Local France",
+    "title": "Search goes on for missing American tourist in Nice",
+    "url": "https://www.thelocal.fr/20261201/search-goes-on-for-missing-american-tourist-in-nice",
+    "published": "2026-12-01T15:27:35Z",
+    "updated": "2026-12-01T15:27:36Z",
+    "gathered": "2026-12-01T20:11:30Z"
+   },
+   {
     "h": "French grocery prices set to rise 4% to 5% next spring",
     "b": "Manufacturers and retailers begin annual price talks with the outlook for 2027 described as \"inevitable\" increases.",
     "date": "2026-12-01",
@@ -729,11 +764,7 @@
     "h": "Macron tells Trump not to interfere in French election",
     "b": "Macron told Politico the US leader should stay out of the race, in which Trump-praised Marine Le Pen leads polls for April's first round.",
     "date": "2026-12-01",
-    "publisher": "The Local France",
-    "title": "Macron tells Trump 'not to interfere' in French election",
     "url": "https://www.thelocal.fr/20261201/macron-tells-trump-not-to-interfere-in-french-election",
-    "published": "2026-12-01T07:48:23Z",
-    "updated": "2026-12-01T07:48:24Z",
     "gathered": "2026-12-01T08:11:42Z"
    },
    {
@@ -781,7 +812,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "goodnews": [
    {
     "h": "Direct Berlin-Paris trains return Dec. 13",
@@ -819,45 +850,45 @@
     "temp": 50,
     "cond": "Overcast",
     "wind": "S 11 mph",
-    "humidity": 76,
-    "obs": "01 Dec 05:40 AM PST"
+    "humidity": 71,
+    "obs": "01 Dec 11:53 AM PST"
    },
    "periods": [
     {
-     "name": "Tuesday",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 51,
-     "text": "A 40 percent chance of rain, mainly between 3pm and 4pm.  Mostly cloudy, with a high near 51. South southwest wind 6 to 11 mph. "
+     "text": "A 30 percent chance of rain, mainly after 3pm.  Partly sunny, with a high near 51. South southwest wind 6 to 9 mph becoming east southeast. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 41,
-     "text": "Partly cloudy, with a low around 41. East southeast wind around 6 mph becoming calm  after midnight. "
+     "temp": 40,
+     "text": "Partly cloudy, with a low around 40. East southeast wind 3 to 5 mph. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 48,
-     "text": "Increasing clouds, with a high near 48. Calm wind becoming south around 5 mph in the afternoon. "
+     "text": "Mostly cloudy, with a high near 48. South wind 3 to 5 mph. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 42,
-     "text": "Rain, mainly after 4am.  Low around 42. South wind around 5 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "Rain, mainly after 4am.  Low around 42. Light south southeast wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 47,
-     "text": "Rain, mainly before 10am.  High near 47. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+     "temp": 48,
+     "text": "Rain, mainly before 10am.  High near 48. Calm wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 42."
+     "temp": 41,
+     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 41."
     }
    ]
   },
@@ -873,7 +904,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T20:11:00Z",
+  "updatedAt": "2026-12-01T23:11:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
