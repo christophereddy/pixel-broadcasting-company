@@ -31,11 +31,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Partly Cloudy",
-    "wind": "E 8 mph",
-    "humidity": 82,
-    "obs": "1 Dec 04:52 am EST"
+    "temp": 46,
+    "cond": "A Few Clouds",
+    "wind": "E 13 mph",
+    "humidity": 71,
+    "obs": "1 Dec 08:52 am EST"
    },
    "periods": [
     {
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -99,6 +99,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Lawmakers reach deal on school cellphone ban",
+    "b": "Negotiators agreed on a \"bell-to-bell\" phone ban during the school day and limits on addictive social media platforms for kids and teens.",
+    "date": "2026-12-01",
+    "publisher": "WBUR",
+    "title": "Beacon Hill negotiators report agreement on school cellphone, social media bill",
+    "url": "https://www.wbur.org/news/2026/12/01/massachusetts-school-cellphone-ban-bill-agreement-social-media",
+    "gathered": "2026-12-01T14:17:38Z"
+   },
    {
     "h": "Charlestown High, where students with disabilities thrived, may close",
     "b": "Students with disabilities who found independence at the Charlestown school could lose it if the school closes, WBUR reports.",
@@ -112,8 +121,6 @@
     "h": "Massachusetts unveils redesigned driver's license",
     "b": "Gov. Maura Healey's new design swaps the State House drawing for icons representing regions across the state.",
     "date": "2026-11-30",
-    "publisher": "WBUR",
-    "title": "Massachusetts is rolling out a redesigned driver’s license this week. Here’s a peek",
     "url": "https://www.wbur.org/news/2026/11/30/massachusetts-new-drivers-license",
     "gathered": "2026-11-30T23:12:06Z"
    },
@@ -121,8 +128,6 @@
     "h": "Boston sues private equity firm over fire truck prices",
     "b": "The city says American Industrial Partners doubled the cost of fire trucks over a decade after buying up nearly a dozen manufacturers.",
     "date": "2026-11-30",
-    "publisher": "WBUR",
-    "title": "Boston sues private equity firm over ‘skyrocketing’ fire truck costs",
     "url": "https://www.wbur.org/news/2026/11/30/boston-fire-truck-cost-lawsuit",
     "gathered": "2026-11-30T23:12:06Z"
    },
@@ -130,26 +135,24 @@
     "h": "Tommy DeVito leads Patriots to win over Chargers",
     "b": "Far from home, the backup quarterback showed again on Sunday that he can be a super sub for New England.",
     "date": "2026-11-30",
-    "publisher": "WBUR",
-    "title": "Patriots QB Tommy DeVito burnishes his credentials as a super sub with win over Chargers",
     "url": "https://www.wbur.org/news/2026/11/30/patriots-chargers-tommy-devito-backup",
     "gathered": "2026-11-30T14:16:31Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 39,
     "cond": "A Few Clouds",
-    "wind": "NW 9 mph",
-    "humidity": 55,
-    "obs": "1 Dec 05:54 am EST"
+    "wind": "NW 8 mph",
+    "humidity": 50,
+    "obs": "1 Dec 07:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 43,
-     "text": "Sunny, with a high near 43. Northwest wind 7 to 11 mph, with gusts as high as 21 mph. "
+     "text": "Sunny, with a high near 43. Northwest wind 7 to 11 mph. "
     },
     {
      "name": "Tonight",
@@ -195,7 +198,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -215,6 +218,17 @@
   },
   "local": [
    {
+    "h": "Illinois ACA premiums forecast to rise 14% in 2027",
+    "b": "The increase is smaller than this year's, but enrollment in Get Covered Illinois plans has dropped 26%.",
+    "date": "2026-12-01",
+    "publisher": "WBEZ",
+    "title": "Health insurance costs through the Affordable Care Act in Illinois forecast to rise 14%",
+    "url": "https://www.wbez.org/health-medicine/2026/12/01/health-insurance-plans-get-covered-illinois-increase-aca-obamacare-affordable-care-act",
+    "published": "2026-12-01T14:03:25Z",
+    "updated": "2026-12-01T14:03:25Z",
+    "gathered": "2026-12-01T14:17:38Z"
+   },
+   {
     "h": "Cook County courts still disrupted after cyber incident",
     "b": "Four days after online recordkeeping went offline on Thanksgiving, officials have said little about the cause or when it will end.",
     "date": "2026-11-30",
@@ -229,11 +243,7 @@
     "h": "Park District weighs future of Northerly Island venue",
     "b": "After a study criticized its Live Nation deal, and with the Bears eyeing an exit from Soldier Field, the Chicago Park District is assessing the concert site's viability.",
     "date": "2026-11-30",
-    "publisher": "WBEZ",
-    "title": "Future of Northerly Island concert venue weighed after questions over Live Nation deal",
     "url": "https://www.wbez.org/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
-    "published": "2026-11-30T11:35:00Z",
-    "updated": "2026-11-30T11:35:01Z",
     "gathered": "2026-11-30T14:16:31Z"
    }
   ],
@@ -241,9 +251,9 @@
    "now": {
     "temp": 33,
     "cond": "Overcast",
-    "wind": "S 6 mph",
+    "wind": "S 8 mph",
     "humidity": 82,
-    "obs": "1 Dec 04:53 am CST"
+    "obs": "1 Dec 07:53 am CST"
    },
    "periods": [
     {
@@ -296,7 +306,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -321,10 +331,10 @@
   "weather": {
    "now": {
     "temp": 39,
-    "cond": "Fair",
-    "wind": "E 7 mph",
-    "humidity": 38,
-    "obs": "1 Dec 01:58 am MST"
+    "cond": "Mostly Cloudy",
+    "wind": "S 10 mph",
+    "humidity": 39,
+    "obs": "1 Dec 05:58 am MST"
    },
    "periods": [
     {
@@ -377,7 +387,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -407,7 +417,6 @@
     "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
     "url": "https://laist.com/news/politics/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
     "published": "2026-11-30T20:00:00Z",
-    "updated": "2026-11-30T20:00:00Z",
     "gathered": "2026-11-30T20:12:02Z"
    },
    {
@@ -431,20 +440,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "SE 4 mph",
-    "humidity": 94,
-    "obs": "01 Dec 02:55 AM PST"
+    "temp": 64,
+    "wind": "S 4 mph",
+    "humidity": 91,
+    "obs": "01 Dec 06:10 AM PST"
    },
    "periods": [
     {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm.  High near 64. Breezy, with a southeast wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible. "
+     "text": "Rain and possibly a thunderstorm.  High near 64. Breezy, with a southeast wind 15 to 25 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible. "
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 53,
      "text": "Rain and possibly a thunderstorm.  Low around 53. East southeast wind 5 to 15 mph becoming northwest after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
@@ -465,7 +474,7 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 67,
-     "text": "A 40 percent chance of rain after 10am.  Mostly cloudy, with a high near 67."
+     "text": "A 40 percent chance of rain after 10am.  Mostly cloudy, with a high near 67. East northeast wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday Night",
@@ -487,7 +496,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -510,6 +519,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Queens and Bronx need more bike lanes, report says",
+    "b": "The Center for an Urban Future found cycling, e-bike and scooter use rose tenfold in parts of Queens from 2014 to 2024.",
+    "date": "2026-12-01",
+    "publisher": "Gothamist",
+    "title": "Parts of Queens and the Bronx need more bike lanes to keep up with cycling boom, report says",
+    "url": "https://gothamist.com/news/parts-of-queens-and-the-bronx-need-more-bike-lanes-to-keep-up-with-cycling-boom-report-says",
+    "published": "2026-12-01T11:30:56Z",
+    "gathered": "2026-12-01T14:17:38Z"
+   },
+   {
+    "h": "Fuel tanker overturns on Long Island",
+    "b": "A tanker reportedly carrying 8,000 gallons of gasoline overturned in Inwood Monday night, and FDNY HazMat crews helped contain the leak.",
+    "date": "2026-12-01",
+    "publisher": "Gothamist",
+    "title": "An oil tanker carrying 8,000 gallons of fuel overturned on Long Island, FDNY says",
+    "url": "https://gothamist.com/news/an-oil-tanker-carrying-8000-gallons-of-fuel-overturned-on-long-island-fdny-says",
+    "published": "2026-12-01T13:12:24Z",
+    "gathered": "2026-12-01T14:17:38Z"
+   },
    {
     "h": "Mamdani administration plans cuts for shrinking schools",
     "b": "Officials have begun presenting a plan to cut budgets at schools with declining enrollment, three people told Gothamist.",
@@ -558,8 +587,7 @@
     "publisher": "Gothamist",
     "title": "Advocates call for accountability after death of 15-year-old in juvenile detention",
     "url": "https://gothamist.com/news/advocates-call-for-accountability-after-death-of-15-year-old-in-juvenile-detention",
-    "published": "2026-11-30T16:49:00Z",
-    "updated": "2026-11-30T19:10:00Z",
+    "published": "2026-11-30T19:10:00Z",
     "gathered": "2026-11-30T17:12:10Z"
    },
    {
@@ -585,18 +613,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Overcast",
-    "wind": "W 6 mph",
+    "temp": 43,
+    "cond": "Mostly Cloudy",
+    "wind": "NW 8 mph",
     "humidity": 49,
-    "obs": "1 Dec 05:51 am EST"
+    "obs": "1 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 51,
-     "text": "Increasing clouds, with a high near 51. Northwest wind 6 to 13 mph. "
+     "text": "Mostly sunny, with a high near 51. West wind 6 to 13 mph. "
     },
     {
      "name": "Tonight",
@@ -642,7 +670,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -676,6 +704,17 @@
   },
   "local": [
    {
+    "h": "French grocery prices set to rise 4% to 5% next spring",
+    "b": "Manufacturers and retailers begin annual price talks with the outlook for 2027 described as \"inevitable\" increases.",
+    "date": "2026-12-01",
+    "publisher": "The Local France",
+    "title": "'Inevitable': How food prices in France will rise in 2027",
+    "url": "https://www.thelocal.fr/20261201/why-food-prices-in-france-are-set-to-rise-in-2027",
+    "published": "2026-12-01T11:42:15Z",
+    "updated": "2026-12-01T11:42:16Z",
+    "gathered": "2026-12-01T14:17:38Z"
+   },
+   {
     "h": "Paris Navigo annual pass to top €1,000 in 2027",
     "b": "Île-de-France Mobilités announced fare increases for January, to be voted on by its board Dec. 9.",
     "date": "2026-12-01",
@@ -708,11 +747,7 @@
     "h": "French Senate votes to raise residency and citizenship fees",
     "b": "An amendment to the 2027 budget adopted Saturday would make several immigration and nationality procedures more expensive for foreigners in France.",
     "date": "2026-11-30",
-    "publisher": "The Local France",
-    "title": "French Senate votes to hike residency permit and citizenship application fees",
     "url": "https://www.thelocal.fr/20261130/french-senate-votes-to-hike-residency-permit-and-citizenship-application-fees",
-    "published": "2026-11-30T16:09:51Z",
-    "updated": "2026-11-30T16:09:52Z",
     "gathered": "2026-11-30T17:12:10Z"
    },
    {
@@ -746,7 +781,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "goodnews": [
    {
     "h": "Direct Berlin-Paris trains return Dec. 13",
@@ -781,11 +816,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
+    "temp": 50,
     "cond": "Overcast",
-    "wind": "S 13 mph",
+    "wind": "S 11 mph",
     "humidity": 76,
-    "obs": "01 Dec 02:53 AM PST"
+    "obs": "01 Dec 05:40 AM PST"
    },
    "periods": [
     {
@@ -838,7 +873,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-01T14:14:00Z",
+  "updatedAt": "2026-12-01T17:12:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
