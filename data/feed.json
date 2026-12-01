@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T08:11:00Z",
+ "updatedAt": "2026-12-01T11:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Al Jazeera's live coverage of the US-Israel war on Iran, as the Houthis claim an attack on a gas facility in Saudi Arabia.",
    "date": "2026-12-01",
    "publisher": "Al Jazeera",
-   "title": "Iran vows new actions to counter US blockade ‘soon’, says navy commander",
+   "title": "IRGC says two tankers struck by naval mines off Oman’s coast",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack",
    "gathered": "2026-12-01T05:12:11Z"
   },
@@ -20,11 +20,7 @@
    "b": "North Korean state media said Kim left Pyongyang Monday evening with top officials, his second China trip in a month, likely focused on economic ties.",
    "date": "2026-12-01",
    "place": "Beijing, China",
-   "publisher": "KUOW",
-   "title": "North Korea's Kim Jong Un heads to China for first state visit",
    "url": "https://www.kuow.org/npr-news/2026-11-30/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-   "published": "2026-12-01T01:47:24Z",
-   "updated": "2026-12-01T01:58:08Z",
    "gathered": "2026-12-01T04:52:06Z"
   },
   {
@@ -116,8 +112,6 @@
    "b": "A federal judge granted a stay of the firing-squad execution scheduled for Thursday for the 2009 attack that killed 13.",
    "date": "2026-11-30",
    "place": "Kansas City, Kan.",
-   "publisher": "Al Jazeera",
-   "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
    "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
    "gathered": "2026-12-01T04:52:06Z"
   },
@@ -203,6 +197,19 @@
  ],
  "international": [
   {
+   "h": "Canada detects suspected AI-assisted cyberattack",
+   "b": "The government said it found unauthorized activity in its networks over several weeks and warned some public websites may go offline while patches are installed.",
+   "date": "2026-11-30",
+   "place": "Ottawa, Canada",
+   "tz": "America/Toronto",
+   "publisher": "KUOW",
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "url": "https://www.kuow.org/npr-news/2026-11-30/canadian-government-detects-suspected-ai-assisted-cyberattack",
+   "published": "2026-12-01T06:21:51Z",
+   "updated": "2026-12-01T06:32:06Z",
+   "gathered": "2026-12-01T08:11:42Z"
+  },
+  {
    "h": "Quebec lawmakers can skip oath to King Charles, court rules",
    "b": "The ruling clears the way for the provincial legislature to convene Tuesday under a new separatist government.",
    "date": "2026-11-30",
@@ -229,8 +236,6 @@
    "date": "2026-11-30",
    "place": "Luxembourg",
    "tz": "Europe/Luxembourg",
-   "publisher": "Al Jazeera",
-   "title": "Nine nations sign charter for world’s first global defence bank",
    "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
    "gathered": "2026-11-30T23:12:06Z"
   },
@@ -330,8 +335,6 @@
    "h": "US warns companies of worsening China investment climate",
    "b": "The advisory comes two weeks before Trump is set to host Chinese leader Xi Jinping in Miami.",
    "date": "2026-11-30",
-   "publisher": "Al Jazeera",
-   "title": "US warns of ‘significant deterioration in China’s investment climate’",
    "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate",
    "gathered": "2026-11-30T23:12:06Z"
   },
@@ -382,6 +385,15 @@
   }
  ],
  "sports": [
+  {
+   "h": "Ravens Super Bowl champion Haloti Ngata dies at 42",
+   "b": "The University of Oregon confirmed the former defensive tackle's death; the Ravens called him \"one of the greatest men to ever wear a Baltimore uniform.\"",
+   "date": "2026-11-30",
+   "publisher": "CBS Sports",
+   "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+   "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
+   "gathered": "2026-12-01T08:11:42Z"
+  },
   {
    "h": "Carney slams World Aquatics for stripping Canada of events",
    "b": "The body moved a 2027 diving World Cup from Montreal to Mexico and pulled an artistic swimming event after Canada barred Russian athletes.",
@@ -483,30 +495,24 @@
  ],
  "weather": {
   "now": {
-   "temp": 44,
-   "cond": "Fair",
-   "wind": "W 6 mph",
-   "humidity": 47,
-   "obs": "30 Nov 23:51 pm EST"
+   "temp": 43,
+   "cond": "Mostly Cloudy",
+   "wind": "Calm",
+   "humidity": 49,
+   "obs": "1 Dec 02:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 43,
-    "text": "Clear, with a low around 43. West wind 14 to 16 mph. "
-   },
-   {
     "name": "Tuesday",
     "kind": "high",
-    "temp": 49,
-    "text": "Increasing clouds, with a high near 49. West wind 6 to 10 mph. "
+    "temp": 51,
+    "text": "Increasing clouds, with a high near 51. West wind 6 to 14 mph. "
    },
    {
     "name": "Tuesday Night",
     "kind": "low",
-    "temp": 40,
-    "text": "Cloudy during the early evening, then gradual clearing, with a low around 40. Northwest wind 3 to 5 mph. "
+    "temp": 38,
+    "text": "Cloudy, then gradual clearing toward daybreak, with a low around 38. Northwest wind 3 to 5 mph. "
    },
    {
     "name": "Wednesday",
@@ -517,14 +523,20 @@
    {
     "name": "Wednesday Night",
     "kind": "low",
-    "temp": 43,
-    "text": "Partly cloudy, with a low around 43. West wind around 6 mph. "
+    "temp": 40,
+    "text": "Mostly clear, with a low around 40. West wind around 5 mph. "
    },
    {
     "name": "Thursday",
     "kind": "high",
-    "temp": 56,
-    "text": "Mostly sunny, with a high near 56."
+    "temp": 58,
+    "text": "Mostly sunny, with a high near 58."
+   },
+   {
+    "name": "Thursday Night",
+    "kind": "low",
+    "temp": 46,
+    "text": "Partly cloudy, with a low around 46."
    }
   ]
  },
