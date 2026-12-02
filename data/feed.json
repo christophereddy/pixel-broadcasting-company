@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T08:12:00Z",
+ "updatedAt": "2026-12-02T11:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Al Jazeera's live coverage of the US-Israel war on Iran, as Saudi Arabia and Qatar agree to coordinate their defenses.",
    "date": "2026-12-02",
    "publisher": "Al Jazeera",
-   "title": "Saudi Arabia and Qatar sign defence pact as regional tensions rise",
+   "title": "Houthi warehouses targeted in Yemen; group says ‘Israeli’ drone shot down",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
    "gathered": "2026-12-02T02:15:47Z"
   },
@@ -28,8 +28,6 @@
    "b": "Government forces targeted several Houthi positions, including in Sanaa, as Yemen's political parties called for unity.",
    "date": "2026-12-01",
    "place": "Sanaa, Yemen",
-   "publisher": "Al Jazeera",
-   "title": "Yemeni government forces attack Houthi-held territory as battles spread",
    "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread",
    "gathered": "2026-12-02T00:11:04Z"
   },
@@ -149,8 +147,6 @@
    "date": "2026-12-01",
    "place": "The Hague, Netherlands",
    "tz": "Europe/Amsterdam",
-   "publisher": "Al Jazeera",
-   "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
    "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
    "gathered": "2026-12-02T00:11:04Z"
   },
@@ -160,8 +156,6 @@
    "date": "2026-12-01",
    "place": "San Salvador, El Salvador",
    "tz": "America/El_Salvador",
-   "publisher": "Al Jazeera",
-   "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
    "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members",
    "gathered": "2026-12-02T00:11:04Z"
   },
@@ -404,30 +398,24 @@
  ],
  "weather": {
   "now": {
-   "temp": 41,
+   "temp": 40,
    "cond": "Fair",
-   "wind": "NE 6 mph",
-   "humidity": 53,
-   "obs": "1 Dec 23:51 pm EST"
+   "wind": "NE 5 mph",
+   "humidity": 55,
+   "obs": "2 Dec 02:51 am EST"
   },
   "periods": [
-   {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 43,
-    "text": "Cloudy, then gradually becoming partly cloudy, with a steady temperature around 43. Light north wind. "
-   },
    {
     "name": "Wednesday",
     "kind": "high",
     "temp": 50,
-    "text": "Sunny, with a high near 50. Calm wind becoming southwest around 5 mph in the afternoon. "
+    "text": "Sunny, with a high near 50. Northeast wind around 6 mph becoming light and variable. "
    },
    {
     "name": "Wednesday Night",
     "kind": "low",
-    "temp": 42,
-    "text": "Partly cloudy, with a low around 42. Southwest wind 3 to 6 mph. "
+    "temp": 39,
+    "text": "Increasing clouds, with a low around 39. Southwest wind 3 to 5 mph. "
    },
    {
     "name": "Thursday",
@@ -438,14 +426,20 @@
    {
     "name": "Thursday Night",
     "kind": "low",
-    "temp": 48,
-    "text": "Partly cloudy, with a low around 48. Southwest wind 7 to 10 mph. "
+    "temp": 45,
+    "text": "Mostly cloudy, with a low around 45. Southwest wind 6 to 10 mph. "
    },
    {
     "name": "Friday",
     "kind": "high",
-    "temp": 59,
-    "text": "A 30 percent chance of rain after 1pm.  Partly sunny, with a high near 59."
+    "temp": 60,
+    "text": "Partly sunny, with a high near 60."
+   },
+   {
+    "name": "Friday Night",
+    "kind": "low",
+    "temp": 54,
+    "text": "Rain, mainly after 7pm.  Low around 54. Chance of precipitation is 100%."
    }
   ]
  },

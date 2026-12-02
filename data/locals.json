@@ -8,48 +8,48 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 46,
+    "temp": 43,
     "cond": "Fair",
-    "wind": "E 6 mph",
-    "humidity": 73,
-    "obs": "1 Dec 23:52 pm EST"
+    "wind": "E 5 mph",
+    "humidity": 76,
+    "obs": "2 Dec 02:52 am EST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 40,
-     "text": "Clear, with a low around 40. East wind around 5 mph becoming calm. "
-    },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 63,
-     "text": "Mostly sunny, with a high near 63. Calm wind becoming east around 5 mph. "
+     "text": "Mostly sunny, with a high near 63. Northeast wind around 5 mph becoming southeast in the afternoon. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 44,
-     "text": "Mostly cloudy, with a low around 44. Calm wind becoming east around 5 mph. "
+     "temp": 42,
+     "text": "Mostly cloudy, with a low around 42. Calm wind becoming east around 5 mph after midnight. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 65,
-     "text": "Partly sunny, with a high near 65. Southeast wind around 5 mph. "
+     "temp": 64,
+     "text": "Mostly cloudy, with a high near 64. East wind around 5 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 56,
-     "text": "A 40 percent chance of showers after 1am.  Cloudy, with a low around 56. East wind around 5 mph, with gusts as high as 15 mph. "
+     "temp": 55,
+     "text": "A chance of showers between 1am and 4am, then a chance of showers and thunderstorms after 4am.  Cloudy, with a low around 55. East wind around 5 mph, with gusts as high as 15 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 71,
-     "text": "Showers and possibly a thunderstorm.  High near 71. Chance of precipitation is 90%."
+     "temp": 70,
+     "text": "Showers and possibly a thunderstorm.  High near 70. Chance of precipitation is 90%."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 63,
+     "text": "Showers and possibly a thunderstorm before 1am, then a chance of showers and thunderstorms after 1am.  Low around 63. Chance of precipitation is 80%."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -104,19 +104,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
-    "cond": "A Few Clouds",
-    "wind": "NW 10 mph",
-    "humidity": 50,
-    "obs": "1 Dec 23:54 pm EST"
+    "temp": 33,
+    "cond": "Partly Cloudy",
+    "wind": "N 5 mph",
+    "humidity": 56,
+    "obs": "2 Dec 02:54 am EST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 31,
-     "text": "Increasing clouds, with a low around 31. Calm wind. "
-    },
     {
      "name": "Wednesday",
      "kind": "high",
@@ -126,26 +120,32 @@
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 32,
-     "text": "Increasing clouds, with a low around 32. Light southwest wind. "
+     "temp": 35,
+     "text": "Increasing clouds, with a low around 35. Southwest wind 3 to 5 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 55,
-     "text": "Mostly sunny, with a high near 55. Southwest wind 5 to 9 mph. "
+     "text": "Mostly sunny, with a high near 55. Southwest wind 6 to 10 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 8 mph. "
+     "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 9 mph. "
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 54,
-     "text": "Partly sunny, with a high near 54. Light and variable wind becoming northwest around 5 mph. "
+     "temp": 53,
+     "text": "Partly sunny, with a high near 53. Light and variable wind becoming northwest around 6 mph in the morning. "
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 44,
+     "text": "Rain, mainly after 9pm.  Low around 44. Southeast wind 5 to 7 mph.  Chance of precipitation is 100%."
     }
    ]
   },
@@ -161,7 +161,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -200,48 +200,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 37,
     "cond": "Fair",
     "wind": "S 5 mph",
     "humidity": 89,
-    "obs": "1 Dec 22:53 pm CST"
+    "obs": "2 Dec 01:53 am CST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 38,
-     "text": "Mostly cloudy, with a low around 38. South wind 5 to 10 mph. "
+     "text": "Mostly clear, with a low around 38. South wind around 5 mph. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 52,
-     "text": "Partly sunny, with a high near 52. South wind 5 to 10 mph. "
+     "temp": 53,
+     "text": "Mostly sunny, with a high near 53. South wind 5 to 10 mph. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 47,
-     "text": "Mostly cloudy, with a low around 47. South wind around 10 mph, with gusts as high as 15 mph. "
+     "temp": 46,
+     "text": "Mostly cloudy, with a low around 46. South southwest wind 10 to 15 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 57,
-     "text": "Mostly cloudy, with a high near 57. South southwest wind 5 to 10 mph becoming southeast in the afternoon. "
+     "temp": 58,
+     "text": "Mostly cloudy, with a high near 58. South southwest wind 5 to 10 mph becoming southeast in the afternoon. Winds could gust as high as 15 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 50,
-     "text": "Rain after midnight.  Low around 50. Southeast wind 5 to 15 mph.  Chance of precipitation is 90%."
+     "temp": 48,
+     "text": "Rain after midnight.  Low around 48. Southeast wind 10 to 15 mph.  Chance of precipitation is 90%."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 57,
-     "text": "Rain, mainly before noon.  High near 57. Chance of precipitation is 90%."
+     "temp": 58,
+     "text": "Rain before noon, then scattered showers after noon.  High near 58. Chance of precipitation is 100%."
     }
    ]
   },
@@ -257,7 +257,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -291,48 +291,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 44,
     "cond": "Mostly Cloudy",
-    "wind": "S 14 mph",
-    "humidity": 26,
-    "obs": "1 Dec 21:58 pm MST"
+    "wind": "S 12 mph",
+    "humidity": 23,
+    "obs": "2 Dec 00:58 am MST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly cloudy, with a low around 33. South southwest wind around 5 mph. "
+     "text": "Mostly cloudy, with a low around 33. South southwest wind 3 to 5 mph. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 56,
-     "text": "Partly sunny, with a high near 56. Calm wind becoming north around 5 mph in the afternoon. "
+     "temp": 57,
+     "text": "Mostly cloudy, with a high near 57. Calm wind becoming north northeast around 6 mph in the afternoon. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "A slight chance of rain showers before 11pm, then rain and snow showers.  Low around 35. North wind 5 to 13 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
+     "temp": 32,
+     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 32. North wind 5 to 11 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 45,
-     "text": "Rain, possibly mixed with snow showers before 2pm, then a slight chance of rain showers.  High near 45. North wind 5 to 10 mph becoming light and variable  in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
+     "temp": 47,
+     "text": "Rain and snow showers, mainly before 11am.  High near 47. North wind 5 to 9 mph becoming light and variable  in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 27,
-     "text": "Mostly clear, with a low around 27. Light south southwest wind. "
+     "temp": 29,
+     "text": "Partly cloudy, with a low around 29. Light south southwest wind. "
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 49,
-     "text": "Partly sunny, with a high near 49."
+     "temp": 50,
+     "text": "Partly sunny, with a high near 50."
     }
    ]
   },
@@ -348,7 +348,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -385,46 +385,46 @@
   "weather": {
    "now": {
     "temp": 55,
-    "wind": "N 3 mph",
+    "wind": "N 2 mph",
     "humidity": 95,
-    "obs": "01 Dec 09:10 PM PST"
+    "obs": "01 Dec 11:55 PM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 53,
-     "text": "Rain and possibly a thunderstorm.  Low around 53. East southeast wind 5 to 15 mph becoming northwest after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms. "
+     "text": "Rain, mainly before 4am.  Low around 53. East northeast wind around 5 mph becoming northwest.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 69,
-     "text": "A 20 percent chance of rain before 10am.  Mostly sunny, with a high near 69. West northwest wind around 5 mph becoming south in the afternoon. "
+     "temp": 68,
+     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, then gradually becoming sunny, with a high near 68. West northwest wind around 5 mph becoming south in the afternoon. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 54,
-     "text": "Mostly clear, with a low around 54. Southeast wind around 5 mph becoming east northeast in the evening. "
+     "text": "Increasing clouds, with a low around 54. Southeast wind around 5 mph becoming east northeast in the evening. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 67,
-     "text": "A 40 percent chance of rain after 10am.  Mostly cloudy, with a high near 67. East northeast wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible. "
+     "temp": 66,
+     "text": "A 30 percent chance of rain after 10am.  Mostly cloudy, with a high near 66. East northeast wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 53,
-     "text": "Rain likely, mainly between 10pm and 4am.  Mostly cloudy, with a low around 53. West southwest wind around 5 mph, with gusts as high as 15 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible. "
+     "temp": 52,
+     "text": "A 50 percent chance of rain, mainly before 10pm.  Mostly cloudy, with a low around 52. West southwest wind around 5 mph, with gusts as high as 15 mph.  New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 64,
-     "text": "A 30 percent chance of rain, mainly before 10am.  Mostly sunny, with a high near 64."
+     "text": "Sunny, with a high near 64."
     }
    ]
   },
@@ -440,7 +440,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -536,30 +536,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 40,
     "cond": "Fair",
-    "wind": "NE 6 mph",
-    "humidity": 53,
-    "obs": "1 Dec 23:51 pm EST"
+    "wind": "NE 5 mph",
+    "humidity": 55,
+    "obs": "2 Dec 02:51 am EST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 43,
-     "text": "Cloudy, then gradually becoming partly cloudy, with a steady temperature around 43. Light north wind. "
-    },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 50,
-     "text": "Sunny, with a high near 50. Calm wind becoming southwest around 5 mph in the afternoon. "
+     "text": "Sunny, with a high near 50. Northeast wind around 6 mph becoming light and variable. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "Partly cloudy, with a low around 42. Southwest wind 3 to 6 mph. "
+     "temp": 39,
+     "text": "Increasing clouds, with a low around 39. Southwest wind 3 to 5 mph. "
     },
     {
      "name": "Thursday",
@@ -570,14 +564,20 @@
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 48,
-     "text": "Partly cloudy, with a low around 48. Southwest wind 7 to 10 mph. "
+     "temp": 45,
+     "text": "Mostly cloudy, with a low around 45. Southwest wind 6 to 10 mph. "
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 59,
-     "text": "A 30 percent chance of rain after 1pm.  Partly sunny, with a high near 59."
+     "temp": 60,
+     "text": "Partly sunny, with a high near 60."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 54,
+     "text": "Rain, mainly after 7pm.  Low around 54. Chance of precipitation is 100%."
     }
    ]
   },
@@ -593,7 +593,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -661,7 +661,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "goodnews": []
  },
  {
@@ -673,42 +673,42 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 46,
     "cond": "Overcast",
-    "wind": "S 5 mph",
-    "humidity": 76,
-    "obs": "01 Dec 08:35 PM PST"
+    "wind": "SE 4 mph",
+    "humidity": 75,
+    "obs": "01 Dec 11:55 PM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 40,
-     "text": "Partly cloudy, with a low around 40. South southeast wind 3 to 5 mph. "
+     "text": "Mostly cloudy, with a low around 40. South wind 3 to 5 mph. "
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 48,
-     "text": "Mostly cloudy, with a high near 48. South wind 3 to 5 mph. "
+     "temp": 47,
+     "text": "Increasing clouds, with a high near 47. South wind around 6 mph. "
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "Rain, mainly after 4am.  Low around 42. Light south southeast wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+     "temp": 45,
+     "text": "Rain, mainly after 4am.  Steady temperature around 45. South southeast wind around 5 mph becoming calm  after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 48,
-     "text": "Rain, mainly before 10am.  High near 48. Calm wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+     "temp": 46,
+     "text": "Rain, mainly before 2pm.  High near 46. Calm wind becoming east northeast around 5 mph in the afternoon.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 41,
-     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 41. Calm wind. "
+     "temp": 42,
+     "text": "A 30 percent chance of rain before 10pm.  Mostly cloudy, with a low around 42. Light north northeast wind. "
     },
     {
      "name": "Friday",
@@ -730,7 +730,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T08:12:00Z",
+  "updatedAt": "2026-12-02T11:11:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
