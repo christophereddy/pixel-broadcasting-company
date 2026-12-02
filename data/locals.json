@@ -8,15 +8,15 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 46,
     "cond": "Fair",
     "wind": "E 6 mph",
-    "humidity": 68,
-    "obs": "1 Dec 20:52 pm EST"
+    "humidity": 73,
+    "obs": "1 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 40,
      "text": "Clear, with a low around 40. East wind around 5 mph becoming calm. "
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -104,15 +104,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph, gusts to 17 mph",
-    "humidity": 44,
-    "obs": "1 Dec 20:54 pm EST"
+    "temp": 35,
+    "cond": "A Few Clouds",
+    "wind": "NW 10 mph",
+    "humidity": 50,
+    "obs": "1 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 31,
      "text": "Increasing clouds, with a low around 31. Calm wind. "
@@ -161,7 +161,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -200,18 +200,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 38,
     "cond": "Fair",
-    "wind": "S 7 mph",
-    "humidity": 82,
-    "obs": "1 Dec 19:53 pm CST"
+    "wind": "S 5 mph",
+    "humidity": 89,
+    "obs": "1 Dec 22:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 38,
-     "text": "Partly cloudy, with a low around 38. South wind 5 to 10 mph. "
+     "text": "Mostly cloudy, with a low around 38. South wind 5 to 10 mph. "
     },
     {
      "name": "Wednesday",
@@ -257,7 +257,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -291,18 +291,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 47,
     "cond": "Mostly Cloudy",
-    "wind": "NW 5 mph",
-    "humidity": 39,
-    "obs": "1 Dec 17:58 pm MST"
+    "wind": "S 14 mph",
+    "humidity": 26,
+    "obs": "1 Dec 21:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 33,
-     "text": "Increasing clouds, with a low around 33. Southwest wind 3 to 5 mph. "
+     "text": "Mostly cloudy, with a low around 33. South southwest wind around 5 mph. "
     },
     {
      "name": "Wednesday",
@@ -348,7 +348,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -384,17 +384,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 56,
-    "wind": "NW 4 mph",
-    "humidity": 86,
-    "obs": "01 Dec 06:10 PM PST"
+    "temp": 55,
+    "wind": "N 3 mph",
+    "humidity": 95,
+    "obs": "01 Dec 09:10 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 53,
-     "text": "Rain and possibly a thunderstorm.  Low around 53. East wind 5 to 15 mph becoming northwest after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible. "
+     "text": "Rain and possibly a thunderstorm.  Low around 53. East southeast wind 5 to 15 mph becoming northwest after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms. "
     },
     {
      "name": "Wednesday",
@@ -440,7 +440,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -536,18 +536,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 41,
     "cond": "Fair",
-    "wind": "W 5 mph",
-    "humidity": 51,
-    "obs": "1 Dec 20:51 pm EST"
+    "wind": "NE 6 mph",
+    "humidity": 53,
+    "obs": "1 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
-     "temp": 40,
-     "text": "Cloudy, then gradually becoming partly cloudy, with a low around 40. North wind 3 to 5 mph. "
+     "temp": 43,
+     "text": "Cloudy, then gradually becoming partly cloudy, with a steady temperature around 43. Light north wind. "
     },
     {
      "name": "Wednesday",
@@ -593,7 +593,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -620,33 +620,21 @@
     "h": "Family joins search for American missing in Nice",
     "b": "Jacob Kent, 43, of Georgia was last heard from Nov. 13 while visiting the French Riviera.",
     "date": "2026-12-01",
-    "publisher": "The Local France",
-    "title": "Search goes on for missing American tourist in Nice",
     "url": "https://www.thelocal.fr/20261201/search-goes-on-for-missing-american-tourist-in-nice",
-    "published": "2026-12-01T15:27:35Z",
-    "updated": "2026-12-01T15:27:36Z",
     "gathered": "2026-12-01T20:11:30Z"
    },
    {
     "h": "French grocery prices set to rise 4% to 5% next spring",
     "b": "Manufacturers and retailers begin annual price talks with the outlook for 2027 described as \"inevitable\" increases.",
     "date": "2026-12-01",
-    "publisher": "The Local France",
-    "title": "'Inevitable': How food prices in France will rise in 2027",
     "url": "https://www.thelocal.fr/20261201/why-food-prices-in-france-are-set-to-rise-in-2027",
-    "published": "2026-12-01T11:42:15Z",
-    "updated": "2026-12-01T11:42:16Z",
     "gathered": "2026-12-01T14:17:38Z"
    },
    {
     "h": "Paris Navigo annual pass to top €1,000 in 2027",
     "b": "Île-de-France Mobilités announced fare increases for January, to be voted on by its board Dec. 9.",
     "date": "2026-12-01",
-    "publisher": "The Local France",
-    "title": "'€1,000 for an annual pass': How Paris transport prices will rise in 2027",
     "url": "https://www.thelocal.fr/20261201/e1000-for-an-annual-pass-how-paris-transport-prices-will-rise-in-2027",
-    "published": "2026-12-01T09:01:51Z",
-    "updated": "2026-12-01T09:01:51Z",
     "gathered": "2026-12-01T11:11:41Z"
    },
    {
@@ -673,7 +661,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "goodnews": []
  },
  {
@@ -686,10 +674,10 @@
   "weather": {
    "now": {
     "temp": 48,
-    "cond": "Mostly Cloudy",
-    "wind": "S 6 mph",
-    "humidity": 70,
-    "obs": "01 Dec 05:50 PM PST"
+    "cond": "Overcast",
+    "wind": "S 5 mph",
+    "humidity": 76,
+    "obs": "01 Dec 08:35 PM PST"
    },
    "periods": [
     {
@@ -742,7 +730,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T05:12:00Z",
+  "updatedAt": "2026-12-02T08:12:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
