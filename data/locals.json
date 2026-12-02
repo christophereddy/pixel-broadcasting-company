@@ -8,15 +8,15 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 58,
     "cond": "A Few Clouds",
-    "wind": "NE 7 mph",
-    "humidity": 73,
-    "obs": "2 Dec 06:52 am EST"
+    "wind": "SE 7 mph",
+    "humidity": 51,
+    "obs": "2 Dec 11:52 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 63,
      "text": "Mostly sunny, with a high near 63. Southeast wind around 5 mph. "
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -76,6 +76,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Healey won't yet commit to funding conservation ballot law",
+    "b": "About 61% of voters backed Question 6, but the governor would not say whether her next budget will fund it.",
+    "date": "2026-12-02",
+    "publisher": "WBUR",
+    "title": "After backing ballot question, Healey not ready yet to commit conservation funds in budget",
+    "url": "https://www.wbur.org/news/2026/12/02/question-6-conservation-fund-healey-budget",
+    "gathered": "2026-12-02T17:12:05Z"
+   },
    {
     "h": "Bruins raise Patrice Bergeron's No. 37 to the rafters",
     "b": "Boston retired the number of the longtime captain before Tuesday's game against the Colorado Avalanche, honoring his 19-year career.",
@@ -116,36 +125,36 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph",
-    "humidity": 52,
-    "obs": "2 Dec 08:54 am EST"
+    "temp": 43,
+    "cond": "A Few Clouds",
+    "wind": "S 8 mph",
+    "humidity": 49,
+    "obs": "2 Dec 11:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 44,
-     "text": "Mostly cloudy early, then gradual clearing, with a high near 44. Light and variable wind. "
+     "text": "Sunny, with a high near 44. Light south wind. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 35,
-     "text": "Increasing clouds, with a low around 35. Southwest wind 3 to 5 mph. "
+     "temp": 32,
+     "text": "Increasing clouds, with a low around 32. Southwest wind 3 to 5 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 55,
-     "text": "Mostly sunny, with a high near 55. Southwest wind 6 to 10 mph. "
+     "text": "Mostly sunny, with a high near 55. Southwest wind 6 to 9 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 9 mph. "
+     "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 9 mph, with gusts as high as 22 mph. "
     },
     {
      "name": "Friday",
@@ -173,7 +182,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -223,36 +232,36 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 49,
     "cond": "Mostly Cloudy",
-    "wind": "S 5 mph",
-    "humidity": 89,
-    "obs": "2 Dec 07:53 am CST"
+    "wind": "SW 8 mph",
+    "humidity": 69,
+    "obs": "2 Dec 10:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
-     "temp": 53,
-     "text": "Mostly sunny, with a high near 53. South wind around 10 mph. "
+     "temp": 54,
+     "text": "Partly sunny, with a high near 54. South southwest wind around 10 mph. "
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 46,
-     "text": "Mostly cloudy, with a low around 46. South southwest wind 10 to 15 mph. "
+     "text": "Mostly cloudy, with a low around 46. South southwest wind around 10 mph, with gusts as high as 15 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 58,
-     "text": "Mostly cloudy, with a high near 58. South southwest wind 5 to 10 mph becoming southeast in the afternoon. Winds could gust as high as 15 mph. "
+     "temp": 57,
+     "text": "Mostly cloudy, with a high near 57. South southwest wind 5 to 10 mph becoming southeast in the afternoon. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 48,
-     "text": "Rain after midnight.  Low around 48. Southeast wind 10 to 15 mph.  Chance of precipitation is 90%."
+     "text": "Rain after 3am.  Low around 48. Southeast wind 10 to 15 mph.  Chance of precipitation is 90%."
     },
     {
      "name": "Friday",
@@ -280,7 +289,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -347,18 +356,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 44,
     "cond": "Mostly Cloudy",
     "wind": "Calm",
-    "humidity": 46,
-    "obs": "2 Dec 05:58 am MST"
+    "humidity": 37,
+    "obs": "2 Dec 08:58 am MST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 57,
-     "text": "Mostly cloudy, with a high near 57. Calm wind becoming north northeast around 6 mph in the afternoon. "
+     "text": "Partly sunny, with a high near 57. Calm wind becoming north northeast around 6 mph in the afternoon. "
     },
     {
      "name": "Tonight",
@@ -404,7 +413,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -415,6 +424,16 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Storm brings flooding and mudslides to LA area",
+    "b": "Rockslides and fast-moving water closed roads through the Santa Monica Mountains, and the storm stalled over Ventura County.",
+    "date": "2026-12-02",
+    "publisher": "PBS NewsHour",
+    "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+    "url": "https://www.pbs.org/newshour/nation/massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding",
+    "published": "2026-12-02T15:39:03Z",
+    "gathered": "2026-12-02T17:12:05Z"
+   },
    {
     "h": "Newsom plans order to fast-track AI safety laws",
     "b": "The governor said he will issue an executive order next week so agencies can prepare to implement AI safety bills he expects to pass in coming months.",
@@ -447,17 +466,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
-    "wind": "N 3 mph",
-    "humidity": 94,
-    "obs": "02 Dec 06:10 AM PST"
+    "temp": 59,
+    "wind": "Calm",
+    "humidity": 86,
+    "obs": "02 Dec 08:55 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 68,
-     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, then gradually becoming sunny, with a high near 68. Northwest wind around 5 mph becoming south in the afternoon. "
+     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, then gradually becoming sunny, with a high near 68. West northwest wind around 5 mph becoming south in the afternoon. "
     },
     {
      "name": "Tonight",
@@ -503,7 +522,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -515,13 +534,44 @@
   },
   "local": [
    {
+    "h": "Sherrill presses NJ utilities to keep rates stable",
+    "b": "The governor stopped short of promising another electric rate freeze but warned utilities on her WNYC call-in show.",
+    "date": "2026-12-02",
+    "publisher": "Gothamist",
+    "title": "NJ Gov. Sherrill warns utilities to keep rates stable, stops short of another freeze",
+    "url": "https://gothamist.com/news/nj-gov-sherrill-warns-utilities-to-keep-rates-stable-stops-short-of-another-freeze",
+    "published": "2026-12-02T16:21:07Z",
+    "gathered": "2026-12-02T17:12:05Z"
+   },
+   {
+    "h": "Delaney Hall detainees launch hunger and silence strike",
+    "b": "Advocates say 80 to 100 detainees at the Newark immigration center joined the protest over harsh conditions on Wednesday.",
+    "date": "2026-12-02",
+    "publisher": "Gothamist",
+    "title": "Immigrant detainees in NJ launch hunger, 'silence' strike over Delaney Hall conditions",
+    "url": "https://gothamist.com/news/immigrant-detainees-in-nj-launch-hunger-silence-strike-over-delaney-hall-conditions",
+    "published": "2026-12-02T15:09:00Z",
+    "gathered": "2026-12-02T17:12:05Z"
+   },
+   {
+    "h": "Owl nest destruction on UWS brings criminal summonses",
+    "b": "State environmental officials charged a building manager, management firm and contractor after a barn owl nest on a West 75th Street water tower was dismantled.",
+    "date": "2026-12-02",
+    "publisher": "Gothamist",
+    "title": "NYC environmental org calls fowl play over destroyed barn owl nest on UWS",
+    "url": "https://gothamist.com/news/nyc-environmental-org-calls-fowl-play-over-destroyed-barn-owl-nest-on-uws",
+    "published": "2026-12-02T15:56:41Z",
+    "gathered": "2026-12-02T17:12:05Z"
+   },
+   {
     "h": "Police shoot man after Queens standoff",
     "b": "NYPD officers wounded a 57-year-old man who barricaded himself with a gun in a Whitestone apartment and fired at them, police said.",
     "date": "2026-12-02",
     "publisher": "Gothamist",
-    "title": "Queens standoff ends with a 57-year-old man shot by police, NYPD says",
+    "title": "Queens standoff ends with armed 57-year-old man shot by police, NYPD says",
     "url": "https://gothamist.com/news/queens-standoff-ends-with-a-57-year-old-man-shot-by-police-nypd-says",
-    "published": "2026-12-02T13:25:02Z",
+    "published": "2026-12-02T13:25:00Z",
+    "updated": "2026-12-02T14:51:00Z",
     "gathered": "2026-12-02T14:13:05Z"
    },
    {
@@ -618,18 +668,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
+    "temp": 47,
     "cond": "Fair",
-    "wind": "W 3 mph",
-    "humidity": 63,
-    "obs": "2 Dec 07:51 am EST"
+    "wind": "NW 7 mph",
+    "humidity": 52,
+    "obs": "2 Dec 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 50,
-     "text": "Sunny, with a high near 50. North wind around 6 mph becoming light and variable. "
+     "text": "Sunny, with a high near 50. South wind 3 to 5 mph. "
     },
     {
      "name": "Tonight",
@@ -675,7 +725,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -699,6 +749,17 @@
   },
   "local": [
    {
+    "h": "France losing five cash machines a day",
+    "b": "A Que Choisir Ensemble study says 7.5 million people live in communes without ready access to an ATM, many now more than 5 km from the nearest one.",
+    "date": "2026-12-02",
+    "publisher": "The Local France",
+    "title": "France sees five cash machines a day taken out of service",
+    "url": "https://www.thelocal.fr/20261202/france-sees-five-cash-machines-a-day-taken-out-of-service",
+    "published": "2026-12-02T15:15:20Z",
+    "updated": "2026-12-02T15:15:21Z",
+    "gathered": "2026-12-02T17:12:05Z"
+   },
+   {
     "h": "Normandy American Cemetery to require free bookings",
     "b": "The Colleville-sur-Mer cemetery, which draws more than 1.3 million visitors a year, will introduce a free booking system in 2027.",
     "date": "2026-12-02",
@@ -709,11 +770,7 @@
     "h": "Méribel restaurant fined €10,000 over free tap water",
     "b": "It is the third establishment in the 3 Vallées ski area punished within a year for refusing customers free tap water.",
     "date": "2026-12-02",
-    "publisher": "The Local France",
-    "title": "Famous French restaurant fined €10,000 for not offering free tap water",
     "url": "https://www.thelocal.fr/20261202/famous-french-restaurant-fined-e10000-for-not-offering-free-tap-water",
-    "published": "2026-12-02T08:07:04Z",
-    "updated": "2026-12-02T08:07:06Z",
     "gathered": "2026-12-02T11:11:52Z"
    },
    {
@@ -772,7 +829,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "goodnews": []
  },
  {
@@ -781,14 +838,26 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Permitting bill splits Washington Democrats",
+    "b": "Rep. Marie Gluesenkamp Perez joined 45 other Democrats in backing the bipartisan permitting overhaul, while many of the state's representatives denounced it.",
+    "date": "2026-12-02",
+    "publisher": "KUOW",
+    "title": "Bipartisan permitting bill splits Washington Democrats",
+    "url": "https://www.kuow.org/governing/2026-12-02/bipartisan-permitting-bill-splits-washington-democrats",
+    "published": "2026-12-02T17:13:18Z",
+    "updated": "2026-12-02T17:13:18Z",
+    "gathered": "2026-12-02T17:12:05Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Overcast",
-    "wind": "SE 6 mph",
-    "humidity": 85,
-    "obs": "02 Dec 06:09 AM PST"
+    "temp": 45,
+    "cond": "Clear",
+    "wind": "SE 4 mph",
+    "humidity": 82,
+    "obs": "02 Dec 08:53 AM PST"
    },
    "periods": [
     {
@@ -841,7 +910,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T17:11:00Z",
+  "updatedAt": "2026-12-02T20:12:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
