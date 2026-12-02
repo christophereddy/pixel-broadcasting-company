@@ -8,48 +8,48 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 58,
-    "cond": "A Few Clouds",
-    "wind": "SE 7 mph",
-    "humidity": 51,
-    "obs": "2 Dec 11:52 am EST"
+    "temp": 60,
+    "cond": "Mostly Cloudy",
+    "wind": "S 6 mph",
+    "humidity": 52,
+    "obs": "2 Dec 16:52 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 63,
-     "text": "Mostly sunny, with a high near 63. Southeast wind around 5 mph. "
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 42,
-     "text": "Mostly cloudy, with a low around 42. Calm wind becoming east around 5 mph after midnight. "
+     "temp": 44,
+     "text": "Mostly cloudy, with a low around 44. Calm wind becoming east around 5 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 64,
-     "text": "Mostly cloudy, with a high near 64. East wind around 5 mph. "
+     "text": "Mostly cloudy, with a high near 64. Southeast wind around 5 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 55,
-     "text": "A chance of showers between 1am and 4am, then a chance of showers and thunderstorms after 4am.  Cloudy, with a low around 55. East wind around 5 mph, with gusts as high as 15 mph.  Chance of precipitation is 40%."
+     "temp": 56,
+     "text": "A slight chance of showers between 3am and 4am, then a slight chance of showers and thunderstorms after 4am.  Cloudy, with a low around 56. East wind around 5 mph, with gusts as high as 15 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 70,
-     "text": "Showers and possibly a thunderstorm.  High near 70. South wind 5 to 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 90%."
+     "text": "A chance of showers and thunderstorms, then showers and possibly a thunderstorm after 7am.  High near 70. East wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 80%."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 63,
-     "text": "Showers and possibly a thunderstorm before 1am, then a chance of showers and thunderstorms after 1am.  Low around 63. Chance of precipitation is 80%."
+     "temp": 65,
+     "text": "Showers and possibly a thunderstorm before 1am, then showers likely.  Low around 65. South wind around 5 mph.  Chance of precipitation is 80%."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 73,
+     "text": "Partly sunny, with a high near 73."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -76,6 +76,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "AG opens civil rights probe into South Bay jail force",
+    "b": "Andrea Campbell is investigating excessive-force allegations at the Suffolk County jail a year after detainee Shacoby Kenny died after a confrontation with officers.",
+    "date": "2026-12-02",
+    "publisher": "WBUR",
+    "title": "Mass. attorney general opens civil investigation into excessive force by South Bay jail officers",
+    "url": "https://www.wbur.org/news/2026/12/02/attorney-general-investigation-south-bay-jail-massachusetts",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
    {
     "h": "Healey won't yet commit to funding conservation ballot law",
     "b": "About 61% of voters backed Question 6, but the governor would not say whether her next budget will fund it.",
@@ -125,19 +134,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 44,
     "cond": "A Few Clouds",
-    "wind": "S 8 mph",
-    "humidity": 49,
-    "obs": "2 Dec 11:54 am EST"
+    "wind": "W 6 mph",
+    "humidity": 40,
+    "obs": "2 Dec 15:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 44,
-     "text": "Sunny, with a high near 44. Light south wind. "
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -154,7 +157,7 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Partly cloudy, with a low around 43. Southwest wind 5 to 9 mph, with gusts as high as 22 mph. "
+     "text": "Cloudy during the early evening, then gradual clearing, with a low around 43. Southwest wind 5 to 8 mph. "
     },
     {
      "name": "Friday",
@@ -165,8 +168,14 @@
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 44,
-     "text": "Rain, mainly after 1am.  Low around 44. Southeast wind 5 to 7 mph.  Chance of precipitation is 100%."
+     "temp": 45,
+     "text": "Rain, mainly after 1am.  Low around 45. Southeast wind 5 to 7 mph.  Chance of precipitation is 100%."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 60,
+     "text": "A chance of rain, mainly before 11am.  Partly sunny, with a high near 60. Southeast wind 6 to 9 mph becoming northwest in the afternoon.  Chance of precipitation is 50%."
     }
    ]
   },
@@ -182,7 +191,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -197,22 +206,14 @@
     "h": "Chicago's 'missing middle' housing is under threat, study finds",
     "b": "University of Chicago and Yale researchers used AI to map two-flats, three-flats and duplexes, warning affordable units could vanish if they are torn down or converted.",
     "date": "2026-12-02",
-    "publisher": "WBEZ",
-    "title": "Chicago’s ‘missing middle’ housing is under threat, new study shows",
     "url": "https://www.wbez.org/housing/2026/12/02/chicago-missing-middle-housing-disappearing",
-    "published": "2026-12-02T11:35:00Z",
-    "updated": "2026-12-02T11:35:04Z",
     "gathered": "2026-12-02T14:13:05Z"
    },
    {
     "h": "'Broadview Six' judge threatens feds with sanctions",
     "b": "Judge April Perry ruled three prosecutors from the failed case against Midway Blitz protesters can testify at Wednesday's hearing.",
     "date": "2026-12-01",
-    "publisher": "WBEZ",
-    "title": "‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros",
     "url": "https://www.wbez.org/politics/2026/12/01/broadview-six-boutros-perry",
-    "published": "2026-12-01T23:07:40Z",
-    "updated": "2026-12-01T23:07:40Z",
     "gathered": "2026-12-02T00:11:04Z"
    },
    {
@@ -232,48 +233,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 49,
-    "cond": "Mostly Cloudy",
-    "wind": "SW 8 mph",
-    "humidity": 69,
-    "obs": "2 Dec 10:53 am CST"
+    "temp": 55,
+    "cond": "Overcast",
+    "wind": "S 9 mph",
+    "humidity": 59,
+    "obs": "2 Dec 14:53 pm CST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 54,
-     "text": "Partly sunny, with a high near 54. South southwest wind around 10 mph. "
+     "text": "Partly sunny, with a high near 54. South wind around 10 mph. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 46,
-     "text": "Mostly cloudy, with a low around 46. South southwest wind around 10 mph, with gusts as high as 15 mph. "
+     "temp": 47,
+     "text": "Mostly cloudy, with a low around 47. South southwest wind around 10 mph, with gusts as high as 15 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 57,
-     "text": "Mostly cloudy, with a high near 57. South southwest wind 5 to 10 mph becoming southeast in the afternoon. "
+     "temp": 56,
+     "text": "Mostly cloudy, with a high near 56. South southwest wind 5 to 10 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 48,
-     "text": "Rain after 3am.  Low around 48. Southeast wind 10 to 15 mph.  Chance of precipitation is 90%."
+     "text": "Rain, mainly after 3am.  Low around 48. Southeast wind 10 to 15 mph.  Chance of precipitation is 100%."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 58,
-     "text": "Rain before noon, then scattered showers after noon.  High near 58. Southeast wind 10 to 15 mph becoming southwest in the afternoon.  Chance of precipitation is 100%."
+     "temp": 59,
+     "text": "Rain before noon, then a chance of showers after noon.  High near 59. Southeast wind 10 to 15 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 100%."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 48,
-     "text": "Mostly cloudy, with a low around 48."
+     "temp": 49,
+     "text": "A 20 percent chance of showers before midnight.  Mostly cloudy, with a low around 49."
     }
    ]
   },
@@ -289,29 +290,32 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "chicago-il",
   "goodnews": [
+   {
+    "h": "Riot Fest finishes $800,000 Douglass Park restoration",
+    "b": "Heavy rain and crowds of 50,000 a day left the park a mud pit in September; the festival has now repaired the grass and topsoil.",
+    "date": "2026-12-02",
+    "publisher": "WBEZ",
+    "title": "Riot Fest completes $800,000 restoration of Douglass Park after heavy rains left it a mud pit in September",
+    "url": "https://www.wbez.org/music/2026/12/02/riot-fest-completes-800-000-restoration-of-douglass-park-after-heavy-rains-left-it-a-mud-pit-in-september",
+    "published": "2026-12-02T20:32:39Z",
+    "updated": "2026-12-02T20:41:18Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
    {
     "h": "Two Chicago elementary schools now teach Swahili",
     "b": "Woodlawn Community and Duke Ellington schools added Swahili this year as Chicago Public Schools expands its language offerings.",
     "date": "2026-12-02",
-    "publisher": "WBEZ",
-    "title": "Chicago students get rare opportunity to learn Swahili at 2 elementary schools",
     "url": "https://www.wbez.org/education/2026/12/02/chicago-students-get-rare-opportunity-to-learn-swahili-at-two-elementary-schools",
-    "published": "2026-12-02T11:35:00Z",
-    "updated": "2026-12-02T11:35:00Z",
     "gathered": "2026-12-02T14:13:05Z"
    },
    {
     "h": "Santa talks about the CTA holiday train",
     "b": "WBEZ's Curious City spoke with the man in the red suit about the Chicago Transit Authority's longest-running holiday tradition.",
     "date": "2026-12-02",
-    "publisher": "WBEZ",
-    "title": "Who’s behind the CTA holiday train? Santa and the elves, of course.",
     "url": "https://www.wbez.org/curious-city/2026/12/02/whos-behind-the-cta-holiday-train-santa-and-the-elves-of-course",
-    "published": "2026-12-02T11:00:00Z",
-    "updated": "2026-12-02T11:00:03Z",
     "gathered": "2026-12-02T11:11:52Z"
    }
   ]
@@ -323,6 +327,26 @@
    "tz": "America/Denver"
   },
   "local": [
+   {
+    "h": "RTD's deficit could last for years",
+    "b": "The pandemic revealed a bigger fiscal problem for the transit agency.",
+    "date": "2026-12-02",
+    "publisher": "Denverite",
+    "title": "RTD’s deficit wasn’t just about the pandemic. Here’s why it could continue for years",
+    "url": "https://denverite.com/2026/12/02/rtd-budget-2027-deficit/",
+    "published": "2026-12-02T21:46:14Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
+   {
+    "h": "La Lotería chef reportedly detained by immigration agents",
+    "b": "The arrest of Edgar Silvestre has unsettled the South Broadway business community.",
+    "date": "2026-12-02",
+    "publisher": "Denverite",
+    "title": "La Lotería chef Edgar Silvestre reportedly detained by immigration agents",
+    "url": "https://denverite.com/2026/12/02/la-loteria-chef-edgar-silvestre-ice-immigration/",
+    "published": "2026-12-02T19:27:48Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
    {
     "h": "Denver businesses to get more help during construction",
     "b": "The Business Impact Opportunity Program came under fire from city leaders and business owners during BRT work on Colfax.",
@@ -356,30 +380,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 54,
     "cond": "Mostly Cloudy",
     "wind": "Calm",
-    "humidity": 37,
-    "obs": "2 Dec 08:58 am MST"
+    "humidity": 21,
+    "obs": "2 Dec 13:58 pm MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 57,
-     "text": "Partly sunny, with a high near 57. Calm wind becoming north northeast around 6 mph in the afternoon. "
+     "text": "Cloudy, with a high near 57. Light and variable wind. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 32,
-     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 32. North wind 5 to 11 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible. "
+     "temp": 35,
+     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 35. Light north northwest wind becoming north 8 to 13 mph in the evening. Winds could gust as high as 26 mph.  Chance of precipitation is 90%. Little or no snow accumulation expected. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 47,
-     "text": "Rain and snow showers, mainly before 11am.  High near 47. North wind 5 to 9 mph becoming light and variable  in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible. "
+     "temp": 42,
+     "text": "Rain and snow showers before 11am, then a chance of rain showers between 11am and 2pm.  High near 42. North wind 6 to 11 mph becoming light  in the afternoon. Winds could gust as high as 22 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected. "
     },
     {
      "name": "Thursday Night",
@@ -390,14 +414,14 @@
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 50,
-     "text": "Partly sunny, with a high near 50. Light and variable wind. "
+     "temp": 49,
+     "text": "Partly sunny, with a high near 49. Light and variable wind. "
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 27,
-     "text": "A slight chance of rain showers before 8pm, then a chance of rain and snow showers.  Mostly cloudy, with a low around 27. Chance of precipitation is 30%."
+     "temp": 28,
+     "text": "A slight chance of rain and snow showers after 11pm.  Mostly cloudy, with a low around 28. Chance of precipitation is 20%."
     }
    ]
   },
@@ -413,7 +437,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -425,13 +449,32 @@
   },
   "local": [
    {
+    "h": "Long Beach starts final phase of Orange Avenue bike lanes",
+    "b": "The project will complete 8 miles of bike lanes that intersect with 13 existing routes, nearly a decade in the making.",
+    "date": "2026-12-02",
+    "publisher": "LAist",
+    "title": "Long Beach starts work on a ‘backbone’ of its bicycle network",
+    "url": "https://laist.com/news/transportation/long-beach-starts-work-on-a-backbone-of-its-bicycle-network",
+    "published": "2026-12-02T18:00:00Z",
+    "updated": "2026-12-02T18:00:00Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
+   {
+    "h": "Trump vows to fight John Wayne Airport renaming",
+    "b": "The president said the federal government is \"100% against\" Orange County supervisors' move and \"will act accordingly.\"",
+    "date": "2026-12-02",
+    "publisher": "LAist",
+    "title": "President Trump says he is '100%' against decision to rename John Wayne Airport",
+    "url": "https://laist.com/news/politics/president-trump-vows-to-block-john-wayne-airport-name-change",
+    "published": "2026-12-02T20:22:39Z",
+    "updated": "2026-12-02T20:58:06Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
+   {
     "h": "Storm brings flooding and mudslides to LA area",
     "b": "Rockslides and fast-moving water closed roads through the Santa Monica Mountains, and the storm stalled over Ventura County.",
     "date": "2026-12-02",
-    "publisher": "PBS NewsHour",
-    "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
     "url": "https://www.pbs.org/newshour/nation/massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding",
-    "published": "2026-12-02T15:39:03Z",
     "gathered": "2026-12-02T17:12:05Z"
    },
    {
@@ -456,57 +499,53 @@
     "h": "John Wayne Airport renamed Orange County Airport",
     "b": "Supervisors voted 3-2 after a contentious debate over the actor's history of racially insensitive comments.",
     "date": "2026-12-01",
-    "publisher": "LAist",
-    "title": "Orange County's John Wayne Airport renamed in fight over actor's troubled legacy",
     "url": "https://laist.com/news/politics/john-wayne-airport-name-change-orange-county-board-of-supervisors",
-    "published": "2026-12-01T22:20:19Z",
-    "updated": "2026-12-02T00:18:57Z",
     "gathered": "2026-12-02T00:11:04Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 59,
-    "wind": "Calm",
-    "humidity": 86,
-    "obs": "02 Dec 08:55 AM PST"
+    "temp": 68,
+    "wind": "S 1 mph",
+    "humidity": 58,
+    "obs": "02 Dec 01:40 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 68,
-     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, then gradually becoming sunny, with a high near 68. West northwest wind around 5 mph becoming south in the afternoon. "
+     "text": "Sunny, with a high near 68. South wind around 5 mph. "
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 54,
-     "text": "Increasing clouds, with a low around 54. Southeast wind around 5 mph becoming east northeast in the evening. "
+     "temp": 53,
+     "text": "Increasing clouds, with a low around 53. East wind around 5 mph. "
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 66,
-     "text": "A 30 percent chance of rain after 10am.  Mostly cloudy, with a high near 66. East northeast wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "A 20 percent chance of showers after 10am.  Mostly cloudy, with a high near 66. East wind around 5 mph becoming south in the afternoon. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 52,
-     "text": "A 50 percent chance of rain, mainly before 10pm.  Mostly cloudy, then gradually becoming mostly clear, with a low around 52. West southwest wind around 5 mph, with gusts as high as 15 mph.  New precipitation amounts of less than a tenth of an inch possible. "
+     "temp": 51,
+     "text": "A 20 percent chance of showers before 10pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 51. Northwest wind around 5 mph. "
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 64,
-     "text": "Sunny, with a high near 64. West wind 5 to 10 mph, with gusts as high as 20 mph. "
+     "temp": 65,
+     "text": "Sunny, with a high near 65. West northwest wind around 10 mph, with gusts as high as 15 mph. "
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 45,
-     "text": "Clear, with a low around 45."
+     "temp": 44,
+     "text": "Clear, with a low around 44."
     }
    ]
   },
@@ -522,7 +561,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -533,6 +572,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Chef beaten on Brooklyn subway not expected to survive",
+    "b": "Court papers say Jie Cai Liang is paralyzed after the Nov. 25 attack; a 17-year-old and a 12-year-old face attempted murder charges.",
+    "date": "2026-12-02",
+    "publisher": "Gothamist",
+    "title": "Teen arraigned for Brooklyn subway attack as documents reveal victim unlikely to live",
+    "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
+    "published": "2026-12-02T19:14:26Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
+   {
+    "h": "Family questions hospital discharge of teen who died in detention",
+    "b": "Omari Harrell, 15, died at Crossroads Juvenile Center after police took him from a hospital where he was recovering from brain bleeding, his family says.",
+    "date": "2026-12-02",
+    "publisher": "Gothamist",
+    "title": "Family of teen who died in NYC juvenile detention questions hospital discharge",
+    "url": "https://gothamist.com/news/family-of-teen-who-died-in-nyc-juvenile-detention-questions-hospital-discharge",
+    "published": "2026-12-02T21:49:00Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
    {
     "h": "Sherrill presses NJ utilities to keep rates stable",
     "b": "The governor stopped short of promising another electric rate freeze but warned utilities on her WNYC call-in show.",
@@ -551,6 +610,7 @@
     "title": "Immigrant detainees in NJ launch hunger, 'silence' strike over Delaney Hall conditions",
     "url": "https://gothamist.com/news/immigrant-detainees-in-nj-launch-hunger-silence-strike-over-delaney-hall-conditions",
     "published": "2026-12-02T15:09:00Z",
+    "updated": "2026-12-02T19:01:00Z",
     "gathered": "2026-12-02T17:12:05Z"
    },
    {
@@ -570,8 +630,7 @@
     "publisher": "Gothamist",
     "title": "Queens standoff ends with armed 57-year-old man shot by police, NYPD says",
     "url": "https://gothamist.com/news/queens-standoff-ends-with-a-57-year-old-man-shot-by-police-nypd-says",
-    "published": "2026-12-02T13:25:00Z",
-    "updated": "2026-12-02T14:51:00Z",
+    "published": "2026-12-02T20:06:00Z",
     "gathered": "2026-12-02T14:13:05Z"
    },
    {
@@ -581,8 +640,7 @@
     "publisher": "Gothamist",
     "title": "NJ Gov. Sherrill: We must protect NJ from assault weapons if Supreme Court strikes bans",
     "url": "https://gothamist.com/news/nj-gov-sherrill-we-must-protect-nj-from-assault-weapons-if-supreme-court-strikes-bans",
-    "published": "2026-12-02T00:47:00Z",
-    "updated": "2026-12-02T13:48:00Z",
+    "published": "2026-12-02T13:48:00Z",
     "gathered": "2026-12-02T14:13:05Z"
    },
    {
@@ -670,46 +728,46 @@
    "now": {
     "temp": 47,
     "cond": "Fair",
-    "wind": "NW 7 mph",
+    "wind": "W 3 mph",
     "humidity": 52,
-    "obs": "2 Dec 11:51 am EST"
+    "obs": "2 Dec 16:51 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "Sunny, with a high near 50. South wind 3 to 5 mph. "
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 39,
-     "text": "Partly cloudy, with a low around 39. Southwest wind 3 to 5 mph. "
+     "temp": 42,
+     "text": "Increasing clouds, with a low around 42. Light and variable wind becoming west around 5 mph after midnight. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 56,
-     "text": "Sunny, with a high near 56. Southwest wind 6 to 9 mph. "
+     "temp": 55,
+     "text": "Mostly sunny, with a high near 55. Southwest wind 6 to 9 mph. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 45,
-     "text": "Partly cloudy, with a low around 45. Southwest wind 6 to 10 mph. "
+     "temp": 48,
+     "text": "Mostly cloudy, with a low around 48. Southwest wind 7 to 10 mph. "
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 60,
-     "text": "A 20 percent chance of rain after 4pm.  Partly sunny, with a high near 60. Light and variable wind becoming east 5 to 8 mph in the afternoon. "
+     "temp": 59,
+     "text": "Partly sunny, with a high near 59. Northwest wind 5 to 9 mph becoming east in the afternoon. "
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 59,
-     "text": "Rain, mainly after 7pm.  Steady temperature around 59. Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+     "temp": 55,
+     "text": "Rain.  Low around 55. East wind 8 to 10 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 63,
+     "text": "Partly sunny, with a high near 63."
     }
    ]
   },
@@ -725,7 +783,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -829,7 +887,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "goodnews": []
  },
  {
@@ -839,6 +897,28 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Seattle restaurants face a perfect storm",
+    "b": "By some counts more restaurants closed in the city in 2025 than in the pandemic's hardest years.",
+    "date": "2026-12-02",
+    "publisher": "KUOW",
+    "title": "Washington restaurants face perfect storm of economic pressures",
+    "url": "https://www.kuow.org/food/2026-12-02/washington-restaurants-face-perfect-storm-of-economic-pressures",
+    "published": "2026-12-02T18:32:18Z",
+    "updated": "2026-12-02T18:32:18Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
+   {
+    "h": "A quarter of Washington jobs exposed to AI, state says",
+    "b": "An Employment Security Department brief found office and administrative roles most exposed, followed by computer and math jobs.",
+    "date": "2026-12-02",
+    "publisher": "KUOW",
+    "title": "Washington state economists say 25% of jobs exposed to AI disruption",
+    "url": "https://www.kuow.org/economy/2026-12-02/washington-state-economists-say-25-of-jobs-exposed-to-ai-disruption",
+    "published": "2026-12-02T19:27:23Z",
+    "updated": "2026-12-02T19:27:23Z",
+    "gathered": "2026-12-02T21:53:48Z"
+   },
    {
     "h": "Permitting bill splits Washington Democrats",
     "b": "Rep. Marie Gluesenkamp Perez joined 45 other Democrats in backing the bipartisan permitting overhaul, while many of the state's representatives denounced it.",
@@ -853,48 +933,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 48,
     "cond": "Clear",
-    "wind": "SE 4 mph",
-    "humidity": 82,
-    "obs": "02 Dec 08:53 AM PST"
+    "wind": "S 8 mph",
+    "humidity": 66,
+    "obs": "02 Dec 01:35 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 47,
-     "text": "Increasing clouds, with a high near 47. South wind around 6 mph. "
+     "text": "Mostly cloudy, with a high near 47. South wind around 6 mph. "
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 45,
-     "text": "Rain, mainly after 4am.  Steady temperature around 45. South southeast wind around 5 mph becoming calm  after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "Rain likely, mainly after 4am.  Cloudy, with a steady temperature around 45. Light south southeast wind.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 46,
-     "text": "Rain, mainly before 2pm.  High near 46. Calm wind becoming east northeast around 5 mph in the afternoon.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible. "
+     "temp": 48,
+     "text": "Rain, mainly before noon.  High near 48. Light and variable wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 42,
-     "text": "A 30 percent chance of rain before 10pm.  Mostly cloudy, with a low around 42. Light north northeast wind. "
+     "text": "A 50 percent chance of rain, mainly before midnight.  Mostly cloudy, with a low around 42. Calm wind. "
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 48,
-     "text": "Mostly cloudy, with a high near 48. Light and variable wind. "
+     "text": "Mostly cloudy, with a high near 48. Light south wind. "
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 41,
-     "text": "Mostly cloudy, with a low around 41."
+     "temp": 42,
+     "text": "Mostly cloudy, with a low around 42."
     }
    ]
   },
@@ -910,7 +990,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-02T20:12:00Z",
+  "updatedAt": "2026-12-02T23:12:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
