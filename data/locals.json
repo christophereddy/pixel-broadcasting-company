@@ -20,18 +20,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Overcast",
-    "wind": "NE 7 mph",
-    "humidity": 80,
-    "obs": "3 Dec 05:52 am EST"
+    "temp": 51,
+    "cond": "Mostly Cloudy",
+    "wind": "E 6 mph",
+    "humidity": 74,
+    "obs": "3 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 65,
-     "text": "Increasing clouds, with a high near 65. East wind around 5 mph. "
+     "text": "Mostly cloudy, with a high near 65. Southeast wind around 5 mph. "
     },
     {
      "name": "Tonight",
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -88,6 +88,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Boston School Committee votes to close three schools",
+    "b": "Charlestown High, East Boston Early Education Center and Greater Egleston High will close after the 2027-28 year following a 6-1 vote amid protests.",
+    "date": "2026-12-03",
+    "publisher": "WBUR",
+    "title": "Boston School Committee votes to close three schools, despite protests from students and staff",
+    "url": "https://www.wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
+    "gathered": "2026-12-03T14:12:27Z"
+   },
    {
     "h": "Offshore wind faces its first big New England winter test",
     "b": "Vineyard Wind and Revolution Wind are fully running, and winter is when winds are strongest and the grid needs the most support.",
@@ -101,8 +110,6 @@
     "h": "AG opens civil rights probe into South Bay jail force",
     "b": "Andrea Campbell is investigating excessive-force allegations at the Suffolk County jail a year after detainee Shacoby Kenny died after a confrontation with officers.",
     "date": "2026-12-02",
-    "publisher": "WBUR",
-    "title": "Mass. attorney general opens civil investigation into excessive force by South Bay jail officers",
     "url": "https://www.wbur.org/news/2026/12/02/attorney-general-investigation-south-bay-jail-massachusetts",
     "gathered": "2026-12-02T21:53:48Z"
    },
@@ -130,18 +137,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
-    "cond": "Mostly Cloudy",
-    "wind": "SW 8 mph",
-    "humidity": 86,
-    "obs": "3 Dec 05:54 am EST"
+    "temp": 44,
+    "cond": "A Few Clouds",
+    "wind": "SW 14 mph",
+    "humidity": 73,
+    "obs": "3 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 55,
-     "text": "Mostly cloudy through mid morning, then becoming sunny, with a high near 55. Southwest wind 5 to 10 mph, with gusts as high as 22 mph. "
+     "text": "Mostly sunny, with a high near 55. Southwest wind 8 to 10 mph, with gusts as high as 22 mph. "
     },
     {
      "name": "Tonight",
@@ -187,7 +194,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -229,18 +236,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 49,
-    "cond": "Overcast",
-    "wind": "SW 9 mph",
-    "humidity": 90,
-    "obs": "3 Dec 04:53 am CST"
+    "temp": 48,
+    "cond": "Fog/Mist",
+    "wind": "SW 7 mph",
+    "humidity": 93,
+    "obs": "3 Dec 07:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 57,
-     "text": "Mostly cloudy, with a high near 57. South southwest wind 5 to 10 mph becoming southeast in the afternoon. Winds could gust as high as 15 mph. "
+     "text": "Mostly cloudy, with a high near 57. Southwest wind 5 to 10 mph becoming southeast in the afternoon. "
     },
     {
      "name": "Tonight",
@@ -286,7 +293,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -376,21 +383,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Light Rain",
-    "wind": "NW 14 mph",
-    "humidity": 87,
-    "obs": "3 Dec 02:58 am MST"
+    "temp": 35,
+    "cond": "Light Rain Snow and Breezy",
+    "wind": "NW 22 mph, gusts to 28 mph",
+    "humidity": 94,
+    "obs": "3 Dec 05:58 am MST"
    },
    "periods": [
     {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 42,
-     "text": "Rain and snow before noon, then a chance of rain between noon and 2pm.  High near 42. North wind 6 to 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 100%. New snow accumulation of less than one inch possible. "
+     "text": "Snow, possibly mixed with rain, becoming all rain after noon.  High near 42. North wind 6 to 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 100%. Total daytime snow accumulation of around an inch possible. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 28,
      "text": "Partly cloudy, with a low around 28. Light south southwest wind. "
@@ -411,7 +418,7 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 39,
-     "text": "A chance of snow before 11am, then rain, possibly mixed with snow.  High near 39. Chance of precipitation is 80%."
+     "text": "A chance of snow before 11am, then rain, possibly mixed with snow.  High near 39. Calm wind becoming north 5 to 8 mph in the afternoon. Winds could gust as high as 16 mph.  Chance of precipitation is 80%."
     },
     {
      "name": "Saturday Night",
@@ -433,7 +440,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -444,6 +451,16 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Anduril gets $50 million state tax credit for Long Beach campus",
+    "b": "A California panel approved the credit for the AI-powered weapons maker on Wednesday.",
+    "date": "2026-12-03",
+    "publisher": "LAist",
+    "title": "AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring",
+    "url": "https://laist.com/news/ai-weapons-maker-anduril-gets-50-million-tax-break-to-finish-long-beach-campus-spur-hiring",
+    "published": "2026-12-03T13:00:00Z",
+    "gathered": "2026-12-03T14:12:27Z"
+   },
    {
     "h": "LA shifts $1.5 million to motel vouchers after storm",
     "b": "The City Council moved winter shelter money to motel vouchers for people living on the streets.",
@@ -492,11 +509,7 @@
     "h": "Long Beach starts final phase of Orange Avenue bike lanes",
     "b": "The project will complete 8 miles of bike lanes that intersect with 13 existing routes, nearly a decade in the making.",
     "date": "2026-12-02",
-    "publisher": "LAist",
-    "title": "Long Beach starts work on a ‘backbone’ of its bicycle network",
     "url": "https://laist.com/news/transportation/long-beach-starts-work-on-a-backbone-of-its-bicycle-network",
-    "published": "2026-12-02T18:00:00Z",
-    "updated": "2026-12-02T18:00:00Z",
     "gathered": "2026-12-02T21:53:48Z"
    },
    {
@@ -529,18 +542,18 @@
    "now": {
     "temp": 58,
     "wind": "Calm",
-    "humidity": 79,
-    "obs": "03 Dec 02:55 AM PST"
+    "humidity": 76,
+    "obs": "03 Dec 06:10 AM PST"
    },
    "periods": [
     {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 66,
-     "text": "A 30 percent chance of rain, mainly between 10am and 4pm.  Mostly cloudy, with a high near 66. East wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "A 30 percent chance of rain, mainly between 10am and 4pm.  Mostly cloudy, with a high near 66. East northeast wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 50,
      "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 50. Northwest wind around 5 mph. "
@@ -561,7 +574,7 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 65,
-     "text": "Sunny, with a high near 65."
+     "text": "Sunny, with a high near 65. North wind around 5 mph becoming calm  in the morning. "
     },
     {
      "name": "Saturday Night",
@@ -583,7 +596,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -594,6 +607,36 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NYC clinics to offer free abortion medication",
+    "b": "Legislation expected to pass Thursday would require all six city sexual health clinics to provide medication abortion at no cost.",
+    "date": "2026-12-03",
+    "publisher": "Gothamist",
+    "title": "City Council set to expand access to free abortion medication at NYC clinics",
+    "url": "https://gothamist.com/news/city-council-set-to-expand-access-to-free-abortion-medication-at-nyc-clinics",
+    "published": "2026-12-03T11:31:22Z",
+    "gathered": "2026-12-03T14:12:27Z"
+   },
+   {
+    "h": "Council set to ban fastest e-bikes",
+    "b": "A six-bill safety package up for a vote Thursday would phase out Class 3 e-bikes that can top 25 mph, despite delivery workers' opposition.",
+    "date": "2026-12-03",
+    "publisher": "Gothamist",
+    "title": "NYC Council poised to pass sweeping e-bike safety measures including speed limits, plates",
+    "url": "https://gothamist.com/news/nyc-council-poised-to-pass-sweeping-e-bike-safety-measures-including-speed-limits-plates",
+    "published": "2026-12-03T12:31:00Z",
+    "gathered": "2026-12-03T14:12:27Z"
+   },
+   {
+    "h": "Driver sought in fatal Flatiron hit-and-run",
+    "b": "Police say a vehicle struck and killed a 60-year-old man at West 20th Street and Sixth Avenue around 5:45 a.m. Thursday and drove off.",
+    "date": "2026-12-03",
+    "publisher": "Gothamist",
+    "title": "NYPD searches for driver in Flatiron hit-and-run that left a 60-year-old man dead",
+    "url": "https://gothamist.com/news/nypd-searches-for-driver-in-flatiron-hit-and-run-that-left-a-60-year-old-man-dead",
+    "published": "2026-12-03T13:52:24Z",
+    "gathered": "2026-12-03T14:12:27Z"
+   },
    {
     "h": "Inside NYC's grueling high school admissions",
     "b": "Families rank choices from more than 400 schools in a lottery-driven process; one parent toured 27 schools in six weeks.",
@@ -631,8 +674,7 @@
     "publisher": "Gothamist",
     "title": "3rd suspect arrested in Brooklyn subway attack as victim unlikely to survive",
     "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
-    "published": "2026-12-02T19:14:00Z",
-    "updated": "2026-12-02T23:31:00Z",
+    "published": "2026-12-02T23:31:00Z",
     "gathered": "2026-12-02T21:53:48Z"
    },
    {
@@ -699,18 +741,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 46,
     "cond": "Fair",
-    "wind": "W 6 mph",
-    "humidity": 63,
-    "obs": "3 Dec 05:51 am EST"
+    "wind": "W 8 mph",
+    "humidity": 66,
+    "obs": "3 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 57,
-     "text": "Mostly sunny, with a high near 57. Southwest wind 5 to 9 mph. "
+     "text": "Mostly sunny, with a high near 57. Southwest wind 7 to 9 mph. "
     },
     {
      "name": "Tonight",
@@ -756,7 +798,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -776,7 +818,7 @@
     "title": "CONFIRMED: The year 2026 was the hottest ever in France",
     "url": "https://www.thelocal.fr/20261203/france-logs-its-hottest-year-on-record-in-2026",
     "published": "2026-12-03T09:56:32Z",
-    "updated": "2026-12-03T09:56:33Z",
+    "updated": "2026-12-03T11:02:27Z",
     "gathered": "2026-12-03T11:14:51Z"
    },
    {
@@ -853,7 +895,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "goodnews": []
  },
  {
@@ -923,21 +965,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Rain",
+    "temp": 45,
+    "cond": "light rain,mist",
     "wind": "Calm",
-    "humidity": 85,
-    "obs": "03 Dec 02:53 AM PST"
+    "humidity": 92,
+    "obs": "03 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 47,
-     "text": "Rain, mainly before 1pm.  High near 47. Light and variable wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "Rain, mainly before 1pm.  High near 47. Light and variable wind.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 46,
      "text": "Rain likely, mainly between 9pm and 3am.  Mostly cloudy, with a steady temperature around 46. Calm wind.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible. "
@@ -958,7 +1000,7 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 48,
-     "text": "Mostly cloudy, with a high near 48."
+     "text": "Mostly cloudy, with a high near 48. Calm wind. "
     },
     {
      "name": "Saturday Night",
@@ -980,7 +1022,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T14:12:00Z",
+  "updatedAt": "2026-12-03T17:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
