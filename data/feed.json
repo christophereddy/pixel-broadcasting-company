@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T08:11:00Z",
+ "updatedAt": "2026-12-03T11:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Al Jazeera's live Iran war coverage: debris from a Houthi cruise missile struck an office tower in Riyadh, wounding four.",
    "date": "2026-12-03",
    "publisher": "Al Jazeera",
-   "title": "Houthi cruise missile debris hits Riyadh office tower; four wounded",
+   "title": "Air strikes hit near Sanaa airport, Taiz; 4 injured in attack on Riyadh",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
    "gathered": "2026-12-03T02:12:25Z"
   },
@@ -190,6 +190,19 @@
   }
  ],
  "international": [
+  {
+   "h": "Cubans scavenge goods from sunken cargo ship",
+   "b": "Residents near the port of Mariel have combed beaches for food, clothing and appliances from the Halima amid a severe economic crisis.",
+   "date": "2026-12-03",
+   "place": "Mariel, Cuba",
+   "tz": "America/Havana",
+   "publisher": "KUOW",
+   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+   "url": "https://www.kuow.org/npr-news/2026-12-02/cubans-brave-the-sea-to-scavenge-goods-from-a-sunken-cargo-ship",
+   "published": "2026-12-03T06:42:51Z",
+   "updated": "2026-12-03T07:02:36Z",
+   "gathered": "2026-12-03T08:12:10Z"
+  },
   {
    "h": "US clears Syria to receive military assistance",
    "b": "A presidential determination made public Wednesday says Syria now meets two legally required conditions for receiving US military equipment.",
@@ -434,48 +447,48 @@
  ],
  "weather": {
   "now": {
-   "temp": 46,
+   "temp": 45,
    "cond": "Fair",
    "wind": "Calm",
    "humidity": 63,
-   "obs": "2 Dec 23:51 pm EST"
+   "obs": "3 Dec 02:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 44,
-    "text": "Mostly cloudy, with a low around 44. West wind around 5 mph. "
-   },
-   {
     "name": "Thursday",
     "kind": "high",
-    "temp": 55,
-    "text": "Mostly sunny, with a high near 55. Southwest wind 6 to 9 mph. "
+    "temp": 57,
+    "text": "Partly sunny, with a high near 57. Southwest wind 6 to 9 mph. "
    },
    {
     "name": "Thursday Night",
     "kind": "low",
-    "temp": 48,
-    "text": "Mostly cloudy, with a low around 48. Southwest wind 7 to 10 mph. "
+    "temp": 45,
+    "text": "Mostly cloudy, with a low around 45. Southwest wind 7 to 10 mph. "
    },
    {
     "name": "Friday",
     "kind": "high",
-    "temp": 59,
-    "text": "Partly sunny, with a high near 59. Northwest wind 5 to 9 mph becoming east in the afternoon. "
+    "temp": 58,
+    "text": "Partly sunny, with a high near 58. Northwest wind 5 to 9 mph becoming east in the afternoon. "
    },
    {
     "name": "Friday Night",
     "kind": "low",
-    "temp": 55,
-    "text": "Rain.  Low around 55. East wind 8 to 10 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+    "temp": 51,
+    "text": "Rain, mainly after midnight.  Low around 51. East wind 7 to 10 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible. "
    },
    {
     "name": "Saturday",
     "kind": "high",
-    "temp": 63,
-    "text": "Partly sunny, with a high near 63."
+    "temp": 65,
+    "text": "Partly sunny, with a high near 65."
+   },
+   {
+    "name": "Saturday Night",
+    "kind": "low",
+    "temp": 46,
+    "text": "Mostly cloudy, with a low around 46."
    }
   ]
  },
