@@ -20,21 +20,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Mostly Cloudy",
-    "wind": "E 6 mph",
-    "humidity": 83,
-    "obs": "3 Dec 02:52 am EST"
+    "temp": 48,
+    "cond": "Overcast",
+    "wind": "NE 7 mph",
+    "humidity": 80,
+    "obs": "3 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 65,
-     "text": "Mostly cloudy, with a high near 65. East wind around 5 mph. "
+     "text": "Increasing clouds, with a high near 65. East wind around 5 mph. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 55,
      "text": "A 30 percent chance of showers, mainly after 5am.  Cloudy, with a low around 55. East wind around 5 mph. "
@@ -43,7 +43,7 @@
      "name": "Friday",
      "kind": "high",
      "temp": 70,
-     "text": "Showers and thunderstorms, mainly before 9am, then showers likely and possibly a thunderstorm after noon.  High near 70. Southeast wind 5 to 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 80%."
+     "text": "Showers and thunderstorms, mainly before 9am, then showers likely and possibly a thunderstorm after noon.  High near 70. Southeast wind 5 to 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms. "
     },
     {
      "name": "Friday Night",
@@ -55,7 +55,7 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 74,
-     "text": "A 20 percent chance of showers.  Partly sunny, with a high near 74."
+     "text": "A 20 percent chance of showers.  Partly sunny, with a high near 74. West wind around 5 mph. "
     },
     {
      "name": "Saturday Night",
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -88,6 +88,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Offshore wind faces its first big New England winter test",
+    "b": "Vineyard Wind and Revolution Wind are fully running, and winter is when winds are strongest and the grid needs the most support.",
+    "date": "2026-12-03",
+    "publisher": "WBUR",
+    "title": "This winter will be a big test for offshore wind in New England",
+    "url": "https://www.wbur.org/news/2026/12/03/northeast-offshore-wind-winter-reliability-test-case",
+    "gathered": "2026-12-03T11:14:51Z"
+   },
    {
     "h": "AG opens civil rights probe into South Bay jail force",
     "b": "Andrea Campbell is investigating excessive-force allegations at the Suffolk County jail a year after detainee Shacoby Kenny died after a confrontation with officers.",
@@ -101,8 +110,6 @@
     "h": "Healey won't yet commit to funding conservation ballot law",
     "b": "About 61% of voters backed Question 6, but the governor would not say whether her next budget will fund it.",
     "date": "2026-12-02",
-    "publisher": "WBUR",
-    "title": "After backing ballot question, Healey not ready yet to commit conservation funds in budget",
     "url": "https://www.wbur.org/news/2026/12/02/question-6-conservation-fund-healey-budget",
     "gathered": "2026-12-02T17:12:05Z"
    },
@@ -110,8 +117,6 @@
     "h": "Bruins raise Patrice Bergeron's No. 37 to the rafters",
     "b": "Boston retired the number of the longtime captain before Tuesday's game against the Colorado Avalanche, honoring his 19-year career.",
     "date": "2026-12-02",
-    "publisher": "WBUR",
-    "title": "Bruins legend Patrice Bergeron has No. 37 raised to TD Garden rafters with Boston greats on hand",
     "url": "https://www.wbur.org/news/2026/12/02/patrice-bergeron-number-retired-boston-bruins",
     "gathered": "2026-12-02T14:13:05Z"
    },
@@ -125,21 +130,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Partly Cloudy",
-    "wind": "SW 6 mph",
-    "humidity": 76,
-    "obs": "3 Dec 01:54 am EST"
+    "temp": 38,
+    "cond": "Mostly Cloudy",
+    "wind": "SW 8 mph",
+    "humidity": 86,
+    "obs": "3 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 55,
-     "text": "Mostly cloudy through mid morning, then becoming sunny, with a high near 55. Southwest wind 6 to 10 mph, with gusts as high as 22 mph. "
+     "text": "Mostly cloudy through mid morning, then becoming sunny, with a high near 55. Southwest wind 5 to 10 mph, with gusts as high as 22 mph. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 43,
      "text": "Mostly cloudy, with a low around 43. West wind 6 to 10 mph, with gusts as high as 20 mph. "
@@ -154,7 +159,7 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Rain, mainly after 11pm.  Low around 43. Southeast wind 5 to 7 mph.  Chance of precipitation is 90%."
+     "text": "Rain, mainly after 11pm.  Low around 43. Southeast wind 5 to 7 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible. "
     },
     {
      "name": "Saturday",
@@ -182,9 +187,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "boston-ma",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Boston schools get 25 new murals",
+    "b": "Artists from around the globe painted the works, including a 68-foot mural at the Ohrenberger School in West Roxbury.",
+    "date": "2026-12-03",
+    "publisher": "WBUR",
+    "title": "Boston Public Schools get 25 new murals from artists around the globe",
+    "url": "https://www.wbur.org/news/2026/12/03/boston-public-schools-get-25-new-murals-from-artists-around-the-globe",
+    "gathered": "2026-12-03T11:14:51Z"
+   }
+  ]
  },
  {
   "location": {
@@ -214,27 +229,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 49,
     "cond": "Overcast",
-    "wind": "S 10 mph",
-    "humidity": 86,
-    "obs": "3 Dec 01:53 am CST"
+    "wind": "SW 9 mph",
+    "humidity": 90,
+    "obs": "3 Dec 04:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 49,
-     "text": "Mostly cloudy, with a low around 49. South southwest wind around 10 mph, with gusts as high as 15 mph. "
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 57,
      "text": "Mostly cloudy, with a high near 57. South southwest wind 5 to 10 mph becoming southeast in the afternoon. Winds could gust as high as 15 mph. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 49,
      "text": "Rain, mainly after 4am.  Low around 49. Southeast wind 5 to 15 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible. "
@@ -243,7 +252,7 @@
      "name": "Friday",
      "kind": "high",
      "temp": 59,
-     "text": "Rain before 7am, then showers likely between 7am and noon.  High near 59. Southeast wind 10 to 15 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 100%."
+     "text": "Rain before 7am, then showers likely between 7am and noon.  High near 59. Southeast wind 10 to 15 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible. "
     },
     {
      "name": "Friday Night",
@@ -255,7 +264,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 51,
-     "text": "Cloudy, with a high near 51."
+     "text": "Cloudy, with a high near 51. West northwest wind 5 to 10 mph becoming northeast in the afternoon. "
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 47,
+     "text": "Cloudy, with a low around 47."
     }
    ]
   },
@@ -271,7 +286,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -308,6 +323,16 @@
    "tz": "America/Denver"
   },
   "local": [
+   {
+    "h": "Wealthier Denver neighborhoods cited most for wasting water",
+    "b": "A Denverite analysis finds the gap is even larger between the wealthiest and poorest areas.",
+    "date": "2026-12-03",
+    "publisher": "Denverite",
+    "title": "Wealthier Denver neighborhoods were busted the most for wasting water",
+    "url": "https://denverite.com/2026/12/03/denver-water-violations-wealthy-neighborhoods/",
+    "published": "2026-12-03T11:00:00Z",
+    "gathered": "2026-12-03T11:14:51Z"
+   },
    {
     "h": "Denver weighs mailing parking tickets instead of windshield slips",
     "b": "The City Council is considering a revamp of its ticketing system, and the proposal is causing controversy.",
@@ -351,19 +376,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 37,
     "cond": "Light Rain",
-    "wind": "N 9 mph",
-    "humidity": 54,
-    "obs": "2 Dec 23:58 pm MST"
+    "wind": "NW 14 mph",
+    "humidity": 87,
+    "obs": "3 Dec 02:58 am MST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 33,
-     "text": "Rain before 3am, then rain and snow.  Low around 33. North northwest wind 9 to 13 mph, with gusts as high as 26 mph.  Chance of precipitation is 90%. Total nighttime snow accumulation of less than a half inch possible. "
-    },
     {
      "name": "Thursday",
      "kind": "high",
@@ -393,6 +412,12 @@
      "kind": "high",
      "temp": 39,
      "text": "A chance of snow before 11am, then rain, possibly mixed with snow.  High near 39. Chance of precipitation is 80%."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 23,
+     "text": "Rain and snow, becoming all snow after 8pm.  Low around 23. Blustery.  Chance of precipitation is 100%."
     }
    ]
   },
@@ -408,7 +433,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -504,16 +529,10 @@
    "now": {
     "temp": 58,
     "wind": "Calm",
-    "humidity": 82,
-    "obs": "02 Dec 11:55 PM PST"
+    "humidity": 79,
+    "obs": "03 Dec 02:55 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 53,
-     "text": "Mostly cloudy, with a low around 53. East wind around 5 mph. "
-    },
     {
      "name": "Thursday",
      "kind": "high",
@@ -543,6 +562,12 @@
      "kind": "high",
      "temp": 65,
      "text": "Sunny, with a high near 65."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 46,
+     "text": "Partly cloudy, with a low around 46."
     }
    ]
   },
@@ -558,7 +583,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -569,6 +594,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Inside NYC's grueling high school admissions",
+    "b": "Families rank choices from more than 400 schools in a lottery-driven process; one parent toured 27 schools in six weeks.",
+    "date": "2026-12-03",
+    "publisher": "Gothamist",
+    "title": "'Hunger Games' vs. 'hidden gems': Inside NYC's grueling high school admissions process",
+    "url": "https://gothamist.com/news/hunger-games-vs-hidden-gems-inside-nycs-grueling-high-school-admissions-process",
+    "published": "2026-12-03T11:01:01Z",
+    "gathered": "2026-12-03T11:14:51Z"
+   },
    {
     "h": "Jersey City hospital operator faces state crackdown",
     "b": "Hudson Regional Health closed Heights University Hospital in March, leaving the city short of hospital beds for nearly nine months.",
@@ -666,22 +701,22 @@
    "now": {
     "temp": 45,
     "cond": "Fair",
-    "wind": "Calm",
+    "wind": "W 6 mph",
     "humidity": 63,
-    "obs": "3 Dec 02:51 am EST"
+    "obs": "3 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 57,
-     "text": "Partly sunny, with a high near 57. Southwest wind 6 to 9 mph. "
+     "text": "Mostly sunny, with a high near 57. Southwest wind 5 to 9 mph. "
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 45,
-     "text": "Mostly cloudy, with a low around 45. Southwest wind 7 to 10 mph. "
+     "text": "Increasing clouds, with a low around 45. Southwest wind 7 to 10 mph. "
     },
     {
      "name": "Friday",
@@ -699,7 +734,7 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 65,
-     "text": "Partly sunny, with a high near 65."
+     "text": "Partly sunny, with a high near 65. West wind around 10 mph. "
     },
     {
      "name": "Saturday Night",
@@ -721,7 +756,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -734,25 +769,50 @@
   },
   "local": [
    {
+    "h": "2026 was the hottest year on record in France",
+    "b": "Fires burned the equivalent of 140,000 football fields of forest, the ecological transition minister said.",
+    "date": "2026-12-03",
+    "publisher": "The Local France",
+    "title": "CONFIRMED: The year 2026 was the hottest ever in France",
+    "url": "https://www.thelocal.fr/20261203/france-logs-its-hottest-year-on-record-in-2026",
+    "published": "2026-12-03T09:56:32Z",
+    "updated": "2026-12-03T09:56:33Z",
+    "gathered": "2026-12-03T11:14:51Z"
+   },
+   {
+    "h": "Paris marathon unveils new route for 2027",
+    "b": "The 50th edition on April 4 includes 23 km of changes but still starts on the Champs-Élysées and finishes on Avenue Foch.",
+    "date": "2026-12-03",
+    "publisher": "The Local France",
+    "title": "MAP: Paris marathon organisers reveal new route for 2027 race",
+    "url": "https://www.thelocal.fr/20261203/map-paris-marathon-organisers-reveal-new-route-for-2027-race",
+    "published": "2026-12-03T10:58:20Z",
+    "updated": "2026-12-03T10:58:21Z",
+    "gathered": "2026-12-03T11:14:51Z"
+   },
+   {
+    "h": "Macron says he would beat Le Pen again, eyes possible third term",
+    "b": "In a Time interview, he said he could \"definitely\" win and did not rule out running again when allowed.",
+    "date": "2026-12-03",
+    "publisher": "The Local France",
+    "title": "Macron insists he would beat Le Pen again and says third term possible",
+    "url": "https://www.thelocal.fr/20261203/macron-insists-he-would-beat-le-pen-again-and-says-third-term-possible",
+    "published": "2026-12-03T08:28:04Z",
+    "updated": "2026-12-03T08:28:05Z",
+    "gathered": "2026-12-03T11:14:51Z"
+   },
+   {
     "h": "2027 is a lean year for French public holidays",
     "b": "The Local's month-by-month guide says next year is not a great one for workers, since a jour férié that falls on a weekend can't be recouped.",
     "date": "2026-12-03",
-    "publisher": "The Local France",
-    "title": "CALENDAR: Why 2027 is not a great year for public holidays in France",
     "url": "https://www.thelocal.fr/20261203/calendar-why-2027-is-not-a-great-year-for-public-holidays-in-france",
-    "published": "2026-12-03T07:50:35Z",
-    "updated": "2026-12-03T07:50:36Z",
     "gathered": "2026-12-03T08:12:10Z"
    },
    {
     "h": "France losing five cash machines a day",
     "b": "A Que Choisir Ensemble study says 7.5 million people live in communes without ready access to an ATM, many now more than 5 km from the nearest one.",
     "date": "2026-12-02",
-    "publisher": "The Local France",
-    "title": "France sees five cash machines a day taken out of service",
     "url": "https://www.thelocal.fr/20261202/france-sees-five-cash-machines-a-day-taken-out-of-service",
-    "published": "2026-12-02T15:15:20Z",
-    "updated": "2026-12-02T15:15:21Z",
     "gathered": "2026-12-02T17:12:05Z"
    },
    {
@@ -793,7 +853,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "goodnews": []
  },
  {
@@ -829,11 +889,7 @@
     "h": "Three school districts sue Washington over education funding",
     "b": "Lake Washington, Tacoma and Yakima say the Legislature has chronically underfunded public schools.",
     "date": "2026-12-03",
-    "publisher": "KUOW",
-    "title": "Lake Washington, Tacoma, and Yakima schools sue the state, alleging failure to fund public schools",
     "url": "https://www.kuow.org/education/2026-12-02/lake-washington-tacoma-and-yakima-schools-sue-the-state-alleging-failure-to-fund-public-schools",
-    "published": "2026-12-03T00:02:43Z",
-    "updated": "2026-12-03T00:02:43Z",
     "gathered": "2026-12-03T02:12:25Z"
    },
    {
@@ -868,18 +924,12 @@
   "weather": {
    "now": {
     "temp": 46,
-    "cond": "Overcast",
+    "cond": "Rain",
     "wind": "Calm",
-    "humidity": 76,
-    "obs": "02 Dec 11:53 PM PST"
+    "humidity": 85,
+    "obs": "03 Dec 02:53 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 45,
-     "text": "Rain, mainly after 4am.  Steady temperature around 45. Calm wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible. "
-    },
     {
      "name": "Thursday",
      "kind": "high",
@@ -909,6 +959,12 @@
      "kind": "high",
      "temp": 48,
      "text": "Mostly cloudy, with a high near 48."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 39,
+     "text": "Mostly cloudy, with a low around 39."
     }
    ]
   },
@@ -924,7 +980,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T14:12:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
