@@ -20,15 +20,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
+    "temp": 49,
     "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 64,
-    "obs": "2 Dec 20:52 pm EST"
+    "wind": "SE 5 mph",
+    "humidity": 77,
+    "obs": "2 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 44,
      "text": "Mostly cloudy, with a low around 44. East wind around 5 mph. "
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -125,18 +125,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 37,
     "cond": "A Few Clouds",
-    "wind": "SW 8 mph",
-    "humidity": 65,
-    "obs": "2 Dec 20:54 pm EST"
+    "wind": "SW 7 mph",
+    "humidity": 76,
+    "obs": "2 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 32,
-     "text": "Increasing clouds, with a low around 32. Southwest wind 3 to 5 mph. "
+     "text": "Mostly cloudy, with a low around 32. Southwest wind 3 to 5 mph. "
     },
     {
      "name": "Thursday",
@@ -182,7 +182,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -218,7 +218,7 @@
     "cond": "Overcast",
     "wind": "S 9 mph",
     "humidity": 80,
-    "obs": "2 Dec 19:53 pm CST"
+    "obs": "2 Dec 22:53 pm CST"
    },
    "periods": [
     {
@@ -271,7 +271,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -351,18 +351,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 44,
     "cond": "Overcast",
-    "wind": "N 3 mph",
-    "humidity": 34,
-    "obs": "2 Dec 17:58 pm MST"
+    "wind": "W 3 mph",
+    "humidity": 41,
+    "obs": "2 Dec 21:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 35,
-     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 35. Light and variable wind becoming north 8 to 13 mph in the evening. Winds could gust as high as 26 mph.  Chance of precipitation is 90%. Little or no snow accumulation expected. "
+     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 35. North wind 7 to 13 mph, with gusts as high as 26 mph.  Chance of precipitation is 90%. Little or no snow accumulation expected. "
     },
     {
      "name": "Thursday",
@@ -408,7 +408,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -502,17 +502,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "NW 1 mph",
-    "humidity": 73,
-    "obs": "02 Dec 06:10 PM PST"
+    "temp": 58,
+    "wind": "Calm",
+    "humidity": 83,
+    "obs": "02 Dec 09:10 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 53,
-     "text": "Increasing clouds, with a low around 53. South wind around 5 mph becoming east northeast in the evening. "
+     "text": "Increasing clouds, with a low around 53. East wind around 5 mph. "
     },
     {
      "name": "Thursday",
@@ -558,7 +558,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -667,15 +667,15 @@
     "temp": 46,
     "cond": "Fair",
     "wind": "Calm",
-    "humidity": 68,
-    "obs": "2 Dec 20:51 pm EST"
+    "humidity": 63,
+    "obs": "2 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 44,
-     "text": "Mostly cloudy, with a low around 44. West wind 3 to 5 mph. "
+     "text": "Mostly cloudy, with a low around 44. West wind around 5 mph. "
     },
     {
      "name": "Thursday",
@@ -721,7 +721,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -786,7 +786,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "goodnews": []
  },
  {
@@ -840,11 +840,7 @@
     "h": "A quarter of Washington jobs exposed to AI, state says",
     "b": "An Employment Security Department brief found office and administrative roles most exposed, followed by computer and math jobs.",
     "date": "2026-12-02",
-    "publisher": "KUOW",
-    "title": "A quarter of WA jobs are exposed to AI disruption, state economists say",
     "url": "https://www.kuow.org/economy/2026-12-02/washington-state-economists-say-25-of-jobs-exposed-to-ai-disruption",
-    "published": "2026-12-02T19:27:23Z",
-    "updated": "2026-12-02T21:59:12Z",
     "gathered": "2026-12-02T21:53:48Z"
    },
    {
@@ -857,18 +853,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Clear",
-    "wind": "S 3 mph",
-    "humidity": 70,
-    "obs": "02 Dec 05:55 PM PST"
+    "temp": 46,
+    "cond": "Overcast",
+    "wind": "SE 5 mph",
+    "humidity": 75,
+    "obs": "02 Dec 09:05 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 45,
-     "text": "Rain likely, mainly after 4am.  Cloudy, with a steady temperature around 45. Light south southeast wind.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible. "
+     "text": "Rain likely, mainly after 4am.  Cloudy, with a steady temperature around 45. Light south wind.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible. "
     },
     {
      "name": "Thursday",
@@ -914,7 +910,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T05:12:00Z",
+  "updatedAt": "2026-12-03T08:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
