@@ -20,18 +20,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 58,
+    "temp": 54,
     "cond": "Mostly Cloudy",
-    "wind": "S 5 mph",
-    "humidity": 53,
-    "obs": "2 Dec 17:52 pm EST"
+    "wind": "Calm",
+    "humidity": 64,
+    "obs": "2 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 44,
-     "text": "Mostly cloudy, with a low around 44. Calm wind becoming east around 5 mph. "
+     "text": "Mostly cloudy, with a low around 44. East wind around 5 mph. "
     },
     {
      "name": "Thursday",
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -125,11 +125,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Fair",
-    "wind": "S 6 mph",
-    "humidity": 68,
-    "obs": "2 Dec 17:54 pm EST"
+    "temp": 39,
+    "cond": "A Few Clouds",
+    "wind": "SW 8 mph",
+    "humidity": 65,
+    "obs": "2 Dec 20:54 pm EST"
    },
    "periods": [
     {
@@ -182,7 +182,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -194,6 +194,17 @@
   },
   "local": [
    {
+    "h": "Illinois lawmakers push $660 million school funding boost",
+    "b": "State Sen. Graciela Guzmán introduced a veto-session bill to raise funding for K-12 schools, early education and colleges.",
+    "date": "2026-12-03",
+    "publisher": "WBEZ",
+    "title": "Some Illinois lawmakers are pushing to increase funding for schools during veto session. Here’s what to know.",
+    "url": "https://www.wbez.org/education/2026/12/02/some-illinois-lawmakers-are-pushing-to-increase-funding-for-schools-during-veto-session-what-to-know",
+    "published": "2026-12-03T00:03:14Z",
+    "updated": "2026-12-03T00:03:14Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
     "h": "Chicago's 'missing middle' housing is under threat, study finds",
     "b": "University of Chicago and Yale researchers used AI to map two-flats, three-flats and duplexes, warning affordable units could vanish if they are torn down or converted.",
     "date": "2026-12-02",
@@ -203,11 +214,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
+    "temp": 50,
     "cond": "Overcast",
     "wind": "S 9 mph",
-    "humidity": 72,
-    "obs": "2 Dec 16:53 pm CST"
+    "humidity": 80,
+    "obs": "2 Dec 19:53 pm CST"
    },
    "periods": [
     {
@@ -260,7 +271,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -278,11 +289,7 @@
     "h": "Two Chicago elementary schools now teach Swahili",
     "b": "Woodlawn Community and Duke Ellington schools added Swahili this year as Chicago Public Schools expands its language offerings.",
     "date": "2026-12-02",
-    "publisher": "WBEZ",
-    "title": "Chicago students get rare chance to learn Swahili at 2 elementary schools",
     "url": "https://www.wbez.org/education/2026/12/02/chicago-students-get-rare-opportunity-to-learn-swahili-at-two-elementary-schools",
-    "published": "2026-12-02T11:35:00Z",
-    "updated": "2026-12-02T11:35:00Z",
     "gathered": "2026-12-02T14:13:05Z"
    },
    {
@@ -301,6 +308,16 @@
    "tz": "America/Denver"
   },
   "local": [
+   {
+    "h": "Denver weighs mailing parking tickets instead of windshield slips",
+    "b": "The City Council is considering a revamp of its ticketing system, and the proposal is causing controversy.",
+    "date": "2026-12-02",
+    "publisher": "Denverite",
+    "title": "No more yellow slips on cars? Denver’s ticket-by-mail proposal causes controversy",
+    "url": "https://denverite.com/2026/12/02/denver-parking-tickets-by-mail-proposal/",
+    "published": "2026-12-02T23:15:30Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
    {
     "h": "RTD's deficit could last for years",
     "b": "The pandemic revealed a bigger fiscal problem for the transit agency.",
@@ -334,18 +351,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
-    "cond": "Mostly Cloudy",
-    "wind": "N 5 mph",
-    "humidity": 23,
-    "obs": "2 Dec 14:58 pm MST"
+    "temp": 47,
+    "cond": "Overcast",
+    "wind": "N 3 mph",
+    "humidity": 34,
+    "obs": "2 Dec 17:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 35,
-     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 35. Light north northwest wind becoming north 8 to 13 mph in the evening. Winds could gust as high as 26 mph.  Chance of precipitation is 90%. Little or no snow accumulation expected. "
+     "text": "A chance of rain showers before 11pm, then rain and snow showers.  Low around 35. Light and variable wind becoming north 8 to 13 mph in the evening. Winds could gust as high as 26 mph.  Chance of precipitation is 90%. Little or no snow accumulation expected. "
     },
     {
      "name": "Thursday",
@@ -369,7 +386,7 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 28,
-     "text": "A slight chance of rain and snow showers after 11pm.  Mostly cloudy, with a low around 28. Chance of precipitation is 20%."
+     "text": "A slight chance of rain and snow showers after 11pm.  Mostly cloudy, with a low around 28. Light north wind.  Chance of precipitation is 20%."
     },
     {
      "name": "Saturday",
@@ -391,7 +408,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -402,6 +419,50 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "LA shifts $1.5 million to motel vouchers after storm",
+    "b": "The City Council moved winter shelter money to motel vouchers for people living on the streets.",
+    "date": "2026-12-03",
+    "publisher": "LAist",
+    "title": "LA City Council moves $1.5M to motel vouchers after major storm left many without shelter beds",
+    "url": "https://laist.com/news/housing-homelessness/la-city-council-moves-1-5m-to-motel-vouchers-after-major-storm-left-many-without-shelter-beds",
+    "published": "2026-12-03T01:49:57Z",
+    "updated": "2026-12-03T01:49:57Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
+    "h": "Santa Ana police chief to retire amid use-of-force scrutiny",
+    "b": "Robert Rodriguez will step down at the end of December after more than 26 years with the department.",
+    "date": "2026-12-03",
+    "publisher": "LAist",
+    "title": "Santa Ana Police Chief Robert Rodriguez to retire as department faces use-of-force scrutiny",
+    "url": "https://laist.com/news/criminal-justice/santa-ana-police-chief-robert-rodriguez-to-retire-as-department-faces-use-of-force-scrutiny",
+    "published": "2026-12-03T00:20:01Z",
+    "updated": "2026-12-03T00:41:49Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
+    "h": "Storm breaks single-day rain records in Long Beach and Lancaster",
+    "b": "Long Beach Airport got a little more than 4 inches, and flooding closed roads including the 710 Freeway.",
+    "date": "2026-12-02",
+    "publisher": "LAist",
+    "title": "How much rain was that? Records broken Long Beach and Lancaster",
+    "url": "https://laist.com/news/climate-environment/rain-records-long-beach-and-lancaster",
+    "published": "2026-12-02T23:53:51Z",
+    "updated": "2026-12-03T00:35:08Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
+    "h": "LA hate crimes fell 12% despite record anti-Latino incidents",
+    "b": "The county Human Relations Commission report covers 2025.",
+    "date": "2026-12-02",
+    "publisher": "LAist",
+    "title": "Hate crimes in LA County decreased last year despite spike in anti-Latino incidents, report says",
+    "url": "https://laist.com/news/criminal-justice/hate-crimes-in-la-county-decreased-2025-report",
+    "published": "2026-12-02T22:55:29Z",
+    "updated": "2026-12-02T22:55:29Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
    {
     "h": "Long Beach starts final phase of Orange Avenue bike lanes",
     "b": "The project will complete 8 miles of bike lanes that intersect with 13 existing routes, nearly a decade in the making.",
@@ -421,7 +482,7 @@
     "title": "President Trump says he is '100%' against decision to rename John Wayne Airport",
     "url": "https://laist.com/news/politics/president-trump-vows-to-block-john-wayne-airport-name-change",
     "published": "2026-12-02T20:22:39Z",
-    "updated": "2026-12-02T23:00:47Z",
+    "updated": "2026-12-03T00:38:25Z",
     "gathered": "2026-12-02T21:53:48Z"
    },
    {
@@ -435,27 +496,23 @@
     "h": "Newsom plans order to fast-track AI safety laws",
     "b": "The governor said he will issue an executive order next week so agencies can prepare to implement AI safety bills he expects to pass in coming months.",
     "date": "2026-12-02",
-    "publisher": "LAist",
-    "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
     "url": "https://laist.com/news/politics/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass",
-    "published": "2026-12-02T13:00:00Z",
-    "updated": "2026-12-02T13:00:07Z",
     "gathered": "2026-12-02T14:13:05Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 68,
-    "wind": "NW 2 mph",
-    "humidity": 58,
-    "obs": "02 Dec 02:55 PM PST"
+    "temp": 62,
+    "wind": "NW 1 mph",
+    "humidity": 73,
+    "obs": "02 Dec 06:10 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 53,
-     "text": "Increasing clouds, with a low around 53. East wind around 5 mph. "
+     "text": "Increasing clouds, with a low around 53. South wind around 5 mph becoming east northeast in the evening. "
     },
     {
      "name": "Thursday",
@@ -479,7 +536,7 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 44,
-     "text": "Clear, with a low around 44."
+     "text": "Clear, with a low around 44. North wind 5 to 15 mph, with gusts as high as 20 mph. "
     },
     {
      "name": "Saturday",
@@ -501,7 +558,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -537,9 +594,10 @@
     "b": "Court papers say Jie Cai Liang is paralyzed after the Nov. 25 attack; a 17-year-old and a 12-year-old face attempted murder charges.",
     "date": "2026-12-02",
     "publisher": "Gothamist",
-    "title": "Teen arraigned for Brooklyn subway attack as documents reveal victim unlikely to live",
+    "title": "3rd suspect arrested in Brooklyn subway attack as victim unlikely to survive",
     "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
-    "published": "2026-12-02T19:14:26Z",
+    "published": "2026-12-02T19:14:00Z",
+    "updated": "2026-12-02T23:31:00Z",
     "gathered": "2026-12-02T21:53:48Z"
    },
    {
@@ -606,18 +664,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 46,
     "cond": "Fair",
-    "wind": "W 5 mph",
-    "humidity": 54,
-    "obs": "2 Dec 17:51 pm EST"
+    "wind": "Calm",
+    "humidity": 68,
+    "obs": "2 Dec 20:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 44,
-     "text": "Increasing clouds, with a low around 44. Light and variable wind becoming west around 5 mph after midnight. "
+     "text": "Mostly cloudy, with a low around 44. West wind 3 to 5 mph. "
     },
     {
      "name": "Thursday",
@@ -663,7 +721,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -728,7 +786,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "goodnews": []
  },
  {
@@ -739,14 +797,43 @@
   },
   "local": [
    {
+    "h": "Amazon Leo plans $2 billion satellite expansion in Seattle and Bellevue",
+    "b": "The plan includes a satellite factory at the Port of Seattle and an R&D campus in Bellevue, totaling 1.4 million square feet.",
+    "date": "2026-12-03",
+    "publisher": "KUOW",
+    "title": "Amazon’s satellite business announces $2 billion expansion in Seattle, Bellevue",
+    "url": "https://www.kuow.org/technology/2026-12-02/amazons-satellite-business-announces-2-billion-expansion-in-seattle-bellevue",
+    "published": "2026-12-03T01:24:06Z",
+    "updated": "2026-12-03T01:24:06Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
+    "h": "Three school districts sue Washington over education funding",
+    "b": "Lake Washington, Tacoma and Yakima say the Legislature has chronically underfunded public schools.",
+    "date": "2026-12-03",
+    "publisher": "KUOW",
+    "title": "Lake Washington, Tacoma, and Yakima schools sue the state, alleging failure to fund public schools",
+    "url": "https://www.kuow.org/education/2026-12-02/lake-washington-tacoma-and-yakima-schools-sue-the-state-alleging-failure-to-fund-public-schools",
+    "published": "2026-12-03T00:02:43Z",
+    "updated": "2026-12-03T00:02:43Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
+    "h": "Trump approves disaster aid for Washington wildfires",
+    "b": "Federal help is now available for communities hit by this summer's fires, especially around Spokane.",
+    "date": "2026-12-02",
+    "publisher": "KUOW",
+    "title": "Trump approves federal disaster aid for WA wildfires",
+    "url": "https://www.kuow.org/governing/2026-12-02/trump-approves-federal-disaster-aid-for-wa-wildfires",
+    "published": "2026-12-02T23:48:58Z",
+    "updated": "2026-12-02T23:48:58Z",
+    "gathered": "2026-12-03T02:12:25Z"
+   },
+   {
     "h": "Seattle restaurants face a perfect storm",
     "b": "By some counts more restaurants closed in the city in 2025 than in the pandemic's hardest years.",
     "date": "2026-12-02",
-    "publisher": "KUOW",
-    "title": "Washington restaurants face perfect storm of economic pressures",
     "url": "https://www.kuow.org/food/2026-12-02/washington-restaurants-face-perfect-storm-of-economic-pressures",
-    "published": "2026-12-02T18:32:18Z",
-    "updated": "2026-12-02T18:32:18Z",
     "gathered": "2026-12-02T21:53:48Z"
    },
    {
@@ -764,21 +851,17 @@
     "h": "Permitting bill splits Washington Democrats",
     "b": "Rep. Marie Gluesenkamp Perez joined 45 other Democrats in backing the bipartisan permitting overhaul, while many of the state's representatives denounced it.",
     "date": "2026-12-02",
-    "publisher": "KUOW",
-    "title": "Tribal rights splits WA Democrats in Congress on bipartisan permitting bill",
     "url": "https://www.kuow.org/governing/2026-12-02/bipartisan-permitting-bill-splits-washington-democrats",
-    "published": "2026-12-02T17:13:18Z",
-    "updated": "2026-12-02T22:27:36Z",
     "gathered": "2026-12-02T17:12:05Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 49,
+    "temp": 48,
     "cond": "Clear",
-    "wind": "S 5 mph",
-    "humidity": 65,
-    "obs": "02 Dec 02:53 PM PST"
+    "wind": "S 3 mph",
+    "humidity": 70,
+    "obs": "02 Dec 05:55 PM PST"
    },
    "periods": [
     {
@@ -831,7 +914,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-03T02:12:00Z",
+  "updatedAt": "2026-12-03T05:12:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
