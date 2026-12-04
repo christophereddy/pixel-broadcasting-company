@@ -86,48 +86,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 61,
-    "cond": "Fog/Mist",
-    "wind": "ESE 6 mph",
+    "temp": 62,
+    "cond": "Light Rain Fog/Mist",
+    "wind": "ESE 7 mph",
     "humidity": 100,
-    "obs": "4 Dec 08:52 am EST"
+    "obs": "4 Dec 13:52 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 71,
-     "text": "Showers and thunderstorms likely, mainly before 1pm, then showers likely and possibly a thunderstorm after 5pm.  Mostly cloudy, with a high near 71. South wind 5 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 70%."
+     "text": "Showers and possibly a thunderstorm.  High near 71. South wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 65,
-     "text": "Showers and thunderstorms likely before 4am, then a chance of showers.  Mostly cloudy, with a low around 65. South wind around 5 mph.  Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
+     "text": "Showers and thunderstorms likely before 1am, then a chance of showers.  Mostly cloudy, with a low around 65. South wind around 5 mph.  Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 75,
-     "text": "A 10 percent chance of showers before 7am.  Mostly cloudy, with a high near 75. West wind around 5 mph."
+     "text": "A 30 percent chance of showers before 7am.  Mostly sunny, with a high near 75. Southwest wind around 5 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 60,
-     "text": "Mostly cloudy, with a low around 60. Calm wind becoming southeast around 5 mph."
+     "temp": 61,
+     "text": "Mostly cloudy, with a low around 61. Calm wind becoming southeast around 5 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 73,
-     "text": "A chance of showers, then showers and possibly a thunderstorm after 1pm.  High near 73. South wind 5 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%."
+     "text": "A chance of showers, then showers and possibly a thunderstorm after 1pm.  High near 73. Southeast wind 5 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 90%."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 64,
-     "text": "Showers and possibly a thunderstorm.  Low around 64. Chance of precipitation is 100%."
+     "temp": 62,
+     "text": "Showers and possibly a thunderstorm before 1am, then showers likely.  Low around 62. Chance of precipitation is 100%."
     }
    ]
   },
@@ -143,7 +143,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -155,11 +155,27 @@
   },
   "local": [
    {
+    "h": "Landlord seeks nonprofit operator for Norwood Hospital",
+    "b": "Facing a possible state seizure, Medical Properties Trust hired Kaufman Hall to find an operator for the hospital.",
+    "date": "2026-12-04",
+    "publisher": "WBUR",
+    "title": "Landlord seeking nonprofit operator for Norwood Hospital",
+    "url": "https://www.wbur.org/news/2026/12/04/landlord-seeking-nonprofit-operator-for-norwood-hospital",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
+    "h": "Climate change tied to caterpillar decline",
+    "b": "Dartmouth researchers linked falling forest caterpillar populations in New England to heavier rainfall from climate change.",
+    "date": "2026-12-04",
+    "publisher": "WBUR",
+    "title": "Caterpillar populations are declining across New England. Scientists say climate change is to blame",
+    "url": "https://www.wbur.org/news/2026/12/04/caterpillar-new-england-decline-climate-change-dartmouth",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
     "h": "Middle-class residents can apply for heating oil help",
     "b": "Massachusetts households earning up to the state's median income can now apply for help paying for home heating oil this winter.",
     "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Middle-class residents in Mass. can now apply for help paying for home heating oil",
     "url": "https://www.wbur.org/news/2026/12/04/massachusetts-middle-class-heating-assistance-application",
     "gathered": "2026-12-04T14:12:31Z"
    },
@@ -176,8 +192,6 @@
     "h": "Boston homeowners face 8.3% property tax rise",
     "b": "The average single-family tax bill will rise about $570 next year, smaller than the past two years' double-digit increases, city officials said.",
     "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Boston homeowners will pay 8.3% more in property taxes next year",
     "url": "https://www.wbur.org/news/2026/12/04/boston-homeowners-property-taxes-commercial-property",
     "gathered": "2026-12-04T14:12:31Z"
    },
@@ -185,8 +199,6 @@
     "h": "Chinese adoptee artists share histories in exhibit",
     "b": "A new exhibit at the Pao Arts Center in Chinatown features nine artists adopted from China tracing their identities.",
     "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Chinese adoptee artists find their voice, and share their histories, in new exhibit",
     "url": "https://www.wbur.org/news/2026/12/04/chinese-adoptee-artists-pao-arts-center",
     "gathered": "2026-12-04T11:14:17Z"
    },
@@ -207,43 +219,34 @@
     "title": "Boston School Committee votes to close three schools, despite protests from students and staff",
     "url": "https://www.wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
     "gathered": "2026-12-03T14:12:27Z"
-   },
-   {
-    "h": "Offshore wind faces its first big New England winter test",
-    "b": "Vineyard Wind and Revolution Wind are fully running, and winter is when winds are strongest and the grid needs the most support.",
-    "date": "2026-12-03",
-    "publisher": "WBUR",
-    "title": "This winter will be a big test for offshore wind in New England",
-    "url": "https://www.wbur.org/news/2026/12/03/northeast-offshore-wind-winter-reliability-test-case",
-    "gathered": "2026-12-03T11:14:51Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 51,
-    "cond": "Mostly Cloudy",
-    "wind": "WNW 12 mph",
-    "humidity": 59,
-    "obs": "4 Dec 08:54 am EST"
+    "temp": 50,
+    "cond": "Overcast",
+    "wind": "E 10 mph",
+    "humidity": 68,
+    "obs": "4 Dec 13:54 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 52,
-     "text": "Partly sunny, with a high near 52. Northwest wind 8 to 10 mph becoming east in the afternoon."
+     "text": "Partly sunny, with a high near 52. East wind around 10 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 44,
-     "text": "Rain, mainly after 2am.  Patchy fog after 4am. Low around 44. Southeast wind 9 to 11 mph, with gusts as high as 21 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Showers, mainly after 2am.  Patchy fog after 4am. Low around 44. Southeast wind 9 to 11 mph, with gusts as high as 21 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 64,
-     "text": "Rain likely before 8am, then a chance of showers between 8am and 9am.  Patchy fog before 10am.  Otherwise, mostly cloudy, with a high near 64. Southeast wind 7 to 11 mph becoming west in the afternoon. Winds could gust as high as 22 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Showers likely, mainly before 8am.  Areas of fog before 10am.  Otherwise, mostly cloudy, with a high near 64. Southeast wind 7 to 11 mph becoming west in the afternoon. Winds could gust as high as 22 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Saturday Night",
@@ -255,13 +258,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 46,
-     "text": "Partly sunny, with a high near 46. North wind 6 to 9 mph becoming east in the afternoon."
+     "text": "Partly sunny, with a high near 46. North wind 6 to 11 mph becoming east in the afternoon."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "Rain, mainly after 1am.  Low around 42. Light southeast wind increasing to 5 to 10 mph in the evening. Winds could gust as high as 21 mph.  Chance of precipitation is 90%."
+     "temp": 43,
+     "text": "Rain, mainly after 1am.  Low around 43. Southeast wind 5 to 13 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%."
     }
    ]
   },
@@ -277,7 +280,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -299,11 +302,22 @@
   },
   "local": [
    {
+    "h": "D'Amato's Bakery fails health inspection",
+    "b": "An inspector reported seeing two large dogs licking breads at the West Town bakery, sparking online debate.",
+    "date": "2026-12-04",
+    "publisher": "WBEZ",
+    "title": "D’Amato’s Bakery fails city health inspection after sanitarian reports seeing dogs ‘licking’ breads",
+    "url": "https://www.wbez.org/food-drink/2026/12/04/damatos-bakery-city-health-inspection-dogs-restaurants-reddit-debate",
+    "published": "2026-12-04T17:59:30Z",
+    "updated": "2026-12-04T17:59:30Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
     "h": "Fewer full-service grocers on South, West sides",
     "b": "A WBEZ and Sun-Times analysis found grocery access worsened, with Save A Lot's closures adding more than 31,300 residents living over a mile from a major grocer.",
     "date": "2026-12-04",
     "publisher": "WBEZ",
-    "title": "Three years ago, the South and West sides saw few full-service grocers. Now, it's worse.",
+    "title": "Three years ago, the South and West sides saw few full-service grocers. Now, it's worse",
     "url": "https://www.wbez.org/business/2026/12/04/south-west-sides-full-service-grocers-supermarkets-food-desert-worse",
     "published": "2026-12-04T11:31:00Z",
     "updated": "2026-12-04T11:31:00Z",
@@ -370,48 +384,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
+    "temp": 55,
     "cond": "Overcast",
-    "wind": "SSE 9 mph",
-    "humidity": 92,
-    "obs": "4 Dec 07:53 am CST"
+    "wind": "SW 12 mph",
+    "humidity": 93,
+    "obs": "4 Dec 12:53 pm CST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 57,
-     "text": "Rain likely with a slight chance of drizzle before 2pm, then a slight chance of drizzle after 5pm.  Mostly cloudy, with a high near 57. South southeast wind 10 to 15 mph becoming southwest in the afternoon. Winds could gust as high as 25 mph.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 56,
+     "text": "Cloudy, with a high near 56. Southwest wind around 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 48,
-     "text": "A slight chance of drizzle before 7pm, then a slight chance of rain between 7pm and 1am.  Mostly cloudy, with a low around 48. Southwest wind 5 to 10 mph becoming north after midnight.  Chance of precipitation is 20%."
+     "temp": 50,
+     "text": "Mostly cloudy, with a low around 50. Southwest wind 5 to 10 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 53,
-     "text": "Cloudy, with a high near 53. Northeast wind around 10 mph."
+     "temp": 52,
+     "text": "Patchy fog after 11am.  Otherwise, cloudy, with a high near 52. West wind around 5 mph becoming east in the afternoon."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 48,
-     "text": "A 30 percent chance of rain after midnight.  Cloudy, with a low around 48. East southeast wind 5 to 10 mph."
+     "temp": 49,
+     "text": "A slight chance of rain before 2am, then rain likely after 4am.  Patchy fog.  Otherwise, mostly cloudy, with a low around 49. Southeast wind around 5 mph.  Chance of precipitation is 60%."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 55,
-     "text": "Rain.  High near 55. Breezy, with an east wind 10 to 20 mph becoming north in the afternoon. Winds could gust as high as 30 mph.  Chance of precipitation is 100%."
+     "temp": 56,
+     "text": "Rain.  High near 56. Breezy, with an east southeast wind 10 to 15 mph becoming north northwest 15 to 20 mph in the afternoon.  Chance of precipitation is 100%."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 40,
-     "text": "Rain, mainly before midnight.  Low around 40. Breezy.  Chance of precipitation is 90%."
+     "temp": 35,
+     "text": "Rain likely before midnight.  Mostly cloudy, with a low around 35. Breezy.  Chance of precipitation is 70%."
     }
    ]
   },
@@ -427,7 +441,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -483,48 +497,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 32,
+    "temp": 50,
     "cond": "Mostly Cloudy",
     "wind": "S 9 mph",
-    "humidity": 83,
-    "obs": "4 Dec 06:58 am MST"
+    "humidity": 60,
+    "obs": "4 Dec 11:58 am MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 50,
-     "text": "Partly sunny, with a high near 50. Light and variable wind."
+     "text": "Mostly cloudy early, then becoming sunny, with a high near 50. Calm wind becoming southeast around 5 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 28,
-     "text": "Partly cloudy, with a low around 28. Calm wind."
+     "temp": 27,
+     "text": "Partly cloudy, with a low around 27. Calm wind."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 42,
-     "text": "Rain and snow likely, mainly after 2pm.  Mostly cloudy, with a high near 42. Calm wind becoming north northeast 5 to 7 mph in the afternoon.  Chance of precipitation is 70%. New snow accumulation of less than a half inch possible."
+     "temp": 41,
+     "text": "Rain, possibly mixed with snow.  Patchy fog before 11am. High near 41. Calm wind becoming north northeast 5 to 8 mph in the afternoon.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 25,
-     "text": "Snow.  Low around 25. Blustery, with a north wind 9 to 15 mph, with gusts as high as 26 mph.  Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible."
+     "text": "Snow, possibly mixed with rain, becoming all snow after 8pm.  Low around 25. Blustery, with a north wind 9 to 16 mph, with gusts as high as 28 mph.  Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 36,
-     "text": "Snow likely, mainly before 11am.  Mostly cloudy, with a high near 36. North wind 5 to 11 mph, with gusts as high as 17 mph.  Chance of precipitation is 70%."
+     "text": "Snow, mainly before 11am.  High near 36. North wind 6 to 11 mph becoming light and variable  in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 80%."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 15,
-     "text": "A 20 percent chance of snow before 11pm.  Mostly cloudy, with a low around 15."
+     "temp": 14,
+     "text": "A 20 percent chance of snow before 11pm.  Partly cloudy, with a low around 14."
     }
    ]
   },
@@ -540,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -563,6 +577,28 @@
   },
   "local": [
    {
+    "h": "FAA to keep John Wayne's name on aviation maps",
+    "b": "Transportation Secretary Sean Duffy said John Wayne's name will stay on federal charts after Orange County renamed the airport.",
+    "date": "2026-12-04",
+    "publisher": "LAist",
+    "title": "Trump administration says it will not remove John Wayne's name from federal aviation maps",
+    "url": "https://laist.com/news/transportation/trump-administration-john-wayne-airport-push-back",
+    "published": "2026-12-04T17:04:26Z",
+    "updated": "2026-12-04T18:37:00Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
+    "h": "Shelter hotline callers waited up to 5 hours in storm",
+    "b": "211LA's winter shelter hotline took 5,000 calls in the 48 hours before and during this week's storm.",
+    "date": "2026-12-04",
+    "publisher": "LAist",
+    "title": "Unhoused callers to 211LA shelter hotline waited up to 5 hours for help during winter storm",
+    "url": "https://laist.com/news/housing-homelessness/unhoused-callers-211-la-shelter-hotline-wait-times-winter-storm",
+    "published": "2026-12-04T18:25:17Z",
+    "updated": "2026-12-04T18:25:17Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
     "h": "30-foot wall of trash looms in Mojave Desert",
     "b": "An illegal dump site in the Antelope Valley, about 50 miles north of downtown LA, has grown into a wall of concrete, glass, tires and medical waste.",
     "date": "2026-12-04",
@@ -570,7 +606,7 @@
     "title": "A 30-foot wall of trash looms in the Mojave Desert. Why won’t anyone clean it up?",
     "url": "https://laist.com/news/climate-environment/adobe-mountain-dumping-desert-antelope-valley",
     "published": "2026-12-04T10:00:00Z",
-    "updated": "2026-12-04T10:00:00Z",
+    "updated": "2026-12-04T18:52:46Z",
     "gathered": "2026-12-04T11:14:17Z"
    },
    {
@@ -626,39 +662,21 @@
     "url": "https://laist.com/news/ai-weapons-maker-anduril-gets-50-million-tax-break-to-finish-long-beach-campus-spur-hiring",
     "published": "2026-12-03T13:00:00Z",
     "gathered": "2026-12-03T14:12:27Z"
-   },
-   {
-    "h": "LA shifts $1.5 million to motel vouchers after storm",
-    "b": "The City Council moved winter shelter money to motel vouchers for people living on the streets.",
-    "date": "2026-12-03",
-    "publisher": "LAist",
-    "title": "LA City Council moves $1.5M to motel vouchers after major storm left many without shelter beds",
-    "url": "https://laist.com/news/housing-homelessness/la-city-council-moves-1-5m-to-motel-vouchers-after-major-storm-left-many-without-shelter-beds",
-    "published": "2026-12-03T01:49:57Z",
-    "updated": "2026-12-03T16:50:11Z",
-    "gathered": "2026-12-03T02:12:25Z"
-   },
-   {
-    "h": "Santa Ana police chief to retire amid use-of-force scrutiny",
-    "b": "Robert Rodriguez will step down at the end of December after more than 26 years with the department.",
-    "date": "2026-12-03",
-    "url": "https://laist.com/news/criminal-justice/santa-ana-police-chief-robert-rodriguez-to-retire-as-department-faces-use-of-force-scrutiny",
-    "gathered": "2026-12-03T02:12:25Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 63,
     "wind": "NNW 5 mph",
-    "humidity": 87,
-    "obs": "04 Dec 06:10 AM PST"
+    "humidity": 34,
+    "obs": "04 Dec 11:40 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 63,
-     "text": "Sunny, with a high near 63. North northwest wind 5 to 10 mph increasing to 10 to 15 mph in the afternoon. Winds could gust as high as 20 mph."
+     "text": "Sunny, with a high near 63. Northwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tonight",
@@ -670,19 +688,19 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 64,
-     "text": "Sunny, with a high near 64. North wind around 5 mph becoming west northwest in the afternoon."
+     "text": "Increasing clouds, with a high near 64. North wind around 5 mph becoming west northwest in the afternoon."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 45,
-     "text": "Partly cloudy, with a low around 45. Northwest wind around 5 mph becoming northeast in the evening."
+     "text": "Partly cloudy, with a low around 45. Calm wind becoming northeast around 5 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 67,
-     "text": "Sunny, with a high near 67. Northeast wind around 5 mph becoming north northwest in the afternoon."
+     "text": "Sunny, with a high near 67. North northeast wind around 5 mph becoming west northwest in the afternoon."
     },
     {
      "name": "Sunday Night",
@@ -704,7 +722,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -715,6 +733,36 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Shelley Mayer set to lead NY Senate",
+    "b": "The Yonkers Democrat has enough support to succeed the late Majority Leader Andrea Stewart-Cousins, sources say.",
+    "date": "2026-12-04",
+    "publisher": "Gothamist",
+    "title": "Shelley Mayer, a Yonkers Democrat, set to be NY's next Senate Majority Leader",
+    "url": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
+    "published": "2026-12-04T17:07:00Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
+    "h": "Track fire in Brooklyn injures 2, including MTA worker",
+    "b": "A fire on elevated tracks near the Junius Street station in New Lots hospitalized two people, in an area under construction.",
+    "date": "2026-12-04",
+    "publisher": "Gothamist",
+    "title": "Subway fire at Brooklyn construction site leaves 2 injured, including an MTA worker",
+    "url": "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
+    "published": "2026-12-04T19:27:00Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
+   {
+    "h": "NYCHA CEO Lisa Bova-Hiatt to step down",
+    "b": "The head of the nation's largest public housing authority told staff she will leave at the end of the year, without giving a reason.",
+    "date": "2026-12-04",
+    "publisher": "Gothamist",
+    "title": "NYCHA CEO announces resignation, leaving vacancy atop nation’s largest public housing agency",
+    "url": "https://gothamist.com/news/nycha-ceo-announces-resignation-leaving-vacancy-atop-nations-largest-public-housing-agency",
+    "published": "2026-12-04T19:49:21Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
    {
     "h": "NYPD fires officer who choked girlfriend",
     "b": "Commissioner Jessica Tisch fired Officer Travis Grant after a disciplinary judge found he choked his girlfriend and later broke her nose.",
@@ -735,7 +783,7 @@
     "publisher": "Gothamist",
     "title": "Mamdani's schools chancellor to announce NYC education plan. Will it satisfy critics?",
     "url": "https://gothamist.com/news/mamdanis-schools-chancellor-to-announce-nyc-education-plan-will-it-satisfy-critics",
-    "published": "2026-12-04T11:00:57Z",
+    "published": "2026-12-04T11:00:00Z",
     "gathered": "2026-12-04T11:14:17Z"
    },
    {
@@ -767,113 +815,52 @@
     "url": "https://gothamist.com/news/chinatown-residents-leaders-call-for-more-policing-after-neighbors-killing",
     "published": "2026-12-03T20:38:58Z",
     "gathered": "2026-12-03T21:42:12Z"
-   },
-   {
-    "h": "Mamdani administration launches 'Open for Production' film push",
-    "b": "The initiative aims to streamline permits and offer new grants as city production hits a five-year high.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "Mamdani administration announces new filmmaker grants",
-    "url": "https://gothamist.com/arts-entertainment/mamdani-administration-announces-new-filmmaker-grants",
-    "published": "2026-12-03T15:30:57Z",
-    "gathered": "2026-12-03T17:12:15Z"
-   },
-   {
-    "h": "Subway meltdown snarls A, C, B and D lines",
-    "b": "The MTA is investigating after multiple trains activated their brakes near 135th Street, triggering delays and suspensions.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "MTA meltdown: Multiple subway train lines delayed, suspended Thursday",
-    "url": "https://gothamist.com/news/mta-meltdown-multiple-train-lines-delayed-or-suspended-thursday-morning",
-    "published": "2026-12-03T16:03:00Z",
-    "updated": "2026-12-03T21:41:00Z",
-    "gathered": "2026-12-03T17:12:15Z"
-   },
-   {
-    "h": "NYC clinics to offer free abortion medication",
-    "b": "Legislation expected to pass Thursday would require all six city sexual health clinics to provide medication abortion at no cost.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "City Council votes to expand access to free abortion medication at NYC clinics",
-    "url": "https://gothamist.com/news/city-council-set-to-expand-access-to-free-abortion-medication-at-nyc-clinics",
-    "published": "2026-12-03T20:48:00Z",
-    "gathered": "2026-12-03T14:12:27Z"
-   },
-   {
-    "h": "Council set to ban fastest e-bikes",
-    "b": "A six-bill safety package up for a vote Thursday would phase out Class 3 e-bikes that can top 25 mph, despite delivery workers' opposition.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "NYC Council approves ban on fastest e-bikes as street safety fears mount",
-    "url": "https://gothamist.com/news/nyc-council-poised-to-pass-sweeping-e-bike-safety-measures-including-speed-limits-plates",
-    "published": "2026-12-03T21:45:00Z",
-    "gathered": "2026-12-03T14:12:27Z"
-   },
-   {
-    "h": "Driver sought in fatal Flatiron hit-and-run",
-    "b": "Police say a vehicle struck and killed a 60-year-old man at West 20th Street and Sixth Avenue around 5:45 a.m. Thursday and drove off.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "NYPD searches for driver in Flatiron hit-and-run that left a 60-year-old man dead",
-    "url": "https://gothamist.com/news/nypd-searches-for-driver-in-flatiron-hit-and-run-that-left-a-60-year-old-man-dead",
-    "published": "2026-12-03T13:52:24Z",
-    "gathered": "2026-12-03T14:12:27Z"
-   },
-   {
-    "h": "Inside NYC's grueling high school admissions",
-    "b": "Families rank choices from more than 400 schools in a lottery-driven process; one parent toured 27 schools in six weeks.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "'Hunger Games' vs. 'hidden gems': Inside NYC's grueling high school admissions process",
-    "url": "https://gothamist.com/news/hunger-games-vs-hidden-gems-inside-nycs-grueling-high-school-admissions-process",
-    "published": "2026-12-03T11:01:01Z",
-    "gathered": "2026-12-03T11:14:51Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 53,
+    "temp": 58,
     "cond": "Fair",
-    "wind": "Calm",
-    "humidity": 66,
-    "obs": "4 Dec 08:51 am EST"
+    "wind": "NE 7 mph",
+    "humidity": 56,
+    "obs": "4 Dec 13:51 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 59,
-     "text": "Mostly sunny, with a high near 59. North wind 5 to 9 mph becoming east in the afternoon."
+     "text": "Partly sunny, with a high near 59. East wind 8 to 10 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 51,
-     "text": "Rain, mainly between 10pm and 4am.  Low around 51. East wind 6 to 10 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "temp": 56,
+     "text": "Rain, mainly between 10pm and 4am.  Low around 56. East wind 7 to 11 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 67,
-     "text": "Cloudy through mid morning, then gradual clearing, with a high near 67. West wind around 10 mph."
+     "temp": 64,
+     "text": "Cloudy through mid morning, then gradual clearing, with a high near 64. West wind around 11 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 46,
-     "text": "Mostly cloudy, with a low around 46. Northwest wind 11 to 15 mph becoming north after midnight."
+     "temp": 47,
+     "text": "Mostly cloudy, with a low around 47. Northwest wind 10 to 15 mph becoming northeast after midnight."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 58,
-     "text": "Mostly cloudy, with a high near 58. East wind 11 to 13 mph."
+     "temp": 56,
+     "text": "A 20 percent chance of rain after 1pm.  Increasing clouds, with a high near 56. East wind 10 to 14 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 55,
-     "text": "Rain, mainly after midnight.  Temperature rising to around 63 by 4am. Breezy.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain.  Temperature rising to around 62 by 5am. Breezy.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     }
    ]
   },
@@ -889,7 +876,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -972,13 +959,6 @@
     "date": "2026-12-03",
     "url": "https://www.thelocal.fr/20261203/macron-insists-he-would-beat-le-pen-again-and-says-third-term-possible",
     "gathered": "2026-12-03T11:14:51Z"
-   },
-   {
-    "h": "2027 is a lean year for French public holidays",
-    "b": "The Local's month-by-month guide says next year is not a great one for workers, since a jour férié that falls on a weekend can't be recouped.",
-    "date": "2026-12-03",
-    "url": "https://www.thelocal.fr/20261203/calendar-why-2027-is-not-a-great-year-for-public-holidays-in-france",
-    "gathered": "2026-12-03T08:12:10Z"
    }
   ],
   "weather": {
@@ -997,7 +977,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "goodnews": []
  },
  {
@@ -1007,6 +987,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Seattle weighs discount on affordable housing fee",
+    "b": "The city is considering cutting MHA fees developers pay toward affordable housing as apartment construction stalls.",
+    "date": "2026-12-04",
+    "publisher": "KUOW",
+    "title": "Seattle could give developers a discount on affordable housing fee",
+    "url": "https://www.kuow.org/governing/2026-12-04/seattle-could-give-developers-a-discount-on-affordable-housing-fee",
+    "published": "2026-12-04T16:45:29Z",
+    "updated": "2026-12-04T17:22:43Z",
+    "gathered": "2026-12-04T19:50:16Z"
+   },
    {
     "h": "Judge pauses I-638 as enforcement was set to begin",
     "b": "King County Judge Maureen McKee put the transgender sports ban on hold Thursday.",
@@ -1063,11 +1054,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 48,
     "cond": "Overcast",
     "wind": "Calm",
-    "humidity": 93,
-    "obs": "04 Dec 05:25 AM PST"
+    "humidity": 81,
+    "obs": "04 Dec 11:35 AM PST"
    },
    "periods": [
     {
@@ -1079,26 +1070,26 @@
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 42,
-     "text": "Mostly cloudy, with a low around 42. Calm wind."
+     "temp": 41,
+     "text": "Mostly cloudy, with a low around 41. Calm wind."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 48,
-     "text": "Mostly cloudy, with a high near 48. Light south wind."
+     "text": "Mostly cloudy, with a high near 48. Light south southeast wind."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 39,
-     "text": "Mostly cloudy, with a low around 39. Calm wind."
+     "text": "Cloudy, with a low around 39. Calm wind."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 48,
-     "text": "A 20 percent chance of rain after 10am.  Mostly cloudy, with a high near 48. South wind 3 to 5 mph."
+     "text": "Partly sunny, with a high near 48. South southeast wind 3 to 5 mph."
     },
     {
      "name": "Sunday Night",
@@ -1120,7 +1111,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T17:11:00Z",
+  "updatedAt": "2026-12-04T20:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
