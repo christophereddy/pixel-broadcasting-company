@@ -86,18 +86,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "ESE 7 mph",
-    "humidity": 100,
-    "obs": "4 Dec 13:52 pm EST"
+    "temp": 64,
+    "cond": "Fog/Mist",
+    "wind": "SE 7 mph",
+    "humidity": 96,
+    "obs": "4 Dec 14:52 pm EST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 71,
-     "text": "Showers and possibly a thunderstorm.  High near 71. South wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible."
+     "text": "Showers likely and possibly a thunderstorm.  Cloudy, with a high near 71. South wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Tonight",
@@ -143,7 +143,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -154,6 +154,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Lawmakers urge MBTA to keep Keolis on commuter rail",
+    "b": "Three Boston lawmakers along the Fairmount Line also want faster plans for zero-emission service on the corridor.",
+    "date": "2026-12-04",
+    "publisher": "WBUR",
+    "title": "Lawmakers urge MBTA to retain Keolis, expedite Fairmount Line electrification",
+    "url": "https://www.wbur.org/news/2026/12/04/lawmakers-urge-mbta-to-retain-keolis-expedite-fairmount-line-electrification",
+    "gathered": "2026-12-04T20:11:55Z"
+   },
    {
     "h": "Landlord seeks nonprofit operator for Norwood Hospital",
     "b": "Facing a possible state seizure, Medical Properties Trust hired Kaufman Hall to find an operator for the hospital.",
@@ -210,32 +219,17 @@
     "title": "Boston Foundation names Michael Curry as next president",
     "url": "https://www.wbur.org/news/2026/12/03/boston-foundation-michael-curry-president-pelton-grogan",
     "gathered": "2026-12-03T17:12:15Z"
-   },
-   {
-    "h": "Boston School Committee votes to close three schools",
-    "b": "Charlestown High, East Boston Early Education Center and Greater Egleston High will close after the 2027-28 year following a 6-1 vote amid protests.",
-    "date": "2026-12-03",
-    "publisher": "WBUR",
-    "title": "Boston School Committee votes to close three schools, despite protests from students and staff",
-    "url": "https://www.wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
-    "gathered": "2026-12-03T14:12:27Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 49,
     "cond": "Overcast",
     "wind": "E 10 mph",
-    "humidity": 68,
-    "obs": "4 Dec 13:54 pm EST"
+    "humidity": 69,
+    "obs": "4 Dec 14:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 52,
-     "text": "Partly sunny, with a high near 52. East wind around 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -265,6 +259,12 @@
      "kind": "low",
      "temp": 43,
      "text": "Rain, mainly after 1am.  Low around 43. Southeast wind 5 to 13 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 66,
+     "text": "Rain, mainly before 1pm.  High near 66. South wind around 16 mph becoming west in the afternoon. Winds could gust as high as 33 mph.  Chance of precipitation is 100%."
     }
    ]
   },
@@ -280,7 +280,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -384,11 +384,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
+    "temp": 56,
     "cond": "Overcast",
-    "wind": "SW 12 mph",
+    "wind": "SSW 10 mph",
     "humidity": 93,
-    "obs": "4 Dec 12:53 pm CST"
+    "obs": "4 Dec 13:53 pm CST"
    },
    "periods": [
     {
@@ -413,7 +413,7 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 49,
-     "text": "A slight chance of rain before 2am, then rain likely after 4am.  Patchy fog.  Otherwise, mostly cloudy, with a low around 49. Southeast wind around 5 mph.  Chance of precipitation is 60%."
+     "text": "A slight chance of rain before 2am, then rain likely after 4am.  Patchy fog.  Otherwise, cloudy, with a low around 49. Southeast wind around 5 mph.  Chance of precipitation is 60%."
     },
     {
      "name": "Sunday",
@@ -441,7 +441,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -554,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -666,14 +666,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
-    "wind": "NNW 5 mph",
+    "temp": 64,
+    "wind": "NNW 10 mph",
     "humidity": 34,
-    "obs": "04 Dec 11:40 AM PST"
+    "obs": "04 Dec 11:55 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 63,
      "text": "Sunny, with a high near 63. Northwest wind 10 to 15 mph, with gusts as high as 20 mph."
@@ -722,7 +722,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -733,6 +733,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NY sues to block ICE detention center in Batavia",
+    "b": "The attorney general says federal officials failed to consult the state before planning a 100-bed facility in Western New York.",
+    "date": "2026-12-04",
+    "publisher": "Gothamist",
+    "title": "NY sues to block ICE from opening detention center in Western NY",
+    "url": "https://gothamist.com/news/ny-sues-to-block-ice-from-opening-detention-center-in-western-ny",
+    "published": "2026-12-04T19:52:00Z",
+    "gathered": "2026-12-04T20:11:55Z"
+   },
    {
     "h": "Shelley Mayer set to lead NY Senate",
     "b": "The Yonkers Democrat has enough support to succeed the late Majority Leader Andrea Stewart-Cousins, sources say.",
@@ -805,38 +815,22 @@
     "url": "https://gothamist.com/news/nj-board-nudges-shuttered-jersey-city-hospital-one-step-closer-to-new-ownership",
     "published": "2026-12-03T23:01:18Z",
     "gathered": "2026-12-03T23:11:49Z"
-   },
-   {
-    "h": "Chinatown residents call for more policing after neighbor's killing",
-    "b": "Councilmembers joined a march to the Catherine Street building where police say 62-year-old Jin Yu was killed two weeks ago.",
-    "date": "2026-12-03",
-    "publisher": "Gothamist",
-    "title": "Chinatown residents, leaders call for more policing after neighbor's killing",
-    "url": "https://gothamist.com/news/chinatown-residents-leaders-call-for-more-policing-after-neighbors-killing",
-    "published": "2026-12-03T20:38:58Z",
-    "gathered": "2026-12-03T21:42:12Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 58,
+    "temp": 59,
     "cond": "Fair",
-    "wind": "NE 7 mph",
-    "humidity": 56,
-    "obs": "4 Dec 13:51 pm EST"
+    "wind": "E 5 mph",
+    "humidity": 54,
+    "obs": "4 Dec 14:51 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 59,
-     "text": "Partly sunny, with a high near 59. East wind 8 to 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 56,
-     "text": "Rain, mainly between 10pm and 4am.  Low around 56. East wind 7 to 11 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain between 7pm and 4am.  Low around 56. East wind 7 to 11 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Saturday",
@@ -860,7 +854,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 55,
-     "text": "Rain.  Temperature rising to around 62 by 5am. Breezy.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain.  Temperature rising to around 62 by 5am. Breezy, with a southeast wind 15 to 25 mph, with gusts as high as 36 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 64,
+     "text": "Rain likely before 1pm.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 54 by 5pm. Breezy.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -876,7 +876,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -977,7 +977,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "goodnews": []
  },
  {
@@ -1057,12 +1057,12 @@
     "temp": 48,
     "cond": "Overcast",
     "wind": "Calm",
-    "humidity": 81,
-    "obs": "04 Dec 11:35 AM PST"
+    "humidity": 82,
+    "obs": "04 Dec 11:53 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 49,
      "text": "Mostly cloudy, with a high near 49. Calm wind."
@@ -1111,7 +1111,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T20:11:00Z",
+  "updatedAt": "2026-12-04T23:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
