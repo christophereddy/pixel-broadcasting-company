@@ -88,46 +88,46 @@
    "now": {
     "temp": 61,
     "cond": "Overcast",
-    "wind": "E 12 mph",
+    "wind": "E 8 mph",
     "humidity": 81,
-    "obs": "3 Dec 20:52 pm EST"
+    "obs": "3 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 57,
-     "text": "Cloudy, with a low around 57. East wind around 5 mph, with gusts as high as 15 mph. "
+     "text": "A 30 percent chance of showers, mainly after 5am.  Mostly cloudy, with a low around 57. East wind around 5 mph, with gusts as high as 15 mph. "
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 70,
-     "text": "Showers and thunderstorms likely before 1pm, then showers likely and possibly a thunderstorm between 1pm and 2pm, then a chance of showers and thunderstorms after 2pm.  Cloudy, with a high near 70. Southeast wind 5 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 70%."
+     "text": "Showers and thunderstorms, mainly before 1pm, then showers likely and possibly a thunderstorm after 5pm.  High near 70. South wind 5 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 80%."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 65,
-     "text": "A chance of showers and thunderstorms before 9pm, then showers likely and possibly a thunderstorm between 9pm and 10pm, then a chance of showers after 10pm.  Mostly cloudy, with a low around 65. Southeast wind around 5 mph becoming southwest after midnight.  Chance of precipitation is 60%."
+     "text": "Showers and thunderstorms likely before 4am, then a chance of showers.  Mostly cloudy, with a low around 65. South wind around 5 mph.  Chance of precipitation is 60%."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 74,
-     "text": "A 20 percent chance of showers.  Partly sunny, with a high near 74. West wind around 5 mph. "
+     "text": "A 10 percent chance of showers before 7am.  Mostly cloudy, with a high near 74. West wind around 5 mph. "
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 60,
-     "text": "Mostly cloudy, with a low around 60. Calm wind. "
+     "text": "Mostly cloudy, with a low around 60. Calm wind becoming southeast around 5 mph. "
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 73,
-     "text": "A chance of showers before 10am, then a chance of showers and thunderstorms between 10am and 1pm, then showers and possibly a thunderstorm after 1pm.  High near 73. Chance of precipitation is 90%."
+     "text": "A chance of showers, then showers and possibly a thunderstorm after 1pm.  High near 73. Chance of precipitation is 90%."
     }
    ]
   },
@@ -143,7 +143,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -184,18 +184,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 50,
-    "cond": "Mostly Cloudy",
-    "wind": "SW 15 mph",
+    "temp": 51,
+    "cond": "Partly Cloudy",
+    "wind": "SW 17 mph, gusts to 25 mph",
     "humidity": 66,
-    "obs": "3 Dec 20:54 pm EST"
+    "obs": "3 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Mostly cloudy, with a low around 43. Southwest wind 5 to 8 mph, with gusts as high as 21 mph. "
+     "text": "Mostly cloudy, with a low around 43. West wind 5 to 7 mph. "
     },
     {
      "name": "Friday",
@@ -241,7 +241,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -323,11 +323,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
+    "temp": 51,
     "cond": "Overcast",
     "wind": "E 8 mph",
-    "humidity": 80,
-    "obs": "3 Dec 19:53 pm CST"
+    "humidity": 86,
+    "obs": "3 Dec 22:53 pm CST"
    },
    "periods": [
     {
@@ -380,7 +380,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -436,11 +436,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 38,
     "cond": "Mostly Cloudy",
-    "wind": "SW 3 mph",
-    "humidity": 84,
-    "obs": "3 Dec 17:58 pm MST"
+    "wind": "SE 3 mph",
+    "humidity": 87,
+    "obs": "3 Dec 20:58 pm MST"
    },
    "periods": [
     {
@@ -493,7 +493,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -501,7 +501,7 @@
     "b": "The National Weather Service recorded a tenth of an inch, just enough to count.",
     "date": "2026-12-03",
     "publisher": "Denverite",
-    "title": "It counted! Denver gets its first snowfall of 2026",
+    "title": "It counted! Denver gets its first snowfall of 2026-‘27",
     "url": "https://denverite.com/2026/12/03/denver-first-snow-2026/",
     "published": "2026-12-03T19:46:24Z",
     "gathered": "2026-12-03T21:42:12Z"
@@ -590,23 +590,23 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "N 3 mph",
-    "humidity": 89,
-    "obs": "03 Dec 06:10 PM PST"
+    "temp": 60,
+    "wind": "N 2 mph",
+    "humidity": 95,
+    "obs": "03 Dec 08:55 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 50,
-     "text": "A 20 percent chance of rain before 10pm.  Cloudy during the early evening, then gradual clearing, with a low around 50. South southeast wind around 5 mph becoming north northwest in the evening. "
+     "text": "A 20 percent chance of rain before 10pm.  Cloudy early, then gradual clearing, with a low around 50. Northeast wind around 5 mph becoming north northwest in the evening. "
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 64,
-     "text": "Sunny, with a high near 64. North northwest wind 5 to 15 mph, with gusts as high as 20 mph. "
+     "temp": 63,
+     "text": "Sunny, with a high near 63. North northwest wind 5 to 15 mph, with gusts as high as 20 mph. "
     },
     {
      "name": "Friday Night",
@@ -617,14 +617,14 @@
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 65,
-     "text": "Sunny, with a high near 65. North northeast wind around 5 mph becoming west northwest in the afternoon. "
+     "temp": 64,
+     "text": "Sunny, with a high near 64. North wind around 5 mph becoming west northwest in the afternoon. "
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 45,
-     "text": "Mostly clear, with a low around 45. Northwest wind around 5 mph becoming north northeast after midnight. "
+     "text": "Partly cloudy, with a low around 45. Northwest wind around 5 mph becoming northeast in the evening. "
     },
     {
      "name": "Sunday",
@@ -646,7 +646,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -751,17 +751,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
+    "temp": 51,
     "cond": "Fair",
-    "humidity": 64,
-    "obs": "3 Dec 20:51 pm EST"
+    "humidity": 69,
+    "obs": "3 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 46,
-     "text": "Mostly cloudy, with a low around 46. West wind 6 to 9 mph. "
+     "text": "Mostly cloudy, with a low around 46. West wind 6 to 8 mph. "
     },
     {
      "name": "Friday",
@@ -807,7 +807,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -856,11 +856,7 @@
     "h": "Paris marathon unveils new route for 2027",
     "b": "The 50th edition on April 4 includes 23 km of changes but still starts on the Champs-Élysées and finishes on Avenue Foch.",
     "date": "2026-12-03",
-    "publisher": "The Local France",
-    "title": "MAP: Paris marathon organisers reveal new route for 2027 race",
     "url": "https://www.thelocal.fr/20261203/map-paris-marathon-organisers-reveal-new-route-for-2027-race",
-    "published": "2026-12-03T10:58:20Z",
-    "updated": "2026-12-03T10:58:21Z",
     "gathered": "2026-12-03T11:14:51Z"
    },
    {
@@ -894,7 +890,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "goodnews": []
  },
  {
@@ -962,9 +958,9 @@
    "now": {
     "temp": 48,
     "cond": "Overcast",
-    "wind": "Calm",
-    "humidity": 87,
-    "obs": "03 Dec 05:55 PM PST"
+    "wind": "NE 4 mph",
+    "humidity": 81,
+    "obs": "03 Dec 08:25 PM PST"
    },
    "periods": [
     {
@@ -1017,7 +1013,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-04T05:11:00Z",
+  "updatedAt": "2026-12-04T08:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
