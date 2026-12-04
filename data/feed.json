@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:11:00Z",
+ "updatedAt": "2026-12-04T11:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -14,6 +14,18 @@
    "title": "Saudi Arabia intercepts Houthi missile over Riyadh for second straight day",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
    "gathered": "2026-12-04T02:15:01Z"
+  },
+  {
+   "h": "Norway ousts Nobel Peace Prize committee chair in rare move",
+   "b": "Labour Party lawmakers declined to renominate Jørgen Watne Frydnes, raising questions about the committee's independence.",
+   "date": "2026-12-04",
+   "place": "Oslo, Norway",
+   "publisher": "KUOW",
+   "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+   "url": "https://www.kuow.org/npr-news/2026-12-03/head-of-nobel-peace-prize-committee-wont-get-second-term-in-rare-move",
+   "published": "2026-12-04T07:12:34Z",
+   "updated": "2026-12-04T07:17:34Z",
+   "gathered": "2026-12-04T08:11:37Z"
   },
   {
    "h": "Russian strike on Kyiv shopping centre kills four",
@@ -408,47 +420,48 @@
  ],
  "weather": {
   "now": {
-   "temp": 51,
+   "temp": 52,
    "cond": "Fair",
-   "humidity": 69,
-   "obs": "3 Dec 23:51 pm EST"
+   "wind": "W 5 mph",
+   "humidity": 66,
+   "obs": "4 Dec 02:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 46,
-    "text": "Mostly cloudy, with a low around 46. West wind 6 to 8 mph. "
-   },
-   {
     "name": "Friday",
     "kind": "high",
-    "temp": 58,
-    "text": "Partly sunny, with a high near 58. Light and variable wind becoming east 5 to 8 mph in the morning. "
+    "temp": 59,
+    "text": "Mostly sunny, with a high near 59. Northwest wind 6 to 9 mph becoming east in the afternoon. "
    },
    {
     "name": "Friday Night",
     "kind": "low",
-    "temp": 55,
-    "text": "Rain, mainly after 10pm.  Low around 55. East wind 6 to 8 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
+    "temp": 51,
+    "text": "Rain, mainly between 10pm and 4am.  Low around 51. East wind 6 to 10 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible. "
    },
    {
     "name": "Saturday",
     "kind": "high",
-    "temp": 64,
-    "text": "Cloudy, then gradually becoming mostly sunny, with a high near 64. West wind 8 to 10 mph. "
+    "temp": 67,
+    "text": "Cloudy through mid morning, then gradual clearing, with a high near 67. West wind around 10 mph. "
    },
    {
     "name": "Saturday Night",
     "kind": "low",
-    "temp": 47,
-    "text": "Mostly cloudy, with a low around 47. Northwest wind 8 to 13 mph becoming northeast after midnight. "
+    "temp": 46,
+    "text": "Mostly cloudy, with a low around 46. Northwest wind 11 to 15 mph becoming north after midnight. "
    },
    {
     "name": "Sunday",
     "kind": "high",
     "temp": 58,
     "text": "Mostly cloudy, with a high near 58."
+   },
+   {
+    "name": "Sunday Night",
+    "kind": "low",
+    "temp": 55,
+    "text": "Rain, mainly after midnight.  Low around 55. Breezy.  Chance of precipitation is 100%."
    }
   ]
  },
