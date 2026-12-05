@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T05:11:00Z",
+ "updatedAt": "2026-12-05T08:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,9 +11,19 @@
    "b": "Al Jazeera's live coverage of the Iran war, led by the crash of a US Air Force F-16 near the Strait of Hormuz.",
    "date": "2026-12-05",
    "publisher": "Al Jazeera",
-   "title": "US F-16 fighter jet goes down near Strait of Hormuz; cause unknown",
+   "title": "US F-16 fighter jet crashes near Strait of Hormuz; cause unknown",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
    "gathered": "2026-12-05T02:35:42Z"
+  },
+  {
+   "h": "Tunnel fire in China kills 26",
+   "b": "A truck fire spread to trapped vehicles in the Jikeng tunnel on an expressway in Ningde, Fujian province, Chinese state media said.",
+   "date": "2026-12-05",
+   "place": "Ningde, China",
+   "publisher": "Al Jazeera",
+   "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+   "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+   "gathered": "2026-12-05T05:11:49Z"
   },
   {
    "h": "Rights group urges probe into Gaza property looting",
@@ -30,8 +40,6 @@
    "b": "At least 23 migrants, including four children, died when their boat sank off Tunisia's eastern coast; 14 people were rescued.",
    "date": "2026-12-04",
    "place": "Tunisia",
-   "publisher": "Al Jazeera",
-   "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
    "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia",
    "gathered": "2026-12-05T02:35:42Z"
   },
@@ -77,17 +85,19 @@
    "place": "Daraa, Syria",
    "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone",
    "gathered": "2026-12-04T19:50:16Z"
-  },
-  {
-   "h": "Tens of thousands answer Sadr's call to pray in Baghdad",
-   "b": "Crowds filled Baghdad's Tahrir Square after cleric Muqtada al-Sadr called for a unified prayer backing the government's anticorruption drive.",
-   "date": "2026-12-04",
-   "place": "Baghdad, Iraq",
-   "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad",
-   "gathered": "2026-12-04T14:12:31Z"
   }
  ],
  "national": [
+  {
+   "h": "Judge strikes down policy allowing refugee detention",
+   "b": "A federal judge struck down a Trump administration policy that could have led to the detention of tens of thousands of lawfully present refugees.",
+   "date": "2026-12-05",
+   "publisher": "LAist",
+   "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+   "url": "https://laist.com/news/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+   "published": "2026-12-05T03:05:34Z",
+   "gathered": "2026-12-05T05:11:49Z"
+  },
   {
    "h": "Flu surges across the US after Thanksgiving",
    "b": "The CDC says 30 states reported high or very high flu-like illness last week, nearly double the week before.",
@@ -149,6 +159,18 @@
   }
  ],
  "politics": [
+  {
+   "h": "Transcript: Huang said 'I do not recall' 138 times",
+   "b": "A released transcript of Nvidia CEO Jensen Huang's closed-door House hearing shows he also said \"I don't know\" 122 times.",
+   "date": "2026-12-05",
+   "more": [
+    "Rep. Brian Mast accused Huang of willful blindness to his role in national security."
+   ],
+   "publisher": "Al Jazeera",
+   "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+   "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+   "gathered": "2026-12-05T05:11:49Z"
+  },
   {
    "h": "Trump pardons Billie Holiday posthumously",
    "b": "The Justice Department said the pardon covers the jazz singer's 1947 federal drug conviction in Pennsylvania.",
@@ -215,20 +237,23 @@
    "date": "2026-12-04",
    "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years",
    "gathered": "2026-12-04T19:50:16Z"
-  },
-  {
-   "h": "Judge lets Kennedy Center close for renovation",
-   "b": "A federal judge allowed the Kennedy Center to close for a two-year renovation, a win for its Trump-controlled board.",
-   "date": "2026-12-04",
-   "more": [
-    "This year's Kennedy Center Honors ceremony is set for Monday at Capital One Arena."
-   ],
-   "place": "Washington, DC",
-   "url": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
-   "gathered": "2026-12-04T19:50:16Z"
   }
  ],
  "international": [
+  {
+   "h": "Fighters take hostages at Barrick mine in Pakistan",
+   "b": "Armed fighters attacked a Barrick Mining copper-gold project camp and took several people hostage, including foreign nationals, the province's chief minister said.",
+   "date": "2026-12-05",
+   "more": [
+    "Security forces are carrying out an operation to free the hostages."
+   ],
+   "place": "Balochistan, Pakistan",
+   "tz": "Asia/Karachi",
+   "publisher": "Al Jazeera",
+   "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+   "gathered": "2026-12-05T05:11:49Z"
+  },
   {
    "h": "Palestinian detainee dies in Israeli prison, groups say",
    "b": "Two rights groups say Bassem Omeir, 32, from Tulkarem, died in Negev Prison from deliberate medical neglect after contracting scabies.",
@@ -246,8 +271,6 @@
    "date": "2026-12-04",
    "place": "Cali, Colombia",
    "tz": "America/Bogota",
-   "publisher": "Al Jazeera",
-   "title": "Colombia arrests three linked to bombing attacks on media outlets",
    "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets",
    "gathered": "2026-12-04T23:11:36Z"
   },
@@ -307,19 +330,6 @@
    "tz": "Asia/Manila",
    "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial",
    "gathered": "2026-12-04T11:14:17Z"
-  },
-  {
-   "h": "Indonesia says 62 killed in Papua unrest",
-   "b": "Indonesian police raised the death toll from two days of unrest in the Papua region to at least 62.",
-   "date": "2026-12-04",
-   "more": [
-    "Police said 69 people were injured and more than 11,000 evacuated.",
-    "Around 1,900 police from outside Papua were deployed to restore order."
-   ],
-   "place": "Papua, Indonesia",
-   "tz": "Asia/Jayapura",
-   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
-   "gathered": "2026-12-04T11:14:17Z"
   }
  ],
  "business": [
@@ -349,8 +359,6 @@
    "more": [
     "Nvidia CEO Jensen Huang did not attend amid ongoing investigations."
    ],
-   "publisher": "Al Jazeera",
-   "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
    "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
    "gathered": "2026-12-04T23:11:36Z"
   },
@@ -393,11 +401,18 @@
  ],
  "sports": [
   {
+   "h": "Hawks knock 76ers out of NBA Cup",
+   "b": "Atlanta beat Philadelphia in the first NBA Cup quarterfinal and will face the Boston-Detroit winner in the semifinals.",
+   "date": "2026-12-05",
+   "publisher": "CBS Sports",
+   "title": "NBA Cup Winners and Losers: 76ers' perfect clutch record is dead; LeBron James' hot streak is alive and well",
+   "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+   "gathered": "2026-12-05T05:11:49Z"
+  },
+  {
    "h": "DK Metcalf's blunt take on new Steelers QB Rudolph",
    "b": "Asked about Mason Rudolph replacing Aaron Rodgers, Metcalf said, \"I don't got a say so, so I'll go run my routes and block.\"",
    "date": "2026-12-04",
-   "publisher": "CBS Sports",
-   "title": "DK Metcalf gives blunt response when asked about Steelers QB Mason Rudolph",
    "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-dk-metcalf-mason-rudolph-aaron-rodgers/",
    "gathered": "2026-12-05T02:35:42Z"
   },
@@ -448,15 +463,6 @@
    "title": "2026 Hero World Challenge TV schedule, coverage: Where to watch Tiger Woods' return to the course",
    "url": "https://www.cbssports.com/golf/news/hero-world-challenge-2026-tv-schedule-coverage-where-to-watch-tee-times/",
    "gathered": "2026-12-03T23:11:49Z"
-  },
-  {
-   "h": "Revolution eliminate Union in MLS playoff decider",
-   "b": "Carles Gil scored on a late free kick and set up Jack Harrison's goal as New England won Game 3, 2-1.",
-   "date": "2026-12-03",
-   "publisher": "WBUR",
-   "title": "Carles Gil rallies Revolution to 2-1 victory over Union in rubber match of 1st-round MLS Cup series",
-   "url": "https://www.wbur.org/news/2026/12/03/new-england-revolution-win-union-mls-cup",
-   "gathered": "2026-12-03T14:12:27Z"
   }
  ],
  "goodnews": [
@@ -563,18 +569,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 56,
-   "cond": "Overcast",
-   "wind": "W 5 mph",
-   "humidity": 81,
-   "obs": "4 Dec 20:51 pm EST"
+   "temp": 55,
+   "cond": "Light Rain Fog/Mist",
+   "wind": "Calm",
+   "humidity": 96,
+   "obs": "4 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 56,
-    "text": "Rain, mainly between 10pm and 4am.  Low around 56. East wind 7 to 11 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+    "text": "Rain before 4am.  Low around 56. Southwest wind 7 to 9 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Saturday",
