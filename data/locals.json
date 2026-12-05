@@ -32,17 +32,17 @@
   "weather": {
    "now": {
     "temp": 68,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "WSW 13 mph",
+    "cond": "Mostly Cloudy",
+    "wind": "W 6 mph",
     "humidity": 93,
-    "obs": "5 Dec 06:52 am EST"
+    "obs": "5 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 75,
-     "text": "Areas of fog before 10am.  Otherwise, partly sunny, with a high near 75. West wind around 5 mph."
+     "text": "Patchy fog before 10am.  Otherwise, mostly sunny, with a high near 75. West wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -179,7 +179,7 @@
      "name": "Today",
      "kind": "high",
      "temp": 63,
-     "text": "A chance of rain before 8am, then rain and possibly a thunderstorm between 8am and 10am.  Patchy fog before 11am. High near 63. Light and variable wind becoming west 5 to 9 mph in the morning. Winds could gust as high as 21 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch, except higher amounts possible in thunderstorms."
+     "text": "Rain and possibly a thunderstorm before 10am.  Patchy fog before 11am. High near 63. West wind 5 to 9 mph, with gusts as high as 21 mph.  Chance of precipitation is 80%."
     },
     {
      "name": "Tonight",
@@ -225,7 +225,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -321,9 +321,9 @@
    "now": {
     "temp": 54,
     "cond": "Overcast",
-    "wind": "W 5 mph",
-    "humidity": 97,
-    "obs": "5 Dec 05:53 am CST"
+    "wind": "NW 6 mph",
+    "humidity": 90,
+    "obs": "5 Dec 07:53 am CST"
    },
    "periods": [
     {
@@ -376,7 +376,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -430,27 +430,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 87,
-    "obs": "5 Dec 04:58 am MST"
+    "temp": 31,
+    "cond": "Partly Cloudy",
+    "wind": "NNW 5 mph",
+    "humidity": 90,
+    "obs": "5 Dec 05:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 29,
-     "text": "A slight chance of rain and snow showers.  Patchy fog.  Otherwise, mostly cloudy, with a low around 29. Calm wind.  Chance of precipitation is 20%."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 41,
-     "text": "Snow showers likely, possibly mixed with rain.  Patchy fog before 11am.  Otherwise, mostly cloudy, with a high near 41. Light and variable wind becoming north 6 to 11 mph in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 70%. New snow accumulation of less than a half inch possible."
+     "text": "Snow showers likely, possibly mixed with rain.  Patchy fog before 11am.  Otherwise, mostly cloudy, with a high near 41. Light and variable wind becoming north 6 to 11 mph in the afternoon. Winds could gust as high as 18 mph.  Chance of precipitation is 70%. Total daytime snow accumulation of less than a half inch possible."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 25,
      "text": "Snow.  Low around 25. North wind 9 to 11 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible."
@@ -471,7 +465,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 40,
-     "text": "Sunny, with a high near 40."
+     "text": "Sunny, with a high near 40. South southwest wind around 5 mph becoming calm  in the morning."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 16,
+     "text": "Mostly clear, with a low around 16."
     }
    ]
   },
@@ -487,7 +487,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -588,10 +588,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "wind": "NNW 1 mph",
-    "humidity": 70,
-    "obs": "05 Dec 04:10 AM PST"
+    "temp": 45,
+    "wind": "N 6 mph",
+    "humidity": 71,
+    "obs": "05 Dec 05:55 AM PST"
    },
    "periods": [
     {
@@ -644,7 +644,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -655,6 +655,19 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mangione asks for 25-year sentence",
+    "b": "Luigi Mangione's lawyers argue chronic back pain drove him to kill UnitedHealthcare CEO Brian Thompson, in an 81-page sentencing memo.",
+    "date": "2026-12-05",
+    "more": [
+     "Mangione, 28, pleaded guilty in August to federal stalking charges."
+    ],
+    "publisher": "Gothamist",
+    "title": "Luigi Mangione asks for 25 years; attorneys argue chronic pain drove him to kill",
+    "url": "https://gothamist.com/news/luigi-mangione-asks-for-25-years-attorneys-argue-chronic-pain-drove-him-to-kill",
+    "published": "2026-12-05T13:54:36Z",
+    "gathered": "2026-12-05T14:11:42Z"
+   },
    {
     "h": "Retired firefighter charged in crash that killed officer",
     "b": "An off-duty NYPD officer on a motorcycle died after an SUV driven by a retired firefighter hit him on Staten Island, officials said.",
@@ -694,8 +707,7 @@
     "publisher": "Gothamist",
     "title": "Shelley Mayer, a Yonkers Democrat, set to be NY's next Senate Majority Leader",
     "url": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
-    "published": "2026-12-04T17:07:00Z",
-    "updated": "2026-12-04T21:40:00Z",
+    "published": "2026-12-04T21:40:00Z",
     "gathered": "2026-12-04T19:50:16Z"
    },
    {
@@ -728,35 +740,22 @@
     "url": "https://gothamist.com/news/nypd-fires-officer-after-disciplinary-judge-finds-he-choked-girlfriend-broke-her-nose",
     "published": "2026-12-04T13:00:58Z",
     "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "Mamdani's schools plan to address integration",
-    "b": "Mayor Mamdani and Chancellor Kamar Samuels are expected to release their first detailed education plan in the coming weeks, officials told Gothamist.",
-    "date": "2026-12-04",
-    "more": [
-     "One official said it will include a section on integration."
-    ],
-    "publisher": "Gothamist",
-    "title": "Mamdani's schools chancellor to announce NYC education plan. Will it satisfy critics?",
-    "url": "https://gothamist.com/news/mamdanis-schools-chancellor-to-announce-nyc-education-plan-will-it-satisfy-critics",
-    "published": "2026-12-04T11:00:00Z",
-    "gathered": "2026-12-04T11:14:17Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 54,
-    "cond": "Overcast",
-    "wind": "W 3 mph",
-    "humidity": 93,
-    "obs": "5 Dec 06:51 am EST"
+    "temp": 56,
+    "cond": "Fair",
+    "wind": "W 6 mph",
+    "humidity": 87,
+    "obs": "5 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 65,
-     "text": "Cloudy through mid morning, then becoming mostly sunny, with a high near 65. West wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Partly sunny, with a high near 65. West wind 11 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -802,7 +801,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -814,6 +813,20 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Police push back protesters at French banquets",
+    "b": "For a second weekend, protesters tried to block guests from Canon français banquets they accuse of fostering far-right ideas.",
+    "date": "2026-12-05",
+    "more": [
+     "Supporters say the feasts are apolitical celebrations of French culture."
+    ],
+    "publisher": "The Local France",
+    "title": "France protesters rally against banquets they view as far-right events",
+    "url": "https://www.thelocal.fr/20261205/france-protesters-rally-against-banquets-they-view-as-far-right-events",
+    "published": "2026-12-05T13:43:48Z",
+    "updated": "2026-12-05T13:43:51Z",
+    "gathered": "2026-12-05T14:11:42Z"
+   },
    {
     "h": "What counts as a good salary in Paris?",
     "b": "The Local looks at what's considered a good wage in the capital, home to high pay and high living costs.",
@@ -834,13 +847,6 @@
     "date": "2026-12-04",
     "url": "https://www.thelocal.fr/20261204/more-protests-planned-in-france-as-high-school-students-target-december-19th",
     "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "Brittany banquet for 3,000 to go ahead",
-    "b": "A controversial Canon français banquet in Vannes will go ahead Saturday under tight security after clashes at a similar event in Biarritz.",
-    "date": "2026-12-04",
-    "url": "https://www.thelocal.fr/20261204/mass-french-banquet-to-go-ahead-brittany-amid-fears-of-violence",
-    "gathered": "2026-12-04T11:14:17Z"
    },
    {
     "h": "Far right at memorial angers attack victims",
@@ -866,7 +872,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "goodnews": []
  },
  {
@@ -880,11 +886,7 @@
     "h": "Class action challenges warrantless ICE arrests in WA",
     "b": "A new lawsuit challenges DHS's practice of arresting immigrants without a lawful warrant.",
     "date": "2026-12-04",
-    "publisher": "KUOW",
-    "title": "‘Illegal arrests’ at center of new WA class action lawsuit against mass deportation",
     "url": "https://www.kuow.org/immigration/2026-12-04/illegal-arrests-at-center-of-new-wa-class-action-lawsuit-against-mass-deportation",
-    "published": "2026-12-05T01:37:43Z",
-    "updated": "2026-12-05T01:37:43Z",
     "gathered": "2026-12-05T02:35:42Z"
    },
    {
@@ -927,9 +929,9 @@
    "now": {
     "temp": 46,
     "cond": "Overcast",
-    "wind": "SE 5 mph",
-    "humidity": 93,
-    "obs": "05 Dec 03:55 AM PST"
+    "wind": "Calm",
+    "humidity": 92,
+    "obs": "05 Dec 05:53 AM PST"
    },
    "periods": [
     {
@@ -982,7 +984,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T14:11:00Z",
+  "updatedAt": "2026-12-05T17:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
