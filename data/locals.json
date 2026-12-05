@@ -31,18 +31,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 64,
-    "cond": "Overcast",
-    "wind": "SE 5 mph",
-    "humidity": 100,
-    "obs": "4 Dec 17:52 pm EST"
+    "temp": 65,
+    "cond": "Fog/Mist",
+    "wind": "SSE 7 mph",
+    "humidity": 97,
+    "obs": "4 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 65,
-     "text": "Showers and thunderstorms likely before 1am, then a chance of showers.  Areas of fog after 1am.  Otherwise, mostly cloudy, with a low around 65. South wind around 5 mph.  Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
+     "text": "A chance of showers and thunderstorms.  Areas of fog after 1am.  Otherwise, mostly cloudy, with a low around 65. South wind around 5 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Saturday",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -170,9 +170,9 @@
    "now": {
     "temp": 47,
     "cond": "Overcast",
-    "wind": "ESE 12 mph",
-    "humidity": 66,
-    "obs": "4 Dec 17:54 pm EST"
+    "wind": "SE 8 mph",
+    "humidity": 69,
+    "obs": "4 Dec 19:54 pm EST"
    },
    "periods": [
     {
@@ -225,7 +225,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -236,6 +236,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "CPS lays off 105 teachers, 26 assistant principals",
+    "b": "The cuts follow the end of the fall legislative session without more state school funding.",
+    "date": "2026-12-04",
+    "publisher": "WBEZ",
+    "title": "CPS lays off 105 teachers, 26 APs as legislative session ends without more state funds for education",
+    "url": "https://www.wbez.org/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
+    "published": "2026-12-04T23:20:52Z",
+    "updated": "2026-12-04T23:20:52Z",
+    "gathered": "2026-12-05T02:35:42Z"
+   },
    {
     "h": "Johnson's ballot petitions still under challenge",
     "b": "An objector's attorney says next week's review could push Mayor Johnson below the signature threshold; Johnson calls the challenge silly.",
@@ -290,18 +301,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 57,
+    "temp": 56,
     "cond": "Overcast",
-    "wind": "SSW 9 mph",
-    "humidity": 87,
-    "obs": "4 Dec 16:53 pm CST"
+    "wind": "SSW 10 mph",
+    "humidity": 90,
+    "obs": "4 Dec 19:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 50,
-     "text": "Mostly cloudy, with a low around 50. Southwest wind 5 to 10 mph."
+     "text": "Mostly cloudy, with a low around 50. West southwest wind 5 to 10 mph."
     },
     {
      "name": "Saturday",
@@ -347,7 +358,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -401,18 +412,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
-    "cond": "Partly Cloudy",
-    "wind": "SE 10 mph",
-    "humidity": 57,
-    "obs": "4 Dec 14:58 pm MST"
+    "temp": 35,
+    "cond": "A Few Clouds",
+    "wind": "ESE 13 mph",
+    "humidity": 84,
+    "obs": "4 Dec 18:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "Partly cloudy, with a low around 27. Light and variable wind."
+     "text": "Partly cloudy, with a low around 27. Calm wind."
     },
     {
      "name": "Saturday",
@@ -458,7 +469,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -469,6 +480,38 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "OC nurse gets 15 months for hospice fraud",
+    "b": "Lynn Galbraith of Anaheim was sentenced for billing Medicare more than $2.2 million through her hospice company.",
+    "date": "2026-12-05",
+    "publisher": "LAist",
+    "title": "Hospice fraud: OC nurse gets 15 months in federal prison, LA-area doctor faces up to 10 years",
+    "url": "https://laist.com/news/criminal-justice/hospice-fraud-oc-nurse-sentenced-la-doctor-plea",
+    "published": "2026-12-05T01:05:37Z",
+    "updated": "2026-12-05T01:22:53Z",
+    "gathered": "2026-12-05T02:35:42Z"
+   },
+   {
+    "h": "Disneyland hotel workers authorize strike",
+    "b": "Three thousand workers at Disneyland Resort hotels in Anaheim could now strike at any time.",
+    "date": "2026-12-05",
+    "publisher": "LAist",
+    "title": "Disneyland hotel workers authorize strike",
+    "url": "https://laist.com/news/disneyland-hotel-workers-authorize-strike",
+    "published": "2026-12-05T00:08:17Z",
+    "updated": "2026-12-05T00:08:17Z",
+    "gathered": "2026-12-05T02:35:42Z"
+   },
+   {
+    "h": "Trump renames San Bernardino forest for John Wayne",
+    "b": "An executive order renames the national forest days after Orange County dropped Wayne's name from its airport.",
+    "date": "2026-12-05",
+    "publisher": "LAist",
+    "title": "Trump renames California national forest after John Wayne days after airport removal",
+    "url": "https://laist.com/news/politics/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+    "published": "2026-12-05T02:25:37Z",
+    "gathered": "2026-12-05T02:35:42Z"
+   },
    {
     "h": "OC mental health campus in Irvine opens to patients",
     "b": "The nearly $100 million behavioral health campus will offer mental health and substance use services after a two-year legal fight.",
@@ -488,7 +531,7 @@
     "title": "Cal State faculty say strike begins February 1 if there’s no new contract",
     "url": "https://laist.com/news/education/cal-state-faculty-say-strike-begins-february-1",
     "published": "2026-12-04T20:45:49Z",
-    "updated": "2026-12-04T20:45:49Z",
+    "updated": "2026-12-05T01:06:48Z",
     "gathered": "2026-12-04T23:11:36Z"
    },
    {
@@ -510,7 +553,7 @@
     "title": "Unhoused callers to 211LA shelter hotline waited up to 5 hours for help during winter storm",
     "url": "https://laist.com/news/housing-homelessness/unhoused-callers-211-la-shelter-hotline-wait-times-winter-storm",
     "published": "2026-12-04T18:25:17Z",
-    "updated": "2026-12-04T18:25:17Z",
+    "updated": "2026-12-05T02:14:45Z",
     "gathered": "2026-12-04T19:50:16Z"
    },
    {
@@ -527,18 +570,12 @@
   ],
   "weather": {
    "now": {
-    "temp": 64,
-    "wind": "NNW 3 mph",
-    "humidity": 33,
-    "obs": "04 Dec 02:55 PM PST"
+    "temp": 59,
+    "wind": "NNW 8 mph",
+    "humidity": 35,
+    "obs": "04 Dec 05:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 63,
-     "text": "Sunny, with a high near 63. Northwest wind around 15 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -567,7 +604,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Mostly clear, with a low around 43."
+     "text": "Mostly clear, with a low around 43. North northeast wind around 5 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 66,
+     "text": "Sunny, with a high near 66."
     }
    ]
   },
@@ -583,7 +626,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -612,7 +655,7 @@
     "title": "Immigrant chef brutally beaten by teens on subway platform has died, officials said.",
     "url": "https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said",
     "published": "2026-12-04T21:02:00Z",
-    "updated": "2026-12-04T23:02:00Z",
+    "updated": "2026-12-05T00:05:00Z",
     "gathered": "2026-12-04T23:11:36Z"
    },
    {
@@ -684,18 +727,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "cond": "Fair",
+    "temp": 56,
+    "cond": "Overcast",
     "wind": "W 5 mph",
-    "humidity": 69,
-    "obs": "4 Dec 17:51 pm EST"
+    "humidity": 81,
+    "obs": "4 Dec 20:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 56,
-     "text": "Rain between 7pm and 4am.  Low around 56. East wind 7 to 11 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain, mainly between 10pm and 4am.  Low around 56. East wind 7 to 11 mph becoming southwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Saturday",
@@ -741,7 +784,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -821,7 +864,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "goodnews": []
  },
  {
@@ -832,14 +875,32 @@
   },
   "local": [
    {
+    "h": "Class action challenges warrantless ICE arrests in WA",
+    "b": "A new lawsuit challenges DHS's practice of arresting immigrants without a lawful warrant.",
+    "date": "2026-12-04",
+    "publisher": "KUOW",
+    "title": "‘Illegal arrests’ at center of new WA class action lawsuit against mass deportation",
+    "url": "https://www.kuow.org/immigration/2026-12-04/illegal-arrests-at-center-of-new-wa-class-action-lawsuit-against-mass-deportation",
+    "published": "2026-12-05T01:37:43Z",
+    "updated": "2026-12-05T01:37:43Z",
+    "gathered": "2026-12-05T02:35:42Z"
+   },
+   {
+    "h": "Wing Luke restores historic bean sprout family home",
+    "b": "The museum restored the Chinatown-International District home where the Eng family grew bean sprouts for local restaurants.",
+    "date": "2026-12-04",
+    "publisher": "KUOW",
+    "title": "Need bean sprouts? Wing Luke preserves historic CID home that supplied Seattle restaurants",
+    "url": "https://www.kuow.org/history/2026-12-04/need-bean-sprouts-wing-luke-preserves-historic-cid-home-that-supplied-seattle-restaurants",
+    "published": "2026-12-04T23:57:03Z",
+    "updated": "2026-12-05T00:22:36Z",
+    "gathered": "2026-12-05T02:35:42Z"
+   },
+   {
     "h": "Seattle weighs discount on affordable housing fee",
     "b": "The city is considering cutting MHA fees developers pay toward affordable housing as apartment construction stalls.",
     "date": "2026-12-04",
-    "publisher": "KUOW",
-    "title": "Seattle could give developers a discount on affordable housing fee",
     "url": "https://www.kuow.org/governing/2026-12-04/seattle-could-give-developers-a-discount-on-affordable-housing-fee",
-    "published": "2026-12-04T16:45:29Z",
-    "updated": "2026-12-04T17:22:43Z",
     "gathered": "2026-12-04T19:50:16Z"
    },
    {
@@ -866,11 +927,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 49,
+    "temp": 48,
     "cond": "Overcast",
-    "wind": "Calm",
-    "humidity": 79,
-    "obs": "04 Dec 02:53 PM PST"
+    "wind": "SSE 4 mph",
+    "humidity": 81,
+    "obs": "04 Dec 05:50 PM PST"
    },
    "periods": [
     {
@@ -923,7 +984,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T02:12:00Z",
+  "updatedAt": "2026-12-05T05:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
