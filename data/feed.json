@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T20:11:00Z",
+ "updatedAt": "2026-12-05T23:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -30,8 +30,6 @@
    "b": "Speaking at the Doha Forum, Iran's foreign minister said negotiations offer the only way forward and distrust of Washington is the biggest obstacle.",
    "date": "2026-12-05",
    "place": "Doha, Qatar",
-   "publisher": "Al Jazeera",
-   "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
    "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
    "gathered": "2026-12-05T17:11:34Z"
   },
@@ -60,8 +58,6 @@
    "b": "More than 4,000 people were affected as storms flooded 12 camps; Gaza's Government Media Office urged pressure on Israel to allow shelter aid.",
    "date": "2026-12-05",
    "place": "Gaza",
-   "publisher": "Al Jazeera",
-   "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
    "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
    "gathered": "2026-12-05T12:27:08Z"
   },
@@ -87,15 +83,24 @@
  ],
  "national": [
   {
+   "h": "Army executes Fort Hood gunman Nidal Hasan",
+   "b": "Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad at the Texas base.",
+   "date": "2026-12-05",
+   "more": [
+    "It was the US military's first execution since 1961 and its first use of a firing squad since 1945."
+   ],
+   "place": "Fort Hood, Texas",
+   "publisher": "Al Jazeera",
+   "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+   "gathered": "2026-12-05T20:48:06Z"
+  },
+  {
    "h": "Cities brace for Medicaid work rules with disaster plans",
    "b": "Boston set up an incident command response to help residents with Medicaid work requirements that start Jan. 1.",
    "date": "2026-12-05",
    "place": "Boston, Massachusetts",
-   "publisher": "KUOW",
-   "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
    "url": "https://www.kuow.org/npr-news/2026-12-05/this-is-an-emergency-cities-brace-for-medicaid-cuts-with-disaster-plans",
-   "published": "2026-12-05T10:00:00Z",
-   "updated": "2026-12-05T10:32:18Z",
    "gathered": "2026-12-05T12:27:08Z"
   },
   {
@@ -146,17 +151,6 @@
    "gathered": "2026-12-04T23:11:36Z"
   },
   {
-   "h": "Supreme Court won't halt Fort Hood shooter's execution",
-   "b": "The court refused to stop the firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood in 2009.",
-   "date": "2026-12-04",
-   "more": [
-    "The military is scheduled to carry out its first execution since 1961 on Saturday."
-   ],
-   "place": "Fort Hood, Texas",
-   "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
-   "gathered": "2026-12-04T20:11:55Z"
-  },
-  {
    "h": "Judge frees Princeton researcher from ICE detention",
    "b": "A federal judge ordered Chinese neuroscience researcher Eva Yi Xie released and barred officials from re-detaining her while her asylum case is pending.",
    "date": "2026-12-04",
@@ -166,6 +160,17 @@
   }
  ],
  "politics": [
+  {
+   "h": "Democrats seek Iran war limits in funding talks",
+   "b": "Democrats are pressing for restrictions on military funding as Republicans need their Senate votes to avoid a shutdown after Friday.",
+   "date": "2026-12-05",
+   "publisher": "WABE",
+   "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+   "url": "https://www.wabe.org/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/",
+   "published": "2026-12-05T20:27:47Z",
+   "updated": "2026-12-05T20:27:51Z",
+   "gathered": "2026-12-05T20:48:06Z"
+  },
   {
    "h": "Trump names Mike Waltz White House press secretary",
    "b": "The UN ambassador is expected to start January 1 as the third press secretary of Trump's second term.",
@@ -226,19 +231,20 @@
    ],
    "url": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
    "gathered": "2026-12-04T23:11:36Z"
-  },
-  {
-   "h": "Trump won't say if he'll sign new Epstein files bill",
-   "b": "President Trump declined to say whether he will sign a bill forcing the Justice Department to release more Epstein files.",
-   "date": "2026-12-04",
-   "more": [
-    "The bill would let survivors sue the attorney general for withholding or delaying the files."
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
-   "gathered": "2026-12-04T19:50:16Z"
   }
  ],
  "international": [
+  {
+   "h": "Eisenkot races deadline to form Israeli government",
+   "b": "His mandate to form a coalition that would unseat Netanyahu expires Sunday at midnight; Israeli media say he plans to tell the president he has a government.",
+   "date": "2026-12-05",
+   "place": "Jerusalem, Israel",
+   "tz": "Asia/Jerusalem",
+   "publisher": "Al Jazeera",
+   "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+   "gathered": "2026-12-05T20:48:06Z"
+  },
   {
    "h": "Brazil court weighs law that could cut Bolsonaro sentence",
    "b": "Five of 10 Supreme Court justices backed a law changing how coup-related sentences are calculated; six votes are needed.",
@@ -259,8 +265,6 @@
    "date": "2026-12-05",
    "place": "Banjul, The Gambia",
    "tz": "Africa/Banjul",
-   "publisher": "Al Jazeera",
-   "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
    "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
    "gathered": "2026-12-05T12:27:08Z"
   },
@@ -321,18 +325,6 @@
    "tz": "America/Havana",
    "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
    "gathered": "2026-12-04T23:11:36Z"
-  },
-  {
-   "h": "Eisenkot's party insists Netanyahu must go",
-   "b": "Gadi Eisenkot's party rejected caretaker PM Benjamin Netanyahu's concessions in his latest attempt to form a coalition.",
-   "date": "2026-12-04",
-   "more": [
-    "Netanyahu offered a state inquiry into the October 7 attacks and a freeze on his judicial reforms."
-   ],
-   "place": "Jerusalem, Israel",
-   "tz": "Asia/Jerusalem",
-   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
-   "gathered": "2026-12-04T19:50:16Z"
   }
  ],
  "business": [
@@ -376,6 +368,16 @@
  ],
  "science": [
   {
+   "h": "New NIH-linked papers question glyphosate safety",
+   "b": "Papers from scientists affiliated with the National Institutes of Health take a more skeptical view of the weed killer regulators have deemed safe.",
+   "date": "2026-12-05",
+   "publisher": "PBS NewsHour",
+   "title": "Does this weed killer cause cancer? Answering questions on glyphosate after new scientific reports",
+   "url": "https://www.pbs.org/newshour/health/does-this-weed-killer-cause-cancer-answering-questions-on-glyphosate-after-new-scientific-reports",
+   "published": "2026-12-05T19:12:06Z",
+   "gathered": "2026-12-05T20:48:06Z"
+  },
+  {
    "h": "Renewable energy keeps growing despite failed climate talks",
    "b": "Experts say cheap solar is driving a renewables boom even after the COP31 summit in Turkey ended without a deal on fossil fuels.",
    "date": "2026-12-04",
@@ -401,11 +403,18 @@
  ],
  "sports": [
   {
+   "h": "NFL teams reportedly interested in Bill Belichick",
+   "b": "Multiple teams have reached out about a 2027 return for the eight-time Super Bowl champion, though there is no current vacancy.",
+   "date": "2026-12-05",
+   "publisher": "CBS Sports",
+   "title": "NFL teams have reportedly expressed interest in Bill Belichick: Where former Pats HC could land",
+   "url": "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/",
+   "gathered": "2026-12-05T20:48:06Z"
+  },
+  {
    "h": "Utah QB Devon Dampier makes Heisman case",
    "b": "Dampier led a 19-point comeback in the Big 12 title game, capping Utah's undefeated season.",
    "date": "2026-12-05",
-   "publisher": "CBS Sports",
-   "title": "Devon Dampier for Heisman? Utah quarterback makes emphatic case with historic Big 12 title game performance",
    "url": "https://www.cbssports.com/college-football/news/devon-dampier-heisman-trophy-utah-big-12-championship-jeremiah-smith/",
    "gathered": "2026-12-05T17:11:34Z"
   },
@@ -452,13 +461,6 @@
    "date": "2026-12-04",
    "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
    "gathered": "2026-12-04T14:12:31Z"
-  },
-  {
-   "h": "Rams' Myles Garrett exits with hamstring injury",
-   "b": "Rams pass rusher Myles Garrett left Thursday night's loss to the Chiefs in the third quarter with a hamstring injury.",
-   "date": "2026-12-04",
-   "url": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/",
-   "gathered": "2026-12-04T11:14:17Z"
   }
  ],
  "goodnews": [
@@ -476,6 +478,16 @@
  ],
  "local": [
   {
+   "h": "Brooklyn arts fest Press Play canceled",
+   "b": "Organizers canceled the fair after venue Pioneer Works hosted a holiday party for Palantir employees.",
+   "date": "2026-12-05",
+   "publisher": "Gothamist",
+   "title": "Brooklyn arts fest 'Press Play' canceled after fallout from Pioneer Works’ Palantir party",
+   "url": "https://gothamist.com/news/brooklyn-arts-fest-press-play-canceled-after-fallout-from-pioneer-works-palantir-party",
+   "published": "2026-12-05T19:07:34Z",
+   "gathered": "2026-12-05T20:48:06Z"
+  },
+  {
    "h": "Mangione asks for 25-year sentence",
    "b": "Luigi Mangione's lawyers argue chronic back pain drove him to kill UnitedHealthcare CEO Brian Thompson, in an 81-page sentencing memo.",
    "date": "2026-12-05",
@@ -486,6 +498,7 @@
    "title": "Luigi Mangione asks for 25-year sentence; lawyers argue chronic pain drove him to kill",
    "url": "https://gothamist.com/news/luigi-mangione-asks-for-25-years-attorneys-argue-chronic-pain-drove-him-to-kill",
    "published": "2026-12-05T13:54:00Z",
+   "updated": "2026-12-05T17:10:00Z",
    "gathered": "2026-12-05T14:11:42Z"
   },
   {
@@ -537,8 +550,7 @@
    "publisher": "Gothamist",
    "title": "Subway fire at MTA construction site in Brooklyn leaves 2 workers injured",
    "url": "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
-   "published": "2026-12-04T19:27:00Z",
-   "updated": "2026-12-04T21:39:00Z",
+   "published": "2026-12-04T21:39:00Z",
    "gathered": "2026-12-04T19:50:16Z"
   },
   {
@@ -550,62 +562,52 @@
    "url": "https://gothamist.com/news/nycha-ceo-announces-resignation-leaving-vacancy-atop-nations-largest-public-housing-agency",
    "published": "2026-12-04T19:49:21Z",
    "gathered": "2026-12-04T19:50:16Z"
-  },
-  {
-   "h": "NYPD fires officer who choked girlfriend",
-   "b": "Commissioner Jessica Tisch fired Officer Travis Grant after a disciplinary judge found he choked his girlfriend and later broke her nose.",
-   "date": "2026-12-04",
-   "publisher": "Gothamist",
-   "title": "NYPD fires officer after disciplinary judge finds he choked girlfriend, broke her nose",
-   "url": "https://gothamist.com/news/nypd-fires-officer-after-disciplinary-judge-finds-he-choked-girlfriend-broke-her-nose",
-   "published": "2026-12-04T13:00:58Z",
-   "gathered": "2026-12-04T14:12:31Z"
   }
  ],
  "weather": {
   "now": {
-   "temp": 62,
-   "cond": "Fair",
-   "wind": "W 5 mph",
-   "humidity": 73,
-   "obs": "5 Dec 11:51 am EST"
+   "temp": 66,
+   "cond": "Mostly Cloudy",
+   "wind": "NW 8 mph",
+   "humidity": 61,
+   "obs": "5 Dec 14:51 pm EST"
   },
   "periods": [
-   {
-    "name": "This Afternoon",
-    "kind": "high",
-    "temp": 65,
-    "text": "Partly sunny, with a high near 65. West wind around 15 mph, with gusts as high as 25 mph."
-   },
    {
     "name": "Tonight",
     "kind": "low",
     "temp": 47,
-    "text": "Mostly cloudy, with a low around 47. Northwest wind 13 to 18 mph becoming northeast after midnight."
+    "text": "Mostly cloudy, with a low around 47. Northwest wind 10 to 14 mph becoming northeast after midnight."
    },
    {
     "name": "Sunday",
     "kind": "high",
-    "temp": 59,
-    "text": "Increasing clouds, with a high near 59. East wind 11 to 14 mph."
+    "temp": 57,
+    "text": "Increasing clouds, with a high near 57. East wind 10 to 14 mph."
    },
    {
     "name": "Sunday Night",
     "kind": "low",
-    "temp": 55,
-    "text": "Showers.  Patchy fog after 1am. Temperature rising to around 63 by 5am. Windy, with a southeast wind 16 to 26 mph, with gusts as high as 37 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+    "temp": 56,
+    "text": "Rain after 10pm.  Temperature rising to around 63 by 5am. Breezy, with an east wind 15 to 25 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Monday",
     "kind": "high",
-    "temp": 64,
-    "text": "A 50 percent chance of showers before 1pm.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 54 by 5pm. Breezy, with a southwest wind 21 to 24 mph becoming northwest in the afternoon. Winds could gust as high as 38 mph."
+    "temp": 65,
+    "text": "A 40 percent chance of rain before 1pm.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 54 by 5pm. Breezy, with a southwest wind around 21 mph becoming northwest in the afternoon. Winds could gust as high as 31 mph."
    },
    {
     "name": "Monday Night",
     "kind": "low",
     "temp": 43,
-    "text": "Mostly clear, with a low around 43. Breezy."
+    "text": "Mostly clear, with a low around 43. Northwest wind 10 to 17 mph."
+   },
+   {
+    "name": "Tuesday",
+    "kind": "high",
+    "temp": 48,
+    "text": "Sunny, with a high near 48."
    }
   ]
  },
