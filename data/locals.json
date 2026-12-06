@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -105,17 +105,11 @@
    "now": {
     "temp": 42,
     "cond": "Overcast",
-    "wind": "E 9 mph",
+    "wind": "E 10 mph",
     "humidity": 71,
-    "obs": "6 Dec 13:54 pm EST"
+    "obs": "6 Dec 14:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 46,
-     "text": "Mostly cloudy, with a high near 46. Southeast wind around 8 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -145,6 +139,12 @@
      "kind": "low",
      "temp": 32,
      "text": "Mostly clear, with a low around 32. Southwest wind around 6 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 48,
+     "text": "Sunny, with a high near 48. West wind 5 to 10 mph."
     }
    ]
   },
@@ -160,7 +160,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -197,17 +197,17 @@
   "weather": {
    "now": {
     "temp": 50,
-    "cond": "Rain Fog/Mist",
+    "cond": "Light Rain Fog/Mist",
     "wind": "N 15 mph",
-    "humidity": 96,
-    "obs": "6 Dec 12:53 pm CST"
+    "humidity": 93,
+    "obs": "6 Dec 13:53 pm CST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 53,
-     "text": "Rain.  High near 53. Breezy, with a north wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  High near 53. Breezy, with a north wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
@@ -253,7 +253,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -266,18 +266,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 26,
-    "cond": "Light Snow Fog/Mist",
-    "wind": "N 5 mph",
-    "humidity": 88,
-    "obs": "6 Dec 10:58 am MST"
+    "temp": 27,
+    "cond": "Mostly Cloudy",
+    "wind": "Calm",
+    "humidity": 84,
+    "obs": "6 Dec 11:58 am MST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 35,
-     "text": "A 30 percent chance of snow before 2pm.  Mostly cloudy, with a temperature falling to around 32 by 5pm. Light and variable wind.  Total daytime snow accumulation of 1 to 3 inches possible."
+     "text": "A 30 percent chance of snow before 2pm.  Mostly cloudy, with a high near 35. Light and variable wind.  Total daytime snow accumulation of 1 to 3 inches possible."
     },
     {
      "name": "Tonight",
@@ -323,7 +323,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -397,14 +397,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 65,
-    "wind": "SE 3 mph",
-    "humidity": 35,
-    "obs": "06 Dec 11:25 AM PST"
+    "temp": 66,
+    "wind": "SSE 2 mph",
+    "humidity": 34,
+    "obs": "06 Dec 11:55 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 65,
      "text": "Sunny, with a high near 65. North wind around 5 mph."
@@ -453,7 +453,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -464,6 +464,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Feds move to buy Delaney Hall detention center",
+    "b": "DHS is moving to purchase the Newark immigration detention center from its private operator, property records show.",
+    "date": "2026-12-06",
+    "publisher": "Gothamist",
+    "title": "Feds look to buy the Delaney Hall detention center in NJ",
+    "url": "https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj",
+    "published": "2026-12-06T19:47:56Z",
+    "gathered": "2026-12-06T20:11:55Z"
+   },
    {
     "h": "Mamdani taps Sherene Crawford for criminal justice office",
     "b": "The post is key to the mayor's plans to close Rikers Island.",
@@ -534,22 +544,15 @@
    "now": {
     "temp": 47,
     "cond": "Overcast",
-    "wind": "ENE 10 mph",
     "humidity": 71,
-    "obs": "6 Dec 13:51 pm EST"
+    "obs": "6 Dec 14:51 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Cloudy, with a steady temperature around 49. East wind around 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 51,
-     "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 18 to 28 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+     "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 17 to 22 mph becoming southeast 23 to 28 mph after midnight.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
     },
     {
      "name": "Monday",
@@ -573,7 +576,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 42,
-     "text": "Mostly clear, with a low around 42."
+     "text": "Mostly clear, with a low around 42. Southwest wind around 11 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 51,
+     "text": "Sunny, with a high near 51."
     }
    ]
   },
@@ -589,7 +598,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -657,7 +666,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "goodnews": []
  },
  {
@@ -670,14 +679,14 @@
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Partly Cloudy",
-    "wind": "SE 4 mph",
-    "humidity": 96,
-    "obs": "06 Dec 11:26 AM PST"
+    "cond": "Mostly Cloudy",
+    "wind": "SSE 6 mph",
+    "humidity": 92,
+    "obs": "06 Dec 11:53 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 49,
      "text": "Partly sunny, with a high near 49. South wind 3 to 5 mph."
@@ -726,7 +735,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T20:11:00Z",
+  "updatedAt": "2026-12-06T23:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }

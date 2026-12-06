@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T20:11:00Z",
+ "updatedAt": "2026-12-06T23:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -390,6 +390,16 @@
  "goodnews": [],
  "local": [
   {
+   "h": "Feds move to buy Delaney Hall detention center",
+   "b": "DHS is moving to purchase the Newark immigration detention center from its private operator, property records show.",
+   "date": "2026-12-06",
+   "publisher": "Gothamist",
+   "title": "Feds look to buy the Delaney Hall detention center in NJ",
+   "url": "https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj",
+   "published": "2026-12-06T19:47:56Z",
+   "gathered": "2026-12-06T20:11:55Z"
+  },
+  {
    "h": "Mamdani taps Sherene Crawford for criminal justice office",
    "b": "The post is key to the mayor's plans to close Rikers Island.",
    "date": "2026-12-06",
@@ -459,22 +469,15 @@
   "now": {
    "temp": 47,
    "cond": "Overcast",
-   "wind": "ENE 10 mph",
    "humidity": 71,
-   "obs": "6 Dec 13:51 pm EST"
+   "obs": "6 Dec 14:51 pm EST"
   },
   "periods": [
-   {
-    "name": "This Afternoon",
-    "kind": "high",
-    "temp": 49,
-    "text": "Cloudy, with a steady temperature around 49. East wind around 15 mph."
-   },
    {
     "name": "Tonight",
     "kind": "low",
     "temp": 51,
-    "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 18 to 28 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+    "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 17 to 22 mph becoming southeast 23 to 28 mph after midnight.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
    },
    {
     "name": "Monday",
@@ -498,7 +501,13 @@
     "name": "Tuesday Night",
     "kind": "low",
     "temp": 42,
-    "text": "Mostly clear, with a low around 42."
+    "text": "Mostly clear, with a low around 42. Southwest wind around 11 mph."
+   },
+   {
+    "name": "Wednesday",
+    "kind": "high",
+    "temp": 51,
+    "text": "Sunny, with a high near 51."
    }
   ]
  },
