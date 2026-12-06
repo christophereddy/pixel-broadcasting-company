@@ -5,62 +5,33 @@
    "short": "ATL",
    "tz": "America/New_York"
   },
-  "local": [
-   {
-    "h": "About half of Georgia students ready on new English tests",
-    "b": "Between 46% and 53% of students scored proficient or better on the redesigned Georgia Milestones English tests.",
-    "date": "2026-12-04",
-    "publisher": "WABE",
-    "title": "English test scores show half of GA students ready for next grade",
-    "url": "https://www.wabe.org/scores-on-new-english-tests-show-about-half-of-georgia-students-ready-for-next-grade/",
-    "published": "2026-12-04T20:28:44Z",
-    "updated": "2026-12-04T20:28:47Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Tyler Perry accusers drop sexual assault suits",
-    "b": "Two actors' lawsuits against the Atlanta film mogul were dismissed at their request.",
-    "date": "2026-12-04",
-    "publisher": "WABE",
-    "title": "Accusers end their sexual assault claims against Atlanta film mogul Tyler Perry",
-    "url": "https://www.wabe.org/accusers-end-their-sexual-assault-claims-against-atlanta-film-mogul-tyler-perry/",
-    "published": "2026-12-04T00:22:55Z",
-    "updated": "2026-12-04T00:25:59Z",
-    "gathered": "2026-12-04T02:15:01Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 78,
-    "cond": "Partly Cloudy",
-    "wind": "WNW 12 mph",
-    "humidity": 50,
-    "obs": "5 Dec 14:52 pm EST"
+    "temp": 74,
+    "cond": "A Few Clouds",
+    "wind": "NNW 6 mph",
+    "humidity": 60,
+    "obs": "5 Dec 17:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 75,
-     "text": "Mostly sunny, with a high near 75. West wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 59,
-     "text": "Mostly cloudy, with a low around 59. Calm wind becoming southeast around 5 mph."
+     "text": "Partly cloudy, with a low around 59. Calm wind becoming southeast around 5 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 74,
-     "text": "Showers and thunderstorms likely, then showers and possibly a thunderstorm after 3pm.  High near 74. South wind 5 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
+     "text": "Showers and thunderstorms likely, then showers and possibly a thunderstorm after 3pm.  High near 74. Southeast wind 5 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 61,
-     "text": "Showers and thunderstorms.  Low around 61. South wind 10 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 90%."
+     "text": "Showers and thunderstorms.  Low around 61. South wind 10 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Monday",
@@ -72,7 +43,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 45,
-     "text": "Mostly clear, with a low around 45."
+     "text": "Mostly clear, with a low around 45. Northwest wind around 5 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 61,
+     "text": "Sunny, with a high near 61."
     }
    ]
   },
@@ -88,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -98,90 +75,21 @@
    "short": "BOS",
    "tz": "America/New_York"
   },
-  "local": [
-   {
-    "h": "Boston Fleet opens first season in the city",
-    "b": "The PWHL team begins its fourth season, playing home games in Boston proper for the first time.",
-    "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "It’s the Fleet’s first season in Boston. Here’s what to know about the team",
-    "url": "https://www.wbur.org/news/2026/12/04/boston-fleet-season-preview-home-opener-ottawa-charge",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Lawmakers urge MBTA to keep Keolis on commuter rail",
-    "b": "Three Boston lawmakers along the Fairmount Line also want faster plans for zero-emission service on the corridor.",
-    "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Lawmakers urge MBTA to retain Keolis, expedite Fairmount Line electrification",
-    "url": "https://www.wbur.org/news/2026/12/04/lawmakers-urge-mbta-to-retain-keolis-expedite-fairmount-line-electrification",
-    "gathered": "2026-12-04T20:11:55Z"
-   },
-   {
-    "h": "Landlord seeks nonprofit operator for Norwood Hospital",
-    "b": "Facing a possible state seizure, Medical Properties Trust hired Kaufman Hall to find an operator for the hospital.",
-    "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Landlord seeking nonprofit operator for Norwood Hospital",
-    "url": "https://www.wbur.org/news/2026/12/04/landlord-seeking-nonprofit-operator-for-norwood-hospital",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "Climate change tied to caterpillar decline",
-    "b": "Dartmouth researchers linked falling forest caterpillar populations in New England to heavier rainfall from climate change.",
-    "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Caterpillar populations are declining across New England. Scientists say climate change is to blame",
-    "url": "https://www.wbur.org/news/2026/12/04/caterpillar-new-england-decline-climate-change-dartmouth",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "Middle-class residents can apply for heating oil help",
-    "b": "Massachusetts households earning up to the state's median income can now apply for help paying for home heating oil this winter.",
-    "date": "2026-12-04",
-    "url": "https://www.wbur.org/news/2026/12/04/massachusetts-middle-class-heating-assistance-application",
-    "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "Hewins wins House seat after recount",
-    "b": "After a recount in Middleborough, Democrat Sarah Hewins won the House seat for Wareham, Carver and part of Middleborough.",
-    "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "With recounts done, Hewins wins House seat for Wareham, Carver, Middleborough",
-    "url": "https://www.wbur.org/news/2026/12/04/hewins-wins-gaskey-recount-plymouth-second",
-    "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "Boston homeowners face 8.3% property tax rise",
-    "b": "The average single-family tax bill will rise about $570 next year, smaller than the past two years' double-digit increases, city officials said.",
-    "date": "2026-12-04",
-    "publisher": "WBUR",
-    "title": "Boston homeowners will pay 8.3% more in property taxes next year",
-    "url": "https://www.wbur.org/news/2026/12/04/boston-homeowners-property-taxes-commercial-property",
-    "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "Chinese adoptee artists share histories in exhibit",
-    "b": "A new exhibit at the Pao Arts Center in Chinatown features nine artists adopted from China tracing their identities.",
-    "date": "2026-12-04",
-    "url": "https://www.wbur.org/news/2026/12/04/chinese-adoptee-artists-pao-arts-center",
-    "gathered": "2026-12-04T11:14:17Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 63,
-    "cond": "Partly Cloudy and Breezy",
-    "wind": "W 21 mph, gusts to 29 mph",
-    "humidity": 60,
-    "obs": "5 Dec 14:54 pm EST"
+    "temp": 57,
+    "cond": "Mostly Cloudy",
+    "wind": "NNW 16 mph, gusts to 28 mph",
+    "humidity": 67,
+    "obs": "5 Dec 17:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 37,
-     "text": "Partly cloudy, with a low around 37. Northwest wind 7 to 10 mph becoming north after midnight. Winds could gust as high as 29 mph."
+     "text": "Partly cloudy, with a low around 37. North wind 7 to 10 mph, with gusts as high as 29 mph."
     },
     {
      "name": "Sunday",
@@ -227,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -259,98 +167,40 @@
     "published": "2026-12-05T11:30:00Z",
     "updated": "2026-12-05T11:30:12Z",
     "gathered": "2026-12-05T12:27:08Z"
-   },
-   {
-    "h": "CPS lays off 105 teachers, 26 assistant principals",
-    "b": "The cuts follow the end of the fall legislative session without more state school funding.",
-    "date": "2026-12-04",
-    "publisher": "WBEZ",
-    "title": "CPS lays off 105 teachers, 26 APs as legislative session ends without more state funds for education",
-    "url": "https://www.wbez.org/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
-    "published": "2026-12-04T23:20:52Z",
-    "updated": "2026-12-04T23:20:52Z",
-    "gathered": "2026-12-05T02:35:42Z"
-   },
-   {
-    "h": "Johnson's ballot petitions still under challenge",
-    "b": "An objector's attorney says next week's review could push Mayor Johnson below the signature threshold; Johnson calls the challenge silly.",
-    "date": "2026-12-04",
-    "publisher": "WBEZ",
-    "title": "It's still not clear whether Mayor Johnson will survive a major campaign petition challenge",
-    "url": "https://www.wbez.org/government-politics/elections/2026/12/04/mayor-brandon-johnson-petition-signature-challenges-chicago-mayoral-campaign",
-    "published": "2026-12-04T21:05:42Z",
-    "updated": "2026-12-04T21:05:42Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Grant Achatz's Next restaurant to close in 2027",
-    "b": "After 16 years and 43 themed menus, the West Loop restaurant will serve a final season of three themes.",
-    "date": "2026-12-04",
-    "publisher": "WBEZ",
-    "title": "Grant Achatz to close pioneering Chicago restaurant Next in December 2027",
-    "url": "https://www.wbez.org/food-drink/2026/12/04/grant-achatz-chicago-restaurant-next-alinea-group-close-december-2027",
-    "published": "2026-12-04T21:19:49Z",
-    "updated": "2026-12-04T21:19:49Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "D'Amato's Bakery fails health inspection",
-    "b": "An inspector reported seeing two large dogs licking breads at the West Town bakery, sparking online debate.",
-    "date": "2026-12-04",
-    "url": "https://www.wbez.org/food-drink/2026/12/04/damatos-bakery-city-health-inspection-dogs-restaurants-reddit-debate",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "Fewer full-service grocers on South, West sides",
-    "b": "A WBEZ and Sun-Times analysis found grocery access worsened, with Save A Lot's closures adding more than 31,300 residents living over a mile from a major grocer.",
-    "date": "2026-12-04",
-    "url": "https://www.wbez.org/business/2026/12/04/south-west-sides-full-service-grocers-supermarkets-food-desert-worse",
-    "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "DePaul's first downtown tower recommended for landmark status",
-    "b": "The landmarks commission voted unanimously for the 17-story Gothic building at 70 E. Lake St., slated for residential conversion.",
-    "date": "2026-12-04",
-    "publisher": "WBEZ",
-    "title": "DePaul's first downtown home heads for landmark status",
-    "url": "https://www.wbez.org/architecture/2026/12/03/depaul-first-downtown-home-landmark-status",
-    "published": "2026-12-04T00:02:05Z",
-    "updated": "2026-12-04T00:02:05Z",
-    "gathered": "2026-12-04T02:15:01Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 52,
     "cond": "Overcast",
-    "wind": "W 5 mph",
-    "humidity": 93,
-    "obs": "5 Dec 13:53 pm CST"
+    "wind": "W 7 mph",
+    "humidity": 83,
+    "obs": "5 Dec 16:53 pm CST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
-     "temp": 54,
-     "text": "A slight chance of drizzle after 4pm.  Patchy fog.  Otherwise, mostly cloudy, with a high near 54. West southwest wind around 5 mph."
+     "temp": 49,
+     "text": "A slight chance of drizzle.  Patchy fog.  Otherwise, cloudy, with a steady temperature around 49. South southwest wind around 5 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 48,
-     "text": "A slight chance of drizzle after 5am.  Patchy fog after 9pm.  Otherwise, mostly cloudy, with a low around 48. South southeast wind around 5 mph becoming calm."
+     "temp": 46,
+     "text": "A slight chance of drizzle after 5am.  Patchy fog after 9pm.  Otherwise, cloudy, with a low around 46. South southeast wind around 5 mph becoming calm."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 51,
-     "text": "Rain, mainly after 7am.  Patchy fog before 9am. High near 51. Breezy, with an east southeast wind 5 to 10 mph becoming north northwest 15 to 20 mph in the afternoon. Winds could gust as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "temp": 50,
+     "text": "Rain, mainly after 7am.  Patchy fog before 9am. High near 50. Breezy, with an east southeast wind 5 to 10 mph becoming north northwest 15 to 20 mph in the afternoon. Winds could gust as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 32,
-     "text": "Rain likely, mainly before 11pm.  Mostly cloudy, with a low around 32. Breezy, with a northwest wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 60%."
+     "temp": 33,
+     "text": "Rain likely, mainly before 11pm.  Cloudy, with a low around 33. Breezy, with a northwest wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 60%."
     },
     {
      "name": "Monday",
@@ -378,7 +228,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -388,62 +238,21 @@
    "short": "DEN",
    "tz": "America/Denver"
   },
-  "local": [
-   {
-    "h": "Big winter storm to hit Denver this weekend",
-    "b": "Denverite says rain will come first, then snow.",
-    "date": "2026-12-04",
-    "publisher": "Denverite",
-    "title": "Oh, snow! A big winter storm will slam the metro this weekend",
-    "url": "https://denverite.com/2026/12/04/denver-weekend-snow-winter-storm/",
-    "published": "2026-12-04T22:46:35Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "La Lotería reopens after ICE detains chef",
-    "b": "The family of chef Edgar Silvestre is asking the community to stop by for food.",
-    "date": "2026-12-04",
-    "publisher": "Denverite",
-    "title": "‘Hang in there, my friend’: La Lotería reopens after immigration agents detain chef",
-    "url": "https://denverite.com/2026/12/04/la-loteria-reopens-ice-detains-chef/",
-    "published": "2026-12-04T23:10:33Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Denver DMVs now closed on Fridays",
-    "b": "The city is urging residents to use online services or kiosks instead.",
-    "date": "2026-12-04",
-    "publisher": "Denverite",
-    "title": "Denver DMVs are now closed on Fridays",
-    "url": "https://denverite.com/2026/12/04/denver-dmvs-closed-fridays/",
-    "published": "2026-12-04T21:30:11Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Denver debates parking for new Broncos stadium",
-    "b": "The team and city hope to avoid a \"sea of parking,\" at least in the long run.",
-    "date": "2026-12-04",
-    "publisher": "Denverite",
-    "title": "How much parking does the new Broncos stadium need? The city is already debating it",
-    "url": "https://denverite.com/2026/12/03/new-broncos-stadium-parking-zoning/",
-    "published": "2026-12-04T00:16:34Z",
-    "gathered": "2026-12-04T02:15:01Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Fog",
-    "wind": "NNW 10 mph",
-    "humidity": 96,
-    "obs": "5 Dec 12:58 pm MST"
+    "temp": 35,
+    "cond": "Overcast",
+    "wind": "NNW 12 mph",
+    "humidity": 93,
+    "obs": "5 Dec 15:58 pm MST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 41,
-     "text": "Snow likely, possibly mixed with rain.  Mostly cloudy, with a high near 41. North wind 8 to 10 mph, with gusts as high as 18 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of less than a half inch possible."
+     "text": "Snow likely, possibly mixed with rain.  Cloudy, with a high near 41. North wind around 10 mph, with gusts as high as 18 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Tonight",
@@ -489,7 +298,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -542,56 +351,21 @@
     "url": "https://laist.com/news/politics/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
     "published": "2026-12-05T02:25:37Z",
     "gathered": "2026-12-05T02:35:42Z"
-   },
-   {
-    "h": "OC mental health campus in Irvine opens to patients",
-    "b": "The nearly $100 million behavioral health campus will offer mental health and substance use services after a two-year legal fight.",
-    "date": "2026-12-04",
-    "url": "https://laist.com/news/health/orange-county-mental-health-campus-irvine-opens",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Cal State faculty set Feb. 1 strike date",
-    "b": "The union for about 29,000 CSU faculty says it will strike indefinitely if no new contract is reached.",
-    "date": "2026-12-04",
-    "publisher": "LAist",
-    "title": "Cal State faculty say strike begins February 1 if there’s no new contract",
-    "url": "https://laist.com/news/education/cal-state-faculty-say-strike-begins-february-1",
-    "published": "2026-12-04T20:45:49Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "FAA to keep John Wayne's name on aviation maps",
-    "b": "Transportation Secretary Sean Duffy said John Wayne's name will stay on federal charts after Orange County renamed the airport.",
-    "date": "2026-12-04",
-    "url": "https://laist.com/news/transportation/trump-administration-john-wayne-airport-push-back",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "Shelter hotline callers waited up to 5 hours in storm",
-    "b": "211LA's winter shelter hotline took 5,000 calls in the 48 hours before and during this week's storm.",
-    "date": "2026-12-04",
-    "publisher": "LAist",
-    "title": "Unhoused callers to 211LA shelter hotline waited up to 5 hours for help during winter storm",
-    "url": "https://laist.com/news/housing-homelessness/unhoused-callers-211-la-shelter-hotline-wait-times-winter-storm",
-    "published": "2026-12-04T18:25:17Z",
-    "updated": "2026-12-05T02:14:45Z",
-    "gathered": "2026-12-04T19:50:16Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 64,
-    "wind": "S 2 mph",
-    "humidity": 32,
-    "obs": "05 Dec 12:20 PM PST"
+    "temp": 63,
+    "wind": "Calm",
+    "humidity": 34,
+    "obs": "05 Dec 02:55 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 64,
-     "text": "Increasing clouds, with a high near 64. North northeast wind around 5 mph becoming west northwest."
+     "text": "Sunny early, then becoming partly sunny, with a high near 64. West northwest wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -637,7 +411,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -648,6 +422,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Thousands rally for Brooklyn subway attack victim",
+    "b": "Crowds gathered at Cadman Plaza to remember chef Jie Cai Liang, who died after teens beat him on a subway platform.",
+    "date": "2026-12-05",
+    "publisher": "Gothamist",
+    "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
+    "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+    "published": "2026-12-05T21:21:00Z",
+    "gathered": "2026-12-05T23:11:36Z"
+   },
    {
     "h": "Brooklyn arts fest Press Play canceled",
     "b": "Organizers canceled the fair after venue Pioneer Works hosted a holiday party for Palantir employees.",
@@ -671,77 +455,15 @@
     "published": "2026-12-05T13:54:00Z",
     "updated": "2026-12-05T17:10:00Z",
     "gathered": "2026-12-05T14:11:42Z"
-   },
-   {
-    "h": "Retired firefighter charged in crash that killed officer",
-    "b": "An off-duty NYPD officer on a motorcycle died after an SUV driven by a retired firefighter hit him on Staten Island, officials said.",
-    "date": "2026-12-04",
-    "publisher": "Gothamist",
-    "title": "Retired firefighter charged with DWI in Staten Island crash that killed NYPD officer",
-    "url": "https://gothamist.com/news/retired-firefighter-charged-with-dwi-in-staten-island-crash-that-killed-nypd-officer",
-    "published": "2026-12-04T21:50:00Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "Chef beaten by teens on subway platform has died",
-    "b": "Jie Cai Liang, 42, died after being beaten unconscious at the Fort Hamilton Parkway station on Nov. 25, officials said.",
-    "date": "2026-12-04",
-    "publisher": "Gothamist",
-    "title": "Immigrant chef brutally beaten by teens on subway platform has died, officials said.",
-    "url": "https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said",
-    "published": "2026-12-04T21:02:00Z",
-    "updated": "2026-12-05T00:05:00Z",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "NY sues to block ICE detention center in Batavia",
-    "b": "The attorney general says federal officials failed to consult the state before planning a 100-bed facility in Western New York.",
-    "date": "2026-12-04",
-    "publisher": "Gothamist",
-    "title": "NY sues to block ICE from opening detention center in Western NY",
-    "url": "https://gothamist.com/news/ny-sues-to-block-ice-from-opening-detention-center-in-western-ny",
-    "published": "2026-12-04T19:52:00Z",
-    "updated": "2026-12-04T22:18:00Z",
-    "gathered": "2026-12-04T20:11:55Z"
-   },
-   {
-    "h": "Shelley Mayer set to lead NY Senate",
-    "b": "The Yonkers Democrat has enough support to succeed the late Majority Leader Andrea Stewart-Cousins, sources say.",
-    "date": "2026-12-04",
-    "publisher": "Gothamist",
-    "title": "Shelley Mayer, a Yonkers Democrat, set to be NY's next Senate Majority Leader",
-    "url": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
-    "published": "2026-12-04T21:40:00Z",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "Track fire in Brooklyn injures 2, including MTA worker",
-    "b": "A fire on elevated tracks near the Junius Street station in New Lots hospitalized two people, in an area under construction.",
-    "date": "2026-12-04",
-    "publisher": "Gothamist",
-    "title": "Subway fire at MTA construction site in Brooklyn leaves 2 workers injured",
-    "url": "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
-    "published": "2026-12-04T21:39:00Z",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "NYCHA CEO Lisa Bova-Hiatt to step down",
-    "b": "The head of the nation's largest public housing authority told staff she will leave at the end of the year, without giving a reason.",
-    "date": "2026-12-04",
-    "publisher": "Gothamist",
-    "title": "NYCHA CEO announces resignation, leaving vacancy atop nation’s largest public housing agency",
-    "url": "https://gothamist.com/news/nycha-ceo-announces-resignation-leaving-vacancy-atop-nations-largest-public-housing-agency",
-    "published": "2026-12-04T19:49:21Z",
-    "gathered": "2026-12-04T19:50:16Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 66,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph",
-    "humidity": 61,
-    "obs": "5 Dec 14:51 pm EST"
+    "temp": 64,
+    "cond": "Overcast",
+    "wind": "W 6 mph",
+    "humidity": 60,
+    "obs": "5 Dec 16:51 pm EST"
    },
    "periods": [
     {
@@ -794,7 +516,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -819,34 +541,6 @@
     "published": "2026-12-05T13:43:48Z",
     "updated": "2026-12-05T13:43:48Z",
     "gathered": "2026-12-05T14:11:42Z"
-   },
-   {
-    "h": "What counts as a good salary in Paris?",
-    "b": "The Local looks at what's considered a good wage in the capital, home to high pay and high living costs.",
-    "date": "2026-12-04",
-    "url": "https://www.thelocal.fr/20261204/whats-considered-a-good-salary-in-paris-in-2026",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "EU agrees simpler car paperwork for movers",
-    "b": "Vehicle registration and inspection documents will go digital, with easier recognition across EU countries.",
-    "date": "2026-12-04",
-    "url": "https://www.thelocal.fr/20261204/eu-agrees-on-simpler-paperwork-for-car-owners-moving-abroad-in-europe",
-    "gathered": "2026-12-04T23:11:36Z"
-   },
-   {
-    "h": "More protests planned, with eyes on December 19",
-    "b": "Gilets Jaunes are calling for protests Saturday, while calls for a wider movement on December 19 gain traction on social media.",
-    "date": "2026-12-04",
-    "url": "https://www.thelocal.fr/20261204/more-protests-planned-in-france-as-high-school-students-target-december-19th",
-    "gathered": "2026-12-04T14:12:31Z"
-   },
-   {
-    "h": "Far right at memorial angers attack victims",
-    "b": "Victims of an October racist attack west of Paris are outraged that the far right planned to attend a national memorial for Pengo Bossio Wangi at the Invalides.",
-    "date": "2026-12-04",
-    "url": "https://www.thelocal.fr/20261204/victims-of-french-racist-attack-outraged-at-far-right-attending-memorial",
-    "gathered": "2026-12-04T11:14:17Z"
    }
   ],
   "weather": {
@@ -865,7 +559,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "goodnews": []
  },
  {
@@ -874,65 +568,16 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [
-   {
-    "h": "Class action challenges warrantless ICE arrests in WA",
-    "b": "A new lawsuit challenges DHS's practice of arresting immigrants without a lawful warrant.",
-    "date": "2026-12-04",
-    "url": "https://www.kuow.org/immigration/2026-12-04/illegal-arrests-at-center-of-new-wa-class-action-lawsuit-against-mass-deportation",
-    "gathered": "2026-12-05T02:35:42Z"
-   },
-   {
-    "h": "Wing Luke restores historic bean sprout family home",
-    "b": "The museum restored the Chinatown-International District home where the Eng family grew bean sprouts for local restaurants.",
-    "date": "2026-12-04",
-    "url": "https://www.kuow.org/history/2026-12-04/need-bean-sprouts-wing-luke-preserves-historic-cid-home-that-supplied-seattle-restaurants",
-    "gathered": "2026-12-05T02:35:42Z"
-   },
-   {
-    "h": "Seattle weighs discount on affordable housing fee",
-    "b": "The city is considering cutting MHA fees developers pay toward affordable housing as apartment construction stalls.",
-    "date": "2026-12-04",
-    "url": "https://www.kuow.org/governing/2026-12-04/seattle-could-give-developers-a-discount-on-affordable-housing-fee",
-    "gathered": "2026-12-04T19:50:16Z"
-   },
-   {
-    "h": "Judge pauses I-638 as enforcement was set to begin",
-    "b": "King County Judge Maureen McKee put the transgender sports ban on hold Thursday.",
-    "date": "2026-12-04",
-    "publisher": "PBS NewsHour",
-    "title": "Washington judge halts new ban on transgender girls from girls school sports",
-    "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
-    "published": "2026-12-04T00:27:56Z",
-    "gathered": "2026-12-04T02:15:01Z"
-   },
-   {
-    "h": "Father and daughter arrested at Sea-Tac sue over ICE detention",
-    "b": "Ricardo Larrondo Mendoza and Sofia Hernandez Mejía of Mountlake Terrace challenge their arrest on an Alaska Airlines jet bridge.",
-    "date": "2026-12-04",
-    "publisher": "KUOW",
-    "title": "Father and daughter arrested at Sea-Tac Airport sue government for unlawful ICE detention",
-    "url": "https://www.kuow.org/immigration/2026-12-03/father-and-daughter-arrested-at-sea-tac-airport-sue-government-for-unlawful-ice-detention",
-    "published": "2026-12-04T01:56:06Z",
-    "updated": "2026-12-04T01:56:06Z",
-    "gathered": "2026-12-04T02:15:01Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 52,
-    "cond": "Mostly Cloudy",
-    "wind": "SSE 6 mph",
+    "temp": 50,
+    "cond": "Clear",
+    "wind": "SSE 3 mph",
     "humidity": 71,
-    "obs": "05 Dec 12:30 PM PST"
+    "obs": "05 Dec 02:53 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Mostly cloudy, with a high near 49. Calm wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -948,8 +593,8 @@
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "Mostly cloudy, with a low around 42. South wind around 6 mph."
+     "temp": 45,
+     "text": "Mostly cloudy, with a steady temperature around 45. South wind around 6 mph."
     },
     {
      "name": "Monday",
@@ -961,7 +606,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 47,
-     "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 47. Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 47. South wind 11 to 16 mph, with gusts as high as 26 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Rain before 4pm, then showers and possibly a thunderstorm after 4pm.  High near 54. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
     }
    ]
   },
@@ -977,7 +628,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-05T23:11:00Z",
+  "updatedAt": "2026-12-06T02:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
