@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:11:00Z",
+ "updatedAt": "2026-12-07T17:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -84,7 +84,7 @@
    "date": "2026-12-07",
    "place": "Birmingham, Alabama",
    "publisher": "NPR Business",
-   "title": "A public radio station had to say 'Gulf of America.' Its leader quit",
+   "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
    "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
    "gathered": "2026-12-07T11:11:40Z"
   },
@@ -105,10 +105,7 @@
    "b": "An EF3 tornado in Siloam Springs damaged more than 200 buildings and injured more than two dozen people.",
    "date": "2026-12-06",
    "place": "Siloam Springs, Arkansas",
-   "publisher": "PBS NewsHour",
-   "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
    "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
-   "published": "2026-12-06T20:45:04Z",
    "gathered": "2026-12-07T01:24:52Z"
   }
  ],
@@ -157,6 +154,30 @@
   }
  ],
  "international": [
+  {
+   "h": "Malaysia deports 1,450 Myanmar nationals",
+   "b": "The deportation, including children, was Malaysia's second sea-based operation in less than three months.",
+   "date": "2026-12-07",
+   "place": "Manjung, Malaysia",
+   "tz": "Asia/Kuala_Lumpur",
+   "publisher": "KUOW",
+   "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+   "url": "https://www.kuow.org/npr-news/2026-12-07/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+   "published": "2026-12-07T13:51:42Z",
+   "updated": "2026-12-07T13:59:06Z",
+   "gathered": "2026-12-07T14:11:49Z"
+  },
+  {
+   "h": "North Korea crowdfunds warship construction",
+   "b": "State TV showed residents donating through an app called Baekok to help finance new warships, Yonhap reported.",
+   "date": "2026-12-07",
+   "place": "Pyongyang, North Korea",
+   "tz": "Asia/Pyongyang",
+   "publisher": "Al Jazeera",
+   "title": "North Korea turns to crowdfunding to finance warship construction",
+   "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction",
+   "gathered": "2026-12-07T14:11:49Z"
+  },
   {
    "h": "Thai PM Anutin faces no-confidence debate",
    "b": "Thailand's National Assembly has begun a no-confidence debate against Prime Minister Anutin Charnvirakul's government.",
@@ -216,32 +237,19 @@
    "tz": "America/Guayaquil",
    "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders",
    "gathered": "2026-12-07T05:11:45Z"
-  },
-  {
-   "h": "Pakistan says car bomb used in mine attack, blames India",
-   "b": "Interior Minister Mohsin Naqvi said a vehicle with 2,000kg of explosives blew up near a Balochistan mining camp before fighters stormed it.",
-   "date": "2026-12-07",
-   "place": "Balochistan, Pakistan",
-   "tz": "Asia/Karachi",
-   "publisher": "Al Jazeera",
-   "title": "Pakistan says huge car bomb used in mine attack, blames India",
-   "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
-   "gathered": "2026-12-07T05:11:45Z"
-  },
-  {
-   "h": "Eisenkot says he has formed a government",
-   "b": "Gadi Eisenkot says he has formed a government and will present it for parliament approval.",
-   "date": "2026-12-06",
-   "place": "Jerusalem",
-   "tz": "Asia/Jerusalem",
-   "publisher": "PBS NewsHour",
-   "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
-   "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
-   "published": "2026-12-06T20:07:09Z",
-   "gathered": "2026-12-07T01:24:52Z"
   }
  ],
  "business": [
+  {
+   "h": "Trump renews call for Fed rate cut",
+   "b": "The Fed, which meets this week, is widely expected to do the opposite and raise its key rate.",
+   "date": "2026-12-07",
+   "publisher": "PBS NewsHour",
+   "title": "Fact-checking Trump's claims that there 'is no real inflation'",
+   "url": "https://www.pbs.org/newshour/politics/fact-checking-trumps-claims-that-there-is-no-real-inflation",
+   "published": "2026-12-07T13:53:17Z",
+   "gathered": "2026-12-07T14:11:49Z"
+  },
   {
    "h": "US stock trading moves to a 23/5 schedule",
    "b": "Investors can now trade stocks from Sunday evening to Friday evening, with a one-hour break each 24 hours.",
@@ -254,12 +262,22 @@
    "b": "\"23/5\" trading starts Sunday evening, letting investors trade 23 hours a day from Sunday to Friday, NPR reports.",
    "date": "2026-12-06",
    "publisher": "NPR Business",
-   "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+   "title": "It's called '23/5' — and it marks a big change for stocks in the U.S.",
    "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
    "gathered": "2026-12-06T10:46:56Z"
   }
  ],
  "science": [
+  {
+   "h": "AI can use far more energy in other languages",
+   "b": "One model used up to 179 times as much energy per answer in some languages as in English, and got more wrong.",
+   "date": "2026-12-07",
+   "publisher": "Science News",
+   "title": "Ask AI the same question in another language and its energy use can soar",
+   "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "published": "2026-12-07T14:00:00Z",
+   "gathered": "2026-12-07T14:11:49Z"
+  },
   {
    "h": "Nearly 1 in 7 people face water insecurity",
    "b": "Researchers at the UN Water Conference say water being available does not mean it is safe, affordable or reliable.",
@@ -355,6 +373,26 @@
  "goodnews": [],
  "local": [
   {
+   "h": "Hochul plans tax hike to fund free child care",
+   "b": "The governor wants to raise taxes on businesses and wealthy New Yorkers for an additional $3 billion in child care.",
+   "date": "2026-12-07",
+   "publisher": "Gothamist",
+   "title": "Hochul says she’ll raise taxes on New York businesses and the wealthy to fund free child care",
+   "url": "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
+   "published": "2026-12-07T12:59:17Z",
+   "gathered": "2026-12-07T14:11:49Z"
+  },
+  {
+   "h": "Harlem Meer fish get moved for park project",
+   "b": "Fish will be relocated across a dam while a $35.7 million stormwater project rebuilds the pond's southeast section.",
+   "date": "2026-12-07",
+   "publisher": "Gothamist",
+   "title": "The fish of Central Park's Harlem Meer are moving down the block",
+   "url": "https://gothamist.com/news/the-fish-of-central-parks-harlem-meer-are-moving-down-the-block",
+   "published": "2026-12-07T11:30:56Z",
+   "gathered": "2026-12-07T14:11:49Z"
+  },
+  {
    "h": "Mamdani renews push for free buses",
    "b": "A city analysis says the 2 million daily bus riders would save a combined $873 million a year if MTA buses were free.",
    "date": "2026-12-07",
@@ -419,18 +457,17 @@
  ],
  "weather": {
   "now": {
-   "temp": 63,
+   "temp": 66,
    "cond": "Overcast",
-   "wind": "W 6 mph",
-   "humidity": 93,
-   "obs": "7 Dec 05:51 am EST"
+   "humidity": 87,
+   "obs": "7 Dec 08:51 am EST"
   },
   "periods": [
    {
     "name": "Today",
     "kind": "high",
     "temp": 65,
-    "text": "Rain likely, mainly before 7am.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 52 by 5pm. Windy, with a southwest wind 21 to 29 mph becoming west in the afternoon. Winds could gust as high as 45 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+    "text": "A 30 percent chance of rain before 10am.  Mostly sunny, with a temperature falling to around 52 by 5pm. Windy, with a west wind 21 to 29 mph, with gusts as high as 45 mph."
    },
    {
     "name": "Tonight",

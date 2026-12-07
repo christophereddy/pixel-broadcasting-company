@@ -23,8 +23,8 @@
     "temp": 59,
     "cond": "A Few Clouds",
     "wind": "WNW 9 mph",
-    "humidity": 90,
-    "obs": "7 Dec 05:52 am EST"
+    "humidity": 83,
+    "obs": "7 Dec 08:52 am EST"
    },
    "periods": [
     {
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -88,6 +88,24 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "UMass puts coach Frank Martin on leave",
+    "b": "The basketball coach was placed on leave days after a profanity-laced audio clip of him was released.",
+    "date": "2026-12-07",
+    "publisher": "WBUR",
+    "title": "UMass puts basketball coach Frank Martin on leave after release of profanity-laced audio clip",
+    "url": "https://www.wbur.org/news/2026/12/07/umass-basketball-coach-frank-martin-leave-audio-clip",
+    "gathered": "2026-12-07T14:11:49Z"
+   },
+   {
+    "h": "Healey set to lead Democratic governors in 2028",
+    "b": "The DGA chose Arizona Gov. Katie Hobbs as 2027 chair and Healey as vice chair and chair-elect for 2028.",
+    "date": "2026-12-07",
+    "publisher": "WBUR",
+    "title": "Healey set to lead DGA in presidential election year",
+    "url": "https://www.wbur.org/news/2026/12/07/healey-democratic-governors-association-2028-chair",
+    "gathered": "2026-12-07T14:11:49Z"
+   },
    {
     "h": "Starter-home backers vow to keep pushing",
     "b": "After Question 7's narrow defeat, supporters say they will keep pushing to allow single-family homes on 5,000-square-foot lots.",
@@ -113,44 +131,42 @@
     "more": [
      "Matt Turner made six saves."
     ],
-    "publisher": "WBUR",
-    "title": "Carles Gil's PK goal in the 89th helps Revolution beat Crew 2-1, advance to conference finals",
     "url": "https://www.wbur.org/news/2026/12/06/carles-gils-pk-goal-in-the-89th-helps-revolution-beat-crew-2-1-advance-to-conference-finals",
     "gathered": "2026-12-06T14:11:37Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "cond": "Light Rain and Breezy",
-    "wind": "SSE 24 mph, gusts to 33 mph",
-    "humidity": 93,
-    "obs": "7 Dec 05:54 am EST"
+    "temp": 59,
+    "cond": "Light Rain Fog/Mist",
+    "wind": "S 13 mph, gusts to 23 mph",
+    "humidity": 96,
+    "obs": "7 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 67,
-     "text": "Rain and possibly a thunderstorm before 3pm, then a slight chance of rain between 3pm and 4pm.  Patchy fog before 11am. High near 67. Southeast wind 13 to 18 mph becoming west in the afternoon. Winds could gust as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Showers likely, mainly before 1pm.  Cloudy early, then gradual clearing, with a temperature rising to near 67 by noon, then falling to around 51 during the remainder of the day. Breezy, with a south wind 21 to 25 mph becoming west in the afternoon. Winds could gust as high as 48 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 34,
-     "text": "Clear, with a low around 34. West wind 8 to 14 mph, with gusts as high as 37 mph."
+     "temp": 37,
+     "text": "Clear, with a low around 37. Breezy, with a west wind 15 to 22 mph, with gusts as high as 40 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 45,
-     "text": "Sunny, with a high near 45. West wind 8 to 11 mph, with gusts as high as 21 mph."
+     "temp": 48,
+     "text": "Sunny, with a high near 48. West wind 11 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 33,
-     "text": "Mostly clear, with a low around 33. Southwest wind around 6 mph."
+     "temp": 37,
+     "text": "Mostly clear, with a low around 37. Southwest wind around 11 mph."
     },
     {
      "name": "Wednesday",
@@ -178,7 +194,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -188,21 +204,33 @@
    "short": "CHI",
    "tz": "America/Chicago"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Jimmy Chamberlin recalls Chicago music scene",
+    "b": "The drummer's new book, \"Midwest Calling,\" looks back on his formative years in 1980s Chicago.",
+    "date": "2026-12-07",
+    "publisher": "WBEZ",
+    "title": "Jimmy Chamberlin looks back on formative years in Chicago’s music scene in new book ‘Midwest Calling’",
+    "url": "https://www.wbez.org/music/2026/12/07/midwest-calling-book-jimmy-chamberlin",
+    "published": "2026-12-07T11:30:00Z",
+    "updated": "2026-12-07T11:30:10Z",
+    "gathered": "2026-12-07T14:11:49Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 35,
     "cond": "Mostly Cloudy",
-    "wind": "WNW 12 mph",
-    "humidity": 57,
-    "obs": "7 Dec 04:53 am CST"
+    "wind": "W 8 mph",
+    "humidity": 61,
+    "obs": "7 Dec 07:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 40,
-     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 40. Breezy, with a northwest wind 10 to 20 mph becoming west southwest in the afternoon. Winds could gust as high as 30 mph."
+     "text": "Partly sunny, then gradually becoming sunny, with a high near 40. West northwest wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -248,7 +276,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -271,22 +299,22 @@
    }
   ],
   "weather": {
-   "now": null,
+   "now": {
+    "temp": 18,
+    "cond": "A Few Clouds",
+    "wind": "S 9 mph",
+    "humidity": 59,
+    "obs": "7 Dec 06:58 am MST"
+   },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 16,
-     "text": "Partly cloudy, with a steady temperature around 16. South southwest wind around 7 mph."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 41,
      "text": "Mostly sunny, with a high near 41. South southwest wind 5 to 7 mph becoming calm  in the morning."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 15,
      "text": "Clear, with a low around 15. South southwest wind 3 to 6 mph."
@@ -307,7 +335,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 46,
-     "text": "Sunny, with a high near 46."
+     "text": "Sunny, with a high near 46. Southwest wind 7 to 11 mph becoming west northwest in the afternoon. Winds could gust as high as 26 mph."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 24,
+     "text": "Mostly clear, with a low around 24."
     }
    ]
   },
@@ -323,7 +357,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -364,32 +398,25 @@
     "title": "Roscoe's Chicken and Waffles abruptly shuts down all its locations",
     "url": "https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations",
     "published": "2026-12-06T00:07:29Z",
-    "updated": "2026-12-06T02:23:33Z",
     "gathered": "2026-12-06T02:34:25Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 47,
-    "wind": "NNW 4 mph",
-    "humidity": 64,
-    "obs": "07 Dec 02:55 AM PST"
+    "temp": 45,
+    "wind": "NW 2 mph",
+    "humidity": 67,
+    "obs": "07 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 44,
-     "text": "Mostly clear, with a low around 44. North northeast wind around 5 mph."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 70,
      "text": "Sunny, with a high near 70. North northeast wind 5 to 10 mph."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 43,
      "text": "Clear, with a low around 43. North wind 5 to 10 mph, with gusts as high as 15 mph."
@@ -410,7 +437,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 75,
-     "text": "Sunny, with a high near 75."
+     "text": "Sunny, with a high near 75. North northeast wind around 5 mph becoming calm  in the morning."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 51,
+     "text": "Clear, with a low around 51."
     }
    ]
   },
@@ -426,7 +459,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -437,6 +470,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Hochul plans tax hike to fund free child care",
+    "b": "The governor wants to raise taxes on businesses and wealthy New Yorkers for an additional $3 billion in child care.",
+    "date": "2026-12-07",
+    "publisher": "Gothamist",
+    "title": "Hochul says she’ll raise taxes on New York businesses and the wealthy to fund free child care",
+    "url": "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
+    "published": "2026-12-07T12:59:17Z",
+    "gathered": "2026-12-07T14:11:49Z"
+   },
+   {
+    "h": "Harlem Meer fish get moved for park project",
+    "b": "Fish will be relocated across a dam while a $35.7 million stormwater project rebuilds the pond's southeast section.",
+    "date": "2026-12-07",
+    "publisher": "Gothamist",
+    "title": "The fish of Central Park's Harlem Meer are moving down the block",
+    "url": "https://gothamist.com/news/the-fish-of-central-parks-harlem-meer-are-moving-down-the-block",
+    "published": "2026-12-07T11:30:56Z",
+    "gathered": "2026-12-07T14:11:49Z"
+   },
    {
     "h": "Mamdani renews push for free buses",
     "b": "A city analysis says the 2 million daily bus riders would save a combined $873 million a year if MTA buses were free.",
@@ -502,18 +555,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
+    "temp": 66,
     "cond": "Overcast",
-    "wind": "W 6 mph",
-    "humidity": 93,
-    "obs": "7 Dec 05:51 am EST"
+    "humidity": 87,
+    "obs": "7 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 65,
-     "text": "Rain likely, mainly before 7am.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 52 by 5pm. Windy, with a southwest wind 21 to 29 mph becoming west in the afternoon. Winds could gust as high as 45 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "A 30 percent chance of rain before 10am.  Mostly sunny, with a temperature falling to around 52 by 5pm. Windy, with a west wind 21 to 29 mph, with gusts as high as 45 mph."
     },
     {
      "name": "Tonight",
@@ -559,7 +611,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -571,6 +623,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Man slaps Bolloré before Togo graft trial",
+    "b": "The billionaire was slapped arriving at court, where he is tried over alleged bribes to Togo's president for port contracts.",
+    "date": "2026-12-07",
+    "publisher": "The Local France",
+    "title": "Man slaps French billionaire Bolloré before Togo port graft trial",
+    "url": "https://www.thelocal.fr/20261207/man-slaps-french-billionaire-bollore-before-togo-port-graft-trial",
+    "published": "2026-12-07T14:05:54Z",
+    "updated": "2026-12-07T14:05:55Z",
+    "gathered": "2026-12-07T14:11:49Z"
+   },
    {
     "h": "Contested Notre-Dame windows unveiled",
     "b": "Macron attends the unveiling of Claire Tabouret's modern stained-glass windows, which have angered some heritage groups.",
@@ -586,11 +649,7 @@
     "h": "BHV Marais reopens for Christmas",
     "b": "The department store reopened after a three-week shutdown but many brands have left; a court will weigh takeover offers.",
     "date": "2026-12-07",
-    "publisher": "The Local France",
-    "title": "Troubled Paris department store reopened for Christmas after three-week shutdown",
     "url": "https://www.thelocal.fr/20261207/troubled-paris-department-store-reopened-for-christmas-after-three-week-shutdown",
-    "published": "2026-12-07T09:45:53Z",
-    "updated": "2026-12-07T09:45:55Z",
     "gathered": "2026-12-07T10:18:53Z"
    },
    {
@@ -645,7 +704,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "goodnews": []
  },
  {
@@ -657,27 +716,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Overcast",
-    "wind": "SE 8 mph",
+    "temp": 46,
+    "cond": "Mostly Cloudy",
+    "wind": "SSE 9 mph",
     "humidity": 82,
-    "obs": "07 Dec 02:53 AM PST"
+    "obs": "07 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 45,
-     "text": "Mostly cloudy, with a steady temperature around 45. South wind around 7 mph."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 50,
      "text": "A 30 percent chance of rain, mainly between 4pm and 5pm.  Mostly cloudy, with a high near 50. South wind 7 to 13 mph."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 48,
      "text": "Rain likely, mainly after 4am.  Cloudy, with a low around 48. South wind around 16 mph, with gusts as high as 21 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
@@ -698,7 +751,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 55,
-     "text": "Rain.  High near 55. Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain.  High near 55. South wind 11 to 15 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 51,
+     "text": "Rain.  Low around 51. Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -714,7 +773,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T14:11:00Z",
+  "updatedAt": "2026-12-07T17:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
