@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T02:12:00Z",
+ "updatedAt": "2026-12-07T05:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -14,6 +14,30 @@
    "title": "US military says F-16 that crashed near Hormuz hit by another US aircraft",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
    "gathered": "2026-12-07T01:24:52Z"
+  },
+  {
+   "h": "Houthis hit skyscraper in Riyadh",
+   "b": "Iran-backed Houthis in Yemen claimed an attack that hit a skyscraper in Saudi Arabia's capital on Sunday.",
+   "date": "2026-12-06",
+   "place": "Riyadh, Saudi Arabia",
+   "publisher": "KUOW",
+   "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "url": "https://www.kuow.org/npr-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+   "published": "2026-12-06T17:13:38Z",
+   "updated": "2026-12-06T17:37:35Z",
+   "gathered": "2026-12-07T02:12:39Z"
+  },
+  {
+   "h": "Israeli strike kills Hamas military chief in Gaza",
+   "b": "An Israeli airstrike on a Gaza City apartment killed Nafiz Subaih, whom Israel identified as head of Hamas's military wing.",
+   "date": "2026-12-06",
+   "place": "Gaza City",
+   "publisher": "KUOW",
+   "title": "Israeli strike kills Hamas military chief in Gaza",
+   "url": "https://www.kuow.org/npr-news/2026-12-06/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "published": "2026-12-06T14:55:35Z",
+   "updated": "2026-12-06T16:17:08Z",
+   "gathered": "2026-12-07T02:12:39Z"
   },
   {
    "h": "US boat strike in the Caribbean kills two",
@@ -63,25 +87,6 @@
    "place": "North Kivu, DR Congo",
    "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
    "gathered": "2026-12-06T14:11:37Z"
-  },
-  {
-   "h": "Lebanon's Aoun urges calm after Hezbollah protests",
-   "b": "President Joseph Aoun warned against escalation after dozens of security personnel were wounded in days of protests by Hezbollah supporters.",
-   "date": "2026-12-06",
-   "more": [
-    "Protesters have blocked roads across Beirut, including the route to the airport."
-   ],
-   "place": "Beirut, Lebanon",
-   "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
-   "gathered": "2026-12-06T11:11:43Z"
-  },
-  {
-   "h": "Israel says it killed Hamas military chief Nafez Sabih",
-   "b": "Netanyahu and Defence Minister Katz said Israeli forces killed the head of Hamas's military wing in Gaza; a relative confirmed his death.",
-   "date": "2026-12-06",
-   "place": "Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
-   "gathered": "2026-12-06T10:46:56Z"
   }
  ],
  "national": [
@@ -98,6 +103,17 @@
   }
  ],
  "politics": [
+  {
+   "h": "California bill would set AI safety standards",
+   "b": "Lawmakers sent Gov. Gavin Newsom a bill requiring makers of the most powerful AI models to test them for potential harm.",
+   "date": "2026-12-06",
+   "publisher": "KUOW",
+   "title": "California could be the first state to require standards for powerful AI models",
+   "url": "https://www.kuow.org/2026-12-06/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+   "published": "2026-12-06T12:38:44Z",
+   "updated": "2026-06-28T06:07:05Z",
+   "gathered": "2026-12-07T02:12:39Z"
+  },
   {
    "h": "GOP 2028 hopefuls reconsider after midterm losses",
    "b": "Potential candidates including Josh Hawley, Glenn Youngkin and JD Vance are weighing their plans after Republican midterm losses.",
@@ -213,6 +229,17 @@
   }
  ],
  "business": [
+  {
+   "h": "US stock trading moves to a 23/5 schedule",
+   "b": "Investors can now trade stocks from Sunday evening to Friday evening, with a one-hour break each 24 hours.",
+   "date": "2026-12-06",
+   "publisher": "KUOW",
+   "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+   "url": "https://www.kuow.org/npr-news/2026-12-06/its-called-23-5-and-it-marks-a-big-change-for-stocks-in-the-us",
+   "published": "2026-12-06T10:00:00Z",
+   "updated": "2026-12-06T12:07:07Z",
+   "gathered": "2026-12-07T02:12:39Z"
+  },
   {
    "h": "Stock trading goes nearly around the clock",
    "b": "\"23/5\" trading starts Sunday evening, letting investors trade 23 hours a day from Sunday to Friday, NPR reports.",
@@ -367,18 +394,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 50,
+   "temp": 51,
    "cond": "Overcast",
-   "wind": "ESE 8 mph, gusts to 17 mph",
+   "wind": "W 7 mph, gusts to 22 mph",
    "humidity": 77,
-   "obs": "6 Dec 19:51 pm EST"
+   "obs": "6 Dec 20:51 pm EST"
   },
   "periods": [
    {
     "name": "Tonight",
     "kind": "low",
-    "temp": 56,
-    "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 18 to 28 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+    "temp": 55,
+    "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 61 by 5am. Windy, with a southeast wind 20 to 28 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
    },
    {
     "name": "Monday",

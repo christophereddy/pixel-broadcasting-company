@@ -20,18 +20,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 70,
-    "cond": "Thunderstorm Light Rain",
-    "wind": "W 8 mph",
-    "humidity": 97,
-    "obs": "6 Dec 19:52 pm EST"
+    "temp": 68,
+    "cond": "Overcast",
+    "wind": "SW 9 mph",
+    "humidity": 96,
+    "obs": "6 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 56,
-     "text": "Showers and thunderstorms before 3am, then a slight chance of showers between 3am and 4am.  Low around 56. West wind 10 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
+     "text": "Showers and thunderstorms before 3am, then a slight chance of showers between 3am and 4am.  Low around 56. West wind 10 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Monday",
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -105,16 +105,16 @@
    "now": {
     "temp": 43,
     "cond": "Overcast",
-    "wind": "SE 9 mph",
-    "humidity": 71,
-    "obs": "6 Dec 19:54 pm EST"
+    "wind": "SSE 8 mph",
+    "humidity": 80,
+    "obs": "6 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 43,
-     "text": "Rain, mainly after 1am.  Patchy fog after 1am. Temperature rising to around 53 by 5am. Southeast wind 5 to 13 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 44,
+     "text": "Rain, mainly after 1am.  Patchy fog after 1am. Temperature rising to around 53 by 5am. Southeast wind 6 to 13 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Monday",
@@ -160,7 +160,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -173,18 +173,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Light Rain and Breezy",
-    "wind": "NW 23 mph, gusts to 32 mph",
-    "humidity": 85,
-    "obs": "6 Dec 18:53 pm CST"
+    "temp": 43,
+    "cond": "Light Rain",
+    "wind": "NW 17 mph, gusts to 26 mph",
+    "humidity": 86,
+    "obs": "6 Dec 19:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 33,
-     "text": "Rain likely before 10pm.  Cloudy, with a low around 33. Breezy, with a northwest wind 20 to 25 mph, with gusts as high as 40 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely before 10pm.  Cloudy, with a low around 33. Breezy, with a northwest wind 20 to 25 mph, with gusts as high as 40 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Monday",
@@ -230,7 +230,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -243,11 +243,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 25,
+    "temp": 21,
     "cond": "Mostly Cloudy",
-    "wind": "S 5 mph",
-    "humidity": 82,
-    "obs": "6 Dec 16:58 pm MST"
+    "wind": "S 7 mph",
+    "humidity": 88,
+    "obs": "6 Dec 17:58 pm MST"
    },
    "periods": [
     {
@@ -300,7 +300,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -311,6 +311,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Lakewood Center turns 75",
+    "b": "The mall anchors a planned postwar suburb; early stores included Sav-On Drugs, See's Candies and Lee's Department Store.",
+    "date": "2026-12-06",
+    "publisher": "LAist",
+    "title": "Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb",
+    "url": "https://laist.com/news/los-angeles-activities/history-and-evolution-of-lakewood-center-mall",
+    "published": "2026-12-06T13:00:00Z",
+    "updated": "2026-12-06T19:42:32Z",
+    "gathered": "2026-12-07T02:12:39Z"
+   },
    {
     "h": "Vandals keep targeting closed firefighter museum",
     "b": "The African American Firefighter Museum's co-founder and volunteers say the building has been repeatedly vandalized since it closed.",
@@ -336,10 +347,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
-    "wind": "NNW 2 mph",
-    "humidity": 40,
-    "obs": "06 Dec 04:45 PM PST"
+    "temp": 56,
+    "wind": "NNW 5 mph",
+    "humidity": 46,
+    "obs": "06 Dec 06:10 PM PST"
    },
    "periods": [
     {
@@ -392,7 +403,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -458,18 +469,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 51,
     "cond": "Overcast",
-    "wind": "ESE 8 mph, gusts to 17 mph",
+    "wind": "W 7 mph, gusts to 22 mph",
     "humidity": 77,
-    "obs": "6 Dec 19:51 pm EST"
+    "obs": "6 Dec 20:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 56,
-     "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 18 to 28 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "temp": 55,
+     "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 61 by 5am. Windy, with a southeast wind 20 to 28 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Monday",
@@ -515,7 +526,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -527,6 +538,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Le Pen calls for France-Italy-Spain alliance",
+    "b": "Marine Le Pen said the three countries should ally to reform the EU if like-minded leaders win power.",
+    "date": "2026-12-06",
+    "publisher": "The Local France",
+    "title": "France's Le Pen sees alliance with Italy and Spain to reform Europe",
+    "url": "https://www.thelocal.fr/20261206/frances-le-pen-sees-alliance-with-italy-and-spain-to-reform-europe",
+    "published": "2026-12-06T17:29:07Z",
+    "updated": "2026-12-06T17:29:09Z",
+    "gathered": "2026-12-07T02:12:39Z"
+   },
    {
     "h": "French teens demand right to vote at 16",
     "b": "Some high-school students want 16- and 17-year-olds to vote in next year's presidential election.",
@@ -573,7 +595,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "goodnews": []
  },
  {
@@ -586,10 +608,10 @@
   "weather": {
    "now": {
     "temp": 45,
-    "cond": "Clear",
-    "wind": "Calm",
+    "cond": "Partly Cloudy",
+    "wind": "ESE 6 mph",
     "humidity": 75,
-    "obs": "06 Dec 04:55 PM PST"
+    "obs": "06 Dec 05:55 PM PST"
    },
    "periods": [
     {
@@ -642,7 +664,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T02:12:00Z",
+  "updatedAt": "2026-12-07T05:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
