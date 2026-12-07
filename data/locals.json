@@ -21,23 +21,17 @@
   "weather": {
    "now": {
     "temp": 70,
-    "cond": "Light Rain",
-    "wind": "S 14 mph, gusts to 24 mph",
-    "humidity": 93,
-    "obs": "6 Dec 13:52 pm EST"
+    "cond": "Thunderstorm Light Rain",
+    "wind": "W 8 mph",
+    "humidity": 97,
+    "obs": "6 Dec 19:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 75,
-     "text": "A chance of showers and thunderstorms, then showers likely and possibly a thunderstorm after 4pm.  Mostly cloudy, with a high near 75. South wind around 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 56,
-     "text": "Showers and thunderstorms before 3am, then a slight chance of showers between 3am and 4am.  Low around 56. South wind 10 to 15 mph becoming west after midnight. Winds could gust as high as 30 mph.  Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible."
+     "text": "Showers and thunderstorms before 3am, then a slight chance of showers between 3am and 4am.  Low around 56. West wind 10 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Monday",
@@ -61,7 +55,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 42,
-     "text": "Mostly cloudy, with a low around 42."
+     "text": "Mostly cloudy, with a low around 42. Calm wind."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 53,
+     "text": "A 50 percent chance of showers, mainly after 1pm.  Cloudy, with a high near 53."
     }
    ]
   },
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -103,42 +103,42 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
+    "temp": 43,
     "cond": "Overcast",
-    "wind": "E 10 mph",
+    "wind": "SE 9 mph",
     "humidity": 71,
-    "obs": "6 Dec 14:54 pm EST"
+    "obs": "6 Dec 19:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain, mainly after 1am.  Temperature rising to around 53 by 5am. Southeast wind 5 to 13 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly after 1am.  Patchy fog after 1am. Temperature rising to around 53 by 5am. Southeast wind 5 to 13 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 66,
-     "text": "Rain, mainly before 3pm.  High near 66. South wind 13 to 18 mph becoming west in the afternoon. Winds could gust as high as 34 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "temp": 67,
+     "text": "Rain, mainly before 2pm.  Patchy fog before 1pm. High near 67. South wind 13 to 18 mph becoming west in the afternoon. Winds could gust as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 34,
-     "text": "A chance of rain before 7pm.  Clear, with a low around 34. West wind 8 to 14 mph, with gusts as high as 29 mph.  Chance of precipitation is 30%."
+     "text": "Mostly clear, with a low around 34. West wind 8 to 14 mph, with gusts as high as 37 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 43,
-     "text": "Sunny, with a high near 43. West wind 7 to 11 mph, with gusts as high as 21 mph."
+     "temp": 45,
+     "text": "Sunny, with a high near 45. West wind 8 to 11 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 32,
-     "text": "Mostly clear, with a low around 32. Southwest wind around 6 mph."
+     "temp": 33,
+     "text": "Mostly clear, with a low around 33. Southwest wind 5 to 7 mph."
     },
     {
      "name": "Wednesday",
@@ -160,7 +160,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -170,74 +170,51 @@
    "short": "CHI",
    "tz": "America/Chicago"
   },
-  "local": [
-   {
-    "h": "Ninety Ninth Floor owner Mick Levine dies at 66",
-    "b": "Levine ran the alt-rock clothing store, a Chicago institution.",
-    "date": "2026-12-05",
-    "publisher": "WBEZ",
-    "title": "Mick Levine, owner of the Ninety Ninth Floor clothing store, an alt-rock 'institution,' has died at 66",
-    "url": "https://www.wbez.org/obituary/2026/12/05/mick-levine-ninety-ninth-floor-clothing-store-alt-rock-institution-halsted-street",
-    "published": "2026-12-05T11:35:00Z",
-    "updated": "2026-12-05T11:35:01Z",
-    "gathered": "2026-12-05T12:27:08Z"
-   },
-   {
-    "h": "Dollar stores leave Chicago's food-insecure areas",
-    "b": "Majority-Black and Latino communities have seen a net loss of 11 dollar stores since 2023, WBEZ reports.",
-    "date": "2026-12-05",
-    "publisher": "WBEZ",
-    "title": "As dollar stores abandon Chicago's food insecure areas, residents left with fewer grocery options",
-    "url": "https://www.wbez.org/business/2026/12/05/dollar-stores-leave-chicago-food-insecure-grocery-options",
-    "published": "2026-12-05T11:30:00Z",
-    "updated": "2026-12-05T11:30:12Z",
-    "gathered": "2026-12-05T12:27:08Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 50,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "N 15 mph",
-    "humidity": 93,
-    "obs": "6 Dec 13:53 pm CST"
+    "temp": 44,
+    "cond": "Light Rain and Breezy",
+    "wind": "NW 23 mph, gusts to 32 mph",
+    "humidity": 85,
+    "obs": "6 Dec 18:53 pm CST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 53,
-     "text": "Rain.  High near 53. Breezy, with a north wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 32,
-     "text": "Rain, mainly before 9pm.  Low around 32. Breezy, with a northwest wind 20 to 25 mph, with gusts as high as 30 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 33,
+     "text": "Rain likely before 10pm.  Cloudy, with a low around 33. Breezy, with a northwest wind 20 to 25 mph, with gusts as high as 40 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 40,
-     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 40. West northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 40. Breezy, with a west northwest wind 10 to 20 mph, with gusts as high as 30 mph."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly clear, with a low around 33. Southwest wind 10 to 15 mph."
+     "text": "Mostly clear, with a low around 33. Southwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 45,
-     "text": "Mostly sunny, with a high near 45. West southwest wind 10 to 15 mph."
+     "text": "Mostly sunny, with a high near 45. West southwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32."
+     "text": "Mostly clear, with a low around 32. West southwest wind 5 to 10 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 46,
+     "text": "Mostly sunny, with a high near 46."
     }
    ]
   },
@@ -253,7 +230,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -266,19 +243,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 27,
+    "temp": 25,
     "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 84,
-    "obs": "6 Dec 11:58 am MST"
+    "wind": "S 5 mph",
+    "humidity": 82,
+    "obs": "6 Dec 16:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 35,
-     "text": "A 30 percent chance of snow before 2pm.  Mostly cloudy, with a high near 35. Light and variable wind.  Total daytime snow accumulation of 1 to 3 inches possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -307,7 +278,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 18,
-     "text": "Mostly clear, with a low around 18."
+     "text": "Mostly clear, with a low around 18. Southwest wind 5 to 8 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 45,
+     "text": "Sunny, with a high near 45."
     }
    ]
   },
@@ -323,7 +300,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -355,65 +332,21 @@
     "published": "2026-12-06T00:07:29Z",
     "updated": "2026-12-06T02:23:33Z",
     "gathered": "2026-12-06T02:34:25Z"
-   },
-   {
-    "h": "UCLA, Cal State LA face federal housing probe",
-    "b": "HUD flagged the schools' living learning communities as allegedly violating the Fair Housing Act.",
-    "date": "2026-12-05",
-    "publisher": "LAist",
-    "title": "UCLA, Cal State LA under federal investigation for alleged housing discrimination",
-    "url": "https://laist.com/news/education/ucla-cal-state-la-under-federal-investigation-for-alleged-housing-discrimination",
-    "published": "2026-12-05T16:23:42Z",
-    "updated": "2026-12-05T16:23:42Z",
-    "gathered": "2026-12-05T17:11:34Z"
-   },
-   {
-    "h": "OC nurse gets 15 months for hospice fraud",
-    "b": "Lynn Galbraith of Anaheim was sentenced for billing Medicare more than $2.2 million through her hospice company.",
-    "date": "2026-12-05",
-    "publisher": "LAist",
-    "title": "Hospice fraud: OC nurse gets 15 months in federal prison, LA-area doctor faces up to 10 years",
-    "url": "https://laist.com/news/criminal-justice/hospice-fraud-oc-nurse-sentenced-la-doctor-plea",
-    "published": "2026-12-05T01:05:37Z",
-    "gathered": "2026-12-05T02:35:42Z"
-   },
-   {
-    "h": "Disneyland hotel workers authorize strike",
-    "b": "Three thousand workers at Disneyland Resort hotels in Anaheim could now strike at any time.",
-    "date": "2026-12-05",
-    "url": "https://laist.com/news/disneyland-hotel-workers-authorize-strike",
-    "gathered": "2026-12-05T02:35:42Z"
-   },
-   {
-    "h": "Trump renames San Bernardino forest for John Wayne",
-    "b": "An executive order renames the national forest days after Orange County dropped Wayne's name from its airport.",
-    "date": "2026-12-05",
-    "publisher": "LAist",
-    "title": "Trump renames California national forest after John Wayne days after airport removal",
-    "url": "https://laist.com/news/politics/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
-    "published": "2026-12-05T02:25:37Z",
-    "gathered": "2026-12-05T02:35:42Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 66,
-    "wind": "SSE 2 mph",
-    "humidity": 34,
-    "obs": "06 Dec 11:55 AM PST"
+    "temp": 60,
+    "wind": "NNW 2 mph",
+    "humidity": 40,
+    "obs": "06 Dec 04:45 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 65,
-     "text": "Sunny, with a high near 65. North wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 44,
-     "text": "Mostly clear, with a low around 44. North northeast wind 5 to 10 mph."
+     "text": "Mostly clear, with a low around 44. West wind 5 to 10 mph becoming north northeast in the evening."
     },
     {
      "name": "Monday",
@@ -437,7 +370,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 45,
-     "text": "Clear, with a low around 45."
+     "text": "Clear, with a low around 45. North wind 5 to 10 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 75,
+     "text": "Sunny, with a high near 75."
     }
    ]
   },
@@ -453,7 +392,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -465,13 +404,24 @@
   },
   "local": [
    {
+    "h": "Man, 30, dies in custody at Rikers",
+    "b": "David Reyes is at least the 11th person to die in city jail custody this year.",
+    "date": "2026-12-06",
+    "publisher": "Gothamist",
+    "title": "30-year-old man dies at Rikers Island, NYC correction officials say",
+    "url": "https://gothamist.com/news/30-year-old-man-dies-at-rikers-island-nyc-correction-officials-say",
+    "published": "2026-12-06T22:15:00Z",
+    "updated": "2026-12-06T22:53:00Z",
+    "gathered": "2026-12-07T01:24:52Z"
+   },
+   {
     "h": "Feds move to buy Delaney Hall detention center",
     "b": "DHS is moving to purchase the Newark immigration detention center from its private operator, property records show.",
     "date": "2026-12-06",
     "publisher": "Gothamist",
     "title": "Feds look to buy the Delaney Hall detention center in NJ",
     "url": "https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj",
-    "published": "2026-12-06T19:47:56Z",
+    "published": "2026-12-06T19:47:00Z",
     "gathered": "2026-12-06T20:11:55Z"
    },
    {
@@ -504,55 +454,22 @@
     "published": "2026-12-06T14:06:00Z",
     "updated": "2026-12-06T17:14:00Z",
     "gathered": "2026-12-06T14:11:37Z"
-   },
-   {
-    "h": "Thousands rally for Brooklyn subway attack victim",
-    "b": "Crowds gathered at Cadman Plaza to remember chef Jie Cai Liang, who died after teens beat him on a subway platform.",
-    "date": "2026-12-05",
-    "publisher": "Gothamist",
-    "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
-    "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
-    "published": "2026-12-05T21:21:00Z",
-    "gathered": "2026-12-05T23:11:36Z"
-   },
-   {
-    "h": "Brooklyn arts fest Press Play canceled",
-    "b": "Organizers canceled the fair after venue Pioneer Works hosted a holiday party for Palantir employees.",
-    "date": "2026-12-05",
-    "publisher": "Gothamist",
-    "title": "Brooklyn arts fest 'Press Play' canceled after fallout from Pioneer Works’ Palantir party",
-    "url": "https://gothamist.com/news/brooklyn-arts-fest-press-play-canceled-after-fallout-from-pioneer-works-palantir-party",
-    "published": "2026-12-05T19:07:00Z",
-    "gathered": "2026-12-05T20:48:06Z"
-   },
-   {
-    "h": "Mangione asks for 25-year sentence",
-    "b": "Luigi Mangione's lawyers argue chronic back pain drove him to kill UnitedHealthcare CEO Brian Thompson, in an 81-page sentencing memo.",
-    "date": "2026-12-05",
-    "more": [
-     "Mangione, 28, pleaded guilty in August to federal stalking charges."
-    ],
-    "publisher": "Gothamist",
-    "title": "Luigi Mangione asks for 25-year sentence; lawyers argue chronic pain drove him to kill",
-    "url": "https://gothamist.com/news/luigi-mangione-asks-for-25-years-attorneys-argue-chronic-pain-drove-him-to-kill",
-    "published": "2026-12-05T13:54:00Z",
-    "updated": "2026-12-05T17:10:00Z",
-    "gathered": "2026-12-05T14:11:42Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 50,
     "cond": "Overcast",
-    "humidity": 71,
-    "obs": "6 Dec 14:51 pm EST"
+    "wind": "ESE 8 mph, gusts to 17 mph",
+    "humidity": 77,
+    "obs": "6 Dec 19:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 51,
-     "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 17 to 22 mph becoming southeast 23 to 28 mph after midnight.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+     "temp": 56,
+     "text": "Rain, mainly after 10pm. The rain could be heavy at times.  Temperature rising to around 63 by 5am. Windy, with an east wind 18 to 28 mph becoming south after midnight.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Monday",
@@ -598,7 +515,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -638,16 +555,6 @@
     "date": "2026-12-06",
     "url": "https://www.thelocal.fr/20261206/frances-le-pen-meets-meloni-with-eye-on-new-european-alliances",
     "gathered": "2026-12-06T10:46:56Z"
-   },
-   {
-    "h": "Police push back protesters at French banquets",
-    "b": "For a second weekend, protesters tried to block guests from Canon français banquets they accuse of fostering far-right ideas.",
-    "date": "2026-12-05",
-    "more": [
-     "Supporters say the feasts are apolitical celebrations of French culture."
-    ],
-    "url": "https://www.thelocal.fr/20261205/france-protesters-rally-against-banquets-they-view-as-far-right-events",
-    "gathered": "2026-12-05T14:11:42Z"
    }
   ],
   "weather": {
@@ -666,7 +573,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "goodnews": []
  },
  {
@@ -678,19 +585,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Mostly Cloudy",
-    "wind": "SSE 6 mph",
-    "humidity": 92,
-    "obs": "06 Dec 11:53 AM PST"
+    "temp": 45,
+    "cond": "Clear",
+    "wind": "Calm",
+    "humidity": 75,
+    "obs": "06 Dec 04:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Partly sunny, with a high near 49. South wind 3 to 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -719,7 +620,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 47,
-     "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 47. Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 47. South southwest wind around 14 mph, with gusts as high as 20 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Rain.  High near 54. Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -735,7 +642,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-06T23:11:00Z",
+  "updatedAt": "2026-12-07T02:12:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
