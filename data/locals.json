@@ -20,11 +20,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
+    "temp": 59,
     "cond": "A Few Clouds",
-    "wind": "WNW 8 mph",
+    "wind": "WNW 9 mph",
     "humidity": 90,
-    "obs": "7 Dec 04:52 am EST"
+    "obs": "7 Dec 05:52 am EST"
    },
    "periods": [
     {
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -88,6 +88,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Starter-home backers vow to keep pushing",
+    "b": "After Question 7's narrow defeat, supporters say they will keep pushing to allow single-family homes on 5,000-square-foot lots.",
+    "date": "2026-12-07",
+    "publisher": "WBUR",
+    "title": "A Mass. 'starter home' bill failed at the ballot. Now what?",
+    "url": "https://www.wbur.org/news/2026/12/07/massachusetts-ballot-question-7-starter-homes-small-lots-future-progress",
+    "gathered": "2026-12-07T11:11:40Z"
+   },
    {
     "h": "Salem music venue Moon Base One closes",
     "b": "Organizers blamed a \"domino effect of dysfunction\" in city government for closing the DIY venue on Artists' Row.",
@@ -112,27 +121,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "SSE 20 mph",
+    "temp": 55,
+    "cond": "Light Rain and Breezy",
+    "wind": "SSE 24 mph, gusts to 33 mph",
     "humidity": 93,
-    "obs": "7 Dec 04:54 am EST"
+    "obs": "7 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 53,
-     "text": "Rain likely and possibly a thunderstorm.  Patchy fog.  Otherwise, cloudy, with a steady temperature around 53. Southeast wind around 15 mph, with gusts as high as 32 mph.  Chance of precipitation is 70%. New rainfall amounts of less than a tenth of an inch, except higher amounts possible in thunderstorms."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 67,
-     "text": "Rain and possibly a thunderstorm before 3pm, then a slight chance of rain between 3pm and 4pm.  Patchy fog before 11am. High near 67. South wind 13 to 18 mph becoming west in the afternoon. Winds could gust as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain and possibly a thunderstorm before 3pm, then a slight chance of rain between 3pm and 4pm.  Patchy fog before 11am. High near 67. Southeast wind 13 to 18 mph becoming west in the afternoon. Winds could gust as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 34,
      "text": "Clear, with a low around 34. West wind 8 to 14 mph, with gusts as high as 37 mph."
@@ -154,6 +157,12 @@
      "kind": "high",
      "temp": 48,
      "text": "Sunny, with a high near 48. West wind 7 to 10 mph."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 30,
+     "text": "Mostly clear, with a low around 30. West wind around 5 mph becoming calm  in the evening."
     }
    ]
   },
@@ -169,7 +178,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -184,9 +193,9 @@
    "now": {
     "temp": 36,
     "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph",
-    "humidity": 59,
-    "obs": "7 Dec 03:53 am CST"
+    "wind": "WNW 12 mph",
+    "humidity": 57,
+    "obs": "7 Dec 04:53 am CST"
    },
    "periods": [
     {
@@ -239,7 +248,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -249,7 +258,18 @@
    "short": "DEN",
    "tz": "America/Denver"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Big donors back Johnston, council hopefuls",
+    "b": "Large donors are backing Mayor Mike Johnston and council candidates in Denver's 2027 election, and public funding is supercharging the race.",
+    "date": "2026-12-07",
+    "publisher": "Denverite",
+    "title": "Big donors back Mike Johnston, council candidates in Denver’s 2027 election",
+    "url": "https://denverite.com/2026/12/07/denver-mayoral-city-council-election-campaign-finance/",
+    "published": "2026-12-07T11:00:00Z",
+    "gathered": "2026-12-07T11:11:40Z"
+   }
+  ],
   "weather": {
    "now": null,
    "periods": [
@@ -303,7 +323,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -351,9 +371,9 @@
   "weather": {
    "now": {
     "temp": 47,
-    "wind": "NNW 5 mph",
-    "humidity": 66,
-    "obs": "07 Dec 02:10 AM PST"
+    "wind": "NNW 4 mph",
+    "humidity": 64,
+    "obs": "07 Dec 02:55 AM PST"
    },
    "periods": [
     {
@@ -406,7 +426,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -417,6 +437,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mamdani renews push for free buses",
+    "b": "A city analysis says the 2 million daily bus riders would save a combined $873 million a year if MTA buses were free.",
+    "date": "2026-12-07",
+    "publisher": "Gothamist",
+    "title": "Mamdani renews his push for free buses as he rounds out first year in office",
+    "url": "https://gothamist.com/news/mamdani-renews-his-push-for-free-buses-as-he-rounds-out-first-year-in-office",
+    "published": "2026-12-07T11:00:58Z",
+    "gathered": "2026-12-07T11:11:40Z"
+   },
    {
     "h": "Man, 30, dies in custody at Rikers",
     "b": "David Reyes is at least the 11th person to die in city jail custody this year.",
@@ -472,27 +502,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
+    "temp": 63,
     "cond": "Overcast",
-    "wind": "S 8 mph, gusts to 24 mph",
-    "humidity": 96,
-    "obs": "7 Dec 04:51 am EST"
+    "wind": "W 6 mph",
+    "humidity": 93,
+    "obs": "7 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 64,
-     "text": "Rain likely and possibly a thunderstorm.  Cloudy, with a steady temperature around 64. Breezy, with a south wind around 25 mph.  Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 65,
-     "text": "Rain likely, mainly before 7am.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 52 by 5pm. Windy, with a southwest wind 21 to 29 mph becoming west in the afternoon. Winds could gust as high as 45 mph.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain likely, mainly before 7am.  Cloudy through mid morning, then gradual clearing, with a temperature falling to around 52 by 5pm. Windy, with a southwest wind 21 to 29 mph becoming west in the afternoon. Winds could gust as high as 45 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 42,
      "text": "Clear, with a low around 42. Breezy, with a west wind 14 to 21 mph, with gusts as high as 33 mph."
@@ -513,7 +537,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 50,
-     "text": "Sunny, with a high near 50."
+     "text": "Sunny, with a high near 50. West wind 7 to 10 mph."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 41,
+     "text": "Partly cloudy, with a low around 41."
     }
    ]
   },
@@ -529,7 +559,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -541,6 +571,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Contested Notre-Dame windows unveiled",
+    "b": "Macron attends the unveiling of Claire Tabouret's modern stained-glass windows, which have angered some heritage groups.",
+    "date": "2026-12-07",
+    "publisher": "The Local France",
+    "title": "Contested new Notre-Dame windows to be unveiled in Paris",
+    "url": "https://www.thelocal.fr/20261207/contested-new-notre-dame-windows-to-be-unveiled-in-paris",
+    "published": "2026-12-07T10:51:57Z",
+    "updated": "2026-12-07T10:51:57Z",
+    "gathered": "2026-12-07T11:11:40Z"
+   },
    {
     "h": "BHV Marais reopens for Christmas",
     "b": "The department store reopened after a three-week shutdown but many brands have left; a court will weigh takeover offers.",
@@ -556,11 +597,7 @@
     "h": "Paris to name avenue for Malik Oussekine",
     "b": "The student was beaten to death by police in the Latin Quarter in December 1986, 40 years ago.",
     "date": "2026-12-07",
-    "publisher": "The Local France",
-    "title": "Paris to name street for student killed by police in 1986",
     "url": "https://www.thelocal.fr/20261207/paris-to-name-street-for-student-killed-by-police-in-1986",
-    "published": "2026-12-07T08:06:59Z",
-    "updated": "2026-12-07T08:07:00Z",
     "gathered": "2026-12-07T10:18:53Z"
    },
    {
@@ -608,7 +645,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "goodnews": []
  },
  {
@@ -622,9 +659,9 @@
    "now": {
     "temp": 45,
     "cond": "Overcast",
-    "wind": "SE 6 mph",
-    "humidity": 81,
-    "obs": "07 Dec 01:55 AM PST"
+    "wind": "SE 8 mph",
+    "humidity": 82,
+    "obs": "07 Dec 02:53 AM PST"
    },
    "periods": [
     {
@@ -677,7 +714,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T11:11:00Z",
+  "updatedAt": "2026-12-07T14:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
