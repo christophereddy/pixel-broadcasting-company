@@ -16,34 +16,17 @@
     "published": "2026-12-07T16:08:13Z",
     "updated": "2026-12-07T16:08:18Z",
     "gathered": "2026-12-07T17:11:42Z"
-   },
-   {
-    "h": "DeKalb police get $105K traffic enforcement grant",
-    "b": "The state grant will fund efforts targeting impaired, speeding, aggressive and distracted driving.",
-    "date": "2026-12-06",
-    "publisher": "WABE",
-    "title": "DeKalb police awarded $105K traffic enforcement grant",
-    "url": "https://www.wabe.org/dekalb-police-awarded-105k-traffic-enforcement-grant/",
-    "published": "2026-12-06T19:26:40Z",
-    "updated": "2026-12-06T19:26:43Z",
-    "gathered": "2026-12-06T19:27:33Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 61,
-    "cond": "Partly Cloudy",
-    "wind": "NW 15 mph, gusts to 25 mph",
-    "humidity": 58,
-    "obs": "7 Dec 14:52 pm EST"
+    "temp": 53,
+    "cond": "A Few Clouds",
+    "wind": "NW 13 mph",
+    "humidity": 72,
+    "obs": "7 Dec 17:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 62,
-     "text": "Mostly sunny, with a high near 62. Northwest wind around 10 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -72,7 +55,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Showers likely, mainly before 1am.  Cloudy, with a low around 43. Chance of precipitation is 60%."
+     "text": "Showers likely, mainly before 1am.  Cloudy, with a low around 43. Calm wind becoming west around 5 mph.  Chance of precipitation is 60%."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Mostly sunny, with a high near 54."
     }
    ]
   },
@@ -88,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -99,6 +88,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Councilors grill MBTA chief on Blue Hill Ave. plan",
+    "b": "The $163 million redesign would add a center bus lane on the corridor linking Roxbury, Dorchester and Mattapan.",
+    "date": "2026-12-07",
+    "publisher": "WBUR",
+    "title": "3 takeaways from Eng’s testimony at contentious Boston City Council hearing on Blue Hill Ave.",
+    "url": "https://www.wbur.org/news/2026/12/07/phil-eng-mbta-testimony-boston-city-council-center-bus-lane",
+    "gathered": "2026-12-07T23:57:43Z"
+   },
    {
     "h": "Report: corporate landlords drive rent hikes",
     "b": "Housing advocates say corporate landlords' growing foothold is fueling steep rent increases and evictions.",
@@ -112,8 +110,6 @@
     "h": "UMass puts coach Frank Martin on leave",
     "b": "The basketball coach was placed on leave days after a profanity-laced audio clip of him was released.",
     "date": "2026-12-07",
-    "publisher": "WBUR",
-    "title": "UMass puts basketball coach Frank Martin on leave after release of profanity-laced audio clip",
     "url": "https://www.wbur.org/news/2026/12/07/umass-basketball-coach-frank-martin-leave-audio-clip",
     "gathered": "2026-12-07T14:11:49Z"
    },
@@ -121,8 +117,6 @@
     "h": "Healey set to lead Democratic governors in 2028",
     "b": "The DGA chose Arizona Gov. Katie Hobbs as 2027 chair and Healey as vice chair and chair-elect for 2028.",
     "date": "2026-12-07",
-    "publisher": "WBUR",
-    "title": "Healey set to lead DGA in presidential election year",
     "url": "https://www.wbur.org/news/2026/12/07/healey-democratic-governors-association-2028-chair",
     "gathered": "2026-12-07T14:11:49Z"
    },
@@ -130,8 +124,6 @@
     "h": "Starter-home backers vow to keep pushing",
     "b": "After Question 7's narrow defeat, supporters say they will keep pushing to allow single-family homes on 5,000-square-foot lots.",
     "date": "2026-12-07",
-    "publisher": "WBUR",
-    "title": "A Mass. 'starter home' bill failed at the ballot. Now what?",
     "url": "https://www.wbur.org/news/2026/12/07/massachusetts-ballot-question-7-starter-homes-small-lots-future-progress",
     "gathered": "2026-12-07T11:11:40Z"
    },
@@ -141,32 +133,22 @@
     "date": "2026-12-07",
     "url": "https://www.wbur.org/news/2026/12/07/moon-base-one-music-venue-salem-closed",
     "gathered": "2026-12-07T10:18:53Z"
-   },
-   {
-    "h": "Revolution beat Crew 2-1, reach conference final",
-    "b": "Carles Gil's 89th-minute penalty sent New England into the Eastern Conference final.",
-    "date": "2026-12-06",
-    "more": [
-     "Matt Turner made six saves."
-    ],
-    "url": "https://www.wbur.org/news/2026/12/06/carles-gils-pk-goal-in-the-89th-helps-revolution-beat-crew-2-1-advance-to-conference-finals",
-    "gathered": "2026-12-06T14:11:37Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 56,
-    "cond": "Partly Cloudy and Breezy",
-    "wind": "W 25 mph, gusts to 56 mph",
-    "humidity": 47,
-    "obs": "7 Dec 14:54 pm EST"
+    "temp": 48,
+    "cond": "A Few Clouds and Breezy",
+    "wind": "W 25 mph, gusts to 39 mph",
+    "humidity": 42,
+    "obs": "7 Dec 18:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 37,
-     "text": "Clear, with a low around 37. Breezy, with a west wind 15 to 23 mph, with gusts as high as 46 mph."
+     "text": "Clear, with a low around 37. Breezy, with a west wind 15 to 22 mph, with gusts as high as 44 mph."
     },
     {
      "name": "Tuesday",
@@ -212,7 +194,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -224,54 +206,58 @@
   },
   "local": [
    {
+    "h": "Chicago Humanities lays off staff",
+    "b": "The group is scaling back spring programs in a trying moment for arts nonprofits.",
+    "date": "2026-12-07",
+    "publisher": "WBEZ",
+    "title": "Chicago Humanities lays off 20% of staff as group scales back spring programs",
+    "url": "https://www.wbez.org/arts-culture/2026/12/07/chicago-humanities-layoffs-spring-programming-arts-nonprofits-funding",
+    "published": "2026-12-07T20:37:46Z",
+    "updated": "2026-12-07T21:55:07Z",
+    "gathered": "2026-12-07T23:57:43Z"
+   },
+   {
+    "h": "CTA moves to reopen Racine Green Line station",
+    "b": "The long-shuttered Englewood station near 63rd Street will be rebuilt after years of neighbor campaigns.",
+    "date": "2026-12-07",
+    "publisher": "WBEZ",
+    "title": "CTA moves to reopen Racine Green Line station in Englewood after 3 decades",
+    "url": "https://www.wbez.org/transportation/2026/12/07/cta-englewood-racine-green-line-station-63rd",
+    "published": "2026-12-07T21:18:17Z",
+    "updated": "2026-12-07T21:18:17Z",
+    "gathered": "2026-12-07T23:57:43Z"
+   },
+   {
     "h": "Pixel phone buyers get empty boxes",
     "b": "Many empty packages came from a warehouse and FedEx office in the Chicago suburbs, labels show.",
     "date": "2026-12-07",
-    "publisher": "WBEZ",
-    "title": "Consumers who ordered Google Pixel phones report getting empty boxes",
     "url": "https://www.wbez.org/money/2026/12/07/consumers-ordered-google-pixel-phones-empty-boxes",
-    "published": "2026-12-07T18:31:59Z",
-    "updated": "2026-12-07T18:31:59Z",
     "gathered": "2026-12-07T20:11:48Z"
    },
    {
     "h": "Supreme Court won't hear Madigan appeal",
     "b": "The ruling leaves the former House speaker, due for release in 2031, with few options beyond clemency.",
     "date": "2026-12-07",
-    "publisher": "WBEZ",
-    "title": "Supreme Court declines to take up Madigan’s corruption case",
     "url": "https://www.wbez.org/politics/2026/12/07/madigan-supreme-court-illinois-corruption",
-    "published": "2026-12-07T14:58:04Z",
-    "updated": "2026-12-07T14:58:04Z",
     "gathered": "2026-12-07T17:11:42Z"
    },
    {
     "h": "Jimmy Chamberlin recalls Chicago music scene",
     "b": "The drummer's new book, \"Midwest Calling,\" looks back on his formative years in 1980s Chicago.",
     "date": "2026-12-07",
-    "publisher": "WBEZ",
-    "title": "Jimmy Chamberlin looks back on formative years in Chicago’s music scene in new book ‘Midwest Calling’",
     "url": "https://www.wbez.org/music/2026/12/07/midwest-calling-book-jimmy-chamberlin",
-    "published": "2026-12-07T11:30:00Z",
-    "updated": "2026-12-07T11:30:10Z",
     "gathered": "2026-12-07T14:11:49Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "A Few Clouds",
-    "wind": "W 13 mph",
-    "humidity": 51,
-    "obs": "7 Dec 13:53 pm CST"
+    "temp": 37,
+    "cond": "Fair",
+    "wind": "SW 7 mph",
+    "humidity": 73,
+    "obs": "7 Dec 17:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 41,
-     "text": "Sunny, with a high near 41. West southwest wind around 10 mph, with gusts as high as 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -300,7 +286,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 35,
-     "text": "Partly cloudy, with a low around 35."
+     "text": "Partly cloudy, with a low around 35. Southwest wind 5 to 10 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 43,
+     "text": "A 20 percent chance of rain after noon.  Mostly cloudy, with a high near 43."
     }
    ]
   },
@@ -316,7 +308,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -352,22 +344,16 @@
    "now": {
     "temp": 36,
     "cond": "A Few Clouds",
-    "wind": "SSW 7 mph",
+    "wind": "Calm",
     "humidity": 44,
-    "obs": "7 Dec 11:58 am MST"
+    "obs": "7 Dec 14:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 41,
-     "text": "Sunny, with a high near 41. Light and variable wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 20,
-     "text": "Clear, with a low around 20. Southwest wind around 6 mph."
+     "text": "Clear, with a low around 20. Southwest wind 3 to 6 mph."
     },
     {
      "name": "Tuesday",
@@ -391,7 +377,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 25,
-     "text": "Mostly clear, with a low around 25."
+     "text": "Mostly clear, with a low around 25. South southwest wind 7 to 9 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 51,
+     "text": "Sunny, with a high near 51."
     }
    ]
   },
@@ -407,7 +399,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -419,6 +411,17 @@
   },
   "local": [
    {
+    "h": "Lawyers decry basement immigration court in LA",
+    "b": "Some immigrants face hearings by video in a tiny basement room of the downtown federal building where observers are barred.",
+    "date": "2026-12-07",
+    "publisher": "LAist",
+    "title": "There’s a ‘hidden’ immigration court in an LA basement. Lawyers say it’s un-American",
+    "url": "https://laist.com/news/politics/hidden-immigration-court-downtown-la-basement",
+    "published": "2026-12-07T20:26:20Z",
+    "updated": "2026-12-07T23:41:14Z",
+    "gathered": "2026-12-07T23:57:43Z"
+   },
+   {
     "h": "Warehouse fire law applies only to Boyle Heights",
     "b": "California's main response to the Lineage fire takes effect Jan. 1 only in the neighborhood where it burned.",
     "date": "2026-12-07",
@@ -428,59 +431,27 @@
     "published": "2026-12-07T18:01:38Z",
     "updated": "2026-12-07T18:01:38Z",
     "gathered": "2026-12-07T20:11:48Z"
-   },
-   {
-    "h": "Lakewood Center turns 75",
-    "b": "The mall anchors a planned postwar suburb; early stores included Sav-On Drugs, See's Candies and Lee's Department Store.",
-    "date": "2026-12-06",
-    "publisher": "LAist",
-    "title": "Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb",
-    "url": "https://laist.com/news/los-angeles-activities/history-and-evolution-of-lakewood-center-mall",
-    "published": "2026-12-06T13:00:00Z",
-    "updated": "2026-12-06T19:42:32Z",
-    "gathered": "2026-12-07T02:12:39Z"
-   },
-   {
-    "h": "Vandals keep targeting closed firefighter museum",
-    "b": "The African American Firefighter Museum's co-founder and volunteers say the building has been repeatedly vandalized since it closed.",
-    "date": "2026-12-06",
-    "publisher": "LAist",
-    "title": "African American Firefighter Museum is still a target by vandals since its closing, officials say",
-    "url": "https://laist.com/news/african-american-firefighter-museum-is-still-a-target-by-vandals-since-its-closing-officials-say",
-    "published": "2026-12-06T16:25:30Z",
-    "updated": "2026-12-06T17:52:32Z",
-    "gathered": "2026-12-06T19:27:33Z"
-   },
-   {
-    "h": "Roscoe's Chicken and Waffles shuts all locations",
-    "b": "The LA chain said it is suspending all business operations, calling it one of its hardest announcements.",
-    "date": "2026-12-06",
-    "publisher": "LAist",
-    "title": "Roscoe's Chicken and Waffles abruptly shuts down all its locations",
-    "url": "https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations",
-    "published": "2026-12-06T00:07:29Z",
-    "gathered": "2026-12-06T02:34:25Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 69,
-    "wind": "N 1 mph",
-    "humidity": 27,
-    "obs": "07 Dec 11:55 AM PST"
+    "temp": 67,
+    "wind": "NNW 4 mph",
+    "humidity": 26,
+    "obs": "07 Dec 03:40 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 69,
-     "text": "Sunny, with a high near 69. North wind 5 to 10 mph."
+     "text": "Sunny, with a high near 69. North wind around 10 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 43,
-     "text": "Clear, with a low around 43. North wind 5 to 10 mph, with gusts as high as 15 mph."
+     "temp": 45,
+     "text": "Clear, with a low around 45. North wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tuesday",
@@ -491,8 +462,8 @@
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 45,
-     "text": "Clear, with a low around 45. North northeast wind around 5 mph."
+     "temp": 47,
+     "text": "Clear, with a low around 47. North northeast wind around 5 mph."
     },
     {
      "name": "Wednesday",
@@ -520,7 +491,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -547,10 +518,7 @@
     "h": "Murder charges planned for 2 boys in subway death",
     "b": "Prosecutors will upgrade charges in the fatal beating of a Chinese immigrant chef at a Brooklyn station.",
     "date": "2026-12-07",
-    "publisher": "Gothamist",
-    "title": "Prosecutors plan murder charges against 2 boys in fatal Brooklyn subway beating",
     "url": "https://gothamist.com/news/cmshttpscmsprodnyprdigitaladminpages170643edit-hed-dek-by-the-teenagers-arrested-in-the-beating-of-a-42-year-old-man-on-a-brooklyn-d-train-will-face-murder-charges-three-days-after-the-man-died-of-his-injuries-according-to-prosecutors",
-    "published": "2026-12-07T19:54:00Z",
     "gathered": "2026-12-07T20:11:48Z"
    },
    {
@@ -613,31 +581,21 @@
     "url": "https://gothamist.com/news/mamdani-renews-his-push-for-free-buses-as-he-rounds-out-first-year-in-office",
     "published": "2026-12-07T11:00:58Z",
     "gathered": "2026-12-07T11:11:40Z"
-   },
-   {
-    "h": "Man, 30, dies in custody at Rikers",
-    "b": "David Reyes is at least the 11th person to die in city jail custody this year.",
-    "date": "2026-12-06",
-    "publisher": "Gothamist",
-    "title": "30-year-old man dies at Rikers Island, NYC correction officials say",
-    "url": "https://gothamist.com/news/30-year-old-man-dies-at-rikers-island-nyc-correction-officials-say",
-    "published": "2026-12-06T22:53:00Z",
-    "gathered": "2026-12-07T01:24:52Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 57,
+    "temp": 47,
     "cond": "Fair",
-    "humidity": 30,
-    "obs": "7 Dec 14:51 pm EST"
+    "humidity": 37,
+    "obs": "7 Dec 18:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 42,
-     "text": "Clear, with a low around 42. West wind 8 to 18 mph, with gusts as high as 34 mph."
+     "text": "Clear, with a low around 42. West wind 8 to 16 mph, with gusts as high as 29 mph."
     },
     {
      "name": "Tuesday",
@@ -683,9 +641,20 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "new-york-city",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Second humpback whale seen in NY Harbor",
+    "b": "2026 is the first year on record with more than one humpback spotted in the Upper Bay, Gotham Whale says.",
+    "date": "2026-12-07",
+    "publisher": "Gothamist",
+    "title": "Another humpback whale appears in New York Harbor, making 2026 a record-breaker",
+    "url": "https://gothamist.com/news/another-humpback-whale-appears-in-new-york-harbor-making-2026-a-record-breaker",
+    "published": "2026-12-07T21:23:03Z",
+    "gathered": "2026-12-07T23:57:43Z"
+   }
+  ]
  },
  {
   "slug": "paris-france",
@@ -730,34 +699,6 @@
     "date": "2026-12-07",
     "url": "https://www.thelocal.fr/20261207/paris-to-name-street-for-student-killed-by-police-in-1986",
     "gathered": "2026-12-07T10:18:53Z"
-   },
-   {
-    "h": "Le Pen calls for France-Italy-Spain alliance",
-    "b": "Marine Le Pen said the three countries should ally to reform the EU if like-minded leaders win power.",
-    "date": "2026-12-06",
-    "url": "https://www.thelocal.fr/20261206/frances-le-pen-sees-alliance-with-italy-and-spain-to-reform-europe",
-    "gathered": "2026-12-07T02:12:39Z"
-   },
-   {
-    "h": "French teens demand right to vote at 16",
-    "b": "Some high-school students want 16- and 17-year-olds to vote in next year's presidential election.",
-    "date": "2026-12-06",
-    "url": "https://www.thelocal.fr/20261206/french-teens-demand-right-to-vote-at-16",
-    "gathered": "2026-12-06T19:27:33Z"
-   },
-   {
-    "h": "French oysters get police protection for Christmas",
-    "b": "Brittany police have stepped up boat and helicopter patrols of oyster parks to deter thieves.",
-    "date": "2026-12-06",
-    "url": "https://www.thelocal.fr/20261206/french-oysters-get-police-protection-for-christmas",
-    "gathered": "2026-12-06T19:27:33Z"
-   },
-   {
-    "h": "Le Pen meets Meloni in Rome",
-    "b": "The French presidential frontrunner is seeking European alliances despite saying she wouldn't travel abroad during the campaign.",
-    "date": "2026-12-06",
-    "url": "https://www.thelocal.fr/20261206/frances-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-    "gathered": "2026-12-06T10:46:56Z"
    }
   ],
   "weather": {
@@ -776,7 +717,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "goodnews": []
  },
  {
@@ -785,21 +726,44 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Maritime High School faces closure",
+    "b": "Highline's superintendent urged closing the school in 2027-28 as lawmakers fight to save it.",
+    "date": "2026-12-07",
+    "publisher": "KUOW",
+    "title": "Maritime High faces closure as lawmakers fight to save trade-specialty school",
+    "url": "https://www.kuow.org/education/2026-12-07/maritime-high-faces-closure-as-lawmakers-fight-to-save-trade-specialty-school",
+    "published": "2026-12-07T22:57:37Z",
+    "updated": "2026-12-07T22:57:37Z",
+    "gathered": "2026-12-07T23:57:43Z"
+   },
+   {
+    "h": "Supreme Court lets Tacoma detention wage fine stand",
+    "b": "GEO Group must pay a $23 million fine for paying detained workers as little as $1 a day.",
+    "date": "2026-12-07",
+    "publisher": "KUOW",
+    "title": "US Supreme Court lets Tacoma detention center minimum wage fine stand",
+    "url": "https://www.kuow.org/governing/2026-12-07/us-supreme-court-lets-tacoma-detention-center-minimum-wage-fine-stand",
+    "published": "2026-12-07T22:02:28Z",
+    "updated": "2026-12-07T22:02:28Z",
+    "gathered": "2026-12-07T23:57:43Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 51,
-    "cond": "Mostly Cloudy",
-    "wind": "S 12 mph",
-    "humidity": 76,
-    "obs": "07 Dec 11:53 AM PST"
+    "temp": 50,
+    "cond": "Overcast",
+    "wind": "S 10 mph",
+    "humidity": 81,
+    "obs": "07 Dec 03:35 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 50,
-     "text": "A 30 percent chance of rain, mainly after 3pm.  Mostly cloudy, with a high near 50. South wind around 10 mph."
+     "text": "A 50 percent chance of rain.  Mostly cloudy, with a high near 50. South wind around 11 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tonight",
@@ -845,7 +809,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-07T23:11:00Z",
+  "updatedAt": "2026-12-08T02:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
