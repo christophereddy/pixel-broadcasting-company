@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:11:00Z",
+ "updatedAt": "2026-12-08T05:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -7,13 +7,23 @@
  },
  "world": [
   {
-   "h": "LIVE: US says F-16 near Hormuz downed by US aircraft",
-   "b": "The US military says an F-16 that crashed near the Strait of Hormuz was hit by another US aircraft.",
-   "date": "2026-12-07",
+   "h": "LIVE: Trump says US doesn't \"need to deal with Iran\"",
+   "b": "Trump said the US does not need to deal with Iran, as Tehran called for \"real peace.\"",
+   "date": "2026-12-08",
    "publisher": "Al Jazeera",
-   "title": "Tanker hit in Hormuz; more than 500 Houthi sites targeted in Yemen",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
-   "gathered": "2026-12-07T01:24:52Z"
+   "title": "Trump says US doesn’t ‘need to deal with Iran’ as Tehran urges ‘real peace’",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+   "gathered": "2026-12-08T02:12:10Z"
+  },
+  {
+   "h": "German parties unite to block AfD in state vote",
+   "b": "Three mainstream parties in Saxony-Anhalt backed a single candidate for state premier ahead of Tuesday's vote.",
+   "date": "2026-12-08",
+   "place": "Magdeburg, Germany",
+   "publisher": "Al Jazeera",
+   "title": "German parties back unified candidate in state vote to block far-right AfD",
+   "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
+   "gathered": "2026-12-08T02:12:10Z"
   },
   {
    "h": "US bars South Africa from G20 summit in Florida",
@@ -49,8 +59,6 @@
    "b": "Heavy fighting between federal troops and armed opposition groups in southwestern Somalia entered a second day.",
    "date": "2026-12-07",
    "place": "Baidoa, Somalia",
-   "publisher": "Al Jazeera",
-   "title": "Dozens reported killed in second day of clashes in Somalia",
    "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
    "gathered": "2026-12-07T20:11:48Z"
   },
@@ -68,14 +76,6 @@
    "date": "2026-12-07",
    "url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief",
    "gathered": "2026-12-07T17:11:42Z"
-  },
-  {
-   "h": "Israeli strike in Gaza City kills at least two",
-   "b": "An Israeli air strike on Gaza City killed at least two Palestinians despite last year's ceasefire.",
-   "date": "2026-12-07",
-   "place": "Gaza City",
-   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
-   "gathered": "2026-12-07T10:18:53Z"
   }
  ],
  "national": [
@@ -144,6 +144,16 @@
  ],
  "politics": [
   {
+   "h": "Schumer outlines Democrats' first bills",
+   "b": "The incoming majority leader said Democrats will start with a stock trading ban and bills on costs and corruption.",
+   "date": "2026-12-07",
+   "publisher": "PBS NewsHour",
+   "title": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
+   "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
+   "published": "2026-12-07T23:57:39Z",
+   "gathered": "2026-12-08T02:12:10Z"
+  },
+  {
    "h": "Kennedy Center Honors medallions presented",
    "b": "Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell were honored; CBS airs the show Dec. 27.",
    "date": "2026-12-07",
@@ -177,10 +187,7 @@
    "h": "Supreme Court hears case on trans youth law",
    "b": "Justices weigh whether parents can sue over a 2023 Washington state law protecting transgender kids in youth shelters.",
    "date": "2026-12-07",
-   "publisher": "PBS NewsHour",
-   "title": "LISTEN: Supreme Court considers parental rights to challenge gender-affirming care for minors",
    "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-parental-rights-to-challenge-gender-affirming-care-for-minors",
-   "published": "2026-12-07T14:54:49Z",
    "gathered": "2026-12-07T17:11:42Z"
   },
   {
@@ -210,8 +217,6 @@
    "date": "2026-12-07",
    "place": "England, UK",
    "tz": "Europe/London",
-   "publisher": "Al Jazeera",
-   "title": "UK police probe packages sent to barracks, Ireland links suspected",
    "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected",
    "gathered": "2026-12-07T23:57:43Z"
   },
@@ -261,11 +266,7 @@
    "date": "2026-12-07",
    "place": "Halle, Germany",
    "tz": "Europe/Berlin",
-   "publisher": "KUOW",
-   "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
    "url": "https://www.kuow.org/npr-news/2026-12-07/as-germanys-far-right-afd-prepares-to-govern-its-first-state-resistance-is-growing",
-   "published": "2026-12-07T15:38:13Z",
-   "updated": "2026-12-07T16:31:36Z",
    "gathered": "2026-12-07T17:11:42Z"
   },
   {
@@ -279,6 +280,15 @@
   }
  ],
  "business": [
+  {
+   "h": "House releases transcript of Nvidia lawyer interview",
+   "b": "Lawmakers released 183 pages from their closed-door meeting with Nvidia general counsel Tim Teter.",
+   "date": "2026-12-08",
+   "publisher": "Al Jazeera",
+   "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter",
+   "gathered": "2026-12-08T02:12:10Z"
+  },
   {
    "h": "Nvidia shareholder sues board over Huang rehiring",
    "b": "The suit says the board breached its fiduciary duties by bringing back Jensen Huang as CEO.",
@@ -330,6 +340,16 @@
  ],
  "science": [
   {
+   "h": "NASA unveils first Roman Space Telescope images",
+   "b": "The images show the telescope's wide field of view, built for large surveys beyond what Hubble and Webb can do.",
+   "date": "2026-12-07",
+   "publisher": "Science News",
+   "title": "See the first images from NASA’s Roman space telescope",
+   "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+   "published": "2026-12-07T21:33:37Z",
+   "gathered": "2026-12-08T02:12:10Z"
+  },
+  {
    "h": "New guidelines widen iron deficiency diagnosis",
    "b": "The American Society of Hematology's broader standard is expected to raise the number of Americans diagnosed.",
    "date": "2026-12-07",
@@ -358,6 +378,15 @@
   }
  ],
  "sports": [
+  {
+   "h": "DeBoer says he has \"no interest\" in Michigan job",
+   "b": "The Alabama coach, reported as Michigan's top target, rejected interest for a second straight season.",
+   "date": "2026-12-07",
+   "publisher": "CBS Sports",
+   "title": "Alabama's Kalen DeBoer, reported top target in Michigan search, says 'no interest' in other jobs",
+   "url": "https://www.cbssports.com/college-football/news/alabamas-kalen-deboer-reported-top-target-in-michigan-search-says-no-interest-in-other-jobs/",
+   "gathered": "2026-12-08T02:12:10Z"
+  },
   {
    "h": "Purdy throws 4 TDs against the Giants",
    "b": "Brock Purdy went 25 of 34 for 304 yards and four touchdowns against the Giants.",
@@ -453,17 +482,17 @@
  ],
  "weather": {
   "now": {
-   "temp": 47,
+   "temp": 46,
    "cond": "Fair",
-   "humidity": 37,
-   "obs": "7 Dec 18:51 pm EST"
+   "humidity": 35,
+   "obs": "7 Dec 20:51 pm EST"
   },
   "periods": [
    {
     "name": "Tonight",
     "kind": "low",
     "temp": 42,
-    "text": "Clear, with a low around 42. West wind 8 to 16 mph, with gusts as high as 29 mph."
+    "text": "Clear, with a low around 42. West wind 8 to 14 mph, with gusts as high as 29 mph."
    },
    {
     "name": "Tuesday",
@@ -505,7 +534,8 @@
    "publisher": "Gothamist",
    "title": "Another humpback whale appears in New York Harbor, making 2026 a record-breaker",
    "url": "https://gothamist.com/news/another-humpback-whale-appears-in-new-york-harbor-making-2026-a-record-breaker",
-   "published": "2026-12-07T21:23:03Z",
+   "published": "2026-12-07T21:23:00Z",
+   "updated": "2026-12-08T00:20:00Z",
    "gathered": "2026-12-07T23:57:43Z"
   }
  ],

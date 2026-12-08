@@ -20,18 +20,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "cond": "A Few Clouds",
-    "wind": "NW 13 mph",
-    "humidity": 72,
-    "obs": "7 Dec 17:52 pm EST"
+    "temp": 49,
+    "cond": "Fair",
+    "wind": "NW 12 mph",
+    "humidity": 74,
+    "obs": "7 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Mostly clear, with a low around 41. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
+     "text": "Mostly clear, with a low around 41. North wind around 5 mph."
     },
     {
      "name": "Tuesday",
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -137,18 +137,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "A Few Clouds and Breezy",
-    "wind": "W 25 mph, gusts to 39 mph",
-    "humidity": 42,
-    "obs": "7 Dec 18:54 pm EST"
+    "temp": 45,
+    "cond": "Fair and Breezy",
+    "wind": "W 21 mph, gusts to 32 mph",
+    "humidity": 48,
+    "obs": "7 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 37,
-     "text": "Clear, with a low around 37. Breezy, with a west wind 15 to 22 mph, with gusts as high as 44 mph."
+     "text": "Clear, with a low around 37. Breezy, with a west wind 15 to 21 mph, with gusts as high as 37 mph."
     },
     {
      "name": "Tuesday",
@@ -194,7 +194,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -205,6 +205,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "John Kelly's ballot spot hinges on residency",
+    "b": "A hearing will decide whether the mayoral candidate lives in a Chicago condo or a Homer Glen ranch home.",
+    "date": "2026-12-07",
+    "publisher": "WBEZ",
+    "title": "John Kelly’s mayoral ballot fate rests on whether he lives in a Chicago condo, or a huge suburban ranch home",
+    "url": "https://www.wbez.org/government-politics/elections/2026/12/07/john-kelly-mayoral-candidate-residency-nominating-petition-challenge-electoral-board-hearing",
+    "published": "2026-12-08T01:06:39Z",
+    "updated": "2026-12-08T01:06:39Z",
+    "gathered": "2026-12-08T02:12:10Z"
+   },
    {
     "h": "Chicago Humanities lays off staff",
     "b": "The group is scaling back spring programs in a trying moment for arts nonprofits.",
@@ -251,18 +262,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 35,
     "cond": "Fair",
-    "wind": "SW 7 mph",
-    "humidity": 73,
-    "obs": "7 Dec 17:53 pm CST"
+    "wind": "SSW 7 mph",
+    "humidity": 78,
+    "obs": "7 Dec 19:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 34,
-     "text": "Clear, with a low around 34. Southwest wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "Clear, with a low around 34. Southwest wind around 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tuesday",
@@ -308,7 +319,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -319,6 +330,16 @@
    "tz": "America/Denver"
   },
   "local": [
+   {
+    "h": "Denver department heads could get 15% raises",
+    "b": "A bigger proposal was dropped; the city last raised department head pay in 2022.",
+    "date": "2026-12-07",
+    "publisher": "Denverite",
+    "title": "Denver’s top city employees could get 15% raises, but bigger proposal is canned",
+    "url": "https://denverite.com/2026/12/07/denver-department-head-raises/",
+    "published": "2026-12-08T00:41:03Z",
+    "gathered": "2026-12-08T02:12:10Z"
+   },
    {
     "h": "Runners keep Sand Creek's memory alive",
     "b": "Cheyenne and Arapaho descendants travel from the massacre site to the state Capitol steps each year.",
@@ -342,18 +363,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "A Few Clouds",
-    "wind": "Calm",
-    "humidity": 44,
-    "obs": "7 Dec 14:58 pm MST"
+    "temp": 25,
+    "cond": "Fair",
+    "wind": "SSW 7 mph",
+    "humidity": 53,
+    "obs": "7 Dec 18:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 20,
-     "text": "Clear, with a low around 20. Southwest wind 3 to 6 mph."
+     "text": "Clear, with a low around 20. Southwest wind around 6 mph."
     },
     {
      "name": "Tuesday",
@@ -399,7 +420,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -410,6 +431,28 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Jury awards $21.1M in In-N-Out disability case",
+    "b": "A San Bernardino County jury found the chain discriminated against a disabled job applicant.",
+    "date": "2026-12-07",
+    "publisher": "LAist",
+    "title": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
+    "url": "https://laist.com/news/california-jury-awards-man-21-1m-in-disability-discrimination-case-against-in-n-out",
+    "published": "2026-12-08T01:09:25Z",
+    "updated": "2026-12-08T01:30:49Z",
+    "gathered": "2026-12-08T02:12:10Z"
+   },
+   {
+    "h": "California seeks $3.5B more for 2028 Olympics",
+    "b": "State and local leaders asked Congress for added transport and security money before year's end.",
+    "date": "2026-12-07",
+    "publisher": "LAist",
+    "title": "California asks Congress for additional $3.5 billion for Olympics transport and security",
+    "url": "https://laist.com/news/politics/california-asks-congress-for-additional-3-5-billion-for-olympics-transport-and-security",
+    "published": "2026-12-08T00:58:59Z",
+    "updated": "2026-12-08T00:58:59Z",
+    "gathered": "2026-12-08T02:12:10Z"
+   },
    {
     "h": "Lawyers decry basement immigration court in LA",
     "b": "Some immigrants face hearings by video in a tiny basement room of the downtown federal building where observers are barred.",
@@ -425,28 +468,18 @@
     "h": "Warehouse fire law applies only to Boyle Heights",
     "b": "California's main response to the Lineage fire takes effect Jan. 1 only in the neighborhood where it burned.",
     "date": "2026-12-07",
-    "publisher": "LAist",
-    "title": "New laws protect LA from another warehouse disaster. The rest of the state has to wait",
     "url": "https://laist.com/news/climate-environment/new-laws-protect-la-from-another-warehouse-disaster-the-rest-of-the-state-has-to-wait",
-    "published": "2026-12-07T18:01:38Z",
-    "updated": "2026-12-07T18:01:38Z",
     "gathered": "2026-12-07T20:11:48Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 67,
-    "wind": "NNW 4 mph",
-    "humidity": 26,
-    "obs": "07 Dec 03:40 PM PST"
+    "temp": 62,
+    "wind": "NNW 2 mph",
+    "humidity": 27,
+    "obs": "07 Dec 05:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 69,
-     "text": "Sunny, with a high near 69. North wind around 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -475,7 +508,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 52,
-     "text": "Clear, with a low around 52."
+     "text": "Clear, with a low around 52. North northeast wind around 10 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 76,
+     "text": "Sunny, with a high near 76."
     }
    ]
   },
@@ -491,7 +530,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -585,17 +624,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 46,
     "cond": "Fair",
-    "humidity": 37,
-    "obs": "7 Dec 18:51 pm EST"
+    "humidity": 35,
+    "obs": "7 Dec 20:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 42,
-     "text": "Clear, with a low around 42. West wind 8 to 16 mph, with gusts as high as 29 mph."
+     "text": "Clear, with a low around 42. West wind 8 to 14 mph, with gusts as high as 29 mph."
     },
     {
      "name": "Tuesday",
@@ -641,7 +680,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -651,7 +690,8 @@
     "publisher": "Gothamist",
     "title": "Another humpback whale appears in New York Harbor, making 2026 a record-breaker",
     "url": "https://gothamist.com/news/another-humpback-whale-appears-in-new-york-harbor-making-2026-a-record-breaker",
-    "published": "2026-12-07T21:23:03Z",
+    "published": "2026-12-07T21:23:00Z",
+    "updated": "2026-12-08T00:20:00Z",
     "gathered": "2026-12-07T23:57:43Z"
    }
   ]
@@ -717,7 +757,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "goodnews": []
  },
  {
@@ -727,6 +767,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Kirkland weighs sales tax hike for public safety",
+    "b": "The council votes Tuesday on raising the rate to 10.6%, bringing in more than $4 million a year.",
+    "date": "2026-12-07",
+    "publisher": "KUOW",
+    "title": "Kirkland considers raising sales tax to fund public safety",
+    "url": "https://www.kuow.org/governing/2026-12-07/kirkland-considers-raising-sales-tax-to-fund-public-safety",
+    "published": "2026-12-08T00:36:44Z",
+    "updated": "2026-12-08T00:36:44Z",
+    "gathered": "2026-12-08T02:12:10Z"
+   },
    {
     "h": "Maritime High School faces closure",
     "b": "Highline's superintendent urged closing the school in 2027-28 as lawmakers fight to save it.",
@@ -752,24 +803,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 52,
     "cond": "Overcast",
     "wind": "S 10 mph",
-    "humidity": 81,
-    "obs": "07 Dec 03:35 PM PST"
+    "humidity": 71,
+    "obs": "07 Dec 05:35 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "A 50 percent chance of rain.  Mostly cloudy, with a high near 50. South wind around 11 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 48,
-     "text": "Rain, mainly after 10pm.  Low around 48. South wind around 16 mph, with gusts as high as 29 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 10pm.  Low around 48. South wind 13 to 16 mph, with gusts as high as 29 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday",
@@ -793,7 +838,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 51,
-     "text": "Rain.  Low around 51. Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  Low around 51. South wind around 17 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Rain.  High near 54. Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     }
    ]
   },
@@ -809,7 +860,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-08T02:11:00Z",
+  "updatedAt": "2026-12-08T05:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
