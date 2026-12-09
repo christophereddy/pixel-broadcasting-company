@@ -20,27 +20,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 49,
     "cond": "Overcast",
-    "wind": "ENE 8 mph",
-    "humidity": 61,
-    "obs": "9 Dec 02:52 am EST"
+    "wind": "E 5 mph",
+    "humidity": 71,
+    "obs": "9 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 42,
-     "text": "Mostly cloudy, with a low around 42. East wind around 5 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 56,
      "text": "Showers likely, mainly after 10am.  Cloudy, with a high near 56. Calm wind becoming east around 5 mph.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 44,
      "text": "Showers likely, mainly before 7pm.  Cloudy, with a low around 44. Calm wind becoming northwest around 5 mph after midnight.  Chance of precipitation is 60%."
@@ -61,7 +55,13 @@
      "name": "Friday",
      "kind": "high",
      "temp": 49,
-     "text": "Sunny, with a high near 49."
+     "text": "Sunny, with a high near 49. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 32,
+     "text": "Mostly clear, with a low around 32."
     }
    ]
   },
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -89,11 +89,18 @@
   },
   "local": [
    {
+    "h": "Beacon Hill faces long to-do list with a month left",
+    "b": "Lawmakers have up to 13 compromise bills still on the docket.",
+    "date": "2026-12-09",
+    "publisher": "WBUR",
+    "title": "With a month to go, Beacon Hill still has a long to-do list",
+    "url": "https://www.wbur.org/news/2026/12/09/massachusetts-house-senate-bills-negotiations",
+    "gathered": "2026-12-09T11:11:34Z"
+   },
+   {
     "h": "Fire destroys James Taylor's Lenox home",
     "b": "No one was hurt in the overnight fire at the singer's Massachusetts property.",
     "date": "2026-12-08",
-    "publisher": "WBUR",
-    "title": "Fire destroys Massachusetts home owned by singer James Taylor",
     "url": "https://www.wbur.org/news/2026/12/08/fire-destroys-massachusetts-home-james-taylor",
     "gathered": "2026-12-08T22:33:23Z"
    },
@@ -101,8 +108,6 @@
     "h": "Quabbin towns seek more respect and money",
     "b": "Communities around the reservoir that supplies Boston face their own water problems.",
     "date": "2026-12-08",
-    "publisher": "WBUR",
-    "title": "Quabbin Reservoir towns, facing their own water crises, insist on more respect and money from Boston",
     "url": "https://www.wbur.org/news/2026/12/08/quabbin-reservoir-western-massachusetts-boston-mwra",
     "gathered": "2026-12-08T17:11:35Z"
    },
@@ -110,8 +115,6 @@
     "h": "Dawn the Duck's owner indicted",
     "b": "Justin Taymes, owner of the Rhode Island social media star, faces two counts of first-degree sexual assault.",
     "date": "2026-12-08",
-    "publisher": "WBUR",
-    "title": "Owner of Rhode Island's famous Dawn the Duck indicted on sexual assault charges",
     "url": "https://www.wbur.org/news/2026/12/08/justin-taymes-dawn-duck-owner-arrested-providence",
     "gathered": "2026-12-08T14:11:26Z"
    },
@@ -119,8 +122,6 @@
     "h": "21 pilot whales die in Cape Cod strandings",
     "b": "Thirty-four long-finned pilot whales stranded in Dennis and Brewster; 21 died despite rescuers' efforts.",
     "date": "2026-12-08",
-    "publisher": "WBUR",
-    "title": "Mass strandings on the Cape claim 21 pilot whales",
     "url": "https://www.wbur.org/news/2026/12/08/massachusetts-pilot-whale-beaching-cape",
     "gathered": "2026-12-08T14:11:26Z"
    },
@@ -134,27 +135,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Partly Cloudy",
-    "wind": "SW 12 mph",
-    "humidity": 65,
-    "obs": "9 Dec 02:54 am EST"
+    "temp": 35,
+    "cond": "Mostly Cloudy",
+    "wind": "SW 9 mph",
+    "humidity": 72,
+    "obs": "9 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 33,
-     "text": "Partly cloudy, with a low around 33. Southwest wind around 7 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
      "text": "Sunny, with a high near 51. West wind 7 to 11 mph, with gusts as high as 24 mph."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 30,
      "text": "Increasing clouds, with a low around 30. West wind around 5 mph becoming calm  in the evening."
@@ -176,6 +171,12 @@
      "kind": "high",
      "temp": 46,
      "text": "A slight chance of rain between 8am and noon.  Mostly cloudy, with a high near 46. North wind 6 to 9 mph.  Chance of precipitation is 20%."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 33,
+     "text": "Partly cloudy, with a low around 33. Northwest wind around 7 mph."
     }
    ]
   },
@@ -191,9 +192,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "boston-ma",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Artist collects Black migration stories by rotary phone",
+    "b": "Simone John's Southern Census project documents Black and diasporic migration stories.",
+    "date": "2026-12-09",
+    "publisher": "WBUR",
+    "title": "Boston artist uses a rotary phone to collect Black migration stories",
+    "url": "https://www.wbur.org/news/2026/12/09/southern-census-rotary-phone-black-migration-stories",
+    "gathered": "2026-12-09T11:11:34Z"
+   }
+  ]
  },
  {
   "location": {
@@ -202,6 +213,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Chicago Restaurant Week reservations open",
+    "b": "More than 500 restaurants are taking part in the Jan. 21-Feb. 7 event.",
+    "date": "2026-12-09",
+    "publisher": "WBEZ",
+    "title": "Chicago Restaurant Week to open reservations Wednesday for 500-plus eateries, including 55 newcomers",
+    "url": "https://www.wbez.org/food-drink/2026/12/09/chicago-restaurant-week-to-open-reservations-wednesday-for-500-plus-eateries-including-55-newcomers",
+    "published": "2026-12-09T11:05:00Z",
+    "updated": "2026-12-09T11:05:05Z",
+    "gathered": "2026-12-09T11:11:34Z"
+   },
    {
     "h": "Raoul's office missed forbidden ICE transfers",
     "b": "The attorney general's probe of a downstate sheriff missed transfers barred by state law, Injustice Watch found.",
@@ -223,27 +245,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
+    "temp": 31,
     "cond": "Fair",
-    "wind": "SSW 6 mph",
-    "humidity": 89,
-    "obs": "9 Dec 01:53 am CST"
+    "wind": "SSW 7 mph",
+    "humidity": 92,
+    "obs": "9 Dec 04:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 33,
-     "text": "Mostly clear, with a low around 33. Southwest wind around 5 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 47,
      "text": "Sunny, with a high near 47. South southwest wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 35,
      "text": "Partly cloudy, with a low around 35. South southwest wind 5 to 10 mph."
@@ -258,13 +274,19 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly cloudy, with a low around 31. Northwest wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 31. Northwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 43,
-     "text": "Sunny, with a high near 43."
+     "text": "Sunny, with a high near 43. West northwest wind 5 to 10 mph becoming south southwest in the afternoon."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 37,
+     "text": "Mostly clear, with a low around 37."
     }
    ]
   },
@@ -280,7 +302,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -304,30 +326,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 24,
-    "cond": "Fair",
-    "wind": "S 14 mph",
-    "humidity": 52,
-    "obs": "8 Dec 23:58 pm MST"
+    "temp": 33,
+    "cond": "A Few Clouds",
+    "wind": "WNW 7 mph",
+    "humidity": 47,
+    "obs": "9 Dec 03:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 24,
-     "text": "Mostly clear, with a low around 24. Southwest wind around 8 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 46,
-     "text": "Patchy blowing dust before 3pm. Sunny, with a high near 46. Breezy, with a northwest wind 13 to 23 mph, with gusts as high as 34 mph."
+     "text": "Patchy blowing dust before 3pm. Sunny, with a high near 46. Breezy, with a west southwest wind 11 to 21 mph becoming northwest in the morning. Winds could gust as high as 34 mph."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly clear, with a low around 27. North northwest wind around 7 mph becoming south in the evening."
+     "text": "Mostly clear, with a low around 27. North northwest wind 5 to 7 mph becoming south in the evening."
     },
     {
      "name": "Thursday",
@@ -339,13 +355,19 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 29,
-     "text": "Mostly clear, with a low around 29. Southwest wind 6 to 8 mph, with gusts as high as 15 mph."
+     "text": "Mostly clear, with a low around 29. Southwest wind 5 to 8 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 56,
-     "text": "Sunny, with a high near 56."
+     "text": "Sunny, with a high near 56. South southwest wind 5 to 9 mph becoming light west  in the afternoon. Winds could gust as high as 18 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 25,
+     "text": "A slight chance of rain before 8pm, then a slight chance of rain and snow between 8pm and 11pm, then a chance of snow after 11pm.  Partly cloudy, with a low around 25. Chance of precipitation is 40%."
     }
    ]
   },
@@ -361,7 +383,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -406,10 +428,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "wind": "Calm",
-    "humidity": 53,
-    "obs": "08 Dec 11:00 PM PST"
+    "temp": 50,
+    "wind": "NNW 5 mph",
+    "humidity": 54,
+    "obs": "09 Dec 02:55 AM PST"
    },
    "periods": [
     {
@@ -462,7 +484,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -473,6 +495,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mamdani unveils plan to bring homeless indoors",
+    "b": "The plan offers private shelter rooms and puts health care at the center for nearly 5,000 people living outside.",
+    "date": "2026-12-09",
+    "publisher": "Gothamist",
+    "title": "Mamdani unveils NYC homelessness plan focused on getting people off streets",
+    "url": "https://gothamist.com/news/mamdani-unveils-nyc-homelessness-plan-focused-on-getting-people-off-streets",
+    "published": "2026-12-09T10:00:58Z",
+    "gathered": "2026-12-09T11:11:34Z"
+   },
    {
     "h": "Mamdani rallies for $8B tax on the wealthiest",
     "b": "Hundreds packed the Kings Theatre in Flatbush as the mayor pitched higher taxes on top earners and businesses.",
@@ -512,8 +544,7 @@
     "publisher": "Gothamist",
     "title": "Former NYPD officer gets 6 months in jail for choking man in Bronx ambulance",
     "url": "https://gothamist.com/news/former-nypd-officer-gets-6-months-in-jail-for-choking-man-in-bronx-ambulance",
-    "published": "2026-12-08T16:21:00Z",
-    "updated": "2026-12-08T17:51:00Z",
+    "published": "2026-12-08T17:51:00Z",
     "gathered": "2026-12-08T17:11:35Z"
    },
    {
@@ -549,26 +580,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 40,
     "cond": "Fair",
     "humidity": 60,
-    "obs": "9 Dec 02:51 am EST"
+    "obs": "9 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 41,
-     "text": "Mostly clear, with a low around 41. West wind around 10 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
      "text": "Sunny, with a high near 51. West wind 5 to 10 mph."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 41,
      "text": "Increasing clouds, with a low around 41. Calm wind becoming north around 5 mph after midnight."
@@ -589,7 +614,13 @@
      "name": "Friday",
      "kind": "high",
      "temp": 50,
-     "text": "A 30 percent chance of rain before 1pm.  Mostly cloudy, with a high near 50."
+     "text": "A 30 percent chance of rain before 1pm.  Mostly cloudy, with a high near 50. Northwest wind 10 to 14 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 43,
+     "text": "Mostly clear, with a low around 43."
     }
    ]
   },
@@ -605,7 +636,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -617,6 +648,28 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Town drops wine from pensioners' Christmas hampers",
+    "b": "The northern French mayor's decision has stirred controversy.",
+    "date": "2026-12-09",
+    "publisher": "The Local France",
+    "title": "'The mayor has gone too far' - French town removes wine from Christmas hampers",
+    "url": "https://www.thelocal.fr/20261209/the-mayor-has-gone-too-far-french-town-removes-wine-from-christmas-hampers",
+    "published": "2026-12-09T08:50:10Z",
+    "updated": "2026-12-09T08:50:10Z",
+    "gathered": "2026-12-09T11:11:34Z"
+   },
+   {
+    "h": "Macron orders review of presidential election dates",
+    "b": "The review comes amid fears of unrest around the 2027 vote.",
+    "date": "2026-12-09",
+    "publisher": "The Local France",
+    "title": "Macron orders talks on possible change to French presidential election dates",
+    "url": "https://www.thelocal.fr/20261209/macron-orders-talks-on-possible-change-to-french-presidential-election-dates-spokesman",
+    "published": "2026-12-09T10:50:04Z",
+    "updated": "2026-12-09T10:50:05Z",
+    "gathered": "2026-12-09T11:11:34Z"
+   },
    {
     "h": "Orange snow and ice warning for eastern France",
     "b": "Meteo France issued the alert for several departements, including around the Vosges, for Wednesday.",
@@ -639,11 +692,7 @@
     "h": "Macron advances plan for up to 20 new reactors",
     "b": "Six of the next-generation reactors have already been approved.",
     "date": "2026-12-08",
-    "publisher": "The Local France",
-    "title": "Macron sets France on course for major nuclear expansion",
     "url": "https://www.thelocal.fr/20261208/macron-sets-france-on-course-for-major-nuclear-expansion",
-    "published": "2026-12-08T13:48:49Z",
-    "updated": "2026-12-08T13:48:50Z",
     "gathered": "2026-12-08T14:11:26Z"
    },
    {
@@ -670,7 +719,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "goodnews": []
  },
  {
@@ -684,11 +733,7 @@
     "h": "Why meth addiction is rising in Seattle",
     "b": "A wastewater study found high methamphetamine levels in Seattle; a UW expert explains the trend.",
     "date": "2026-12-08",
-    "publisher": "KUOW",
-    "title": "Why meth addiction is on the rise in Seattle, and difficult to treat",
     "url": "https://www.kuow.org/health/2026-12-08/why-meth-addiction-is-on-the-rise-in-seattle-and-difficult-to-treat",
-    "published": "2026-12-09T00:47:26Z",
-    "updated": "2026-12-09T03:25:43Z",
     "gathered": "2026-12-09T07:02:30Z"
    },
    {
@@ -702,33 +747,21 @@
     "h": "Sea-Tac orders inquiry into ICE arrests at gate",
     "b": "The Port of Seattle will investigate the November arrest of a Mountlake Terrace father and daughter.",
     "date": "2026-12-09",
-    "publisher": "KUOW",
-    "title": "Sea-Tac Airport launches independent inquiry into ICE passenger arrests",
     "url": "https://www.kuow.org/governing/2026-12-08/sea-tac-airport-launches-independent-inquiry-into-ice-passenger-arrests",
-    "published": "2026-12-09T01:42:31Z",
-    "updated": "2026-12-09T01:42:31Z",
     "gathered": "2026-12-09T02:11:44Z"
    },
    {
     "h": "Ferguson further limits ICE access to driver data",
     "b": "An executive order tells the State Patrol to shut down accounts not tied to border control or public safety.",
     "date": "2026-12-09",
-    "publisher": "KUOW",
-    "title": "WA governor further limits immigration enforcement access to state driver info",
     "url": "https://www.kuow.org/immigration/2026-12-08/wa-governor-further-limits-immigration-enforcement-access-to-state-driver-info",
-    "published": "2026-12-09T01:16:22Z",
-    "updated": "2026-12-09T01:43:39Z",
     "gathered": "2026-12-09T02:11:44Z"
    },
    {
     "h": "DOJ sues Washington over immigration laws",
     "b": "The suit targets three state laws, including a mask ban and license plate reader rules.",
     "date": "2026-12-09",
-    "publisher": "KUOW",
-    "title": "Trump administration challenges Washington mask ban, license plate reader rules",
     "url": "https://www.kuow.org/governing/2026-12-08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules",
-    "published": "2026-12-09T01:09:34Z",
-    "updated": "2026-12-09T01:11:21Z",
     "gathered": "2026-12-09T02:11:44Z"
    },
    {
@@ -741,18 +774,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
-    "cond": "Mostly Cloudy",
-    "wind": "S 8 mph",
-    "humidity": 79,
-    "obs": "08 Dec 11:53 PM PST"
+    "temp": 49,
+    "cond": "Overcast",
+    "wind": "SSE 5 mph",
+    "humidity": 83,
+    "obs": "09 Dec 02:53 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 47,
-     "text": "A 30 percent chance of rain, mainly after 4am.  Cloudy, with a low around 47. South southeast wind 7 to 9 mph."
+     "text": "A 30 percent chance of rain, mainly after 4am.  Mostly cloudy, with a low around 47. South southeast wind around 7 mph."
     },
     {
      "name": "Wednesday",
@@ -798,7 +831,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T11:11:00Z",
+  "updatedAt": "2026-12-09T14:11:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
