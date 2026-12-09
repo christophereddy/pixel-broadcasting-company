@@ -20,11 +20,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 58,
-    "cond": "Partly Cloudy",
-    "wind": "E 7 mph",
-    "humidity": 36,
-    "obs": "8 Dec 17:52 pm EST"
+    "temp": 53,
+    "cond": "Mostly Cloudy",
+    "wind": "E 5 mph",
+    "humidity": 47,
+    "obs": "8 Dec 20:52 pm EST"
    },
    "periods": [
     {
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -136,18 +136,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Fair",
-    "wind": "WNW 7 mph",
-    "humidity": 53,
-    "obs": "8 Dec 17:54 pm EST"
+    "temp": 38,
+    "cond": "Partly Cloudy",
+    "wind": "S 6 mph",
+    "humidity": 73,
+    "obs": "8 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 33,
-     "text": "Increasing clouds, with a low around 33. Southwest wind around 6 mph."
+     "text": "Mostly cloudy, with a low around 33. Southwest wind around 6 mph."
     },
     {
      "name": "Wednesday",
@@ -193,7 +193,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -229,18 +229,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 38,
     "cond": "Fair",
-    "wind": "WSW 9 mph",
-    "humidity": 70,
-    "obs": "8 Dec 16:53 pm CST"
+    "wind": "W 6 mph",
+    "humidity": 79,
+    "obs": "8 Dec 19:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly clear, with a low around 33. West southwest wind 5 to 10 mph, with gusts as high as 15 mph."
+     "text": "Mostly clear, with a low around 33. West wind 5 to 10 mph."
     },
     {
      "name": "Wednesday",
@@ -286,7 +286,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -310,11 +310,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 32,
+    "temp": 29,
     "cond": "A Few Clouds",
-    "wind": "S 7 mph",
+    "wind": "S 6 mph",
     "humidity": 43,
-    "obs": "8 Dec 15:58 pm MST"
+    "obs": "8 Dec 17:58 pm MST"
    },
    "periods": [
     {
@@ -367,7 +367,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -402,18 +402,12 @@
   ],
   "weather": {
    "now": {
-    "temp": 68,
-    "wind": "Calm",
-    "humidity": 36,
-    "obs": "08 Dec 02:55 PM PST"
+    "temp": 59,
+    "wind": "NNW 3 mph",
+    "humidity": 51,
+    "obs": "08 Dec 05:20 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 71,
-     "text": "Sunny, with a high near 71. Southeast wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -442,7 +436,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 53,
-     "text": "Clear, with a low around 53."
+     "text": "Clear, with a low around 53. Calm wind."
+    },
+    {
+     "name": "Friday",
+     "kind": "high",
+     "temp": 71,
+     "text": "Sunny, with a high near 71."
     }
    ]
   },
@@ -458,7 +458,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -469,6 +469,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mamdani rallies for $8B tax on the wealthiest",
+    "b": "Hundreds packed the Kings Theatre in Flatbush as the mayor pitched higher taxes on top earners and businesses.",
+    "date": "2026-12-09",
+    "publisher": "Gothamist",
+    "title": "Mamdani rallies supporters behind $8B plan to tax NYC's wealthiest",
+    "url": "https://gothamist.com/news/mamdani-rallies-supporters-behind-8b-plan-to-tax-nycs-wealthiest",
+    "published": "2026-12-09T01:27:00Z",
+    "gathered": "2026-12-09T02:11:44Z"
+   },
    {
     "h": "Business leaders angered by Hochul tax plan",
     "b": "Some say they were misled by her vows to oppose income tax hikes.",
@@ -535,17 +545,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 44,
     "cond": "Fair",
-    "humidity": 44,
-    "obs": "8 Dec 17:51 pm EST"
+    "humidity": 51,
+    "obs": "8 Dec 20:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Mostly clear, with a low around 41. Southwest wind 9 to 11 mph."
+     "text": "Mostly clear, with a low around 41. Southwest wind around 10 mph."
     },
     {
      "name": "Wednesday",
@@ -591,7 +601,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -607,8 +617,6 @@
     "h": "Socialists file no-confidence vote over budget",
     "b": "The motion follows the government forcing next year's budget through parliament.",
     "date": "2026-12-08",
-    "publisher": "Al Jazeera",
-    "title": "French government faces no-confidence vote over budget provision",
     "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision",
     "gathered": "2026-12-08T22:33:23Z"
    },
@@ -647,7 +655,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "goodnews": []
  },
  {
@@ -658,24 +666,64 @@
   },
   "local": [
    {
+    "h": "Alaska Airlines flight struck by lightning",
+    "b": "The Seattle-to-Philadelphia flight was hit shortly after takeoff Tuesday morning.",
+    "date": "2026-12-08",
+    "publisher": "KUOW",
+    "title": "Alaska Airlines flight struck by lightning shortly after takeoff from Sea-Tac",
+    "url": "https://www.kuow.org/news-stories/2026-12-08/alaska-airlines-flight-struck-by-lightning-shortly-after-takeoff-from-sea-tac",
+    "published": "2026-12-09T00:04:14Z",
+    "updated": "2026-12-09T01:06:26Z",
+    "gathered": "2026-12-09T02:11:44Z"
+   },
+   {
+    "h": "Sea-Tac orders inquiry into ICE arrests at gate",
+    "b": "The Port of Seattle will investigate the November arrest of a Mountlake Terrace father and daughter.",
+    "date": "2026-12-09",
+    "publisher": "KUOW",
+    "title": "Sea-Tac Airport launches independent inquiry into ICE passenger arrests",
+    "url": "https://www.kuow.org/governing/2026-12-08/sea-tac-airport-launches-independent-inquiry-into-ice-passenger-arrests",
+    "published": "2026-12-09T01:42:31Z",
+    "updated": "2026-12-09T01:42:31Z",
+    "gathered": "2026-12-09T02:11:44Z"
+   },
+   {
+    "h": "Ferguson further limits ICE access to driver data",
+    "b": "An executive order tells the State Patrol to shut down accounts not tied to border control or public safety.",
+    "date": "2026-12-09",
+    "publisher": "KUOW",
+    "title": "WA governor further limits immigration enforcement access to state driver info",
+    "url": "https://www.kuow.org/immigration/2026-12-08/wa-governor-further-limits-immigration-enforcement-access-to-state-driver-info",
+    "published": "2026-12-09T01:16:22Z",
+    "updated": "2026-12-09T01:43:39Z",
+    "gathered": "2026-12-09T02:11:44Z"
+   },
+   {
+    "h": "DOJ sues Washington over immigration laws",
+    "b": "The suit targets three state laws, including a mask ban and license plate reader rules.",
+    "date": "2026-12-09",
+    "publisher": "KUOW",
+    "title": "Trump administration challenges Washington mask ban, license plate reader rules",
+    "url": "https://www.kuow.org/governing/2026-12-08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules",
+    "published": "2026-12-09T01:09:34Z",
+    "updated": "2026-12-09T01:11:21Z",
+    "gathered": "2026-12-09T02:11:44Z"
+   },
+   {
     "h": "Mayor Katie Wilson looks back on 2026",
     "b": "Wilson spent her first year searching for a police chief, passing a budget and tackling homelessness.",
     "date": "2026-12-08",
-    "publisher": "KUOW",
-    "title": "Looking back at 2026 with Seattle Mayor Katie Wilson",
     "url": "https://www.kuow.org/governing/2026-12-08/looking-back-at-2026-with-seattle-mayor-katie-wilson",
-    "published": "2026-12-08T20:37:30Z",
-    "updated": "2026-12-08T20:37:30Z",
     "gathered": "2026-12-08T23:11:53Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "cond": "Mostly Cloudy",
-    "wind": "SW 6 mph",
+    "temp": 52,
+    "cond": "Partly Cloudy",
+    "wind": "SE 9 mph",
     "humidity": 71,
-    "obs": "08 Dec 02:53 PM PST"
+    "obs": "08 Dec 05:35 PM PST"
    },
    "periods": [
     {
@@ -728,18 +776,14 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T02:11:00Z",
+  "updatedAt": "2026-12-09T05:11:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
     "h": "Teen brings ping-pong to Parkinson's patients",
     "b": "Sai Vellanki, 16, started a nonprofit that teaches table tennis to people with Parkinson's.",
     "date": "2026-12-08",
-    "publisher": "KUOW",
-    "title": "Teen champion from Issaquah brings ping-pong to Parkinson's patients",
     "url": "https://www.kuow.org/health/2026-12-08/teen-champion-from-issaquah-brings-ping-pong-to-parkinsons-patients",
-    "published": "2026-12-08T19:59:58Z",
-    "updated": "2026-12-08T19:59:58Z",
     "gathered": "2026-12-08T22:33:23Z"
    }
   ]
