@@ -53,18 +53,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 56,
-    "cond": "Partly Cloudy",
-    "wind": "W 16 mph, gusts to 23 mph",
-    "humidity": 40,
-    "obs": "10 Dec 11:52 am EST"
+    "temp": 57,
+    "cond": "A Few Clouds",
+    "wind": "W 17 mph, gusts to 29 mph",
+    "humidity": 41,
+    "obs": "10 Dec 14:52 pm EST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 57,
-     "text": "Sunny, with a high near 57. West wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Sunny, with a high near 57. West wind around 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -75,14 +75,14 @@
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 50,
-     "text": "Sunny, with a high near 50. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+     "temp": 51,
+     "text": "Sunny, with a high near 51. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 32,
-     "text": "Clear, with a low around 32. West wind around 5 mph becoming calm."
+     "temp": 33,
+     "text": "Clear, with a low around 33. West wind around 5 mph becoming calm."
     },
     {
      "name": "Saturday",
@@ -110,7 +110,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -121,6 +121,24 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mass. bans medical debt from credit reports",
+    "b": "The Public Health Council approved the rules unanimously; they take effect Jan. 1.",
+    "date": "2026-12-10",
+    "publisher": "WBUR",
+    "title": "Mass. health regulators approve medical debt credit-reporting ban",
+    "url": "https://www.wbur.org/news/2026/12/10/massachusetts-medical-debt-credit-report-ban",
+    "gathered": "2026-12-10T20:11:46Z"
+   },
+   {
+    "h": "MBTA still undecided on commuter rail operator",
+    "b": "GM Phil Eng says the selection committee is not ready to recommend one of three bidders.",
+    "date": "2026-12-10",
+    "publisher": "WBUR",
+    "title": "Eng says MBTA needs more info from commuter rail operator hopefuls",
+    "url": "https://www.wbur.org/news/2026/12/10/keolis-contract-transdev-eng-contract",
+    "gathered": "2026-12-10T20:11:46Z"
+   },
    {
     "h": "New trial ordered in N.H. youth center abuse case",
     "b": "The state Supreme Court ordered a retrial rather than settle a dispute over a $38 million verdict.",
@@ -166,66 +184,52 @@
     "date": "2026-12-09",
     "url": "https://www.wbur.org/news/2026/12/09/massachusetts-high-school-sports-athletic-trainer-data-mgb",
     "gathered": "2026-12-09T23:11:45Z"
-   },
-   {
-    "h": "Healey denies three commutation requests",
-    "b": "Advocates called it a \"change of course\" from her push to expand clemency.",
-    "date": "2026-12-09",
-    "url": "https://www.wbur.org/news/2026/12/09/advocates-gov-healey-denied-commutation-recommendations",
-    "gathered": "2026-12-09T22:41:08Z"
-   },
-   {
-    "h": "Owl suspected in Brookline attacks captured",
-    "b": "Animal control caught the barred owl believed to be behind a series of attacks on people.",
-    "date": "2026-12-09",
-    "url": "https://www.wbur.org/news/2026/12/09/brookline-owl-attacks-caught-animal-control",
-    "gathered": "2026-12-09T17:11:38Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 46,
+    "temp": 45,
     "cond": "Partly Cloudy",
-    "wind": "NW 3 mph",
-    "humidity": 51,
-    "obs": "10 Dec 11:54 am EST"
+    "wind": "E 6 mph",
+    "humidity": 61,
+    "obs": "10 Dec 14:54 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "Mostly sunny, with a high near 47. Light northeast wind."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly cloudy, with a low around 35. North wind 3 to 7 mph."
+     "temp": 34,
+     "text": "Mostly cloudy, with a low around 34. Calm wind becoming north around 6 mph after midnight."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 45,
-     "text": "Mostly cloudy, with a high near 45. North wind 6 to 11 mph."
+     "text": "A slight chance of rain between 10am and 1pm.  Mostly cloudy, with a high near 45. North wind 5 to 9 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 33. Northwest wind 5 to 7 mph."
+     "text": "Partly cloudy, with a low around 33. Northwest wind 5 to 7 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 46,
-     "text": "Sunny, with a high near 46. West wind 7 to 10 mph, with gusts as high as 20 mph."
+     "text": "Sunny, with a high near 46. Northwest wind 7 to 10 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 28,
-     "text": "Mostly clear, with a low around 28. Light west wind."
+     "temp": 27,
+     "text": "Mostly clear, with a low around 27. Light west wind."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 50,
+     "text": "Sunny, with a high near 50. Calm wind becoming south around 6 mph in the afternoon."
     }
    ]
   },
@@ -241,7 +245,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -276,6 +280,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Live Nation open to bidding for Northerly Island venue",
+    "b": "The company says it agreed to pay the Park District a bigger share of revenue.",
+    "date": "2026-12-10",
+    "publisher": "WBEZ",
+    "title": "Live Nation says it welcomes competitive bidding process as Chicago weighs Northerly Island venue future",
+    "url": "https://www.wbez.org/music/2026/12/10/live-nation-chicago-music-venue-northerly-island-bid-huntington-bank-pavilion",
+    "published": "2026-12-10T17:38:03Z",
+    "updated": "2026-12-10T17:38:03Z",
+    "gathered": "2026-12-10T20:11:46Z"
+   },
    {
     "h": "Latino life expectancy hasn't recovered since COVID",
     "b": "A first-of-its-kind Chicago Department of Public Health report prompts calls for action.",
@@ -331,8 +346,6 @@
     "h": "Operation Breadbasket at 60: the push for Black jobs now",
     "b": "WBEZ looks back on the Chicago jobs campaign launched 60 years ago and where the effort stands today.",
     "date": "2026-12-09",
-    "publisher": "WBEZ",
-    "title": "60 years ago, Operation Breadbasket launched in Chicago. What does the push for Black employment look like now?",
     "url": "https://www.wbez.org/in-the-loop/2026/12/09/60-years-ago-operation-breadbasket-launched-in-chicago-what-does-the-push-for-black-employment-look-like-now",
     "gathered": "2026-12-09T23:11:45Z"
    },
@@ -346,59 +359,52 @@
     "published": "2026-12-09T21:22:12Z",
     "updated": "2026-12-09T21:22:12Z",
     "gathered": "2026-12-09T22:41:08Z"
-   },
-   {
-    "h": "Deal could save Chicago Harbor Lighthouse",
-    "b": "The Interior Department moved to transfer the 133-year-old landmark to a nonprofit planning a museum.",
-    "date": "2026-12-09",
-    "url": "https://www.wbez.org/architecture/2026/12/09/department-interior-deal-chicago-harbor-lighthouse-safer-waters",
-    "gathered": "2026-12-09T14:11:54Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 45,
     "cond": "Overcast",
-    "wind": "NW 6 mph",
-    "humidity": 73,
-    "obs": "10 Dec 10:53 am CST"
+    "wind": "NNW 10 mph",
+    "humidity": 68,
+    "obs": "10 Dec 13:53 pm CST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 42,
-     "text": "Scattered showers, mainly before 3pm.  Cloudy, with a high near 42. Northwest wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%."
+     "temp": 43,
+     "text": "A 20 percent chance of showers before 3pm.  Cloudy, with a steady temperature around 43. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 30,
-     "text": "Cloudy during the early evening, then gradual clearing, with a low around 30. Northwest wind 10 to 15 mph, with gusts as high as 20 mph."
+     "temp": 32,
+     "text": "Cloudy during the early evening, then gradual clearing, with a low around 32. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 43,
-     "text": "Mostly sunny, with a high near 43. West northwest wind 5 to 10 mph becoming south in the afternoon."
+     "temp": 45,
+     "text": "Sunny, with a high near 45. West northwest wind 5 to 10 mph becoming south in the afternoon."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 38,
-     "text": "Mostly clear, with a low around 38. South wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "Mostly clear, with a low around 38. South wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 55,
-     "text": "Mostly sunny, with a high near 55. Breezy, with a south wind 15 to 20 mph, with gusts as high as 35 mph."
+     "text": "Mostly sunny, with a high near 55. Breezy, with a south wind 15 to 25 mph, with gusts as high as 35 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "A 50 percent chance of rain, mainly before midnight.  Mostly cloudy, with a low around 35. Breezy."
+     "temp": 38,
+     "text": "Showers likely, mainly before midnight.  Mostly cloudy, with a low around 38. Breezy.  Chance of precipitation is 70%."
     }
    ]
   },
@@ -414,7 +420,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -438,48 +444,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
+    "temp": 53,
     "cond": "A Few Clouds",
-    "wind": "SSW 10 mph",
-    "humidity": 36,
-    "obs": "10 Dec 09:58 am MST"
+    "wind": "SW 9 mph",
+    "humidity": 29,
+    "obs": "10 Dec 11:58 am MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 57,
-     "text": "Sunny, with a high near 57. South southwest wind 6 to 8 mph."
+     "text": "Sunny, with a high near 57. West wind around 7 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly clear, with a low around 31. South southwest wind around 8 mph."
+     "text": "Mostly clear, with a low around 31. South southwest wind around 8 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 59,
-     "text": "Mostly sunny, with a high near 59. South southwest wind 6 to 10 mph, with gusts as high as 17 mph."
+     "temp": 61,
+     "text": "Mostly sunny, with a high near 61. South southwest wind 6 to 10 mph becoming west in the afternoon. Winds could gust as high as 17 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 25,
-     "text": "A slight chance of rain before 8pm, then a slight chance of rain and snow between 8pm and 11pm, then snow likely after 11pm.  Mostly cloudy, with a low around 25. Light and variable wind becoming northwest 5 to 8 mph after midnight. Winds could gust as high as 17 mph.  Chance of precipitation is 60%. New snow accumulation of less than a half inch possible."
+     "temp": 24,
+     "text": "Snow showers likely, mainly after 11pm.  Increasing clouds, with a low around 24. Blustery, with a north wind 17 to 22 mph becoming northwest 6 to 11 mph. Winds could gust as high as 34 mph.  Chance of precipitation is 60%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 35,
-     "text": "Mostly sunny, with a high near 35. Northwest wind 8 to 11 mph, with gusts as high as 25 mph."
+     "temp": 34,
+     "text": "Mostly sunny, with a high near 34. Northwest wind 5 to 10 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 13,
-     "text": "Partly cloudy, with a low around 13."
+     "temp": 14,
+     "text": "A 20 percent chance of snow showers.  Mostly cloudy, with a low around 14."
     }
    ]
   },
@@ -495,7 +501,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -544,10 +550,10 @@
     "b": "Advocates say the university's leader privately cited liability, not just the budget.",
     "date": "2026-12-10",
     "publisher": "LAist",
-    "title": "Did UCLA end childcare over simple budget issues? In private, a sex abuse case also caused concern",
+    "title": "Did UCLA end childcare over simple budget issues? In private, sex abuse problems also caused concern",
     "url": "https://laist.com/news/education/early-childhood-education-pre-k/ucla-childcare-closure-parents-faculty-sex-abuse-chancellor-frenk",
     "published": "2026-12-10T13:00:00Z",
-    "updated": "2026-12-10T13:00:00Z",
+    "updated": "2026-12-10T18:46:42Z",
     "gathered": "2026-12-10T14:11:58Z"
    },
    {
@@ -604,23 +610,23 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
-    "wind": "NNW 5 mph",
-    "humidity": 32,
-    "obs": "10 Dec 07:45 AM PST"
+    "temp": 77,
+    "wind": "N 3 mph",
+    "humidity": 19,
+    "obs": "10 Dec 11:55 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 76,
-     "text": "Sunny, with a high near 76. North northeast wind around 5 mph becoming northwest in the afternoon."
+     "text": "Sunny, with a high near 76. North northeast wind around 5 mph becoming west northwest."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 53,
-     "text": "Mostly clear, with a low around 53. North wind around 5 mph becoming calm."
+     "text": "Clear, with a low around 53. North wind around 5 mph becoming calm."
     },
     {
      "name": "Friday",
@@ -631,20 +637,20 @@
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 49,
-     "text": "Mostly clear, with a low around 49. North wind 5 to 10 mph, with gusts as high as 15 mph."
+     "temp": 50,
+     "text": "Mostly clear, with a low around 50. North wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 68,
-     "text": "Sunny, with a high near 68. North northwest wind around 5 mph."
+     "text": "Sunny, with a high near 68. Northwest wind 5 to 10 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 46,
-     "text": "Clear, with a low around 46."
+     "text": "Mostly clear, with a low around 46."
     }
    ]
   },
@@ -660,7 +666,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -672,13 +678,24 @@
   },
   "local": [
    {
+    "h": "Prosecutors say 15-year-old started fatal Liang attack",
+    "b": "City lawyers argued in family court that the girl instigated the subway beating.",
+    "date": "2026-12-10",
+    "publisher": "Gothamist",
+    "title": "15-year-old girl may have started incident that killed Jie Cai Liang, prosecutors say",
+    "url": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say",
+    "published": "2026-12-10T19:37:45Z",
+    "gathered": "2026-12-10T20:11:46Z"
+   },
+   {
     "h": "Workers evacuated from fire at old Pfizer building",
     "b": "An electrical flash caused a basement fire at the Midtown building that nearly collapsed in July.",
     "date": "2026-12-10",
     "publisher": "Gothamist",
-    "title": "Construction workers evacuated from old Pfizer building that nearly collapsed in July",
+    "title": "Blaze forces Pfizer building evacuation less than 3 months after fire safety violation",
     "url": "https://gothamist.com/news/construction-workers-evacuated-from-old-pfizer-building-that-nearly-collapsed-in-july",
-    "published": "2026-12-10T17:08:21Z",
+    "published": "2026-12-10T17:08:00Z",
+    "updated": "2026-12-10T18:15:00Z",
     "gathered": "2026-12-10T17:11:56Z"
    },
    {
@@ -696,10 +713,7 @@
     "h": "Judge lets Mangione state murder case proceed",
     "b": "The judge rejected double-jeopardy claims; the defense says it will appeal.",
     "date": "2026-12-10",
-    "publisher": "PBS NewsHour",
-    "title": "Mangione's federal guilty plea doesn’t block New York murder prosecution, judge says",
     "url": "https://www.pbs.org/newshour/nation/mangiones-federal-guilty-plea-doesnt-block-new-york-murder-prosecution-judge-says",
-    "published": "2026-12-10T16:29:21Z",
     "gathered": "2026-12-10T17:11:56Z"
    },
    {
@@ -741,61 +755,51 @@
     "url": "https://gothamist.com/news/no-cash-no-car-nypd-busts-brooklyn-tow-truck-worker-accused-of-shaking-down-driver",
     "published": "2026-12-09T20:46:00Z",
     "gathered": "2026-12-10T02:12:41Z"
-   },
-   {
-    "h": "Chinatown killing suspect now faces first-degree murder",
-    "b": "The Manhattan DA upgraded the charge against the man accused of killing a 62-year-old woman in her apartment.",
-    "date": "2026-12-09",
-    "publisher": "Gothamist",
-    "title": "Charges against Chinatown killing suspect upgraded to first-degree murder",
-    "url": "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
-    "published": "2026-12-09T21:46:00Z",
-    "gathered": "2026-12-09T23:11:45Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 49,
     "cond": "Overcast",
-    "humidity": 66,
-    "obs": "10 Dec 11:51 am EST"
+    "humidity": 69,
+    "obs": "10 Dec 14:51 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 52,
-     "text": "Partly sunny, with a high near 52. Northeast wind around 7 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 45,
-     "text": "Mostly cloudy, with a low around 45. North wind 8 to 10 mph."
+     "temp": 43,
+     "text": "Mostly cloudy, with a low around 43. North wind 7 to 11 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 50,
-     "text": "Partly sunny, with a high near 50. Northwest wind 9 to 13 mph."
+     "temp": 51,
+     "text": "Mostly cloudy, with a high near 51. North wind 9 to 14 mph becoming west in the afternoon."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 43,
-     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 43. Northwest wind around 15 mph."
+     "temp": 40,
+     "text": "Partly cloudy, with a low around 40. Northwest wind around 16 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 48,
-     "text": "Sunny, with a high near 48. West wind 8 to 14 mph."
+     "temp": 49,
+     "text": "Sunny, with a high near 49. West wind 8 to 14 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 40,
-     "text": "Mostly clear, with a low around 40."
+     "temp": 39,
+     "text": "Mostly clear, with a low around 39. West wind 5 to 7 mph becoming calm  in the evening."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Sunny, with a high near 54."
     }
    ]
   },
@@ -811,7 +815,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -863,11 +867,7 @@
     "h": "Napoleon's Marengo sword goes up for auction",
     "b": "Sotheby's auctions the gold-decorated saber Napoleon carried at the Battle of Marengo on Thursday.",
     "date": "2026-12-09",
-    "publisher": "KUOW",
-    "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
     "url": "https://www.kuow.org/npr-news/2026-12-09/napoleons-sword-outlived-his-empire-now-it-could-fetch-millions",
-    "published": "2026-12-10T07:13:14Z",
-    "updated": "2026-12-10T07:39:09Z",
     "gathered": "2026-12-10T08:11:39Z"
    },
    {
@@ -908,7 +908,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "goodnews": []
  },
  {
@@ -956,48 +956,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 59,
-    "cond": "Partly Cloudy",
-    "wind": "S 21 mph",
-    "humidity": 55,
-    "obs": "10 Dec 08:53 AM PST"
+    "temp": 50,
+    "cond": "Overcast",
+    "wind": "S 11 mph",
+    "humidity": 82,
+    "obs": "10 Dec 11:53 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 55,
-     "text": "Rain, mainly before 1pm.  Temperature falling to around 45 by 5pm. South southwest wind 13 to 18 mph, with gusts as high as 32 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain likely, mainly before 1pm.  Mostly cloudy, with a temperature falling to around 45 by 5pm. Southwest wind 13 to 16 mph, with gusts as high as 26 mph.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 44,
-     "text": "A 30 percent chance of rain.  Mostly cloudy, with a steady temperature around 44. South southwest wind 7 to 15 mph, with gusts as high as 22 mph."
+     "temp": 39,
+     "text": "A 40 percent chance of rain, mainly before 5am.  Mostly cloudy, with a low around 39. Southwest wind 7 to 15 mph, with gusts as high as 23 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 48,
-     "text": "A 30 percent chance of rain, mainly between 10am and 3pm.  Partly sunny, with a high near 48. South wind around 5 mph becoming calm  in the afternoon."
+     "temp": 45,
+     "text": "A 30 percent chance of rain, mainly before 9am.  Mostly sunny, with a high near 45. South southwest wind around 6 mph becoming calm  in the afternoon."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 38,
-     "text": "Mostly cloudy, with a low around 38. Calm wind."
+     "temp": 36,
+     "text": "Partly cloudy, with a low around 36. Calm wind."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 46,
-     "text": "Rain likely after 4pm.  Mostly cloudy, with a high near 46. South wind 3 to 5 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 43,
+     "text": "Mostly cloudy, with a high near 43. Calm wind becoming south around 5 mph in the afternoon."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 39,
-     "text": "Rain.  Low around 39. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 39. Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -1013,7 +1013,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-10T20:11:00Z",
+  "updatedAt": "2026-12-10T23:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
