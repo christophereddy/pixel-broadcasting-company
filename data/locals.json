@@ -38,30 +38,17 @@
     "published": "2026-12-09T16:02:59Z",
     "updated": "2026-12-09T16:03:08Z",
     "gathered": "2026-12-09T17:11:38Z"
-   },
-   {
-    "h": "Police recover some gifts stolen from nonprofit",
-    "b": "Giving Grace still needs donations to replace the rest of the Christmas gifts taken from its storage unit.",
-    "date": "2026-12-08",
-    "url": "https://www.wabe.org/georgia-nonprofit-seeks-help-after-christmas-gifts-stolen/",
-    "gathered": "2026-12-08T22:33:23Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 53,
     "cond": "Light Rain",
-    "wind": "WNW 3 mph",
+    "wind": "NW 5 mph",
     "humidity": 93,
-    "obs": "9 Dec 16:52 pm EST"
+    "obs": "9 Dec 17:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 56,
-     "text": "A 30 percent chance of showers.  Cloudy, with a high near 56. Calm wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -90,7 +77,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32."
+     "text": "Mostly clear, with a low around 32. Northwest wind around 5 mph becoming calm."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Mostly sunny, with a high near 54."
     }
    ]
   },
@@ -106,7 +99,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -117,6 +110,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mass General Brigham to end school athletic trainer program",
+    "b": "The system plans to shutter a program next June that supplies trainers to Boston-area high schools.",
+    "date": "2026-12-09",
+    "publisher": "WBUR",
+    "title": "A third of Mass. high schools have no athletic trainer on staff, data shows",
+    "url": "https://www.wbur.org/news/2026/12/09/massachusetts-high-school-sports-athletic-trainer-data-mgb",
+    "gathered": "2026-12-09T23:11:45Z"
+   },
    {
     "h": "Healey denies three commutation requests",
     "b": "Advocates called it a \"change of course\" from her push to expand clemency.",
@@ -157,36 +159,15 @@
     "date": "2026-12-09",
     "url": "https://www.wbur.org/news/2026/12/09/massachusetts-house-senate-bills-negotiations",
     "gathered": "2026-12-09T11:11:34Z"
-   },
-   {
-    "h": "Fire destroys James Taylor's Lenox home",
-    "b": "No one was hurt in the overnight fire at the singer's Massachusetts property.",
-    "date": "2026-12-08",
-    "url": "https://www.wbur.org/news/2026/12/08/fire-destroys-massachusetts-home-james-taylor",
-    "gathered": "2026-12-08T22:33:23Z"
-   },
-   {
-    "h": "Quabbin towns seek more respect and money",
-    "b": "Communities around the reservoir that supplies Boston face their own water problems.",
-    "date": "2026-12-08",
-    "url": "https://www.wbur.org/news/2026/12/08/quabbin-reservoir-western-massachusetts-boston-mwra",
-    "gathered": "2026-12-08T17:11:35Z"
-   },
-   {
-    "h": "Dawn the Duck's owner indicted",
-    "b": "Justin Taymes, owner of the Rhode Island social media star, faces two counts of first-degree sexual assault.",
-    "date": "2026-12-08",
-    "url": "https://www.wbur.org/news/2026/12/08/justin-taymes-dawn-duck-owner-arrested-providence",
-    "gathered": "2026-12-08T14:11:26Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 46,
-    "cond": "A Few Clouds",
-    "wind": "W 8 mph",
-    "humidity": 47,
-    "obs": "9 Dec 16:54 pm EST"
+    "cond": "Fair",
+    "wind": "W 9 mph",
+    "humidity": 46,
+    "obs": "9 Dec 17:54 pm EST"
    },
    "periods": [
     {
@@ -239,7 +220,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -266,11 +247,29 @@
   },
   "local": [
    {
+    "h": "Obama Foundation workers win union recognition",
+    "b": "More than 250 employees won voluntary recognition of Obama Workers United/AFSCME.",
+    "date": "2026-12-09",
+    "publisher": "WBEZ",
+    "title": "Obama Foundation workers score major win in voluntary recognition of union",
+    "url": "https://www.wbez.org/in-the-loop/2026/12/09/obama-foundation-workers-score-major-win-in-voluntary-recognition-of-union",
+    "gathered": "2026-12-09T23:11:45Z"
+   },
+   {
+    "h": "Operation Breadbasket at 60: the push for Black jobs now",
+    "b": "WBEZ looks back on the Chicago jobs campaign launched 60 years ago and where the effort stands today.",
+    "date": "2026-12-09",
+    "publisher": "WBEZ",
+    "title": "60 years ago, Operation Breadbasket launched in Chicago. What does the push for Black employment look like now?",
+    "url": "https://www.wbez.org/in-the-loop/2026/12/09/60-years-ago-operation-breadbasket-launched-in-chicago-what-does-the-push-for-black-employment-look-like-now",
+    "gathered": "2026-12-09T23:11:45Z"
+   },
+   {
     "h": "Chicago sets record for latest first snowfall",
     "b": "It has never taken longer for seasonal snow to arrive since tracking began in the 1880s.",
     "date": "2026-12-09",
     "publisher": "WBEZ",
-    "title": "What to know about Chicago's record for latest snowfall in over 140 years",
+    "title": "What to know about Chicago’s record for latest snowfall in over 140 years",
     "url": "https://www.wbez.org/weather/2026/12/09/what-to-know-chicago-record-for-latest-snowfall-over-140-years",
     "published": "2026-12-09T21:22:12Z",
     "updated": "2026-12-09T21:22:12Z",
@@ -296,29 +295,15 @@
     "date": "2026-12-09",
     "url": "https://www.wbez.org/food-drink/2026/12/09/chicago-restaurant-week-to-open-reservations-wednesday-for-500-plus-eateries-including-55-newcomers",
     "gathered": "2026-12-09T11:11:34Z"
-   },
-   {
-    "h": "Raoul's office missed forbidden ICE transfers",
-    "b": "The attorney general's probe of a downstate sheriff missed transfers barred by state law, Injustice Watch found.",
-    "date": "2026-12-08",
-    "url": "https://www.wbez.org/politics/2026/12/08/ice-raoul-trump-injustice-watch",
-    "gathered": "2026-12-08T14:11:26Z"
-   },
-   {
-    "h": "Most reported campus rapes in Illinois in dorms",
-    "b": "Federal data show 3 in 4 reported rapes at Illinois colleges since 2014 happened in student housing.",
-    "date": "2026-12-08",
-    "url": "https://www.wbez.org/education/2026/12/08/at-illinois-colleges-3-in-4-reported-rapes-happened-in-student-housing-since-2014-analysis-shows",
-    "gathered": "2026-12-08T14:11:26Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 44,
     "cond": "A Few Clouds",
-    "wind": "WSW 7 mph",
+    "wind": "S 6 mph",
     "humidity": 53,
-    "obs": "9 Dec 15:53 pm CST"
+    "obs": "9 Dec 16:53 pm CST"
    },
    "periods": [
     {
@@ -371,7 +356,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -391,38 +376,22 @@
     "url": "https://denverite.com/2026/12/09/denver-public-library-nintendo-game-rentals/",
     "published": "2026-12-09T19:44:43Z",
     "gathered": "2026-12-09T22:41:08Z"
-   },
-   {
-    "h": "National Western Center CEO departs after 6 months",
-    "b": "The board said Kate Girotti, the sole finalist for the job, was \"not the right fit.\"",
-    "date": "2026-12-08",
-    "publisher": "Denverite",
-    "title": "National Western Center CEO quietly departs after just 6 months",
-    "url": "https://denverite.com/2026/12/08/national-western-center-ceo-leaves/",
-    "published": "2026-12-08T22:06:14Z",
-    "gathered": "2026-12-08T23:11:53Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "Mostly Cloudy",
-    "wind": "N 6 mph",
-    "humidity": 53,
-    "obs": "9 Dec 14:58 pm MST"
+    "temp": 38,
+    "cond": "Partly Cloudy",
+    "wind": "ENE 6 mph",
+    "humidity": 55,
+    "obs": "9 Dec 15:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 48,
-     "text": "Sunny, with a high near 48. Breezy, with a northwest wind 13 to 15 mph, with gusts as high as 24 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 29,
-     "text": "Mostly clear, with a low around 29. North wind 6 to 8 mph becoming south in the evening."
+     "text": "Mostly clear, with a low around 29. Northwest wind 6 to 9 mph becoming south in the evening."
     },
     {
      "name": "Thursday",
@@ -446,7 +415,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 25,
-     "text": "A slight chance of rain before 8pm, then snow likely.  Mostly cloudy, with a low around 25. Chance of precipitation is 60%."
+     "text": "A slight chance of rain before 8pm, then snow likely.  Mostly cloudy, with a low around 25. West southwest wind 5 to 7 mph becoming northeast after midnight. Winds could gust as high as 15 mph.  Chance of precipitation is 60%."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 35,
+     "text": "A 20 percent chance of snow before 11am.  Mostly sunny, with a high near 35."
     }
    ]
   },
@@ -462,7 +437,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -484,6 +459,16 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Five moments that will define Newsom's justice legacy",
+    "b": "Newsom closed prisons, suspended the death penalty and signed police accountability laws.",
+    "date": "2026-12-09",
+    "publisher": "LAist",
+    "title": "Newsom changed criminal justice in California. These 5 moments will define his legacy",
+    "url": "https://laist.com/news/criminal-justice/newsom-changed-criminal-justice-in-california-these-5-moments-will-define-his-legacy",
+    "published": "2026-12-09T22:30:00Z",
+    "gathered": "2026-12-09T23:11:45Z"
+   },
    {
     "h": "Santa Ana's new mayor plans to keep ICE out",
     "b": "Mayor Dan Shimell took office with a plan to bar ICE from city facilities.",
@@ -516,28 +501,6 @@
     "published": "2026-12-09T02:53:00Z",
     "updated": "2026-12-09T02:53:00Z",
     "gathered": "2026-12-09T07:02:30Z"
-   },
-   {
-    "h": "ICE crackdown unnerves CA child care providers",
-    "b": "Some early childhood centers are running drills to prepare for immigration enforcement.",
-    "date": "2026-12-08",
-    "publisher": "LAist",
-    "title": "ICE crackdown unnerves California early childhood providers",
-    "url": "https://laist.com/news/education/ice-crackdown-unnerves-california-early-childhood-providers",
-    "published": "2026-12-08T22:00:00Z",
-    "updated": "2026-12-08T22:18:00Z",
-    "gathered": "2026-12-08T23:11:53Z"
-   },
-   {
-    "h": "Roscoe's Chicken 'N Waffles abruptly closes",
-    "b": "The chain shut its Southern California restaurants after more than 50 years in business.",
-    "date": "2026-12-08",
-    "publisher": "LAist",
-    "title": "Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper",
-    "url": "https://laist.com/news/food/roscoes-closure-bankruptcy-financial-trouble",
-    "published": "2026-12-08T18:42:31Z",
-    "updated": "2026-12-09T18:18:45Z",
-    "gathered": "2026-12-08T22:33:23Z"
    }
   ],
   "weather": {
@@ -598,7 +561,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -609,6 +572,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Chinatown killing suspect now faces first-degree murder",
+    "b": "The Manhattan DA upgraded the charge against the man accused of killing a 62-year-old woman in her apartment.",
+    "date": "2026-12-09",
+    "publisher": "Gothamist",
+    "title": "Charges against Chinatown killing suspect upgraded to first-degree murder",
+    "url": "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
+    "published": "2026-12-09T21:46:00Z",
+    "gathered": "2026-12-09T23:11:45Z"
+   },
+   {
+    "h": "14-year-old girl charged in Bronx subway slashing",
+    "b": "She is the second person arrested in last month's attack, which a complaint says involved three people.",
+    "date": "2026-12-09",
+    "publisher": "Gothamist",
+    "title": "14-year-old girl charged in Bronx subway slashing",
+    "url": "https://gothamist.com/news/14-year-old-girl-charged-in-bronx-subway-slashing",
+    "published": "2026-12-09T21:37:47Z",
+    "gathered": "2026-12-09T23:11:45Z"
+   },
    {
     "h": "Mamdani apologizes for slow response to chef's killing",
     "b": "He told Asian American leaders he waited too long to respond to Jie Cai Liang's death.",
@@ -659,44 +642,15 @@
     "url": "https://gothamist.com/news/mamdani-rallies-supporters-behind-8b-plan-to-tax-nycs-wealthiest",
     "published": "2026-12-09T01:27:00Z",
     "gathered": "2026-12-09T02:11:44Z"
-   },
-   {
-    "h": "Business leaders angered by Hochul tax plan",
-    "b": "Some say they were misled by her vows to oppose income tax hikes.",
-    "date": "2026-12-08",
-    "publisher": "Gothamist",
-    "title": "Business leaders angered by NY Gov. Hochul’s tax plan",
-    "url": "https://gothamist.com/news/business-leaders-angered-by-ny-gov-hochuls-tax-plan",
-    "published": "2026-12-08T18:07:00Z",
-    "gathered": "2026-12-08T23:11:53Z"
-   },
-   {
-    "h": "Council grills colleges on sexual assault policies",
-    "b": "Columbia, NYU, CUNY and others defended their policies at an hourslong hearing.",
-    "date": "2026-12-08",
-    "publisher": "Gothamist",
-    "title": "NYC Council grills university leaders on campus sexual assault policies",
-    "url": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
-    "published": "2026-12-08T22:25:00Z",
-    "gathered": "2026-12-08T23:11:53Z"
-   },
-   {
-    "h": "Ex-NYPD officer gets 6 months for ambulance choking",
-    "b": "Omar Habib was convicted of strangling a man in the back of an ambulance in the Bronx in 2023.",
-    "date": "2026-12-08",
-    "publisher": "Gothamist",
-    "title": "Former NYPD officer gets 6 months in jail for choking man in Bronx ambulance",
-    "url": "https://gothamist.com/news/former-nypd-officer-gets-6-months-in-jail-for-choking-man-in-bronx-ambulance",
-    "published": "2026-12-08T17:51:00Z",
-    "gathered": "2026-12-08T17:11:35Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 49,
     "cond": "Fair",
-    "humidity": 38,
-    "obs": "9 Dec 16:51 pm EST"
+    "wind": "Calm",
+    "humidity": 39,
+    "obs": "9 Dec 17:51 pm EST"
    },
    "periods": [
     {
@@ -749,7 +703,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -796,27 +750,6 @@
     "date": "2026-12-09",
     "url": "https://www.thelocal.fr/20261209/orange-snow-and-ice-warning-issued-for-parts-of-france",
     "gathered": "2026-12-09T08:11:42Z"
-   },
-   {
-    "h": "Socialists file no-confidence vote over budget",
-    "b": "The motion follows the government forcing next year's budget through parliament.",
-    "date": "2026-12-08",
-    "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision",
-    "gathered": "2026-12-08T22:33:23Z"
-   },
-   {
-    "h": "Macron advances plan for up to 20 new reactors",
-    "b": "Six of the next-generation reactors have already been approved.",
-    "date": "2026-12-08",
-    "url": "https://www.thelocal.fr/20261208/macron-sets-france-on-course-for-major-nuclear-expansion",
-    "gathered": "2026-12-08T14:11:26Z"
-   },
-   {
-    "h": "French bank transfers blocked six days over Christmas",
-    "b": "Salaries, direct debits and standing orders could be delayed by two three-day blockage periods.",
-    "date": "2026-12-08",
-    "url": "https://www.thelocal.fr/20261208/bank-transfers-blocked-in-france-over-christmas",
-    "gathered": "2026-12-08T11:11:37Z"
    }
   ],
   "weather": {
@@ -835,7 +768,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "goodnews": []
  },
  {
@@ -846,18 +779,15 @@
   },
   "local": [
    {
-    "h": "Why meth addiction is rising in Seattle",
-    "b": "A wastewater study found high methamphetamine levels in Seattle; a UW expert explains the trend.",
-    "date": "2026-12-08",
-    "url": "https://www.kuow.org/health/2026-12-08/why-meth-addiction-is-on-the-rise-in-seattle-and-difficult-to-treat",
-    "gathered": "2026-12-09T07:02:30Z"
-   },
-   {
-    "h": "Alaska Airlines flight struck by lightning",
-    "b": "The Seattle-to-Philadelphia flight was hit shortly after takeoff Tuesday morning.",
-    "date": "2026-12-08",
-    "url": "https://www.kuow.org/news-stories/2026-12-08/alaska-airlines-flight-struck-by-lightning-shortly-after-takeoff-from-sea-tac",
-    "gathered": "2026-12-09T02:11:44Z"
+    "h": "\"9 to 5\" among 25 films added to National Film Registry",
+    "b": "The Library of Congress also picked Coming to America and The Avengers.",
+    "date": "2026-12-09",
+    "publisher": "KUOW",
+    "title": "'9 to 5,' 'Coming to America' and 'The Avengers' named to National Film Registry",
+    "url": "https://www.kuow.org/npr-news/2026-12-09/9-to-5-coming-to-america-and-the-avengers-named-to-national-film-registry",
+    "published": "2026-12-09T21:24:46Z",
+    "updated": "2026-12-09T23:12:41Z",
+    "gathered": "2026-12-09T23:11:45Z"
    },
    {
     "h": "Sea-Tac orders inquiry into ICE arrests at gate",
@@ -879,29 +809,22 @@
     "date": "2026-12-09",
     "url": "https://www.kuow.org/governing/2026-12-08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules",
     "gathered": "2026-12-09T02:11:44Z"
-   },
-   {
-    "h": "Mayor Katie Wilson looks back on 2026",
-    "b": "Wilson spent her first year searching for a police chief, passing a budget and tackling homelessness.",
-    "date": "2026-12-08",
-    "url": "https://www.kuow.org/governing/2026-12-08/looking-back-at-2026-with-seattle-mayor-katie-wilson",
-    "gathered": "2026-12-08T23:11:53Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "cond": "Overcast",
+    "temp": 56,
+    "cond": "Partly Cloudy",
     "wind": "S 13 mph",
-    "humidity": 87,
-    "obs": "09 Dec 02:15 PM PST"
+    "humidity": 83,
+    "obs": "09 Dec 02:53 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 55,
-     "text": "Rain likely, mainly before 5pm.  Mostly cloudy, with a high near 55. South southwest wind around 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly between 4pm and 5pm.  Mostly cloudy, with a high near 55. South southwest wind around 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
@@ -947,16 +870,8 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-09T23:11:00Z",
+  "updatedAt": "2026-12-10T02:12:00Z",
   "slug": "seattle-wa",
-  "goodnews": [
-   {
-    "h": "Teen brings ping-pong to Parkinson's patients",
-    "b": "Sai Vellanki, 16, started a nonprofit that teaches table tennis to people with Parkinson's.",
-    "date": "2026-12-08",
-    "url": "https://www.kuow.org/health/2026-12-08/teen-champion-from-issaquah-brings-ping-pong-to-parkinsons-patients",
-    "gathered": "2026-12-08T22:33:23Z"
-   }
-  ]
+  "goodnews": []
  }
 ]
