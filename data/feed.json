@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:11:00Z",
+ "updatedAt": "2026-12-10T11:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -252,6 +252,24 @@
  ],
  "business": [
   {
+   "h": "Wholesale power prices to drop 6%, but bills may not",
+   "b": "Grid upgrade costs passed on as utility fees may keep consumer bills from falling, Marketplace reports.",
+   "date": "2026-12-09",
+   "publisher": "Marketplace",
+   "title": "If wholesale electricity prices fall, your utilities bill isn't likely to follow suit",
+   "url": "https://www.marketplace.org/story/2026/12/09/will-my-electric-bill-go-down-if-energy-prices-fall",
+   "gathered": "2026-12-10T08:11:39Z"
+  },
+  {
+   "h": "Data centers replace factories in US construction spending",
+   "b": "Manufacturing construction spending is down a third since 2024 but still above pre-pandemic levels.",
+   "date": "2026-12-09",
+   "publisher": "Marketplace",
+   "title": "Manufacturing construction spending has dipped, but don't count it out",
+   "url": "https://www.marketplace.org/story/2026/12/09/manufacturing-construction-spending-has-dipped",
+   "gathered": "2026-12-10T08:11:39Z"
+  },
+  {
    "h": "Nvidia cut Jensen Huang's base salary to $1",
    "b": "Filings show the board slashed his pay when it reinstated him last month after he briefly resigned.",
    "date": "2026-12-09",
@@ -455,41 +473,42 @@
  ],
  "weather": {
   "now": {
-   "temp": 46,
+   "temp": 43,
    "cond": "Fair",
-   "humidity": 47,
-   "obs": "9 Dec 23:51 pm EST"
+   "wind": "Calm",
+   "humidity": 63,
+   "obs": "10 Dec 02:51 am EST"
   },
   "periods": [
    {
     "name": "Overnight",
     "kind": "low",
-    "temp": 42,
-    "text": "Mostly cloudy, with a low around 42. Northeast wind 3 to 6 mph."
+    "temp": 44,
+    "text": "Mostly cloudy, with a low around 44. Northeast wind around 6 mph."
    },
    {
     "name": "Thursday",
     "kind": "high",
     "temp": 52,
-    "text": "Partly sunny, with a high near 52. Northeast wind around 7 mph."
+    "text": "Mostly sunny, with a high near 52. Northeast wind around 7 mph."
    },
    {
     "name": "Thursday Night",
     "kind": "low",
     "temp": 45,
-    "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 45. North wind 6 to 8 mph.  Chance of precipitation is 60%."
+    "text": "Mostly cloudy, with a low around 45. North wind 8 to 10 mph."
    },
    {
     "name": "Friday",
     "kind": "high",
     "temp": 50,
-    "text": "Rain likely, mainly before 7am.  Cloudy, then gradually becoming mostly sunny, with a high near 50. Northwest wind 8 to 14 mph.  Chance of precipitation is 60%."
+    "text": "Partly sunny, with a high near 50. Northwest wind 9 to 13 mph."
    },
    {
     "name": "Friday Night",
     "kind": "low",
-    "temp": 42,
-    "text": "Partly cloudy, with a low around 42. Northwest wind around 15 mph."
+    "temp": 43,
+    "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 43. Northwest wind around 15 mph."
    },
    {
     "name": "Saturday",
