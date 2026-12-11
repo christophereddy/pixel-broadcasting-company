@@ -53,18 +53,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
-    "cond": "A Few Clouds",
-    "wind": "WNW 15 mph",
-    "humidity": 76,
-    "obs": "11 Dec 05:52 am EST"
+    "temp": 40,
+    "cond": "Fair",
+    "wind": "NW 13 mph",
+    "humidity": 65,
+    "obs": "11 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 52,
-     "text": "Sunny, with a high near 52. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Sunny, with a high near 52. Northwest wind around 10 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tonight",
@@ -110,7 +110,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -122,11 +122,27 @@
   },
   "local": [
    {
+    "h": "Harvard economist warns AI threatens entry-level jobs",
+    "b": "Jason Furman says recent graduates may struggle to compete with AI agents.",
+    "date": "2026-12-11",
+    "publisher": "WBUR",
+    "title": "Harvard economist warns AI could be coming for recent graduates' jobs",
+    "url": "https://www.wbur.org/news/2026/12/11/furman-agentic-ai-economist-boston-entry-level-jobs",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
+   {
+    "h": "Brookline owl dies of rat poisoning",
+    "b": "The barred owl was caught after a series of attacks on people.",
+    "date": "2026-12-11",
+    "publisher": "WBUR",
+    "title": "Owl captured in Brookline dies from rat poisoning",
+    "url": "https://www.wbur.org/news/2026/12/11/brookline-owl-dies",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
+   {
     "h": "El Niño may dash Boston's white Christmas hopes",
     "b": "Forecasters weigh in on the odds of snow for the holiday.",
     "date": "2026-12-11",
-    "publisher": "WBUR",
-    "title": "Dreaming of a White Christmas in Boston? El Niño is playing Scrooge this year",
     "url": "https://www.wbur.org/news/2026/12/11/boston-white-christmas-winter-el-nino",
     "gathered": "2026-12-11T11:11:30Z"
    },
@@ -134,8 +150,6 @@
     "h": "'Mexodus' explores lesser-known Underground Railroad",
     "b": "The hip-hop musical is A.R.T.'s last show before its move to Allston.",
     "date": "2026-12-11",
-    "publisher": "WBUR",
-    "title": "Hip-hop musical 'Mexodus' explores lesser-known part of the Underground Railroad",
     "url": "https://www.wbur.org/news/2026/12/11/hip-hop-musical-mexodus-underground-railroad-american-repertory-theater-review",
     "gathered": "2026-12-11T11:11:30Z"
    },
@@ -143,8 +157,6 @@
     "h": "Beacon Hill sends school cellphone ban to Healey",
     "b": "Students would be barred from using phones during the school day starting next September.",
     "date": "2026-12-10",
-    "publisher": "WBUR",
-    "title": "Beacon Hill sends cellphone-social media bill to Healey",
     "url": "https://www.wbur.org/news/2026/12/10/massachusetts-student-cell-phone-ban",
     "gathered": "2026-12-11T04:36:32Z"
    },
@@ -168,66 +180,52 @@
     "date": "2026-12-10",
     "url": "https://www.wbur.org/news/2026/12/10/massachusetts-medical-debt-credit-report-ban",
     "gathered": "2026-12-10T20:11:46Z"
-   },
-   {
-    "h": "MBTA still undecided on commuter rail operator",
-    "b": "GM Phil Eng says the selection committee is not ready to recommend one of three bidders.",
-    "date": "2026-12-10",
-    "url": "https://www.wbur.org/news/2026/12/10/keolis-contract-transdev-eng-contract",
-    "gathered": "2026-12-10T20:11:46Z"
-   },
-   {
-    "h": "New trial ordered in N.H. youth center abuse case",
-    "b": "The state Supreme Court ordered a retrial rather than settle a dispute over a $38 million verdict.",
-    "date": "2026-12-10",
-    "url": "https://www.wbur.org/news/2026/12/10/new-trial-new-hampshire-sununu-youth-detention-center-rape",
-    "gathered": "2026-12-10T17:11:56Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 35,
-    "cond": "Overcast",
-    "wind": "NNW 13 mph",
-    "humidity": 85,
-    "obs": "11 Dec 05:54 am EST"
+    "cond": "Mostly Cloudy",
+    "wind": "NW 10 mph",
+    "humidity": 82,
+    "obs": "11 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
-     "temp": 45,
-     "text": "A slight chance of rain between noon and 1pm.  Mostly cloudy, with a high near 45. North wind 6 to 9 mph.  Chance of precipitation is 20%."
+     "temp": 47,
+     "text": "Mostly cloudy, with a high near 47. North wind 9 to 13 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 33,
-     "text": "Partly cloudy, with a low around 33. West wind 5 to 7 mph."
+     "temp": 34,
+     "text": "Partly cloudy, with a low around 34. Northwest wind around 10 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 47,
-     "text": "Sunny, with a high near 47. West wind 6 to 9 mph."
+     "text": "Sunny, with a high near 47. West wind 10 to 14 mph, with gusts as high as 24 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 29,
-     "text": "Mostly clear, with a low around 29. West wind around 5 mph becoming calm  in the evening."
+     "temp": 32,
+     "text": "Mostly clear, with a low around 32. West wind 5 to 9 mph becoming light  after midnight."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 51,
-     "text": "Sunny, with a high near 51. Calm wind becoming south around 6 mph in the afternoon."
+     "text": "Sunny, with a high near 51. South wind 5 to 11 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "Partly cloudy, with a low around 42. South wind around 6 mph."
+     "temp": 43,
+     "text": "Partly cloudy, with a low around 43. South wind 7 to 10 mph."
     }
    ]
   },
@@ -243,7 +241,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -263,6 +261,17 @@
   },
   "local": [
    {
+    "h": "Chicago Hope Academy coach builds brotherhood",
+    "b": "The tiny school's football coach helps players through hardships.",
+    "date": "2026-12-11",
+    "publisher": "WBEZ",
+    "title": "At a tiny Chicago school, the football coach tackles his team’s hardships by forging brotherhood",
+    "url": "https://www.wbez.org/education/2026/12/11/chicago-hope-academy-chris-mallette-high-school-football",
+    "published": "2026-12-11T11:35:00Z",
+    "updated": "2026-12-11T11:35:01Z",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
+   {
     "h": "Obama Center architects win AIA Gold Medal",
     "b": "Tod Williams and Billie Tsien won the field's highest honor.",
     "date": "2026-12-10",
@@ -277,11 +286,7 @@
     "h": "Live Nation open to bidding for Northerly Island venue",
     "b": "The company says it agreed to pay the Park District a bigger share of revenue.",
     "date": "2026-12-10",
-    "publisher": "WBEZ",
-    "title": "Live Nation says it welcomes competitive bidding process as Chicago weighs Northerly Island venue future",
     "url": "https://www.wbez.org/music/2026/12/10/live-nation-chicago-music-venue-northerly-island-bid-huntington-bank-pavilion",
-    "published": "2026-12-10T17:38:03Z",
-    "updated": "2026-12-10T17:38:03Z",
     "gathered": "2026-12-10T20:11:46Z"
    },
    {
@@ -301,18 +306,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 30,
-    "cond": "Fair",
-    "wind": "W 6 mph",
-    "humidity": 79,
-    "obs": "11 Dec 04:53 am CST"
+    "temp": 28,
+    "cond": "A Few Clouds",
+    "wind": "W 3 mph",
+    "humidity": 85,
+    "obs": "11 Dec 06:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 42,
-     "text": "Increasing clouds, with a high near 42. West northwest wind 5 to 10 mph becoming south in the afternoon."
+     "text": "Increasing clouds, with a high near 42. West wind 5 to 10 mph becoming south in the afternoon."
     },
     {
      "name": "Tonight",
@@ -358,7 +363,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -401,28 +406,16 @@
    }
   ],
   "weather": {
-   "now": {
-    "temp": 40,
-    "cond": "A Few Clouds",
-    "wind": "SW 12 mph",
-    "humidity": 46,
-    "obs": "11 Dec 02:58 am MST"
-   },
+   "now": null,
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 31,
-     "text": "Mostly clear, with a low around 31. South southwest wind around 8 mph."
-    },
-    {
-     "name": "Friday",
+     "name": "Today",
      "kind": "high",
      "temp": 60,
      "text": "Partly sunny, then gradually becoming sunny, with a high near 60. South southwest wind 5 to 10 mph becoming light and variable  in the afternoon. Winds could gust as high as 18 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 24,
      "text": "A 50 percent chance of snow after 8pm.  Increasing clouds, with a low around 24. North wind 5 to 9 mph, with gusts as high as 15 mph.  New snow accumulation of less than a half inch possible."
@@ -443,7 +436,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 37,
-     "text": "Sunny, with a high near 37."
+     "text": "Sunny, with a high near 37. South southwest wind 5 to 7 mph, with gusts as high as 16 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 21,
+     "text": "Partly cloudy, with a low around 21."
     }
    ]
   },
@@ -459,7 +458,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -470,6 +469,16 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Long Beach's first permitted backyard restaurant opens",
+    "b": "Matty's Pan de Burger serves a family recipe from Marty Mallari's kitchen.",
+    "date": "2026-12-11",
+    "publisher": "LAist",
+    "title": "Long Beach’s first permitted backyard restaurant is a Filipino burger stand on the Westside",
+    "url": "https://laist.com/news/food/long-beachs-first-permitted-backyard-restaurant-is-a-filipino-burger-stand-on-the-westside",
+    "published": "2026-12-11T13:00:00Z",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
    {
     "h": "Former Becerra aide sentenced to 2 years",
     "b": "The consultant was sentenced in a scheme to defraud Becerra's campaign.",
@@ -523,26 +532,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "wind": "NNW 2 mph",
-    "humidity": 48,
-    "obs": "11 Dec 02:55 AM PST"
+    "temp": 49,
+    "wind": "NW 3 mph",
+    "humidity": 55,
+    "obs": "11 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 54,
-     "text": "Mostly clear, with a low around 54. Calm wind."
-    },
-    {
-     "name": "Friday",
+     "name": "Today",
      "kind": "high",
      "temp": 72,
      "text": "Sunny, with a high near 72. Calm wind becoming southwest around 5 mph in the morning."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 52,
      "text": "Mostly clear, with a low around 52. North wind 5 to 10 mph, with gusts as high as 15 mph."
@@ -563,7 +566,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 67,
-     "text": "Sunny, with a high near 67."
+     "text": "Sunny, with a high near 67. North wind around 5 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 46,
+     "text": "Clear, with a low around 46."
     }
    ]
   },
@@ -579,7 +588,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -590,6 +599,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "4-alarm fire in Highbridge building injures 9",
+    "b": "Seven residents and two firefighters were hurt in the Bronx blaze.",
+    "date": "2026-12-11",
+    "publisher": "Gothamist",
+    "title": "4-alarm fire tears through Highbridge apartment building, injuring 9",
+    "url": "https://gothamist.com/news/4-alarm-fire-tears-through-highbridge-apartment-building-injuring-9",
+    "published": "2026-12-11T12:39:11Z",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
+   {
+    "h": "Subway killing reignites juvenile justice debate",
+    "b": "Two teens face very different possible punishments in the Brooklyn attack.",
+    "date": "2026-12-11",
+    "publisher": "Gothamist",
+    "title": "Brooklyn subway killing reignites debate over how NY treats young offenders",
+    "url": "https://gothamist.com/news/brooklyn-subway-killing-reignites-debate-over-how-ny-treats-young-offenders",
+    "published": "2026-12-11T11:30:56Z",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
    {
     "h": "NYC Christmas trees average $126, up from last year",
     "b": "Reader submissions show prices above last year's $116 average.",
@@ -648,41 +677,23 @@
     "publisher": "Gothamist",
     "title": "Todd Blanche urges Mamdani to seek federal help with subway security",
     "url": "https://gothamist.com/news/todd-blanche-urges-mamdani-to-seek-federal-help-with-subway-security",
-    "published": "2026-12-10T15:22:00Z",
-    "updated": "2026-12-10T16:51:00Z",
+    "published": "2026-12-10T16:51:00Z",
     "gathered": "2026-12-10T17:11:56Z"
-   },
-   {
-    "h": "Judge lets Mangione state murder case proceed",
-    "b": "The judge rejected double-jeopardy claims; the defense says it will appeal.",
-    "date": "2026-12-10",
-    "url": "https://www.pbs.org/newshour/nation/mangiones-federal-guilty-plea-doesnt-block-new-york-murder-prosecution-judge-says",
-    "gathered": "2026-12-10T17:11:56Z"
-   },
-   {
-    "h": "NYC Council advances bill to regulate Amazon drivers",
-    "b": "A vote on the Delivery Protection Act is set for Dec. 17, where it is likely to pass.",
-    "date": "2026-12-10",
-    "publisher": "Gothamist",
-    "title": "NYC Council advances bill to regulate Amazon drivers after bruising opposition campaign",
-    "url": "https://gothamist.com/news/nyc-council-advances-bill-to-regulate-amazon-drivers-bruising-opposition-campaign",
-    "published": "2026-12-10T13:07:00Z",
-    "gathered": "2026-12-10T14:11:58Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 44,
     "cond": "Overcast",
-    "humidity": 71,
-    "obs": "11 Dec 05:51 am EST"
+    "humidity": 65,
+    "obs": "11 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 51,
-     "text": "Mostly cloudy, with a high near 51. North wind 6 to 10 mph becoming west in the afternoon."
+     "text": "Mostly cloudy, with a high near 51. West wind 6 to 10 mph."
     },
     {
      "name": "Tonight",
@@ -728,7 +739,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -740,6 +751,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Protests planned in France on Dec. 19",
+    "b": "The protest day falls on the first day of the Christmas school holidays.",
+    "date": "2026-12-11",
+    "publisher": "The Local France",
+    "title": "Protests: What to expect in France the weekend before Christmas",
+    "url": "https://www.thelocal.fr/20261211/protests-what-to-expect-in-france-the-weekend-before-christmas",
+    "published": "2026-12-11T11:49:59Z",
+    "updated": "2026-12-11T11:50:00Z",
+    "gathered": "2026-12-11T14:11:50Z"
+   },
    {
     "h": "French PM survives no-confidence votes",
     "b": "Lecornu faces more votes next week as he pushes the 2027 budget.",
@@ -755,11 +777,7 @@
     "h": "Cannes mayor surges in polls, toughens immigration line",
     "b": "David Lisnard would strip some naturalised dual nationals of citizenship for repeat crimes.",
     "date": "2026-12-11",
-    "publisher": "The Local France",
-    "title": "Surging in France presidential polls, Cannes mayor toughens line on immigration",
     "url": "https://www.thelocal.fr/20261211/surging-in-france-presidential-polls-cannes-mayor-toughens-line-on-immigration",
-    "published": "2026-12-11T07:49:59Z",
-    "updated": "2026-12-11T07:50:00Z",
     "gathered": "2026-12-11T11:11:30Z"
    },
    {
@@ -818,7 +836,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "goodnews": []
  },
  {
@@ -873,27 +891,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 43,
     "cond": "Overcast",
-    "wind": "S 8 mph",
-    "humidity": 76,
-    "obs": "11 Dec 02:53 AM PST"
+    "wind": "SSE 9 mph",
+    "humidity": 81,
+    "obs": "11 Dec 05:50 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 42,
-     "text": "A 30 percent chance of rain, mainly after 4am.  Mostly cloudy, with a steady temperature around 42. Southwest wind around 7 mph."
-    },
-    {
-     "name": "Friday",
+     "name": "Today",
      "kind": "high",
      "temp": 45,
      "text": "A 20 percent chance of rain.  Mostly cloudy, then gradually becoming sunny, with a high near 45. South southwest wind around 6 mph becoming calm  in the afternoon."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 37,
      "text": "Partly cloudy, with a low around 37. Calm wind."
@@ -914,7 +926,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 49,
-     "text": "Rain.  High near 49. Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  High near 49. South wind 8 to 10 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 45,
+     "text": "Rain likely.  Cloudy, with a low around 45. Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -930,7 +948,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-11T14:11:00Z",
+  "updatedAt": "2026-12-11T17:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
