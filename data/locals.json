@@ -20,18 +20,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
-    "cond": "A Few Clouds",
+    "temp": 44,
+    "cond": "Mostly Cloudy",
     "wind": "Calm",
-    "humidity": 78,
-    "obs": "12 Dec 06:52 am EST"
+    "humidity": 65,
+    "obs": "12 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 57,
-     "text": "Increasing clouds, with a high near 57. Light and variable wind becoming southeast 5 to 10 mph in the morning. Winds could gust as high as 15 mph."
+     "text": "Partly sunny, with a high near 57. Southeast wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tonight",
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -110,8 +110,6 @@
     "h": "El Niño may dash Boston's white Christmas hopes",
     "b": "Forecasters weigh in on the odds of snow for the holiday.",
     "date": "2026-12-11",
-    "publisher": "WBUR",
-    "title": "Dreaming of a white Christmas in Boston? El Niño is playing Scrooge this year",
     "url": "https://www.wbur.org/news/2026/12/11/boston-white-christmas-winter-el-nino",
     "gathered": "2026-12-11T11:11:30Z"
    },
@@ -125,18 +123,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 41,
     "cond": "A Few Clouds",
-    "wind": "W 9 mph",
-    "humidity": 73,
-    "obs": "12 Dec 06:54 am EST"
+    "wind": "W 12 mph",
+    "humidity": 65,
+    "obs": "12 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 46,
-     "text": "Sunny, with a high near 46. West wind 7 to 10 mph, with gusts as high as 21 mph."
+     "text": "Sunny, with a high near 46. Northwest wind 7 to 10 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Tonight",
@@ -182,7 +180,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -193,6 +191,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Evanston shop finds VHS and DVDs are bestsellers",
+    "b": "Movies The Store sells DVDs, VHS tapes, books and film merchandise.",
+    "date": "2026-12-12",
+    "publisher": "WBEZ",
+    "title": "Evanston boutique Movies The Store is finding VHS, DVDs are bestsellers",
+    "url": "https://www.wbez.org/business/2026/12/12/evanston-boutique-movies-store-vhs-dvds-bestsellers",
+    "published": "2026-12-12T12:05:00Z",
+    "updated": "2026-12-12T12:05:00Z",
+    "gathered": "2026-12-12T14:11:48Z"
+   },
    {
     "h": "Obama urges rebuilding trust in democracy",
     "b": "He spoke at the Obama Foundation's Democracy Forum in Chicago.",
@@ -250,11 +259,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Partly Cloudy",
-    "wind": "S 10 mph",
-    "humidity": 73,
-    "obs": "12 Dec 05:53 am CST"
+    "temp": 41,
+    "cond": "A Few Clouds",
+    "wind": "S 14 mph, gusts to 23 mph",
+    "humidity": 70,
+    "obs": "12 Dec 07:53 am CST"
    },
    "periods": [
     {
@@ -307,7 +316,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -331,27 +340,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 27,
-    "cond": "Partly Cloudy",
-    "wind": "NNW 6 mph",
-    "humidity": 76,
-    "obs": "12 Dec 03:58 am MST"
+    "temp": 29,
+    "cond": "A Few Clouds",
+    "wind": "W 7 mph",
+    "humidity": 38,
+    "obs": "12 Dec 06:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 30,
-     "text": "A 30 percent chance of snow.  Mostly cloudy early, then becoming clear, with a steady temperature around 30. Northwest wind around 13 mph, with gusts as high as 21 mph.  Total nighttime snow accumulation of less than a half inch possible."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 36,
      "text": "Sunny, with a high near 36. Breezy, with a northwest wind 10 to 15 mph, with gusts as high as 24 mph."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 17,
      "text": "A 20 percent chance of snow.  Mostly cloudy, with a low around 17. Northwest wind 5 to 7 mph becoming light and variable  in the evening."
@@ -372,7 +375,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 39,
-     "text": "Mostly sunny, with a high near 39."
+     "text": "Mostly sunny, with a high near 39. Light and variable wind becoming north around 6 mph in the afternoon."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 21,
+     "text": "Partly cloudy, with a low around 21."
     }
    ]
   },
@@ -388,7 +397,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -478,26 +487,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "wind": "NNW 7 mph",
-    "humidity": 58,
-    "obs": "12 Dec 03:40 AM PST"
+    "temp": 53,
+    "wind": "NNW 2 mph",
+    "humidity": 48,
+    "obs": "12 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 50,
-     "text": "Mostly clear, with a low around 50. North wind around 5 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 68,
      "text": "Sunny, with a high near 68. North northeast wind around 5 mph becoming west northwest in the afternoon."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 48,
      "text": "Mostly clear, with a low around 48. North wind 5 to 10 mph, with gusts as high as 15 mph."
@@ -518,7 +521,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 72,
-     "text": "Sunny, with a high near 72."
+     "text": "Sunny, with a high near 72. North northeast wind around 5 mph becoming calm  in the morning."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 50,
+     "text": "Clear, with a low around 50."
     }
    ]
   },
@@ -534,9 +543,21 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "los-angeles-ca",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Crochet Museum grows from 2 poodles to desert icon",
+    "b": "The World Famous Crochet Museum is now a Joshua Tree roadside landmark.",
+    "date": "2026-12-12",
+    "publisher": "LAist",
+    "title": "The World Famous Crochet Museum started with 2 poodles. Now it's a Joshua Tree roadside icon",
+    "url": "https://laist.com/news/los-angeles-activities/world-famous-crochet-museum-joshua-tree-art-queen",
+    "published": "2026-12-12T13:00:00Z",
+    "updated": "2026-12-12T13:27:59Z",
+    "gathered": "2026-12-12T14:11:48Z"
+   }
+  ]
  },
  {
   "location": {
@@ -545,6 +566,36 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Prosecutors seek life sentence for Mangione",
+    "b": "They likened the killing of UnitedHealthcare's CEO to terrorism.",
+    "date": "2026-12-12",
+    "publisher": "Gothamist",
+    "title": "Luigi Mangione should get life sentence for crime akin to 'terrorism' prosecutors say",
+    "url": "https://gothamist.com/news/luigi-mangione-should-get-life-sentence-for-crime-akin-to-terrorism-prosecutors-say",
+    "published": "2026-12-12T13:33:38Z",
+    "gathered": "2026-12-12T14:11:48Z"
+   },
+   {
+    "h": "Fight over North NJ airport expansion heats up",
+    "b": "Environmentalists are sounding the alarm about the plan.",
+    "date": "2026-12-12",
+    "publisher": "Gothamist",
+    "title": "Fight over North NJ airport expansion heats up as environmentalists sound alarm",
+    "url": "https://gothamist.com/news/fight-over-north-nj-airport-expansion-heats-up-as-environmentalists-sound-alarm",
+    "published": "2026-12-12T14:00:57Z",
+    "gathered": "2026-12-12T14:11:48Z"
+   },
+   {
+    "h": "NY plans body cameras for forest rangers",
+    "b": "Some rangers say the money could be better spent elsewhere.",
+    "date": "2026-12-12",
+    "publisher": "Gothamist",
+    "title": "NY plans to put body cameras on forest rangers. But do they need them?",
+    "url": "https://gothamist.com/news/ny-plans-to-put-body-cameras-on-forest-rangers-but-do-they-need-them",
+    "published": "2026-12-12T12:00:57Z",
+    "gathered": "2026-12-12T14:11:48Z"
+   },
    {
     "h": "MTA to run shorter J trains at night",
     "b": "Half-length trains next spring aim to make service more frequent.",
@@ -594,32 +645,22 @@
     "url": "https://gothamist.com/news/brooklyn-subway-killing-reignites-debate-over-how-ny-treats-young-offenders",
     "published": "2026-12-11T11:30:56Z",
     "gathered": "2026-12-11T14:11:50Z"
-   },
-   {
-    "h": "NYC Christmas trees average $126, up from last year",
-    "b": "Reader submissions show prices above last year's $116 average.",
-    "date": "2026-12-11",
-    "publisher": "Gothamist",
-    "title": "NYC Christmas trees have shoppers pining for cheaper times",
-    "url": "https://gothamist.com/news/nyc-christmas-trees-have-shoppers-pining-for-cheaper-times",
-    "published": "2026-12-11T11:00:00Z",
-    "gathered": "2026-12-11T11:11:30Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 41,
     "cond": "Fair",
-    "wind": "W 7 mph, gusts to 21 mph",
-    "humidity": 53,
-    "obs": "12 Dec 06:51 am EST"
+    "wind": "WNW 12 mph, gusts to 20 mph",
+    "humidity": 47,
+    "obs": "12 Dec 07:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 49,
-     "text": "Sunny, with a high near 49. West wind 9 to 15 mph."
+     "text": "Sunny, with a high near 49. West wind 11 to 15 mph."
     },
     {
      "name": "Tonight",
@@ -665,7 +706,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -744,7 +785,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "goodnews": []
  },
  {
@@ -802,25 +843,19 @@
    "now": {
     "temp": 37,
     "cond": "Overcast",
-    "wind": "Calm",
-    "humidity": 93,
-    "obs": "12 Dec 03:35 AM PST"
+    "wind": "S 4 mph",
+    "humidity": 92,
+    "obs": "12 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 39,
-     "text": "Mostly cloudy, with a steady temperature around 39. Calm wind."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
      "text": "Partly sunny, with a high near 44. Calm wind becoming south around 5 mph."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 41,
      "text": "Rain likely.  Cloudy, with a temperature rising to around 45 by 4am. South wind 7 to 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
@@ -841,7 +876,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 53,
-     "text": "A 50 percent chance of rain, mainly after 10am.  Cloudy, with a high near 53."
+     "text": "A 50 percent chance of rain, mainly after 10am.  Cloudy, with a high near 53. South wind around 13 mph, with gusts as high as 22 mph."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 42,
+     "text": "Rain, mainly before 4am.  Low around 42. Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -857,7 +898,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T14:11:00Z",
+  "updatedAt": "2026-12-12T17:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
