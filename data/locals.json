@@ -20,15 +20,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 40,
     "cond": "Fair",
-    "wind": "W 3 mph",
-    "humidity": 56,
-    "obs": "11 Dec 20:52 pm EST"
+    "wind": "SW 3 mph",
+    "humidity": 68,
+    "obs": "11 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 33,
      "text": "Clear, with a low around 33. Calm wind."
@@ -77,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -125,15 +125,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "Partly Cloudy",
-    "wind": "WNW 9 mph",
-    "humidity": 53,
-    "obs": "11 Dec 20:54 pm EST"
+    "temp": 39,
+    "cond": "A Few Clouds",
+    "wind": "WNW 13 mph",
+    "humidity": 67,
+    "obs": "11 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 34,
      "text": "Partly cloudy, with a low around 34. Northwest wind around 10 mph."
@@ -182,7 +182,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -252,9 +252,9 @@
    "now": {
     "temp": 39,
     "cond": "Fair",
-    "wind": "S 10 mph",
+    "wind": "SSE 12 mph",
     "humidity": 70,
-    "obs": "11 Dec 19:53 pm CST"
+    "obs": "11 Dec 22:53 pm CST"
    },
    "periods": [
     {
@@ -307,7 +307,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -331,18 +331,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
-    "cond": "Mostly Cloudy",
-    "wind": "NNE 13 mph",
-    "humidity": 24,
-    "obs": "11 Dec 16:58 pm MST"
+    "temp": 36,
+    "cond": "A Few Clouds",
+    "wind": "E 13 mph",
+    "humidity": 59,
+    "obs": "11 Dec 20:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "A 50 percent chance of snow after 11pm.  Increasing clouds, with a low around 27. Blustery, with a north northwest wind 6 to 15 mph becoming east in the evening. Winds could gust as high as 23 mph.  Total nighttime snow accumulation of less than a half inch possible."
+     "text": "A 50 percent chance of snow after 11pm.  Mostly cloudy, then gradually becoming mostly clear, with a low around 27. Blustery, with a north wind 6 to 15 mph becoming east in the evening. Winds could gust as high as 23 mph.  Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Saturday",
@@ -388,7 +388,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -399,6 +399,16 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "OC supervisor seeks help to keep John Wayne Airport name",
+    "b": "An uproar followed the board's vote to remove the name.",
+    "date": "2026-12-11",
+    "publisher": "LAist",
+    "title": "Orange County Supervisor asks for help to keep John Wayne Airport name",
+    "url": "https://laist.com/news/politics/orange-county-supervisor-asks-for-help-to-keep-john-wayne-airport-name",
+    "published": "2026-12-12T02:27:59Z",
+    "gathered": "2026-12-12T05:11:42Z"
+   },
    {
     "h": "Mayor-elect Raman names first hires, all women",
     "b": "Raman announced her first staff picks ahead of taking office.",
@@ -462,48 +472,35 @@
     "h": "Long Beach to screen investments for ICE, genocide ties",
     "b": "The City Council voted unanimously for the new screening.",
     "date": "2026-12-11",
-    "publisher": "LAist",
-    "title": "Long Beach says it won’t invest in companies tied to genocide, ICE or labor and environmental abuses",
     "url": "https://laist.com/news/politics/long-beach-says-it-wont-invest-in-companies-tied-to-genocide-ice-or-labor-and-environmental-abuses",
-    "published": "2026-12-11T19:00:00Z",
     "gathered": "2026-12-11T22:16:02Z"
-   },
-   {
-    "h": "Long Beach's first permitted backyard restaurant opens",
-    "b": "Matty's Pan de Burger serves a family recipe from Marty Mallari's kitchen.",
-    "date": "2026-12-11",
-    "publisher": "LAist",
-    "title": "Long Beach’s first permitted backyard restaurant is a Filipino burger stand on the Westside",
-    "url": "https://laist.com/news/food/long-beachs-first-permitted-backyard-restaurant-is-a-filipino-burger-stand-on-the-westside",
-    "published": "2026-12-11T13:00:00Z",
-    "gathered": "2026-12-11T14:11:50Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 61,
-    "wind": "NNW 2 mph",
-    "humidity": 69,
-    "obs": "11 Dec 05:55 PM PST"
+    "temp": 56,
+    "wind": "NNW 3 mph",
+    "humidity": 50,
+    "obs": "11 Dec 08:20 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 50,
-     "text": "Mostly clear, with a low around 50. North wind 5 to 10 mph, with gusts as high as 15 mph."
+     "text": "Mostly clear, with a low around 50. North wind 5 to 10 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 68,
-     "text": "Sunny, with a high near 68. North wind around 5 mph becoming west northwest in the afternoon."
+     "text": "Sunny, with a high near 68. North northeast wind around 5 mph becoming west northwest in the afternoon."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 48,
-     "text": "Mostly clear, with a low around 48. North wind 5 to 10 mph."
+     "text": "Mostly clear, with a low around 48. North wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Sunday",
@@ -514,14 +511,14 @@
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 46,
-     "text": "Clear, with a low around 46. North wind 5 to 10 mph."
+     "temp": 47,
+     "text": "Clear, with a low around 47. North wind 5 to 10 mph."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 71,
-     "text": "Sunny, with a high near 71."
+     "temp": 72,
+     "text": "Sunny, with a high near 72."
     }
    ]
   },
@@ -537,7 +534,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -611,15 +608,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 44,
     "cond": "Fair",
-    "wind": "W 7 mph",
-    "humidity": 58,
-    "obs": "11 Dec 20:51 pm EST"
+    "wind": "W 10 mph, gusts to 17 mph",
+    "humidity": 60,
+    "obs": "11 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
      "text": "Mostly clear, with a low around 43. West wind around 14 mph."
@@ -668,7 +665,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -755,7 +752,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "goodnews": []
  },
  {
@@ -787,11 +784,7 @@
     "h": "Seattle families urged to get babies measles shots",
     "b": "Doctors advise early shots before holiday travel as measles resurges.",
     "date": "2026-12-11",
-    "publisher": "KUOW",
-    "title": "Seattle families urged to get babies measles shot before holiday travel",
     "url": "https://www.kuow.org/health/2026-12-11/seattle-families-urged-to-get-babies-measles-shot-before-holiday-travel",
-    "published": "2026-12-11T20:37:42Z",
-    "updated": "2026-12-11T20:37:42Z",
     "gathered": "2026-12-11T22:16:02Z"
    },
    {
@@ -808,11 +801,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "Partly Cloudy",
-    "wind": "Calm",
-    "humidity": 82,
-    "obs": "11 Dec 05:53 PM PST"
+    "temp": 39,
+    "cond": "Mostly Cloudy",
+    "wind": "SE 3 mph",
+    "humidity": 88,
+    "obs": "11 Dec 08:53 PM PST"
    },
    "periods": [
     {
@@ -865,7 +858,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-12T05:11:00Z",
+  "updatedAt": "2026-12-12T08:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }

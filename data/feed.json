@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T05:11:00Z",
+ "updatedAt": "2026-12-12T08:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -35,8 +35,6 @@
    "h": "Kushner says 'considerable' work left to end Ukraine war",
    "b": "The US special envoy said an agreement is still far off.",
    "date": "2026-12-11",
-   "publisher": "Al Jazeera",
-   "title": "Kushner says ‘considerable’ work left to end Ukraine war",
    "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
    "gathered": "2026-12-11T22:16:02Z"
   },
@@ -63,6 +61,15 @@
   }
  ],
  "national": [
+  {
+   "h": "Federal agents search Shen Yun headquarters",
+   "b": "The dance group is closely tied to the Falun Gong movement, its lawyer said.",
+   "date": "2026-12-12",
+   "publisher": "Al Jazeera",
+   "title": "US agents search Shen Yun headquarters in New York",
+   "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york",
+   "gathered": "2026-12-12T05:11:42Z"
+  },
   {
    "h": "Two dead in shooting at Milwaukee Islamic center",
    "b": "Police said the gunman was among the dead and another person was wounded.",
@@ -114,15 +121,14 @@
  ],
  "politics": [
   {
-   "h": "Senate advances stopgap to avoid shutdown",
-   "b": "The measure would fund the government through March 19.",
+   "h": "Senate passes stopgap, averting a shutdown",
+   "b": "The bill extends most government funding at current levels for three months.",
    "date": "2026-12-11",
-   "publisher": "WABE",
-   "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
-   "url": "https://www.wabe.org/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill-2/",
-   "published": "2026-12-11T17:12:50Z",
-   "updated": "2026-12-11T21:39:22Z",
-   "gathered": "2026-12-11T22:16:02Z"
+   "publisher": "LAist",
+   "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+   "url": "https://laist.com/news/politics/senate-passes-government-funding-avoiding-shutdown",
+   "published": "2026-12-12T02:39:13Z",
+   "gathered": "2026-12-12T05:11:42Z"
   },
   {
    "h": "Democrats fail in push to limit Iran war funding",
@@ -144,8 +150,6 @@
    "h": "Senators probe $300M TikTok settlement for DC projects",
    "b": "Four senators demanded answers on the money diverted to Trump's construction fund.",
    "date": "2026-12-11",
-   "publisher": "Al Jazeera",
-   "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
    "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects",
    "gathered": "2026-12-11T22:16:02Z"
   },
@@ -244,6 +248,15 @@
  ],
  "business": [
   {
+   "h": "Ryanair data breach hits 500,000 customers",
+   "b": "The breach came via third-party payment provider Apexx.",
+   "date": "2026-12-12",
+   "publisher": "Al Jazeera",
+   "title": "Ryanair confirms data breach affecting 500,000 customers",
+   "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+   "gathered": "2026-12-12T05:11:42Z"
+  },
+  {
    "h": "Millions locked out of retirement accounts for nine days",
    "b": "Principal Financial Group has not explained the outage.",
    "date": "2026-12-11",
@@ -306,11 +319,18 @@
  ],
  "sports": [
   {
+   "h": "Magic Johnson denies Seattle NBA bid report",
+   "b": "He denied seeking investors for a Seattle expansion franchise.",
+   "date": "2026-12-11",
+   "publisher": "CBS Sports",
+   "title": "Magic Johnson denies report he's seeking investors to bid on Seattle NBA expansion franchise",
+   "url": "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/",
+   "gathered": "2026-12-12T05:11:42Z"
+  },
+  {
    "h": "UMass fires Frank Martin after leaked audio",
    "b": "The school will pay out his contract after an alleged tirade against players.",
    "date": "2026-12-11",
-   "publisher": "CBS Sports",
-   "title": "UMass fires basketball coach Frank Martin after audio leak of alleged tirade against his players",
    "url": "https://www.cbssports.com/college-basketball/news/umass-fires-frank-martin-after-audio-leak-alleged-tirade/",
    "gathered": "2026-12-12T02:11:38Z"
   },
@@ -414,15 +434,15 @@
  ],
  "weather": {
   "now": {
-   "temp": 45,
+   "temp": 44,
    "cond": "Fair",
-   "wind": "W 7 mph",
-   "humidity": 58,
-   "obs": "11 Dec 20:51 pm EST"
+   "wind": "W 10 mph, gusts to 17 mph",
+   "humidity": 60,
+   "obs": "11 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 43,
     "text": "Mostly clear, with a low around 43. West wind around 14 mph."
