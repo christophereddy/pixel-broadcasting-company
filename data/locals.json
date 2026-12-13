@@ -19,11 +19,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 45,
     "cond": "Mostly Cloudy",
-    "wind": "SSE 7 mph",
-    "humidity": 50,
-    "obs": "12 Dec 17:52 pm EST"
+    "wind": "E 8 mph",
+    "humidity": 63,
+    "obs": "12 Dec 22:52 pm EST"
    },
    "periods": [
     {
@@ -76,7 +76,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -108,18 +108,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Partly Cloudy",
-    "wind": "W 10 mph",
-    "humidity": 47,
-    "obs": "12 Dec 17:54 pm EST"
+    "temp": 39,
+    "cond": "A Few Clouds",
+    "wind": "W 8 mph",
+    "humidity": 53,
+    "obs": "12 Dec 22:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 31,
-     "text": "Increasing clouds, with a low around 31. West wind around 6 mph becoming calm  in the evening."
+     "text": "Increasing clouds, with a low around 31. Light west wind."
     },
     {
      "name": "Sunday",
@@ -165,7 +165,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -176,6 +176,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Aurora man killed confronting Milwaukee mosque gunman",
+    "b": "Mosque leaders say David Alston, 21, helped save many worshippers; his siblings remember him as \"a giver.\"",
+    "date": "2026-12-12",
+    "publisher": "WBEZ",
+    "title": "What we know about David Alston, the Chicago area man killed during Milwaukee mosque attack",
+    "url": "https://www.wbez.org/news/2026/12/12/what-we-know-about-david-alston-the-chicago-area-man-killed-during-milwaukee-mosque-attack",
+    "published": "2026-12-13T03:53:59Z",
+    "updated": "2026-12-13T03:53:59Z",
+    "gathered": "2026-12-13T04:48:18Z"
+   },
    {
     "h": "Evanston shop finds VHS and DVDs are bestsellers",
     "b": "Movies The Store sells DVDs, VHS tapes, books and film merchandise.",
@@ -190,18 +201,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
-    "cond": "Overcast",
-    "wind": "S 20 mph, gusts to 33 mph",
-    "humidity": 61,
-    "obs": "12 Dec 16:53 pm CST"
+    "temp": 48,
+    "cond": "Light Rain",
+    "wind": "SSW 18 mph, gusts to 31 mph",
+    "humidity": 86,
+    "obs": "12 Dec 21:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 34,
-     "text": "Showers with a chance of sprinkles before 11pm, then a chance of showers between 11pm and midnight.  Low around 34. Breezy, with a south wind 20 to 25 mph becoming west 10 to 15 mph after midnight. Winds could gust as high as 40 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Showers likely, mainly before 11pm.  Cloudy, with a low around 34. Breezy, with a west wind 20 to 25 mph decreasing to 10 to 15 mph after midnight. Winds could gust as high as 40 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Sunday",
@@ -247,7 +258,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -260,24 +271,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 38,
-    "cond": "Partly Cloudy",
-    "wind": "NW 17 mph, gusts to 25 mph",
-    "humidity": 15,
-    "obs": "12 Dec 14:58 pm MST"
+    "temp": 24,
+    "cond": "Mostly Cloudy",
+    "wind": "SW 5 mph",
+    "humidity": 44,
+    "obs": "12 Dec 20:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 37,
-     "text": "Mostly sunny, with a high near 37. Northwest wind around 11 mph, with gusts as high as 18 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 15,
-     "text": "A 20 percent chance of snow.  Partly cloudy, with a low around 15. Northwest wind 5 to 7 mph becoming calm."
+     "text": "A 20 percent chance of snow.  Mostly cloudy, with a low around 15. Northwest wind around 5 mph becoming calm."
     },
     {
      "name": "Sunday",
@@ -295,13 +300,19 @@
      "name": "Monday",
      "kind": "high",
      "temp": 39,
-     "text": "Mostly sunny, with a high near 39. Light and variable wind becoming north northwest 5 to 7 mph in the morning."
+     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 39. Light and variable wind becoming north northwest 5 to 7 mph in the morning."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 23,
-     "text": "Partly cloudy, with a low around 23."
+     "text": "Partly cloudy, with a low around 23. South southwest wind 5 to 7 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 52,
+     "text": "Sunny, with a high near 52."
     }
    ]
   },
@@ -317,7 +328,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -353,18 +364,12 @@
   ],
   "weather": {
    "now": {
-    "temp": 66,
-    "wind": "S 1 mph",
-    "humidity": 48,
-    "obs": "12 Dec 02:55 PM PST"
+    "temp": 55,
+    "wind": "NNW 4 mph",
+    "humidity": 46,
+    "obs": "12 Dec 08:40 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 68,
-     "text": "Sunny, with a high near 68. West northwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -375,7 +380,7 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 67,
-     "text": "Sunny, with a high near 67. North northwest wind around 5 mph becoming west in the morning."
+     "text": "Sunny, with a high near 67. North wind around 5 mph becoming west southwest in the afternoon."
     },
     {
      "name": "Sunday Night",
@@ -387,13 +392,19 @@
      "name": "Monday",
      "kind": "high",
      "temp": 73,
-     "text": "Sunny, with a high near 73. Calm wind becoming west southwest around 5 mph."
+     "text": "Sunny, with a high near 73. Calm wind becoming southwest around 5 mph."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 51,
-     "text": "Clear, with a low around 51."
+     "temp": 50,
+     "text": "Clear, with a low around 50. North wind around 5 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 74,
+     "text": "Sunny, with a high near 74."
     }
    ]
   },
@@ -409,7 +420,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -489,11 +500,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
+    "temp": 45,
     "cond": "Fair",
-    "wind": "WNW 3 mph",
-    "humidity": 40,
-    "obs": "12 Dec 17:51 pm EST"
+    "wind": "W 5 mph, gusts to 17 mph",
+    "humidity": 49,
+    "obs": "12 Dec 21:51 pm EST"
    },
    "periods": [
     {
@@ -546,7 +557,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -586,7 +597,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "goodnews": []
  },
  {
@@ -611,17 +622,17 @@
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Mostly Cloudy",
-    "wind": "SSE 6 mph",
-    "humidity": 76,
-    "obs": "12 Dec 02:53 PM PST"
+    "cond": "light rain,mist",
+    "wind": "SE 6 mph",
+    "humidity": 86,
+    "obs": "12 Dec 08:30 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Rain likely, mainly after 10pm.  Cloudy, with a temperature falling to near 41 by 10pm, then rising to around 45 during the remainder of the night. South wind 5 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly after 10pm.  Cloudy, with a temperature falling to near 41 by 10pm, then rising to around 45 during the remainder of the night. South wind 7 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Sunday",
@@ -667,7 +678,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T02:11:00Z",
+  "updatedAt": "2026-12-13T05:12:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
