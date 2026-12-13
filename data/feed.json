@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T11:11:00Z",
+ "updatedAt": "2026-12-13T14:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,9 +11,19 @@
    "b": "Tehran says its air defences have been rebuilt as fighting rages in Yemen.",
    "date": "2026-12-13",
    "publisher": "Al Jazeera",
-   "title": "Iran’s FM arrives in Libya; Houthi drone downed near Riyadh",
+   "title": "Iran says more tankers hit mines in Hormuz; Houthi drone downed near Riyadh",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
    "gathered": "2026-12-13T04:48:18Z"
+  },
+  {
+   "h": "Escaped tiger captured in Chennai after eight-day search",
+   "b": "Rescuers tranquilised the injured tiger on Sunday, Tamil Nadu's forest department said.",
+   "date": "2026-12-13",
+   "place": "Chennai, India",
+   "publisher": "Al Jazeera",
+   "title": "Escaped tiger captured in India after eight-day search",
+   "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search",
+   "gathered": "2026-12-13T11:11:32Z"
   },
   {
    "h": "130,000 rally across Germany against far-right AfD",
@@ -31,7 +41,7 @@
    "date": "2026-12-12",
    "place": "Tel Aviv, Israel",
    "publisher": "Al Jazeera",
-   "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+   "title": "Israelis hold rallies for and against Eisenkot’s new government",
    "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
    "gathered": "2026-12-13T04:48:18Z"
   },
@@ -40,8 +50,6 @@
    "b": "Families fled the city near Port-au-Prince by boat on Saturday as international security forces battled local gangs.",
    "date": "2026-12-12",
    "place": "Carrefour, Haiti",
-   "publisher": "Al Jazeera",
-   "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
    "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
    "gathered": "2026-12-13T04:48:18Z"
   },
@@ -65,13 +73,6 @@
    "date": "2026-12-12",
    "url": "https://www.pbs.org/newshour/world/ethel-caterham-the-worlds-oldest-person-dies-at-117",
    "gathered": "2026-12-12T20:11:31Z"
-  },
-  {
-   "h": "Drone attack on Aden coastguard HQ kills four",
-   "b": "Yemen's internationally recognised government reported the attack.",
-   "date": "2026-12-12",
-   "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
-   "gathered": "2026-12-12T17:11:39Z"
   }
  ],
  "national": [
@@ -153,6 +154,15 @@
   }
  ],
  "politics": [
+  {
+   "h": "Trump says Putin will join G20 summit by video",
+   "b": "Trump hosts the summit Monday and Tuesday at his Doral resort; Zelenskyy criticized Ukraine's exclusion.",
+   "date": "2026-12-13",
+   "publisher": "Al Jazeera",
+   "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+   "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+   "gathered": "2026-12-13T11:11:32Z"
+  },
   {
    "h": "Vance says 'the era of globalism is over' ahead of G20",
    "b": "The vice president told business leaders in Doral, Florida, that Trump has left an indelible mark on the immigration debate.",
@@ -428,27 +438,21 @@
  ],
  "weather": {
   "now": {
-   "temp": 44,
+   "temp": 43,
    "cond": "Fair",
    "wind": "Calm",
-   "humidity": 51,
-   "obs": "13 Dec 02:51 am EST"
+   "humidity": 58,
+   "obs": "13 Dec 05:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 48,
-    "text": "Mostly cloudy, with a steady temperature around 48. Southwest wind around 5 mph."
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "kind": "high",
     "temp": 55,
     "text": "Sunny, with a high near 55. Light southwest wind becoming south 6 to 11 mph in the morning."
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "kind": "low",
     "temp": 51,
     "text": "Increasing clouds, with a low around 51. South wind 6 to 10 mph."
@@ -469,7 +473,13 @@
     "name": "Tuesday",
     "kind": "high",
     "temp": 64,
-    "text": "Rain likely, mainly after 1pm.  Cloudy, with a high near 64. Chance of precipitation is 70%."
+    "text": "Rain likely, mainly after 1pm.  Cloudy, with a high near 64. Southwest wind 9 to 15 mph.  Chance of precipitation is 70%."
+   },
+   {
+    "name": "Tuesday Night",
+    "kind": "low",
+    "temp": 46,
+    "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 46. Chance of precipitation is 60%."
    }
   ]
  },
