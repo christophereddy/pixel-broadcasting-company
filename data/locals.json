@@ -21,9 +21,9 @@
    "now": {
     "temp": 50,
     "cond": "Overcast",
-    "wind": "E 14 mph",
-    "humidity": 71,
-    "obs": "13 Dec 11:52 am EST"
+    "wind": "E 10 mph",
+    "humidity": 89,
+    "obs": "13 Dec 14:52 pm EST"
    },
    "periods": [
     {
@@ -36,31 +36,31 @@
      "name": "Tonight",
      "kind": "low",
      "temp": 56,
-     "text": "Showers, with thunderstorms also possible after 4am.  Low around 56. East wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
+     "text": "Showers, with thunderstorms also possible after 4am.  Low around 56. East wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 67,
-     "text": "Showers and thunderstorms likely before 5pm, then a chance of showers.  Cloudy, with a high near 67. South wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 70%."
+     "temp": 68,
+     "text": "Showers and thunderstorms likely before 5pm, then a chance of showers.  Cloudy, with a high near 68. South wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 44,
-     "text": "Showers likely, mainly between 10pm and 3am.  Mostly cloudy, with a low around 44. South wind around 10 mph becoming west after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 70%."
+     "temp": 43,
+     "text": "Showers likely, mainly between 10pm and 3am.  Mostly cloudy, with a low around 43. South wind around 10 mph becoming west after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 70%."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 48,
-     "text": "Mostly cloudy, with a high near 48. West wind 10 to 15 mph, with gusts as high as 25 mph."
+     "temp": 47,
+     "text": "Mostly cloudy, with a high near 47. West wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 32,
-     "text": "Mostly clear, with a low around 32."
+     "temp": 33,
+     "text": "Mostly clear, with a low around 33."
     }
    ]
   },
@@ -76,7 +76,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -108,19 +108,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 51,
     "cond": "A Few Clouds",
-    "wind": "SE 7 mph",
-    "humidity": 48,
-    "obs": "13 Dec 11:54 am EST"
+    "wind": "S 9 mph",
+    "humidity": 54,
+    "obs": "13 Dec 14:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "Sunny, with a high near 50. South wind 6 to 8 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -143,13 +137,19 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 66,
-     "text": "A chance of rain before 7am, then a slight chance of rain after 10am.  Patchy fog before 8am.  Otherwise, cloudy, with a high near 66. Southwest wind 9 to 16 mph, with gusts as high as 28 mph.  Chance of precipitation is 30%."
+     "text": "A chance of rain before 7am, then a slight chance of rain after 10am.  Patchy fog before 8am.  Otherwise, cloudy, with a high near 66. Southwest wind 9 to 16 mph, with gusts as high as 28 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 46,
      "text": "Rain, mainly after 1am.  Low around 46. Southwest wind around 7 mph.  Chance of precipitation is 80%."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 53,
+     "text": "A chance of showers, mainly before noon.  Mostly cloudy, with a high near 53. Northwest wind 7 to 14 mph, with gusts as high as 28 mph.  Chance of precipitation is 40%."
     }
    ]
   },
@@ -165,7 +165,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -201,42 +201,42 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 42,
     "cond": "Mostly Cloudy",
-    "wind": "SW 9 mph",
-    "humidity": 62,
-    "obs": "13 Dec 10:53 am CST"
+    "wind": "WSW 9 mph, gusts to 21 mph",
+    "humidity": 43,
+    "obs": "13 Dec 13:53 pm CST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 42,
-     "text": "Partly sunny, with a high near 42. West southwest wind around 10 mph, with gusts as high as 15 mph."
+     "text": "Partly sunny, with a high near 42. South southwest wind around 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 32,
-     "text": "Mostly cloudy, with a low around 32. South southwest wind 5 to 10 mph becoming north after midnight."
+     "temp": 34,
+     "text": "Mostly cloudy, with a low around 34. South southwest wind 5 to 10 mph becoming north after midnight."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 40,
-     "text": "A chance of snow before 10am, then a chance of rain and snow between 10am and 5pm, then a chance of snow after 5pm.  Cloudy, with a high near 40. North northeast wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 50%."
+     "text": "A chance of snow before 3pm, then a chance of rain and snow between 3pm and 4pm, then a chance of snow after 4pm.  Cloudy, with a high near 40. North northeast wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 28,
-     "text": "A 50 percent chance of snow.  Mostly cloudy, with a low around 28. Northwest wind 10 to 15 mph, with gusts as high as 20 mph."
+     "temp": 30,
+     "text": "Snow likely, mainly before 9pm.  Cloudy, then gradually becoming partly cloudy, with a low around 30. North wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 60%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 35,
-     "text": "Mostly sunny, with a high near 35. West wind around 10 mph."
+     "temp": 34,
+     "text": "Mostly sunny, with a high near 34. West northwest wind around 10 mph."
     },
     {
      "name": "Tuesday Night",
@@ -258,7 +258,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -271,48 +271,48 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 30,
-    "cond": "Fair",
-    "wind": "WSW 10 mph",
-    "humidity": 23,
-    "obs": "13 Dec 09:58 am MST"
+    "temp": 36,
+    "cond": "A Few Clouds",
+    "wind": "WSW 13 mph",
+    "humidity": 14,
+    "obs": "13 Dec 12:58 pm MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 36,
-     "text": "Sunny, with a high near 36. West wind around 8 mph."
+     "text": "Sunny, with a high near 36. West northwest wind 7 to 9 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 20,
-     "text": "Mostly cloudy, with a low around 20. West wind 3 to 6 mph."
+     "text": "Increasing clouds, with a low around 20. West southwest wind around 6 mph becoming light and variable  after midnight."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 39,
-     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 39. Light and variable wind becoming west northwest around 6 mph in the morning."
+     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 39. Light and variable wind becoming north 5 to 7 mph in the morning."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 22,
-     "text": "Mostly clear, with a low around 22. Southwest wind around 7 mph."
+     "text": "Mostly clear, with a low around 22. South southwest wind around 7 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 52,
-     "text": "Sunny, with a high near 52. Southwest wind 5 to 8 mph."
+     "text": "Sunny, with a high near 52. South southwest wind 5 to 9 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 26,
-     "text": "Partly cloudy, with a low around 26."
+     "text": "Partly cloudy, with a low around 26. Blustery."
     }
    ]
   },
@@ -328,7 +328,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -375,17 +375,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "wind": "NNW 2 mph",
-    "humidity": 64,
-    "obs": "13 Dec 07:15 AM PST"
+    "temp": 65,
+    "wind": "SE 2 mph",
+    "humidity": 21,
+    "obs": "13 Dec 11:30 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 67,
-     "text": "Sunny, with a high near 67. North wind around 5 mph becoming west southwest in the afternoon."
+     "text": "Sunny, with a high near 67. North wind around 5 mph becoming west."
     },
     {
      "name": "Tonight",
@@ -396,20 +396,20 @@
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 73,
-     "text": "Sunny, with a high near 73. Calm wind becoming southwest around 5 mph."
+     "temp": 74,
+     "text": "Sunny, with a high near 74. North wind around 5 mph becoming calm."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 50,
-     "text": "Clear, with a low around 50. North wind around 5 mph."
+     "temp": 51,
+     "text": "Clear, with a low around 51. North wind around 5 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 74,
-     "text": "Sunny, with a high near 74. Calm wind becoming west around 5 mph."
+     "temp": 75,
+     "text": "Sunny, with a high near 75. North northeast wind around 5 mph becoming west in the afternoon."
     },
     {
      "name": "Tuesday Night",
@@ -431,7 +431,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -442,7 +442,7 @@
     "title": "The World Famous Crochet Museum started with 2 poodles. Now it's a Joshua Tree roadside icon",
     "url": "https://laist.com/news/los-angeles-activities/world-famous-crochet-museum-joshua-tree-art-queen",
     "published": "2026-12-12T13:00:00Z",
-    "updated": "2026-12-12T15:45:49Z",
+    "updated": "2026-12-13T20:05:38Z",
     "gathered": "2026-12-12T14:11:48Z"
    }
   ]
@@ -454,6 +454,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Man dies in Rikers cell, 12th jail death this year",
+    "b": "Carmelo Murray, 41, was found in medical distress at the George R. Vierno Center; the city will investigate.",
+    "date": "2026-12-13",
+    "publisher": "Gothamist",
+    "title": "A 41-year-old man dies in cell on Rikers as NYC Correction death toll reaches 12 in 2026",
+    "url": "https://gothamist.com/news/a-41-year-old-man-dies-in-cell-on-rikers-as-nyc-correction-death-toll-reaches-12-in-2026",
+    "published": "2026-12-13T18:17:00Z",
+    "gathered": "2026-12-13T20:14:47Z"
+   },
+   {
+    "h": "Jacky Liang's family arrives in NYC ahead of Friday funeral",
+    "b": "Relatives came from China after Mamdani asked Trump for help securing visas.",
+    "date": "2026-12-13",
+    "publisher": "Gothamist",
+    "title": "Family of slain Brooklyn chef Jie Cai Liang arrives in NYC ahead of Friday funeral",
+    "url": "https://gothamist.com/news/family-of-slain-brooklyn-chef-jie-cai-liang-arrives-in-nyc-ahead-of-friday-funeral",
+    "published": "2026-12-13T20:10:51Z",
+    "gathered": "2026-12-13T20:14:47Z"
+   },
    {
     "h": "Seniors urge Hochul to regulate adult daycares, not close them",
     "b": "Hochul ordered a crackdown in October after state investigators found widespread Medicaid fraud at adult daycares.",
@@ -469,9 +489,10 @@
     "b": "Repairs continued Sunday after an hours-long systemwide suspension on Saturday evening.",
     "date": "2026-12-13",
     "publisher": "Gothamist",
-    "title": "PATH trains running on a modified schedule as signal issues disrupt weekend travel",
+    "title": "PATH service resumes as signal issues disrupt weekend travel",
     "url": "https://gothamist.com/news/path-trains-running-on-a-modified-schedule-after-signal-issues-disrupted-weekend-travel",
-    "published": "2026-12-13T15:18:00Z",
+    "published": "2026-12-13T16:11:00Z",
+    "updated": "2026-12-13T18:05:00Z",
     "gathered": "2026-12-13T14:11:40Z"
    },
    {
@@ -507,72 +528,51 @@
     "url": "https://gothamist.com/news/luigi-mangione-should-get-life-sentence-for-crime-akin-to-terrorism-prosecutors-say",
     "published": "2026-12-12T13:33:00Z",
     "gathered": "2026-12-12T14:11:48Z"
-   },
-   {
-    "h": "Fight over North NJ airport expansion heats up",
-    "b": "Environmentalists are sounding the alarm about the plan.",
-    "date": "2026-12-12",
-    "publisher": "Gothamist",
-    "title": "Fight over North NJ airport expansion heats up as environmentalists sound alarm",
-    "url": "https://gothamist.com/news/fight-over-north-nj-airport-expansion-heats-up-as-environmentalists-sound-alarm",
-    "published": "2026-12-12T14:00:57Z",
-    "gathered": "2026-12-12T14:11:48Z"
-   },
-   {
-    "h": "NY plans body cameras for forest rangers",
-    "b": "Some rangers say the money could be better spent elsewhere.",
-    "date": "2026-12-12",
-    "publisher": "Gothamist",
-    "title": "NY plans to put body cameras on forest rangers. But do they need them?",
-    "url": "https://gothamist.com/news/ny-plans-to-put-body-cameras-on-forest-rangers-but-do-they-need-them",
-    "published": "2026-12-12T12:00:57Z",
-    "gathered": "2026-12-12T14:11:48Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 52,
-    "cond": "Fair",
-    "wind": "W 5 mph",
-    "humidity": 45,
-    "obs": "13 Dec 10:51 am EST"
+    "temp": 55,
+    "cond": "A Few Clouds",
+    "humidity": 55,
+    "obs": "13 Dec 14:51 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 55,
-     "text": "Mostly sunny, with a high near 55. South wind around 11 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 51,
-     "text": "Increasing clouds, with a low around 51. South wind 6 to 10 mph."
+     "temp": 54,
+     "text": "Mostly cloudy, with a steady temperature around 54. South wind 5 to 11 mph becoming east after midnight."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 65,
-     "text": "Rain, mainly after 1pm.  High near 65. Breezy, with a southeast wind 8 to 13 mph increasing to 17 to 22 mph in the afternoon. Winds could gust as high as 34 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 66,
+     "text": "Rain, mainly after 1pm.  High near 66. Breezy, with a south wind 8 to 13 mph increasing to 16 to 21 mph in the afternoon. Winds could gust as high as 31 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 62,
-     "text": "Rain, mainly before 1am.  Low around 62. Windy, with a south wind 26 to 31 mph becoming southwest 17 to 22 mph after midnight. Winds could gust as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+     "temp": 61,
+     "text": "Rain, mainly before 1am.  Temperature rising to around 65 by midnight. Windy, with a south wind 26 to 31 mph decreasing to 18 to 23 mph after midnight. Winds could gust as high as 47 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 64,
-     "text": "Rain likely, mainly after 1pm.  Cloudy, with a high near 64. Southwest wind 9 to 15 mph.  Chance of precipitation is 70%."
+     "text": "Rain likely, mainly after 1pm.  Cloudy, with a temperature falling to around 62 by 10am. Southwest wind 9 to 16 mph.  Chance of precipitation is 60%."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 46,
-     "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 46. Chance of precipitation is 60%."
+     "text": "Rain, mainly before 1am.  Low around 46. Southwest wind 9 to 14 mph becoming northwest after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 49,
+     "text": "A 30 percent chance of rain.  Partly sunny, with a high near 49. Breezy."
     }
    ]
   },
@@ -588,7 +588,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -600,6 +600,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Right-wing hopeful Lisnard rallies 15,000 supporters",
+    "b": "The Nouvelle Energie candidate held his first major rally, aiming to challenge Marine Le Pen next spring.",
+    "date": "2026-12-13",
+    "publisher": "The Local France",
+    "title": "Rising French right-wing hopeful rallies 15,000 supporters",
+    "url": "https://www.thelocal.fr/20261213/rising-french-right-wing-hopeful-rallies-15000-supporters",
+    "published": "2026-12-13T17:16:34Z",
+    "updated": "2026-12-13T17:16:35Z",
+    "gathered": "2026-12-13T20:14:47Z"
+   },
    {
     "h": "France moves to list the cancan as cultural heritage",
     "b": "The culture ministry plans to add the high-kicking dance to its heritage list next year to help protect cabarets like the Moulin Rouge.",
@@ -635,7 +646,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "goodnews": []
  },
  {
@@ -655,18 +666,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 46,
     "cond": "Rain",
-    "wind": "Calm",
-    "humidity": 89,
-    "obs": "13 Dec 08:53 AM PST"
+    "wind": "SSE 3 mph",
+    "humidity": 88,
+    "obs": "13 Dec 11:53 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 48,
-     "text": "Rain.  High near 48. South wind 3 to 6 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  High near 48. South wind 3 to 5 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
@@ -712,7 +723,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-13T20:11:00Z",
+  "updatedAt": "2026-12-13T23:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
