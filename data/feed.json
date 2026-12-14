@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T08:11:00Z",
+ "updatedAt": "2026-12-14T11:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -16,14 +16,26 @@
    "gathered": "2026-12-14T02:13:51Z"
   },
   {
-   "h": "Earthquake in northwest China kills at least 39",
-   "b": "The quake struck Huining county in Gansu province early Monday, injuring 88, state media said.",
+   "h": "Iran claims drone attack on Kuwaiti airbase",
+   "b": "The IRGC says it hit a communications centre at Ali Al Salem used to guide US drones; Kuwait condemned the attacks.",
+   "date": "2026-12-14",
+   "place": "Kuwait City, Kuwait",
+   "publisher": "Al Jazeera",
+   "title": "Iran claims drone attack on Kuwaiti airbase",
+   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+   "gathered": "2026-12-14T09:04:17Z"
+  },
+  {
+   "h": "China earthquake death toll rises to at least 61",
+   "b": "Rescuers in Gansu searched the rubble in freezing temperatures; 116 people were injured, state media said.",
    "date": "2026-12-14",
    "place": "Gansu, China",
-   "publisher": "Al Jazeera",
-   "title": "Earthquake in northwest China kills at least 39",
-   "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
-   "gathered": "2026-12-14T05:11:41Z"
+   "publisher": "KUOW",
+   "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "url": "https://www.kuow.org/npr-news/2026-12-13/earthquake-in-china-kills-at-least-61-as-rescuers-search-in-freezing-temperatures",
+   "published": "2026-12-14T06:46:24Z",
+   "updated": "2026-12-14T06:55:06Z",
+   "gathered": "2026-12-14T09:04:17Z"
   },
   {
    "h": "About 40 coal miners feared trapped after blast in India",
@@ -31,7 +43,7 @@
    "date": "2026-12-13",
    "place": "Asansol, India",
    "publisher": "Al Jazeera",
-   "title": "Forty Indian coal miners feared trapped after mine explosion",
+   "title": "Two killed, dozens trapped after Indian coal mine explosion",
    "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion",
    "gathered": "2026-12-14T05:11:41Z"
   },
@@ -70,14 +82,6 @@
    "date": "2026-12-13",
    "place": "Vatican City",
    "url": "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york",
-   "gathered": "2026-12-13T20:14:47Z"
-  },
-  {
-   "h": "Somalia relaunches national airline after 35 years",
-   "b": "Three Somali Airlines aircraft landed in Mogadishu as officials work to rebuild national institutions.",
-   "date": "2026-12-13",
-   "place": "Mogadishu, Somalia",
-   "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies",
    "gathered": "2026-12-13T20:14:47Z"
   }
  ],
@@ -211,7 +215,7 @@
    "b": "A tech sell-off in October and November erased most of the year's Wall Street gains, leaving stocks cheaper.",
    "date": "2026-12-14",
    "publisher": "Al Jazeera",
-   "title": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+   "title": "As 2027 nears, fears of an AI bubble burst have waned but not gone",
    "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears",
    "gathered": "2026-12-14T02:13:51Z"
   },
@@ -244,8 +248,6 @@
    "h": "Chargers rout Raiders 41-18 for NFL scorigami",
    "b": "A late touchdown produced a final score never before seen in NFL history, in LA's first game since firing Mike McDaniel.",
    "date": "2026-12-13",
-   "publisher": "CBS Sports",
-   "title": "Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history",
    "url": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
    "gathered": "2026-12-14T05:11:41Z"
   },
@@ -365,47 +367,47 @@
  ],
  "weather": {
   "now": {
-   "temp": 52,
-   "cond": "Fair",
-   "humidity": 43,
-   "obs": "13 Dec 23:51 pm EST"
+   "temp": 54,
+   "cond": "Overcast",
+   "humidity": 80,
+   "obs": "14 Dec 03:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 50,
-    "text": "Mostly cloudy, with a low around 50. South wind around 6 mph becoming east."
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "kind": "high",
     "temp": 66,
-    "text": "Rain, mainly after 1pm.  High near 66. Breezy, with a south wind 8 to 13 mph increasing to 16 to 21 mph in the afternoon.  Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
+    "text": "Rain, mainly after 1pm.  High near 66. Breezy, with a south wind 7 to 12 mph increasing to 16 to 21 mph in the afternoon. Winds could gust as high as 32 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "kind": "low",
-    "temp": 61,
-    "text": "Rain, mainly before 1am.  Temperature rising to around 65 by midnight. Windy, with a south wind 26 to 31 mph decreasing to 18 to 23 mph after midnight. Winds could gust as high as 47 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+    "temp": 64,
+    "text": "Rain, mainly before 10pm.  Steady temperature around 64. Windy, with a south wind 25 to 30 mph becoming southwest 18 to 23 mph after midnight. Winds could gust as high as 45 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Tuesday",
     "kind": "high",
     "temp": 64,
-    "text": "Rain likely, mainly after 1pm.  Cloudy, with a temperature falling to around 62 by 10am. Southwest wind 9 to 16 mph.  Chance of precipitation is 60%."
+    "text": "Rain likely, mainly after 4pm.  Cloudy, with a temperature falling to around 62 by 9am. Southwest wind 10 to 16 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tuesday Night",
     "kind": "low",
     "temp": 46,
-    "text": "Rain, mainly before 1am.  Low around 46. Southwest wind 9 to 14 mph becoming northwest after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+    "text": "Rain, mainly before 1am.  Low around 46. Southwest wind 10 to 15 mph becoming northwest after midnight.  Chance of precipitation is 90%."
    },
    {
     "name": "Wednesday",
     "kind": "high",
     "temp": 49,
-    "text": "A 30 percent chance of rain.  Partly sunny, with a high near 49. Breezy."
+    "text": "A 20 percent chance of rain before 1pm.  Partly sunny, with a high near 49. Breezy, with a northwest wind 16 to 21 mph."
+   },
+   {
+    "name": "Wednesday Night",
+    "kind": "low",
+    "temp": 38,
+    "text": "Mostly clear, with a low around 38. Breezy."
    }
   ]
  },
