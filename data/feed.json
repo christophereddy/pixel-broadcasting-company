@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T02:12:00Z",
+ "updatedAt": "2026-12-15T05:11:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -7,13 +7,33 @@
  },
  "world": [
   {
-   "h": "LIVE: G20 summit opens in Florida with some leaders missing",
-   "b": "Trump hosts world leaders at his Doral resort near Miami as the two-day summit begins.",
-   "date": "2026-12-14",
+   "h": "LIVE: Iran threatens to hit 'any location' used for US attacks",
+   "b": "Iran's Mohsen Rezaei warned that sites used by the US or Israel to launch attacks could be targeted.",
+   "date": "2026-12-15",
    "publisher": "Al Jazeera",
-   "title": "G20 summit wraps up first day in Florida with key leaders missing",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
-   "gathered": "2026-12-14T20:11:44Z"
+   "title": "Iran threatens to hit ‘any location’ used by US, Israel to launch attacks",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+   "gathered": "2026-12-15T02:14:51Z"
+  },
+  {
+   "h": "Venezuela announces its 'largest' presidential pardon",
+   "b": "The interim government pardoned more than 1,000 people accused of violence and political crimes.",
+   "date": "2026-12-15",
+   "place": "Caracas, Venezuela",
+   "publisher": "Al Jazeera",
+   "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+   "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon",
+   "gathered": "2026-12-15T02:14:51Z"
+  },
+  {
+   "h": "North Korea sets nuclear goals, defying calls to disarm",
+   "b": "Kim Jong Un visited a nuclear weapons base and laid out extensive goals for the programme, state media said.",
+   "date": "2026-12-15",
+   "place": "Pyongyang, North Korea",
+   "publisher": "Al Jazeera",
+   "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+   "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
+   "gathered": "2026-12-15T02:14:51Z"
   },
   {
    "h": "Putin tells G20 Russia is open to peace; Europe hits back",
@@ -61,22 +81,6 @@
    "place": "Khartoum, Sudan",
    "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one",
    "gathered": "2026-12-14T17:11:54Z"
-  },
-  {
-   "h": "Israel approves state inquiry into October 7 failures",
-   "b": "The new government voted unanimously, breaking with Netanyahu, who refused a probe while the war continued.",
-   "date": "2026-12-14",
-   "place": "Jerusalem, Israel",
-   "url": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks",
-   "gathered": "2026-12-14T14:11:55Z"
-  },
-  {
-   "h": "UK accuses Russia of cyberattack on its energy sector",
-   "b": "Britain says the FSB \"almost certainly\" carried out the June attack and announced sanctions on the agency.",
-   "date": "2026-12-14",
-   "place": "London, UK",
-   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
-   "gathered": "2026-12-14T11:11:28Z"
   }
  ],
  "national": [
@@ -84,8 +88,6 @@
    "h": "Lawmakers push reforms to prevent military suicides",
    "b": "Advocates and families are pressing for changes after deaths including a sailor aboard the USS Fort Lauderdale.",
    "date": "2026-12-14",
-   "publisher": "Al Jazeera",
-   "title": "US lawmakers, advocates push for reforms to prevent military suicides",
    "url": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides",
    "gathered": "2026-12-14T23:11:54Z"
   },
@@ -120,6 +122,16 @@
  ],
  "politics": [
   {
+   "h": "Judge dismisses classified leak case against James Comey",
+   "b": "The case against the former FBI director was brought by the Trump administration.",
+   "date": "2026-12-14",
+   "publisher": "PBS NewsHour",
+   "title": "Judge dismisses classified leak case against former FBI director James Comey",
+   "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+   "published": "2026-12-14T21:12:34Z",
+   "gathered": "2026-12-15T02:14:51Z"
+  },
+  {
    "h": "US signs trade deals with Vietnam and India at G20",
    "b": "Vietnam will end nearly all tariffs on US goods and buy Boeing planes; details of the India deal are scarce.",
    "date": "2026-12-14",
@@ -139,13 +151,33 @@
  ],
  "international": [
   {
+   "h": "Cyprus operation breaks up €48m crypto scam",
+   "b": "French authorities say the Europe-wide investment scam had 2,600 victims.",
+   "date": "2026-12-14",
+   "place": "Nicosia, Cyprus",
+   "tz": "Asia/Nicosia",
+   "publisher": "Al Jazeera",
+   "title": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
+   "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims",
+   "gathered": "2026-12-15T02:14:51Z"
+  },
+  {
+   "h": "Senegal's Faye bypasses parliament to pass 2027 budget",
+   "b": "The move is a key step toward a $2.2bn IMF bailout.",
+   "date": "2026-12-15",
+   "place": "Dakar, Senegal",
+   "tz": "Africa/Dakar",
+   "publisher": "Al Jazeera",
+   "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+   "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+   "gathered": "2026-12-15T02:14:51Z"
+  },
+  {
    "h": "EU's Kallas to visit Israel for talks on possible reset",
    "b": "The EU foreign policy chief will meet the new government amid strained relations.",
    "date": "2026-12-14",
    "place": "Brussels, Belgium",
    "tz": "Europe/Brussels",
-   "publisher": "Al Jazeera",
-   "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
    "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset",
    "gathered": "2026-12-14T23:11:54Z"
   },
@@ -155,8 +187,6 @@
    "date": "2026-12-14",
    "place": "Brussels, Belgium",
    "tz": "Europe/Brussels",
-   "publisher": "Al Jazeera",
-   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
    "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
    "gathered": "2026-12-14T20:11:44Z"
   },
@@ -210,6 +240,15 @@
  ],
  "sports": [
   {
+   "h": "Oregon QB Dante Moore returning to the Ducks",
+   "b": "Moore passed on the NFL Draft again after an injury-shortened 2026 season.",
+   "date": "2026-12-14",
+   "publisher": "CBS Sports",
+   "title": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
+   "url": "https://www.cbssports.com/college-football/news/dante-moore-returning-to-oregon-2027-nfl-draft/",
+   "gathered": "2026-12-15T02:14:51Z"
+  },
+  {
    "h": "Chargers rout Raiders 41-18 for NFL scorigami",
    "b": "A late touchdown produced a final score never before seen in NFL history, in LA's first game since firing Mike McDaniel.",
    "date": "2026-12-13",
@@ -238,7 +277,18 @@
    "gathered": "2026-12-13T20:14:47Z"
   }
  ],
- "goodnews": [],
+ "goodnews": [
+  {
+   "h": "California Teacher of the Year has fifth graders writing laws",
+   "b": "Her students write laws and produce plays as she builds a close-knit, confident classroom.",
+   "date": "2026-12-14",
+   "publisher": "LAist",
+   "title": "A California Teacher of the Year inspires fifth graders to write laws, produce plays, be confident",
+   "url": "https://laist.com/news/education/a-california-teacher-of-the-year-inspires-fifth-graders-to-write-laws-produce-plays-be-confident",
+   "published": "2026-12-14T23:34:19Z",
+   "gathered": "2026-12-15T02:14:51Z"
+  }
+ ],
  "local": [
   {
    "h": "MTA moves to upgrade signals on lettered subway lines",
@@ -306,15 +356,15 @@
   "now": {
    "temp": 60,
    "cond": "Rain Fog/Mist",
-   "humidity": 93,
-   "obs": "14 Dec 17:48 pm EST"
+   "humidity": 96,
+   "obs": "14 Dec 20:51 pm EST"
   },
   "periods": [
    {
     "name": "Tonight",
     "kind": "low",
     "temp": 59,
-    "text": "Rain, mainly before 1am.  Patchy fog after 1am. Temperature rising to around 63 by 1am. Windy, with a southeast wind 26 to 31 mph becoming southwest 17 to 22 mph after midnight. Winds could gust as high as 44 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+    "text": "Rain, mainly before 1am.  Patchy fog after 1am. Low around 59. Windy, with a southwest wind 26 to 31 mph decreasing to 17 to 22 mph after midnight. Winds could gust as high as 44 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Tuesday",
