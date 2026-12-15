@@ -42,18 +42,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 57,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "NW 18 mph, gusts to 25 mph",
+    "temp": 55,
+    "cond": "Overcast",
+    "wind": "W 8 mph",
     "humidity": 96,
-    "obs": "15 Dec 01:52 am EST"
+    "obs": "15 Dec 02:52 am EST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Showers likely, mainly before 3am.  Mostly cloudy, with a low around 43. Northwest wind 5 to 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 60%."
+     "text": "A 20 percent chance of showers before 4am.  Mostly cloudy, with a low around 43. Northwest wind around 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tuesday",
@@ -99,7 +99,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -161,16 +161,16 @@
    "now": {
     "temp": 62,
     "cond": "Light Rain Fog/Mist and Breezy",
-    "wind": "S 25 mph, gusts to 39 mph",
+    "wind": "S 23 mph, gusts to 33 mph",
     "humidity": 93,
-    "obs": "15 Dec 01:54 am EST"
+    "obs": "15 Dec 02:54 am EST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 57,
-     "text": "Rain.  Patchy fog. Low around 57. Windy, with a south wind 29 to 31 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  Patchy fog. Low around 57. Windy, with a south wind around 31 mph, with gusts as high as 43 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday",
@@ -216,7 +216,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -276,17 +276,17 @@
   "weather": {
    "now": {
     "temp": 32,
-    "cond": "Light Snow Fog/Mist",
-    "wind": "WNW 3 mph",
-    "humidity": 100,
-    "obs": "14 Dec 23:50 pm CST"
+    "cond": "Overcast",
+    "wind": "W 6 mph",
+    "humidity": 96,
+    "obs": "15 Dec 01:53 am CST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 33,
-     "text": "Snow likely, mainly before 2am.  Mostly cloudy, with a steady temperature around 33. West northwest wind around 10 mph.  Chance of precipitation is 60%. Total nighttime snow accumulation of less than one inch possible."
+     "temp": 32,
+     "text": "A 20 percent chance of snow before 3am.  Mostly cloudy, with a steady temperature around 32. West northwest wind around 10 mph."
     },
     {
      "name": "Tuesday",
@@ -297,8 +297,8 @@
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 21,
-     "text": "Mostly clear, with a low around 21. West northwest wind 5 to 10 mph."
+     "temp": 23,
+     "text": "Mostly clear, with a low around 23. West northwest wind 5 to 10 mph."
     },
     {
      "name": "Wednesday",
@@ -332,7 +332,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -394,40 +394,40 @@
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
-     "temp": 25,
-     "text": "Partly cloudy, with a steady temperature around 25. South southwest wind around 6 mph."
+     "temp": 26,
+     "text": "Mostly cloudy, then gradually becoming clear, with a steady temperature around 26. South southwest wind around 6 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 53,
-     "text": "Mostly sunny, with a high near 53. West wind 3 to 8 mph."
+     "temp": 54,
+     "text": "Sunny, with a high near 54. West wind 6 to 8 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 27,
-     "text": "Partly cloudy, with a low around 27. Blustery, with a southwest wind 5 to 15 mph becoming west northwest after midnight. Winds could gust as high as 29 mph."
+     "temp": 28,
+     "text": "Mostly clear, with a low around 28. Breezy, with a southwest wind 6 to 11 mph becoming west 13 to 18 mph after midnight. Winds could gust as high as 30 mph."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 44,
-     "text": "Sunny, with a high near 44. West northwest wind 5 to 10 mph, with gusts as high as 16 mph."
+     "text": "Sunny, with a high near 44. Northwest wind 5 to 9 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 22,
-     "text": "Mostly clear, with a low around 22. Southwest wind around 6 mph."
+     "text": "Mostly clear, with a low around 22. South southwest wind around 6 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 51,
-     "text": "Mostly sunny, with a high near 51."
+     "temp": 50,
+     "text": "Mostly sunny, with a high near 50."
     }
    ]
   },
@@ -443,7 +443,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -501,14 +501,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 56,
-    "wind": "NNW 4 mph",
-    "humidity": 53,
-    "obs": "14 Dec 09:45 PM PST"
+    "temp": 57,
+    "wind": "N 1 mph",
+    "humidity": 44,
+    "obs": "14 Dec 11:55 PM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 52,
      "text": "Clear, with a low around 52. North wind around 5 mph."
@@ -557,7 +557,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -632,41 +632,41 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
+    "temp": 64,
     "cond": "Overcast",
-    "humidity": 97,
-    "obs": "15 Dec 01:51 am EST"
+    "humidity": 96,
+    "obs": "15 Dec 02:51 am EST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 63,
-     "text": "A 20 percent chance of rain.  Patchy fog.  Otherwise, cloudy, with a steady temperature around 63. Breezy, with a southwest wind 17 to 24 mph."
+     "temp": 64,
+     "text": "A 20 percent chance of showers before 4am.  Cloudy, with a steady temperature around 64. Southwest wind 11 to 13 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 63,
-     "text": "Showers likely, mainly after 10am.  Patchy fog before 9am.  Otherwise, cloudy, with a high near 63. South wind 10 to 14 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 62,
+     "text": "Showers after 7am.  High near 62. Southwest wind 6 to 9 mph becoming south in the afternoon.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 45,
-     "text": "Showers, mainly before 1am.  Low around 45. Southwest wind 8 to 14 mph becoming northwest after midnight.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Showers and possibly a thunderstorm.  Low around 45. South wind 11 to 15 mph becoming north after midnight.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 49,
-     "text": "A 30 percent chance of rain, mainly before 1pm.  Partly sunny, with a temperature falling to around 44 by 3pm. Breezy, with a northwest wind 14 to 21 mph."
+     "text": "A 30 percent chance of showers, mainly between 10am and 1pm.  Cloudy, then gradually becoming mostly sunny, with a temperature falling to around 44 by 2pm. Breezy, with a west wind 16 to 22 mph, with gusts as high as 33 mph."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 40,
-     "text": "Mostly clear, with a low around 40. Breezy, with a northwest wind 11 to 20 mph."
+     "text": "Mostly clear, with a low around 40. Breezy, with a west wind 13 to 21 mph."
     },
     {
      "name": "Thursday",
@@ -688,7 +688,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -701,17 +701,58 @@
   },
   "local": [
    {
+    "h": "Regulator fines CNews record €650,000",
+    "b": "Arcom also ordered the Bolloré-owned channel to read an on-air statement over broadcasting breaches.",
+    "date": "2026-12-14",
+    "publisher": "The Local France",
+    "title": "French regulator fines CNews record €650,000 over broadcasts",
+    "url": "https://www.thelocal.fr/20261215/french-regulator-fines-cnews-record-e650000-over-broadcasts",
+    "published": "2026-12-15T07:40:19Z",
+    "updated": "2026-12-15T07:40:20Z",
+    "gathered": "2026-12-15T08:11:37Z"
+   },
+   {
+    "h": "French motorway tolls set to rise in 2027",
+    "b": "Tolls are due to rise 2.5% on average, and a proposed tax on operators' profits could push them higher.",
+    "date": "2026-12-15",
+    "publisher": "The Local France",
+    "title": "'Unbelievable': Why French motorway toll fees could see steep rise in 2027",
+    "url": "https://www.thelocal.fr/20261215/unbelievable-why-french-motorway-toll-fees-could-see-steep-rise-in-2027",
+    "published": "2026-12-15T07:36:08Z",
+    "updated": "2026-12-15T07:36:09Z",
+    "gathered": "2026-12-15T08:11:37Z"
+   },
+   {
+    "h": "Microsoft data centre in eastern France faces legal challenges",
+    "b": "Alsace Nature and a farmers' union say the Mulhouse-area project could use as much power as the region's homes.",
+    "date": "2026-12-14",
+    "publisher": "The Local France",
+    "title": "Microsoft data centre project in France challenged over impact",
+    "url": "https://www.thelocal.fr/20261215/microsoft-data-centre-project-in-france-challenged-over-impact",
+    "published": "2026-12-15T07:57:41Z",
+    "updated": "2026-12-15T07:57:42Z",
+    "gathered": "2026-12-15T08:11:37Z"
+   },
+   {
     "h": "PM Lecornu survives four no-confidence votes",
     "b": "With far-right backing, he is trying to force a 2027 budget through parliament by year-end.",
     "date": "2026-12-14",
+    "publisher": "The Local France",
+    "title": "French PM survives new no-confidence votes in budget marathon",
     "url": "https://www.thelocal.fr/20261214/french-pm-survives-new-no-confidence-votes-in-budget-marathon",
+    "published": "2026-12-14T15:17:37Z",
+    "updated": "2026-12-14T15:17:37Z",
     "gathered": "2026-12-14T23:11:54Z"
    },
    {
     "h": "Eurostar loses its Amsterdam-Paris monopoly",
     "b": "GoVolta began running slower, low-cost trains on the route on Monday.",
     "date": "2026-12-14",
+    "publisher": "The Local France",
+    "title": "Eurostar loses monopoly on Amsterdam-Paris train line",
     "url": "https://www.thelocal.fr/20261214/eurostar-loses-monopoly-on-amsterdam-paris-train-line",
+    "published": "2026-12-14T15:30:11Z",
+    "updated": "2026-12-14T15:30:11Z",
     "gathered": "2026-12-14T23:11:54Z"
    }
   ],
@@ -731,7 +772,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "goodnews": []
  },
  {
@@ -755,18 +796,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Rain",
-    "wind": "SSW 12 mph",
-    "humidity": 87,
-    "obs": "14 Dec 10:35 PM PST"
+    "temp": 47,
+    "cond": "Overcast",
+    "wind": "SSW 9 mph",
+    "humidity": 79,
+    "obs": "14 Dec 11:53 PM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain before 4am, then a slight chance of rain after 5am.  Low around 43. West southwest wind 13 to 18 mph decreasing to 7 to 12 mph after midnight. Winds could gust as high as 31 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "A chance of rain before 4am, then a slight chance of rain after 5am.  Mostly cloudy, with a low around 43. West southwest wind 7 to 13 mph, with gusts as high as 21 mph.  Chance of precipitation is 50%."
     },
     {
      "name": "Tuesday",
@@ -812,7 +853,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-15T08:11:00Z",
+  "updatedAt": "2026-12-15T11:11:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
