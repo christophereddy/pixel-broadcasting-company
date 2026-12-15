@@ -7,7 +7,7 @@
     {"id": "propublica", "name": "ProPublica", "url": "https://www.propublica.org/feeds/propublica/main", "for": ["national", "politics"]},
     {"id": "marketplace", "name": "Marketplace", "url": "https://www.marketplace.org/", "for": ["business"]},
     {"id": "npr-business", "name": "NPR Business", "url": "https://www.npr.org/sections/business/", "for": ["business"]},
-    {"id": "sciencenews", "name": "Science News", "url": "https://www.sciencenews.org/", "for": ["science"]},
+    {"id": "sciencenews", "name": "Science News", "url": "https://www.sciencenews.org/feed", "fallbacks": ["https://www.sciencenews.org/"], "for": ["science"]},
     {"id": "cbssports", "name": "CBS Sports", "url": "https://www.cbssports.com/", "for": ["sports"]}
   ],
   "local": {
