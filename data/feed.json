@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:01:00Z",
+ "updatedAt": "2026-12-16T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,9 +11,19 @@
    "b": "Tehran says moves to neutralise the US naval blockade have begun.",
    "date": "2026-12-16",
    "publisher": "Al Jazeera",
-   "title": "Iran says steps to neutralise US naval blockade are underway",
+   "title": "Iran says steps to neutralise US naval blockade are under way",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
    "gathered": "2026-12-16T03:04:12Z"
+  },
+  {
+   "h": "Three Salvadoran soldiers killed in Haiti gang clashes",
+   "b": "Haiti's government said it was \"deeply outraged\" by Tuesday's attack on the anti-gang force.",
+   "date": "2026-12-15",
+   "place": "Port-au-Prince, Haiti",
+   "publisher": "Al Jazeera",
+   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+   "gathered": "2026-12-16T05:01:54Z"
   },
   {
    "h": "Separatists kill 10 civilians on Balochistan highway",
@@ -66,17 +76,18 @@
    "place": "Asansol, India",
    "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
    "gathered": "2026-12-15T14:11:57Z"
-  },
-  {
-   "h": "Israel strikes Lebanon, first attack under Eisenkot",
-   "b": "The military says it hit underground Hezbollah infrastructure in the Bekaa Valley.",
-   "date": "2026-12-15",
-   "place": "Bekaa Valley, Lebanon",
-   "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
-   "gathered": "2026-12-15T06:55:33Z"
   }
  ],
  "national": [
+  {
+   "h": "Soldier charged over Maduro raid bets denies wrongdoing",
+   "b": "Special Forces soldier Gannon Ken Van Dyke testified he never disclosed secrets when betting on Polymarket.",
+   "date": "2026-12-15",
+   "publisher": "Al Jazeera",
+   "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing",
+   "gathered": "2026-12-16T05:01:54Z"
+  },
   {
    "h": "Supreme Court won't intervene in Washington trans athlete case",
    "b": "The court declined to take up a teen athlete's lawsuit over the state's girls sports rules.",
@@ -210,6 +221,15 @@
  ],
  "business": [
   {
+   "h": "Tech firms disrupt Russian war recruitment campaign",
+   "b": "Anthropic, OpenAI and Meta said a Russia-based network used their services to lure foreign men to fight in Ukraine.",
+   "date": "2026-12-15",
+   "publisher": "Al Jazeera",
+   "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+   "gathered": "2026-12-16T05:01:54Z"
+  },
+  {
    "h": "Stellantis cuts North American output amid vehicle backlog",
    "b": "Production will be scaled back at nine plants in the US, Mexico and Canada in early 2027.",
    "date": "2026-12-15",
@@ -281,8 +301,6 @@
    "h": "Texas Tech QB Castellanos ruled ineligible before CFP opener",
    "b": "Thomas Castellanos will miss the opener against Miami.",
    "date": "2026-12-15",
-   "publisher": "CBS Sports",
-   "title": "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami",
    "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
    "gathered": "2026-12-15T20:11:41Z"
   },
@@ -369,17 +387,17 @@
  ],
  "weather": {
   "now": {
-   "temp": 53,
-   "cond": "Partly Cloudy",
-   "humidity": 93,
-   "obs": "15 Dec 21:51 pm EST"
+   "temp": 56,
+   "cond": "Rain",
+   "humidity": 84,
+   "obs": "15 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 43,
-    "text": "Showers and possibly a thunderstorm before 1am, then showers likely.  Areas of fog before 4am. Low around 43. Northwest wind 10 to 13 mph.  Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
+    "text": "Showers, mainly before 4am.  Patchy fog before 4am. Low around 43. West wind around 11 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Wednesday",

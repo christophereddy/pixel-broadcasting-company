@@ -42,18 +42,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Fair",
-    "wind": "WNW 12 mph",
-    "humidity": 64,
-    "obs": "15 Dec 21:52 pm EST"
+    "temp": 33,
+    "cond": "A Few Clouds",
+    "wind": "W 6 mph",
+    "humidity": 72,
+    "obs": "15 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32. West wind 5 to 10 mph, with gusts as high as 20 mph."
+     "text": "Mostly clear, with a low around 32. West wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Wednesday",
@@ -65,13 +65,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Clear, with a low around 31. Calm wind."
+     "text": "Clear, with a low around 31. Calm wind becoming south around 5 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 51,
-     "text": "A 20 percent chance of showers after 1pm.  Mostly sunny, with a high near 51. Southeast wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph."
+     "text": "A slight chance of showers between 2pm and 3pm.  Mostly sunny, with a high near 51. South wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Thursday Night",
@@ -99,7 +99,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -110,6 +110,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Michelin adds 8 Boston restaurants but no new stars",
+    "b": "South End's Baleia was among the new additions to the guide.",
+    "date": "2026-12-15",
+    "publisher": "WBUR",
+    "title": "Michelin Guide recognizes 8 more Boston restaurants, but gives no new stars",
+    "url": "https://www.wbur.org/news/2026/12/15/michelin-guide-boston-healey-legislation-kalshi",
+    "gathered": "2026-12-16T05:01:54Z"
+   },
    {
     "h": "Boston schools to block Google's AI summaries for students",
     "b": "BPS will filter AI summaries and \"AI mode\" on student accounts starting Thursday.",
@@ -154,18 +163,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 58,
+    "temp": 59,
     "cond": "Fog/Mist",
-    "wind": "S 10 mph",
-    "humidity": 100,
-    "obs": "15 Dec 21:54 pm EST"
+    "wind": "S 9 mph",
+    "humidity": 96,
+    "obs": "15 Dec 22:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 53,
-     "text": "Rain and possibly a thunderstorm before 2am, then rain likely.  Patchy fog. Low around 53. South wind 7 to 9 mph.  Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
+     "text": "Rain and possibly a thunderstorm before 2am, then rain likely.  Patchy fog. Low around 53. South wind around 9 mph.  Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
     },
     {
      "name": "Wednesday",
@@ -211,7 +220,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -274,11 +283,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 24,
+    "temp": 22,
     "cond": "Fair",
-    "wind": "WSW 5 mph",
-    "humidity": 60,
-    "obs": "15 Dec 20:53 pm CST"
+    "wind": "WSW 7 mph",
+    "humidity": 66,
+    "obs": "15 Dec 22:53 pm CST"
    },
    "periods": [
     {
@@ -331,7 +340,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -363,18 +372,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 34,
-    "obs": "15 Dec 18:58 pm MST"
+    "temp": 32,
+    "cond": "Partly Cloudy",
+    "wind": "NNE 7 mph",
+    "humidity": 57,
+    "obs": "15 Dec 20:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "A slight chance of snow showers between 11pm and 2am.  Partly cloudy, with a low around 27. Blustery, with a southeast wind 5 to 10 mph becoming west northwest 17 to 22 mph in the evening. Winds could gust as high as 34 mph.  Chance of precipitation is 20%."
+     "text": "A slight chance of snow showers between 11pm and 2am.  Partly cloudy, with a low around 27. Blustery, with a southwest wind 10 to 15 mph becoming west northwest 17 to 22 mph after midnight. Winds could gust as high as 34 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Wednesday",
@@ -420,7 +429,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -489,10 +498,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 58,
-    "wind": "NNW 5 mph",
-    "humidity": 64,
-    "obs": "15 Dec 06:55 PM PST"
+    "temp": 57,
+    "wind": "WNW 1 mph",
+    "humidity": 55,
+    "obs": "15 Dec 08:10 PM PST"
    },
    "periods": [
     {
@@ -545,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -621,17 +630,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "cond": "Partly Cloudy",
-    "humidity": 93,
-    "obs": "15 Dec 21:51 pm EST"
+    "temp": 56,
+    "cond": "Rain",
+    "humidity": 84,
+    "obs": "15 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Showers and possibly a thunderstorm before 1am, then showers likely.  Areas of fog before 4am. Low around 43. Northwest wind 10 to 13 mph.  Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Showers, mainly before 4am.  Patchy fog before 4am. Low around 43. West wind around 11 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Wednesday",
@@ -677,7 +686,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -717,7 +726,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "goodnews": []
  },
  {
@@ -784,18 +793,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "Clear",
-    "wind": "SSE 6 mph",
+    "temp": 42,
+    "cond": "Partly Cloudy",
+    "wind": "SSE 8 mph",
     "humidity": 82,
-    "obs": "15 Dec 06:53 PM PST"
+    "obs": "15 Dec 08:53 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 37,
-     "text": "Mostly cloudy, with a low around 37. South southeast wind around 6 mph becoming calm  in the evening."
+     "text": "Mostly cloudy, with a low around 37. Southeast wind around 5 mph becoming calm  in the evening."
     },
     {
      "name": "Wednesday",
@@ -841,7 +850,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T05:01:00Z",
+  "updatedAt": "2026-12-16T08:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
