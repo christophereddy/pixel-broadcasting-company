@@ -18,7 +18,7 @@
     "atlanta-ga": {"name": "WABE", "url": "https://www.wabe.org/category/news/feed/"},
     "denver-co": {"name": "Denverite", "url": "https://denverite.com/feed/"},
     "boston-ma": {"name": "WBUR", "url": "https://www.wbur.org/news"},
-    "paris-france": {"name": "The Local France", "url": "https://www.thelocal.fr/"}
+    "paris-france": {"name": "The Local France", "url": "https://www.thelocal.fr/feeds/rss.php", "fallbacks": ["https://www.thelocal.fr/"]}
   },
   "weather": {
     "paris-france": {"name": "Météo-France", "url": "https://meteofrance.com/previsions-meteo-france/paris/75000"}
