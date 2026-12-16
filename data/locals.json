@@ -25,7 +25,7 @@
     "title": "“Say Their Names” graphic novel highlights young activists",
     "url": "https://www.wabe.org/say-their-names-graphic-novel-highlights-young-activists-and-youth-led-movements/",
     "published": "2026-12-15T20:38:00Z",
-    "updated": "2026-12-15T21:03:42Z",
+    "updated": "2026-12-16T20:18:15Z",
     "gathered": "2026-12-15T23:01:40Z"
    },
    {
@@ -36,7 +36,6 @@
     "title": "DeKalb crime falls, police tighten rules to prevent Flock misuse",
     "url": "https://www.wabe.org/dekalb-crime-falls-police-tighten-rules-to-prevent-flock-misuse/",
     "published": "2026-12-15T18:52:09Z",
-    "updated": "2026-12-15T18:53:18Z",
     "gathered": "2026-12-15T20:11:41Z"
    },
    {
@@ -49,36 +48,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 47,
     "cond": "Fair",
-    "wind": "WNW 10 mph",
-    "humidity": 43,
-    "obs": "16 Dec 11:52 am EST"
+    "wind": "NW 6 mph",
+    "humidity": 39,
+    "obs": "16 Dec 16:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "Sunny, with a high near 47. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 30,
-     "text": "Clear, with a low around 30. Calm wind becoming south around 5 mph."
+     "text": "Clear, with a low around 30. Calm wind."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 52,
-     "text": "A slight chance of showers between 2pm and 3pm.  Mostly sunny, with a high near 52. South wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 20%."
+     "text": "A slight chance of showers between 11am and 2pm.  Partly sunny, with a high near 52. Southeast wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Partly cloudy, with a low around 33. West wind around 5 mph becoming calm."
+     "text": "Partly cloudy, with a low around 33. Calm wind becoming northwest around 5 mph."
     },
     {
      "name": "Friday",
@@ -90,7 +83,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32."
+     "text": "Mostly clear, with a low around 32. Calm wind becoming northwest around 5 mph after midnight."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 49,
+     "text": "Sunny, with a high near 49."
     }
    ]
   },
@@ -106,7 +105,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -117,6 +116,15 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Mass. public school enrollment hits 30-year low",
+    "b": "The state has 73,000 fewer public school students than a decade ago, and two-thirds of districts lost students this year.",
+    "date": "2026-12-16",
+    "publisher": "WBUR",
+    "title": "Massachusetts schools face a daunting future with fewer students",
+    "url": "https://www.wbur.org/news/2026/12/16/massachusetts-schools-face-a-daunting-future-with-fewer-students",
+    "gathered": "2026-12-16T22:43:36Z"
+   },
    {
     "h": "Boston sets goal of 12,000 new homes by 2030",
     "b": "Mayor Wu's plan includes help for first-time buyers, senior housing in former schools, and pushing universities to house more students in dorms.",
@@ -175,24 +183,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "ENE 8 mph",
-    "humidity": 96,
-    "obs": "16 Dec 11:54 am EST"
+    "temp": 35,
+    "cond": "Light Snow Rain Fog/Mist and Windy",
+    "wind": "W 26 mph, gusts to 39 mph",
+    "humidity": 93,
+    "obs": "16 Dec 16:54 pm EST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
-     "temp": 56,
-     "text": "Rain.  Temperature falling to around 40 by 5pm. Windy, with a northeast wind 7 to 12 mph becoming west 21 to 26 mph. Winds could gust as high as 46 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 38,
+     "text": "Rain.  Steady temperature around 38. Windy, with a west wind around 26 mph, with gusts as high as 47 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "A chance of rain, mainly before 7pm.  Mostly cloudy during the early evening, then gradual clearing, with a low around 32. Windy, with a west wind 18 to 28 mph, with gusts as high as 49 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain and snow, mainly before 9pm.  Low around 32. Windy, with a west wind 18 to 28 mph, with gusts as high as 49 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
     },
     {
      "name": "Thursday",
@@ -215,8 +223,8 @@
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 29,
-     "text": "Mostly clear, with a low around 29. Light west wind."
+     "temp": 30,
+     "text": "Mostly clear, with a low around 30. West wind 3 to 5 mph."
     }
    ]
   },
@@ -232,7 +240,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -248,8 +256,6 @@
     "h": "Dorchester 13-under team wins national football title",
     "b": "The Dorchester Elite Eagles beat the West Texas Buffaloes 24-14 to win the American Youth Football Division 2 Super Bowl in Virginia Beach.",
     "date": "2026-12-16",
-    "publisher": "WBUR",
-    "title": "Dorchester Elite Eagles’ 13-under football team wins national title",
     "url": "https://www.wbur.org/news/2026/12/16/dorchester-13-under-football-ayf-super-bowl",
     "gathered": "2026-12-16T14:44:16Z"
    }
@@ -263,36 +269,35 @@
   },
   "local": [
    {
+    "h": "Ed 'Fast Eddie' Vrdolyak dies",
+    "b": "The longtime 10th Ward alderman led the 'Vrdolyak 29' against Mayor Harold Washington and later served two federal prison terms.",
+    "date": "2026-12-16",
+    "publisher": "WBEZ",
+    "title": "Ed 'Fast Eddie' Vrdolyak, Chicago political icon who thwarted Harold Washington’s ambitions, dies",
+    "url": "https://www.wbez.org/city-hall/2026/12/16/ed-vrdolyak-chicago-city-council-harold-washington-obit",
+    "published": "2026-12-16T20:40:37Z",
+    "updated": "2026-12-16T20:40:37Z",
+    "gathered": "2026-12-16T22:43:36Z"
+   },
+   {
     "h": "Steep Theatre opens new Edgewater home next month",
     "b": "The company will launch its Berwyn Avenue space with the US premiere of \"A Slow Fire.\"",
     "date": "2026-12-15",
-    "publisher": "WBEZ",
-    "title": "New Steep Theatre in Edgewater to open its doors next month with U.S. premiere of ‘A Slow Fire’",
     "url": "https://www.wbez.org/theater-stages/2026/12/15/new-steep-theatre-in-edgewater-to-open-its-doors-next-month-with-u-s-premiere-of-a-slow-fire",
-    "published": "2026-12-16T00:58:00Z",
-    "updated": "2026-12-16T00:58:00Z",
     "gathered": "2026-12-16T03:04:12Z"
    },
    {
     "h": "CPS blocks AI features in Google search for students",
     "b": "A new filter rolling out Tuesday lets students search without AI functions, but a workaround may exist.",
     "date": "2026-12-15",
-    "publisher": "WBEZ",
-    "title": "CPS blocks students from using AI features in Google search, but workaround may be temporary",
     "url": "https://www.wbez.org/education/2026/12/15/cps-blocks-students-from-using-ai-features-in-google-search-but-workaround-may-be-temporary",
-    "published": "2026-12-15T22:00:12Z",
-    "updated": "2026-12-15T22:00:12Z",
     "gathered": "2026-12-15T23:01:40Z"
    },
    {
     "h": "Colleagues hail Durbin as he wraps up 44 years in Congress",
     "b": "They called the Illinois senator \"not the stuffy senator type.\"",
     "date": "2026-12-15",
-    "publisher": "WBEZ",
-    "title": "As Sen. Dick Durbin wraps up 44 years in Congress, colleagues hail him as ‘not the stuffy senator type’",
     "url": "https://www.wbez.org/politics/2026/12/15/sen-dick-durbin-farewell-44-years-in-congress-illinois-springfield",
-    "published": "2026-12-15T22:59:53Z",
-    "updated": "2026-12-15T22:59:53Z",
     "gathered": "2026-12-15T23:01:40Z"
    },
    {
@@ -312,48 +317,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 28,
-    "cond": "A Few Clouds",
-    "wind": "SSW 12 mph, gusts to 21 mph",
-    "humidity": 53,
-    "obs": "16 Dec 10:53 am CST"
+    "temp": 29,
+    "cond": "Mostly Cloudy",
+    "wind": "S 12 mph",
+    "humidity": 56,
+    "obs": "16 Dec 15:53 pm CST"
    },
    "periods": [
-    {
-     "name": "Today",
-     "kind": "high",
-     "temp": 33,
-     "text": "Mostly sunny, with a high near 33. South southwest wind around 10 mph, with gusts as high as 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 29,
-     "text": "A 40 percent chance of snow, mainly after 4am.  Mostly cloudy, with a temperature rising to around 32 by 5am. South wind 10 to 15 mph."
+     "text": "Snow likely, mainly after 4am.  Mostly cloudy, with a low around 29. South wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 37,
-     "text": "Rain and snow likely before noon, then a chance of rain between noon and 3pm.  Mostly cloudy, with a high near 37. South wind 10 to 15 mph becoming west northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 70%. New snow accumulation of less than a half inch possible."
+     "temp": 36,
+     "text": "Snow, possibly mixed with rain before 3pm, then a chance of flurries.  High near 36. South wind 10 to 15 mph becoming west northwest in the afternoon.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly cloudy, with a low around 27. West northwest wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "A chance of flurries before midnight.  Mostly cloudy, with a low around 27. West northwest wind 10 to 15 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 36,
-     "text": "Partly sunny, with a high near 36. West northwest wind 5 to 10 mph."
+     "temp": 34,
+     "text": "Partly sunny, with a high near 34. West northwest wind 5 to 10 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 24,
-     "text": "Partly cloudy, with a low around 24."
+     "text": "Partly cloudy, with a low around 24. West northwest wind around 5 mph becoming south southwest after midnight."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 39,
+     "text": "Partly sunny, with a high near 39."
     }
    ]
   },
@@ -369,7 +374,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -401,42 +406,42 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Partly Cloudy",
-    "wind": "NW 12 mph, gusts to 20 mph",
-    "humidity": 32,
-    "obs": "16 Dec 08:58 am MST"
+    "temp": 39,
+    "cond": "A Few Clouds",
+    "wind": "NNE 7 mph",
+    "humidity": 22,
+    "obs": "16 Dec 14:58 pm MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 42,
-     "text": "Sunny, with a high near 42. North wind 3 to 8 mph."
+     "temp": 43,
+     "text": "Sunny, with a high near 43. North northeast wind 3 to 5 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 23,
-     "text": "Mostly clear, with a low around 23. South southwest wind around 6 mph."
+     "text": "Mostly clear, with a low around 23. South wind around 6 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 52,
-     "text": "Increasing clouds, with a high near 52. South southwest wind 5 to 9 mph becoming north northeast in the afternoon. Winds could gust as high as 20 mph."
+     "text": "Increasing clouds, with a high near 52. South southwest wind 5 to 9 mph becoming north in the afternoon. Winds could gust as high as 15 mph."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 23,
-     "text": "Mostly cloudy during the early evening, then becoming mostly clear, with a low around 23. Northwest wind 5 to 9 mph becoming light and variable. Winds could gust as high as 22 mph."
+     "temp": 25,
+     "text": "Mostly clear, with a low around 25. Northwest wind 8 to 13 mph becoming light and variable. Winds could gust as high as 30 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 51,
-     "text": "Sunny, with a high near 51. South southwest wind 3 to 8 mph. Winds could gust as high as 16 mph."
+     "text": "Sunny, with a high near 51. South southwest wind 3 to 8 mph. Winds could gust as high as 15 mph."
     },
     {
      "name": "Friday Night",
@@ -458,7 +463,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -469,6 +474,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Santa Ana bans ICE agents from city property",
+    "b": "Orange County's only sanctuary city unanimously barred immigration agents from city-owned and leased property unless they carry a signed judicial order.",
+    "date": "2026-12-16",
+    "publisher": "LAist",
+    "title": "Santa Ana bans ICE from certain public areas. Here’s what the policy means",
+    "url": "https://laist.com/news/politics/santa-ana-bans-ice-from-certain-public-areas-heres-what-the-policy-means",
+    "published": "2026-12-16T20:03:36Z",
+    "updated": "2026-12-16T20:03:36Z",
+    "gathered": "2026-12-16T22:43:36Z"
+   },
    {
     "h": "Councilmember Jose Ugarte proposes free childcare lottery",
     "b": "The new LA City Council member floated a lottery for free childcare.",
@@ -506,11 +522,7 @@
     "h": "Raman plans LA's first city homelessness department",
     "b": "The move comes as the city prepares to transition away from LAHSA.",
     "date": "2026-12-15",
-    "publisher": "LAist",
-    "title": "Raman announces plans for LA’s first city homelessness department",
     "url": "https://laist.com/news/housing-homelessness/raman-announces-plans-for-la-city-homelessness-department",
-    "published": "2026-12-15T20:03:26Z",
-    "updated": "2026-12-15T21:00:26Z",
     "gathered": "2026-12-15T20:11:41Z"
    },
    {
@@ -523,17 +535,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
-    "wind": "Calm",
-    "humidity": 34,
-    "obs": "16 Dec 08:55 AM PST"
+    "temp": 75,
+    "wind": "NNW 1 mph",
+    "humidity": 30,
+    "obs": "16 Dec 02:40 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 77,
-     "text": "Sunny, with a high near 77. North wind around 5 mph becoming calm."
+     "text": "Sunny, with a high near 77. West southwest wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -550,20 +562,20 @@
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 51,
-     "text": "Mostly clear, with a low around 51. North northeast wind around 5 mph."
+     "temp": 52,
+     "text": "Mostly clear, with a low around 52. North northeast wind around 5 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 78,
-     "text": "Sunny, with a high near 78. North wind around 5 mph becoming west southwest in the afternoon."
+     "text": "Sunny, with a high near 78. North wind around 5 mph becoming west in the afternoon."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 54,
-     "text": "Mostly clear, with a low around 54."
+     "text": "Clear, with a low around 54."
     }
    ]
   },
@@ -579,7 +591,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -591,14 +603,24 @@
   },
   "local": [
    {
+    "h": "Feds launch crackdown on violent subway crime",
+    "b": "Manhattan federal prosecutors, the NYPD and FBI will review violent subway crimes for federal charges, targeting repeat offenders, and charged two men in separate attacks.",
+    "date": "2026-12-16",
+    "publisher": "Gothamist",
+    "title": "Feds launch crackdown on violent crime in NYC subways, targeting repeat offenders",
+    "url": "https://gothamist.com/news/feds-launch-crackdown-on-violent-crime-in-nyc-subways-targeting-repeat-offenders",
+    "published": "2026-12-16T20:28:00Z",
+    "updated": "2026-12-16T21:04:00Z",
+    "gathered": "2026-12-16T22:43:36Z"
+   },
+   {
     "h": "Red flags raised about youngest suspect in Liang killing",
     "b": "Before the subway attack, the youngest suspect had been suspended at least three times in a year, was eating meals at a community center, and school officials struggled to reach his mother about his absences.",
     "date": "2026-12-16",
     "publisher": "Gothamist",
     "title": "Red flags raised about youngest suspect in Liang killing prior to subway attack",
     "url": "https://gothamist.com/news/before-subway-attack-red-flags-raised-about-youngest-suspect-in-liang-killing",
-    "published": "2026-12-16T11:01:00Z",
-    "updated": "2026-12-16T15:05:00Z",
+    "published": "2026-12-16T15:05:00Z",
     "gathered": "2026-12-16T11:02:17Z"
    },
    {
@@ -665,46 +687,47 @@
   "weather": {
    "now": {
     "temp": 39,
-    "cond": "Light Rain",
-    "humidity": 82,
-    "obs": "16 Dec 11:51 am EST"
+    "cond": "Overcast and Breezy",
+    "wind": "W 21 mph, gusts to 36 mph",
+    "humidity": 50,
+    "obs": "16 Dec 16:51 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 44,
-     "text": "A 40 percent chance of showers, mainly before 1pm.  Partly sunny, with a steady temperature around 44. Breezy, with a west wind 17 to 25 mph, with gusts as high as 39 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 44,
-     "text": "Mostly clear, with a steady temperature around 44. Breezy, with a west wind 13 to 23 mph, with gusts as high as 37 mph."
+     "temp": 36,
+     "text": "Mostly clear, with a low around 36. Breezy, with a west wind 20 to 25 mph decreasing to 9 to 14 mph after midnight. Winds could gust as high as 37 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 45,
-     "text": "Sunny, with a high near 45. West wind 5 to 8 mph becoming light and variable."
+     "temp": 42,
+     "text": "Sunny, with a steady temperature around 42. West wind 5 to 8 mph becoming light and variable."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 39,
-     "text": "Mostly clear, with a low around 39. South wind 5 to 7 mph becoming calm  in the evening."
+     "text": "Increasing clouds, with a low around 39. Southwest wind 5 to 7 mph becoming calm  in the evening."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 48,
-     "text": "Sunny, with a high near 48. Light west wind increasing to 5 to 9 mph in the morning."
+     "temp": 47,
+     "text": "Mostly sunny, with a high near 47. Light west wind increasing to 5 to 10 mph in the morning."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 39,
-     "text": "Partly cloudy, with a low around 39."
+     "text": "Partly cloudy, with a low around 39. West wind 8 to 10 mph."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 43,
+     "text": "Mostly sunny, with a high near 43."
     }
    ]
   },
@@ -720,7 +743,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -736,14 +759,22 @@
     "h": "Top court weighs Le Pen challenge that could shape 2027 bid",
     "b": "France's top court is examining a constitutional challenge from far-right frontrunner Marine Le Pen in a case that could decide whether she can run for president.",
     "date": "2026-12-16",
+    "publisher": "The Local France",
+    "title": "Explained: Le Pen's high-stakes legal gamble ahead of French elections",
     "url": "https://www.thelocal.fr/20261216/explained-le-pens-high-stakes-legal-gamble-ahead-of-french-elections",
+    "published": "2026-12-16T11:54:54Z",
+    "updated": "2026-12-16T11:54:55Z",
     "gathered": "2026-12-16T14:44:16Z"
    },
    {
     "h": "Far right to attend Holocaust survivor tribute despite family",
     "b": "The Rassemblement National says it will join the national tribute to Ginette Kolinka, who died last week at 101, despite her family's objections and Macron's call for decency.",
     "date": "2026-12-16",
+    "publisher": "The Local France",
+    "title": "France far right to attend Holocaust survivor tribute despite family objections",
     "url": "https://www.thelocal.fr/20261216/france-far-right-to-attend-holocaust-survivor-tribute-despite-family-objections",
+    "published": "2026-12-16T11:23:28Z",
+    "updated": "2026-12-16T11:23:29Z",
     "gathered": "2026-12-16T14:44:16Z"
    },
    {
@@ -770,7 +801,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "goodnews": []
  },
  {
@@ -780,6 +811,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Judge grants bond to father arrested by ICE at Sea-Tac",
+    "b": "Ricardo Larrondo Mendoza, 56, could be freed on a $15,000 bond, but the judge denied bond for his daughter, Sofia, 25, who remains in custody in Tacoma.",
+    "date": "2026-12-16",
+    "publisher": "KUOW",
+    "title": "Father arrested by ICE at Sea-Tac to be released. Daughter remains in custody",
+    "url": "https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody",
+    "published": "2026-12-16T22:31:57Z",
+    "updated": "2026-12-16T22:31:57Z",
+    "gathered": "2026-12-16T22:43:36Z"
+   },
    {
     "h": "Port of Seattle sues SeaTac over airport construction ban",
     "b": "The port challenged the city's moratorium on airport construction.",
@@ -826,47 +868,47 @@
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Clear",
-    "wind": "Calm",
-    "humidity": 75,
-    "obs": "16 Dec 08:20 AM PST"
+    "cond": "light rain,mist",
+    "wind": "SSE 8 mph",
+    "humidity": 86,
+    "obs": "16 Dec 02:35 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 46,
-     "text": "Rain, mainly after 11am.  High near 46. Light south wind increasing to 5 to 9 mph in the morning.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly before 3pm.  High near 46. South wind 7 to 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "A 30 percent chance of rain, mainly before 8pm.  Mostly cloudy, with a low around 43. South wind 8 to 11 mph, with gusts as high as 20 mph."
+     "text": "A 40 percent chance of rain, mainly before 10pm.  Mostly cloudy, with a low around 43. South wind 8 to 10 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 50,
-     "text": "Rain likely, mainly after 1pm.  Cloudy, with a high near 50. South wind 7 to 10 mph, with gusts as high as 21 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A 50 percent chance of rain, mainly after 9am.  Mostly cloudy, with a high near 50. South wind 7 to 13 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 46,
-     "text": "Rain, mainly before 4am.  Low around 46. South wind around 17 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 47,
+     "text": "Rain, mainly before 4am.  Low around 47. South southwest wind around 14 mph, with gusts as high as 28 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 50,
-     "text": "Rain likely, mainly after 10am.  Mostly cloudy, with a high near 50. South southwest wind around 13 mph, with gusts as high as 23 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 49,
+     "text": "Rain, mainly after 10am.  High near 49. South southwest wind around 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 42,
-     "text": "Rain.  Low around 42. Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 41,
+     "text": "Rain.  Low around 41. Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -882,7 +924,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-16T20:01:00Z",
+  "updatedAt": "2026-12-16T23:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
