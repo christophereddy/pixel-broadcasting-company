@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T05:01:00Z",
+ "updatedAt": "2026-12-17T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -182,6 +182,17 @@
  ],
  "international": [
   {
+   "h": "UK to fund BBC with cheaper levy on every household",
+   "b": "A 150-pound National Media Licence will replace the 180-pound TV licence from January 2028, with a 100-pound tier for young people and lower-income homes.",
+   "date": "2026-12-16",
+   "place": "London, UK",
+   "tz": "Europe/London",
+   "publisher": "Al Jazeera",
+   "title": "BBC to be funded by all UK households under reduced TV licence fee",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee",
+   "gathered": "2026-12-17T05:02:06Z"
+  },
+  {
    "h": "France's top court rejects Le Pen's challenge to conviction",
    "b": "The Court of Cassation turned down constitutional questions raised by the far-right frontrunner over her conviction for embezzling EU funds.",
    "date": "2026-12-16",
@@ -249,15 +260,6 @@
    "tz": "Asia/Kolkata",
    "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament",
    "gathered": "2026-12-16T11:02:17Z"
-  },
-  {
-   "h": "Australia probes cyberattacks; Albanese urges AI guardrails",
-   "b": "Canberra is investigating whether criminal groups are behind cyberattacks that disrupted major companies during the Christmas shopping season. Albanese said AI needs guardrails and Australia will legislate standards next year.",
-   "date": "2026-12-16",
-   "place": "Canberra, Australia",
-   "tz": "Australia/Sydney",
-   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards",
-   "gathered": "2026-12-16T08:01:32Z"
   }
  ],
  "business": [
@@ -342,8 +344,6 @@
    "h": "Heisman runner-up Devon Dampier returning to Utah",
    "b": "The quarterback is skipping the 2027 NFL Draft for a third season with the unbeaten Utes.",
    "date": "2026-12-16",
-   "publisher": "CBS Sports",
-   "title": "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027",
    "url": "https://www.cbssports.com/college-football/news/utah-devon-dampier-return-2027-heisman-runner-up/",
    "gathered": "2026-12-17T03:25:22Z"
   },
@@ -384,8 +384,6 @@
    "b": "Soldiers freed the workers two days after armed groups abducted them from mining sites in Yanfolila district; the army says all are in good health.",
    "date": "2026-12-16",
    "place": "Yanfolila, Mali",
-   "publisher": "Al Jazeera",
-   "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
    "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines",
    "gathered": "2026-12-17T03:25:22Z"
   }
@@ -437,16 +435,15 @@
   "now": {
    "temp": 39,
    "cond": "Fair",
-   "wind": "W 14 mph, gusts to 25 mph",
    "humidity": 46,
-   "obs": "16 Dec 21:51 pm EST"
+   "obs": "16 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 36,
-    "text": "Clear, with a low around 36. Breezy, with a west wind 17 to 22 mph decreasing to 9 to 14 mph after midnight."
+    "text": "Clear, with a low around 36. West wind 9 to 18 mph."
    },
    {
     "name": "Thursday",

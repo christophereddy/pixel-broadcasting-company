@@ -34,12 +34,12 @@
     "temp": 37,
     "cond": "Fair",
     "wind": "Calm",
-    "humidity": 73,
-    "obs": "16 Dec 21:52 pm EST"
+    "humidity": 65,
+    "obs": "16 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 30,
      "text": "Clear, with a low around 30. Calm wind."
@@ -48,7 +48,7 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 52,
-     "text": "A slight chance of showers between 11am and 2pm.  Partly sunny, with a high near 52. Southeast wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 20%."
+     "text": "Partly sunny, with a high near 52. Southeast wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 15 mph."
     },
     {
      "name": "Thursday Night",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -148,17 +148,17 @@
   "weather": {
    "now": {
     "temp": 36,
-    "cond": "Mostly Cloudy and Breezy",
-    "wind": "W 22 mph, gusts to 43 mph",
-    "humidity": 64,
-    "obs": "16 Dec 21:54 pm EST"
+    "cond": "A Few Clouds and Breezy",
+    "wind": "W 25 mph, gusts to 40 mph",
+    "humidity": 55,
+    "obs": "16 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32. Windy, with a west wind 18 to 28 mph, with gusts as high as 49 mph."
+     "text": "Clear, with a low around 32. Windy, with a west wind 18 to 26 mph, with gusts as high as 48 mph."
     },
     {
      "name": "Thursday",
@@ -204,7 +204,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -246,11 +246,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 29,
+    "temp": 30,
     "cond": "Overcast",
-    "wind": "S 8 mph",
-    "humidity": 69,
-    "obs": "16 Dec 20:53 pm CST"
+    "wind": "S 7 mph",
+    "humidity": 72,
+    "obs": "16 Dec 22:53 pm CST"
    },
    "periods": [
     {
@@ -303,7 +303,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -329,10 +329,10 @@
   "weather": {
    "now": {
     "temp": 24,
-    "cond": "A Few Clouds",
-    "wind": "S 8 mph",
-    "humidity": 56,
-    "obs": "16 Dec 19:58 pm MST"
+    "cond": "Fair",
+    "wind": "S 9 mph",
+    "humidity": 50,
+    "obs": "16 Dec 21:58 pm MST"
    },
    "periods": [
     {
@@ -385,7 +385,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -443,23 +443,23 @@
   ],
   "weather": {
    "now": {
-    "temp": 58,
-    "wind": "NNW 2 mph",
-    "humidity": 71,
-    "obs": "16 Dec 07:10 PM PST"
+    "temp": 62,
+    "wind": "NNW 8 mph",
+    "humidity": 38,
+    "obs": "16 Dec 08:55 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 51,
-     "text": "Mostly clear, with a low around 51. North northeast wind around 5 mph."
+     "text": "Clear, with a low around 51. North wind around 5 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 76,
-     "text": "Sunny, with a high near 76. North northeast wind around 5 mph becoming west in the afternoon."
+     "temp": 75,
+     "text": "Sunny, with a high near 75. North northeast wind around 5 mph becoming west in the afternoon."
     },
     {
      "name": "Thursday Night",
@@ -470,14 +470,14 @@
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 78,
-     "text": "Sunny, with a high near 78. North wind around 5 mph becoming west in the afternoon."
+     "temp": 77,
+     "text": "Sunny, with a high near 77. North wind around 5 mph becoming west in the afternoon."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 54,
-     "text": "Clear, with a low around 54. North wind around 5 mph."
+     "temp": 53,
+     "text": "Mostly clear, with a low around 53. North northeast wind around 5 mph."
     },
     {
      "name": "Saturday",
@@ -499,7 +499,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -556,16 +556,15 @@
    "now": {
     "temp": 39,
     "cond": "Fair",
-    "wind": "W 14 mph, gusts to 25 mph",
     "humidity": 46,
-    "obs": "16 Dec 21:51 pm EST"
+    "obs": "16 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 36,
-     "text": "Clear, with a low around 36. Breezy, with a west wind 17 to 22 mph decreasing to 9 to 14 mph after midnight."
+     "text": "Clear, with a low around 36. West wind 9 to 18 mph."
     },
     {
      "name": "Thursday",
@@ -611,7 +610,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -627,11 +626,7 @@
     "h": "Far right to attend Holocaust survivor tribute despite family",
     "b": "The Rassemblement National says it will join the national tribute to Ginette Kolinka, who died last week at 101, despite her family's objections and Macron's call for decency.",
     "date": "2026-12-16",
-    "publisher": "The Local France",
-    "title": "France far right to attend Holocaust survivor tribute despite family objections",
     "url": "https://www.thelocal.fr/20261216/france-far-right-to-attend-holocaust-survivor-tribute-despite-family-objections",
-    "published": "2026-12-16T11:23:28Z",
-    "updated": "2026-12-16T11:23:29Z",
     "gathered": "2026-12-16T14:44:16Z"
    }
   ],
@@ -651,7 +646,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "goodnews": []
  },
  {
@@ -697,10 +692,10 @@
   "weather": {
    "now": {
     "temp": 45,
-    "cond": "Overcast",
-    "wind": "SSE 8 mph",
+    "cond": "Mostly Cloudy",
+    "wind": "S 12 mph",
     "humidity": 93,
-    "obs": "16 Dec 07:05 PM PST"
+    "obs": "16 Dec 08:35 PM PST"
    },
    "periods": [
     {
@@ -753,7 +748,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T05:01:00Z",
+  "updatedAt": "2026-12-17T08:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
