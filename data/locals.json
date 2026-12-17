@@ -31,11 +31,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 31,
-    "cond": "A Few Clouds",
-    "wind": "SE 5 mph",
-    "humidity": 85,
-    "obs": "17 Dec 04:52 am EST"
+    "temp": 33,
+    "cond": "Partly Cloudy",
+    "wind": "ESE 3 mph",
+    "humidity": 78,
+    "obs": "17 Dec 05:52 am EST"
    },
    "periods": [
     {
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -141,11 +141,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 34,
+    "temp": 35,
     "cond": "Fair",
-    "wind": "W 15 mph, gusts to 28 mph",
-    "humidity": 61,
-    "obs": "17 Dec 04:54 am EST"
+    "wind": "W 17 mph, gusts to 31 mph",
+    "humidity": 57,
+    "obs": "17 Dec 05:54 am EST"
    },
    "periods": [
     {
@@ -198,7 +198,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -248,14 +248,14 @@
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 29,
-     "text": "Snow likely, mainly after 5am.  Cloudy, with a low around 29. South wind around 10 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
+     "temp": 33,
+     "text": "Snow likely, mainly after 5am.  Cloudy, with a steady temperature around 33. South wind around 10 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 35,
-     "text": "Snow, mainly before 1pm, then a chance of flurries after 3pm.  High near 35. South wind 5 to 15 mph becoming northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 90%. New snow accumulation of less than a half inch possible."
+     "temp": 36,
+     "text": "Snow, mainly before 1pm, then a chance of flurries after 3pm.  High near 36. South wind 5 to 15 mph becoming northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 90%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday Night",
@@ -295,7 +295,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -377,7 +377,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -435,10 +435,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
+    "temp": 54,
     "wind": "Calm",
     "humidity": 37,
-    "obs": "17 Dec 01:15 AM PST"
+    "obs": "17 Dec 02:55 AM PST"
    },
    "periods": [
     {
@@ -491,7 +491,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -502,6 +502,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NYC offers flood-weary Jewel Street residents a fresh start",
+    "b": "Homes on the Brooklyn-Queens border near Howard Beach have flooded for nearly two decades; the city is now offering residents a chance to start over.",
+    "date": "2026-12-17",
+    "publisher": "Gothamist",
+    "title": "After years of flooding, NYC offers Jewel Street residents a chance to start over",
+    "url": "https://gothamist.com/news/after-years-of-flooding-nyc-offers-jewel-street-residents-a-chance-to-start-over",
+    "published": "2026-12-17T11:00:58Z",
+    "gathered": "2026-12-17T11:01:34Z"
+   },
    {
     "h": "Rikers overseer's first report: 14 jail deaths this year",
     "b": "Court-appointed remediation manager Nicholas Deml warns that simply closing Rikers won't fix systemic problems in the city's jails.",
@@ -548,9 +558,9 @@
    "now": {
     "temp": 37,
     "cond": "Fair",
-    "wind": "W 7 mph",
+    "wind": "W 5 mph",
     "humidity": 54,
-    "obs": "17 Dec 04:51 am EST"
+    "obs": "17 Dec 05:51 am EST"
    },
    "periods": [
     {
@@ -603,7 +613,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -643,7 +653,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "goodnews": []
  },
  {
@@ -685,10 +695,10 @@
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Mist",
-    "wind": "SE 8 mph",
-    "humidity": 100,
-    "obs": "17 Dec 01:55 AM PST"
+    "cond": "Mostly Cloudy",
+    "wind": "SE 5 mph",
+    "humidity": 92,
+    "obs": "17 Dec 02:53 AM PST"
    },
    "periods": [
     {
@@ -741,7 +751,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T11:01:00Z",
+  "updatedAt": "2026-12-17T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
