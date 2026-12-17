@@ -31,36 +31,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Fair",
-    "wind": "Calm",
-    "humidity": 65,
-    "obs": "16 Dec 23:52 pm EST"
+    "temp": 31,
+    "cond": "A Few Clouds",
+    "wind": "SE 5 mph",
+    "humidity": 85,
+    "obs": "17 Dec 04:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 30,
-     "text": "Clear, with a low around 30. Calm wind."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
-     "temp": 52,
-     "text": "Partly sunny, with a high near 52. Southeast wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 15 mph."
+     "temp": 53,
+     "text": "Mostly cloudy, with a high near 53. Southeast wind 5 to 10 mph becoming southwest in the afternoon. Winds could gust as high as 15 mph."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 33,
-     "text": "Partly cloudy, with a low around 33. Calm wind becoming northwest around 5 mph."
+     "temp": 34,
+     "text": "Partly cloudy, with a low around 34. Calm wind becoming northwest around 5 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 51,
-     "text": "Sunny, with a high near 51. Northwest wind around 5 mph."
+     "temp": 52,
+     "text": "Sunny, with a high near 52. Northwest wind around 5 mph."
     },
     {
      "name": "Friday Night",
@@ -72,7 +66,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 49,
-     "text": "Sunny, with a high near 49."
+     "text": "Sunny, with a high near 49. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 31,
+     "text": "Clear, with a low around 31."
     }
    ]
   },
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -121,8 +121,6 @@
     "h": "Boston sets goal of 12,000 new homes by 2030",
     "b": "Mayor Wu's plan includes help for first-time buyers, senior housing in former schools, and pushing universities to house more students in dorms.",
     "date": "2026-12-16",
-    "publisher": "WBUR",
-    "title": "Boston outlines plan for 12,000 new homes by 2030 — and new rules for student-heavy properties",
     "url": "https://www.wbur.org/news/2026/12/16/boston-2030-housing-plan-students",
     "gathered": "2026-12-16T14:44:16Z"
    },
@@ -130,8 +128,6 @@
     "h": "Six dead in Acton, Maine, house fire near NH border",
     "b": "Investigators found six people dead after fire destroyed a home in rural Acton early Tuesday. The victims were not identified, and the cause is undetermined.",
     "date": "2026-12-16",
-    "publisher": "WBUR",
-    "title": "6 people are dead in a house fire on the border between Maine and New Hampshire",
     "url": "https://www.wbur.org/news/2026/12/16/acton-maine-fire-six-dead",
     "gathered": "2026-12-16T14:44:16Z"
    },
@@ -139,56 +135,54 @@
     "h": "MBTA plans 100 days of subway shutdowns in 2027",
     "b": "The Green Line is hardest hit with 42 shutdown days. Riders have endured nearly 600 days of outages since 2024, and many say they are fed up.",
     "date": "2026-12-16",
-    "publisher": "WBUR",
-    "title": "The T has 100 days of subway shutdowns planned for 2027. Here's why",
     "url": "https://www.wbur.org/news/2026/12/16/boston-mbta-subway-shutdowns",
     "gathered": "2026-12-16T11:02:17Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "A Few Clouds and Breezy",
-    "wind": "W 25 mph, gusts to 40 mph",
-    "humidity": 55,
-    "obs": "16 Dec 23:54 pm EST"
+    "temp": 34,
+    "cond": "Fair",
+    "wind": "W 15 mph, gusts to 28 mph",
+    "humidity": 61,
+    "obs": "17 Dec 04:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 32,
-     "text": "Clear, with a low around 32. Windy, with a west wind 18 to 26 mph, with gusts as high as 48 mph."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
-     "temp": 43,
-     "text": "Sunny, with a high near 43. West wind 7 to 15 mph becoming south in the afternoon."
+     "temp": 41,
+     "text": "Sunny, with a high near 41. West wind 5 to 7 mph becoming calm  in the afternoon. Winds could gust as high as 24 mph."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 32,
-     "text": "Partly cloudy, with a low around 32. Southwest wind 3 to 7 mph."
+     "temp": 28,
+     "text": "Partly cloudy, with a low around 28. Light and variable wind."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 44,
-     "text": "Mostly sunny, with a high near 44. Calm wind becoming west around 5 mph."
+     "text": "Partly sunny, then gradually becoming sunny, with a high near 44. Calm wind becoming southwest around 5 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 30,
-     "text": "Mostly clear, with a low around 30. West wind 3 to 5 mph."
+     "temp": 29,
+     "text": "Mostly clear, with a low around 29. West wind 3 to 5 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 42,
-     "text": "Mostly sunny, with a high near 42. West wind around 5 mph becoming calm  in the afternoon."
+     "temp": 41,
+     "text": "Sunny, with a high near 41. West wind around 6 mph becoming calm  in the afternoon."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 25,
+     "text": "Partly cloudy, with a low around 25. Light northwest wind."
     }
    ]
   },
@@ -204,15 +198,13 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
     "h": "MacKenzie Scott gives Greater Boston Food Bank $6.25M",
     "b": "The gift, part of Scott's $1 billion to Feeding America, is the largest the food bank has ever received and comes as hunger rises in Massachusetts.",
     "date": "2026-12-16",
-    "publisher": "WBUR",
-    "title": "MacKenzie Scott's huge donation lifts anti-hunger efforts in Boston",
     "url": "https://www.wbur.org/news/2026/12/16/mackenzie-scott-feeding-america-donation-greater-boston-food-bank",
     "gathered": "2026-12-16T14:44:16Z"
    },
@@ -246,48 +238,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 30,
+    "temp": 32,
     "cond": "Overcast",
-    "wind": "S 7 mph",
-    "humidity": 72,
-    "obs": "16 Dec 22:53 pm CST"
+    "wind": "SSW 8 mph",
+    "humidity": 75,
+    "obs": "17 Dec 03:53 am CST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 29,
-     "text": "Snow likely, mainly after 5am.  Cloudy, with a low around 29. South wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
+     "text": "Snow likely, mainly after 5am.  Cloudy, with a low around 29. South wind around 10 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 35,
-     "text": "Snow, mainly before 1pm, then a chance of flurries after 3pm.  High near 35. South wind 10 to 15 mph becoming west northwest in the afternoon.  Chance of precipitation is 90%. New snow accumulation of less than a half inch possible."
+     "text": "Snow, mainly before 1pm, then a chance of flurries after 3pm.  High near 35. South wind 5 to 15 mph becoming northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 90%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 27,
-     "text": "A chance of flurries before midnight.  Mostly cloudy, with a low around 27. West northwest wind 10 to 15 mph."
+     "text": "A chance of flurries before midnight.  Mostly cloudy, with a low around 27. West northwest wind around 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 34,
-     "text": "Partly sunny, with a high near 34. West northwest wind 5 to 10 mph."
+     "text": "Mostly sunny, with a high near 34. West northwest wind 5 to 15 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 24,
-     "text": "Partly cloudy, with a low around 24. West northwest wind around 5 mph becoming south southwest after midnight."
+     "temp": 22,
+     "text": "Partly cloudy, with a low around 22. West northwest wind 5 to 10 mph becoming south southwest after midnight."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 39,
-     "text": "Partly sunny, with a high near 39."
+     "text": "Partly sunny, with a high near 39. Breezy."
     }
    ]
   },
@@ -303,7 +295,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -328,30 +320,30 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 24,
+    "temp": 26,
     "cond": "Fair",
-    "wind": "S 9 mph",
-    "humidity": 50,
-    "obs": "16 Dec 21:58 pm MST"
+    "wind": "S 12 mph",
+    "humidity": 42,
+    "obs": "17 Dec 01:58 am MST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
-     "temp": 23,
-     "text": "Mostly clear, with a low around 23. South wind around 6 mph."
+     "temp": 22,
+     "text": "Mostly clear, with a low around 22. South wind around 6 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 52,
-     "text": "Increasing clouds, with a high near 52. South southwest wind 5 to 9 mph becoming north in the afternoon. Winds could gust as high as 15 mph."
+     "temp": 51,
+     "text": "Partly sunny, with a high near 51. Light and variable wind becoming north 5 to 9 mph in the afternoon. Winds could gust as high as 15 mph."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 25,
-     "text": "Mostly clear, with a low around 25. Northwest wind 8 to 13 mph becoming light and variable. Winds could gust as high as 30 mph."
+     "temp": 23,
+     "text": "Mostly clear, with a low around 23. Blustery, with a northwest wind 11 to 16 mph becoming light and variable. Winds could gust as high as 25 mph."
     },
     {
      "name": "Friday",
@@ -363,7 +355,7 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Partly cloudy, with a low around 32. Southwest wind 5 to 8 mph, with gusts as high as 15 mph."
+     "text": "Partly cloudy, with a low around 32. Southwest wind 6 to 9 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Saturday",
@@ -385,7 +377,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -404,7 +396,7 @@
     "title": "LA County deputy public defenders say crushing workloads are denying their clients justice",
     "url": "https://laist.com/news/criminal-justice/la-county-public-defender-workloads-crushing",
     "published": "2026-12-16T13:00:00Z",
-    "updated": "2026-12-16T19:43:18Z",
+    "updated": "2026-12-17T05:45:13Z",
     "gathered": "2026-12-16T23:02:10Z"
    },
    {
@@ -443,14 +435,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "NNW 8 mph",
-    "humidity": 38,
-    "obs": "16 Dec 08:55 PM PST"
+    "temp": 55,
+    "wind": "Calm",
+    "humidity": 37,
+    "obs": "17 Dec 01:15 AM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 51,
      "text": "Clear, with a low around 51. North wind around 5 mph."
@@ -458,32 +450,32 @@
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 75,
-     "text": "Sunny, with a high near 75. North northeast wind around 5 mph becoming west in the afternoon."
+     "temp": 76,
+     "text": "Sunny, with a high near 76. Northwest wind around 5 mph."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 52,
-     "text": "Mostly clear, with a low around 52. North northeast wind around 5 mph."
+     "temp": 51,
+     "text": "Clear, with a low around 51. North wind around 5 mph."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 77,
-     "text": "Sunny, with a high near 77. North wind around 5 mph becoming west in the afternoon."
+     "temp": 78,
+     "text": "Sunny, with a high near 78. North northeast wind around 5 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 53,
-     "text": "Mostly clear, with a low around 53. North northeast wind around 5 mph."
+     "text": "Clear, with a low around 53. North northeast wind around 5 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 79,
-     "text": "Sunny, with a high near 79."
+     "temp": 80,
+     "text": "Sunny, with a high near 80."
     }
    ]
   },
@@ -499,7 +491,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -554,47 +546,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 37,
     "cond": "Fair",
-    "humidity": 46,
-    "obs": "16 Dec 23:51 pm EST"
+    "wind": "W 7 mph",
+    "humidity": 54,
+    "obs": "17 Dec 04:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 36,
-     "text": "Clear, with a low around 36. West wind 9 to 18 mph."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 42,
-     "text": "Sunny, with a steady temperature around 42. West wind 5 to 8 mph becoming light and variable."
+     "text": "Sunny, with a steady temperature around 42. West wind 6 to 8 mph becoming south in the afternoon."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 39,
-     "text": "Increasing clouds, with a low around 39. Southwest wind 5 to 7 mph becoming calm  in the evening."
+     "temp": 38,
+     "text": "Partly cloudy, with a low around 38. Southwest wind 5 to 7 mph becoming light and variable  after midnight."
     },
     {
      "name": "Friday",
      "kind": "high",
-     "temp": 47,
-     "text": "Mostly sunny, with a high near 47. Light west wind increasing to 5 to 10 mph in the morning."
+     "temp": 48,
+     "text": "Sunny, with a high near 48. Light and variable wind becoming west 6 to 11 mph in the morning."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 39,
-     "text": "Partly cloudy, with a low around 39. West wind 8 to 10 mph."
+     "temp": 38,
+     "text": "Partly cloudy, with a low around 38. West wind around 10 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 43,
-     "text": "Mostly sunny, with a high near 43."
+     "temp": 42,
+     "text": "Mostly sunny, with a high near 42. Northwest wind 6 to 8 mph."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 33,
+     "text": "Partly cloudy, with a low around 33."
     }
    ]
   },
@@ -610,7 +603,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -626,7 +619,11 @@
     "h": "Far right to attend Holocaust survivor tribute despite family",
     "b": "The Rassemblement National says it will join the national tribute to Ginette Kolinka, who died last week at 101, despite her family's objections and Macron's call for decency.",
     "date": "2026-12-16",
+    "publisher": "The Local France",
+    "title": "France far right to attend Holocaust survivor tribute despite family objections",
     "url": "https://www.thelocal.fr/20261216/france-far-right-to-attend-holocaust-survivor-tribute-despite-family-objections",
+    "published": "2026-12-16T11:23:28Z",
+    "updated": "2026-12-16T11:23:29Z",
     "gathered": "2026-12-16T14:44:16Z"
    }
   ],
@@ -646,7 +643,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "goodnews": []
  },
  {
@@ -681,58 +678,54 @@
     "h": "Judge grants bond to father arrested by ICE at Sea-Tac",
     "b": "Ricardo Larrondo Mendoza, 56, could be freed on a $15,000 bond, but the judge denied bond for his daughter, Sofia, 25, who remains in custody in Tacoma.",
     "date": "2026-12-16",
-    "publisher": "KUOW",
-    "title": "Father wins release after Sea-Tac ICE arrest, reluctant to leave daughter still in detention",
     "url": "https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody",
-    "published": "2026-12-16T22:31:57Z",
-    "updated": "2026-12-17T01:48:02Z",
     "gathered": "2026-12-16T22:43:36Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Mostly Cloudy",
-    "wind": "S 12 mph",
-    "humidity": 93,
-    "obs": "16 Dec 08:35 PM PST"
+    "temp": 43,
+    "cond": "Mist",
+    "wind": "SE 8 mph",
+    "humidity": 100,
+    "obs": "17 Dec 01:55 AM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "A 40 percent chance of rain, mainly before 10pm.  Mostly cloudy, with a low around 43. South wind 8 to 10 mph."
+     "text": "Mostly cloudy, with a low around 43. South wind around 8 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 50,
-     "text": "A 50 percent chance of rain, mainly after 9am.  Mostly cloudy, with a high near 50. South wind 7 to 13 mph, with gusts as high as 21 mph."
+     "text": "A 50 percent chance of rain, mainly after 11am.  Mostly cloudy, with a high near 50. South wind 7 to 11 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
-     "temp": 47,
-     "text": "Rain, mainly before 4am.  Low around 47. South southwest wind around 14 mph, with gusts as high as 28 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 46,
+     "text": "Rain, mainly before 1am.  Low around 46. South wind around 16 mph, with gusts as high as 28 mph.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Friday",
      "kind": "high",
      "temp": 49,
-     "text": "Rain, mainly after 10am.  High near 49. South southwest wind around 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A chance of rain before 9am, then a chance of rain after 2pm.  Cloudy, with a high near 49. South southwest wind around 13 mph, with gusts as high as 23 mph.  Chance of precipitation is 50%."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Rain.  Low around 41. South southwest wind 10 to 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  Low around 41. South southwest wind 9 to 13 mph, with gusts as high as 20 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 45,
-     "text": "Rain.  High near 45. Chance of precipitation is 80%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain.  High near 45. Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
     }
    ]
   },
@@ -748,7 +741,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T08:01:00Z",
+  "updatedAt": "2026-12-17T11:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
