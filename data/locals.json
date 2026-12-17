@@ -31,11 +31,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 37,
     "cond": "Fair",
-    "wind": "NW 6 mph",
-    "humidity": 39,
-    "obs": "16 Dec 16:52 pm EST"
+    "wind": "Calm",
+    "humidity": 73,
+    "obs": "16 Dec 21:52 pm EST"
    },
    "periods": [
     {
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -147,18 +147,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
-    "cond": "Light Snow Rain Fog/Mist and Windy",
-    "wind": "W 26 mph, gusts to 39 mph",
-    "humidity": 93,
-    "obs": "16 Dec 16:54 pm EST"
+    "temp": 36,
+    "cond": "Mostly Cloudy and Breezy",
+    "wind": "W 22 mph, gusts to 43 mph",
+    "humidity": 64,
+    "obs": "16 Dec 21:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "Rain and snow, mainly before 9pm.  Low around 32. Windy, with a west wind 18 to 28 mph, with gusts as high as 49 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
+     "text": "Mostly clear, with a low around 32. Windy, with a west wind 18 to 28 mph, with gusts as high as 49 mph."
     },
     {
      "name": "Thursday",
@@ -204,7 +204,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -247,23 +247,23 @@
   "weather": {
    "now": {
     "temp": 29,
-    "cond": "Mostly Cloudy",
-    "wind": "S 12 mph",
-    "humidity": 56,
-    "obs": "16 Dec 15:53 pm CST"
+    "cond": "Overcast",
+    "wind": "S 8 mph",
+    "humidity": 69,
+    "obs": "16 Dec 20:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 29,
-     "text": "Snow likely, mainly after 4am.  Mostly cloudy, with a low around 29. South wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
+     "text": "Snow likely, mainly after 5am.  Cloudy, with a low around 29. South wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 70%. Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 36,
-     "text": "Snow, possibly mixed with rain before 3pm, then a chance of flurries.  High near 36. South wind 10 to 15 mph becoming west northwest in the afternoon.  Chance of precipitation is 80%. New snow accumulation of less than a half inch possible."
+     "temp": 35,
+     "text": "Snow, mainly before 1pm, then a chance of flurries after 3pm.  High near 35. South wind 10 to 15 mph becoming west northwest in the afternoon.  Chance of precipitation is 90%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Thursday Night",
@@ -303,7 +303,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -328,19 +328,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 24,
     "cond": "A Few Clouds",
-    "wind": "NNE 7 mph",
-    "humidity": 22,
-    "obs": "16 Dec 14:58 pm MST"
+    "wind": "S 8 mph",
+    "humidity": 56,
+    "obs": "16 Dec 19:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 43,
-     "text": "Sunny, with a high near 43. North northeast wind 3 to 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -369,7 +363,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Partly cloudy, with a low around 32."
+     "text": "Partly cloudy, with a low around 32. Southwest wind 5 to 8 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 59,
+     "text": "Mostly sunny, with a high near 59."
     }
    ]
   },
@@ -385,7 +385,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -426,7 +426,7 @@
     "title": "Runoff from Lineage warehouse fire spiked bacteria levels in LA River",
     "url": "https://laist.com/news/climate-environment/runoff-from-lineage-warehouse-fire-spiked-bacteria-levels-in-la-river",
     "published": "2026-12-16T23:00:00Z",
-    "updated": "2026-12-16T23:00:02Z",
+    "updated": "2026-12-16T23:04:07Z",
     "gathered": "2026-12-16T23:02:10Z"
    },
    {
@@ -443,18 +443,12 @@
   ],
   "weather": {
    "now": {
-    "temp": 75,
-    "wind": "NNW 1 mph",
-    "humidity": 30,
-    "obs": "16 Dec 02:40 PM PST"
+    "temp": 58,
+    "wind": "NNW 2 mph",
+    "humidity": 71,
+    "obs": "16 Dec 07:10 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 77,
-     "text": "Sunny, with a high near 77. West southwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -483,7 +477,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 54,
-     "text": "Clear, with a low around 54."
+     "text": "Clear, with a low around 54. North wind around 5 mph."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 79,
+     "text": "Sunny, with a high near 79."
     }
    ]
   },
@@ -499,7 +499,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -555,17 +555,17 @@
   "weather": {
    "now": {
     "temp": 39,
-    "cond": "Overcast and Breezy",
-    "wind": "W 21 mph, gusts to 36 mph",
-    "humidity": 50,
-    "obs": "16 Dec 16:51 pm EST"
+    "cond": "Fair",
+    "wind": "W 14 mph, gusts to 25 mph",
+    "humidity": 46,
+    "obs": "16 Dec 21:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 36,
-     "text": "Mostly clear, with a low around 36. Breezy, with a west wind 20 to 25 mph decreasing to 9 to 14 mph after midnight. Winds could gust as high as 37 mph."
+     "text": "Clear, with a low around 36. Breezy, with a west wind 17 to 22 mph decreasing to 9 to 14 mph after midnight."
     },
     {
      "name": "Thursday",
@@ -611,7 +611,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -623,17 +623,6 @@
    "tz": "Europe/Paris"
   },
   "local": [
-   {
-    "h": "Top court weighs Le Pen challenge that could shape 2027 bid",
-    "b": "France's top court is examining a constitutional challenge from far-right frontrunner Marine Le Pen in a case that could decide whether she can run for president.",
-    "date": "2026-12-16",
-    "publisher": "The Local France",
-    "title": "Explained: Le Pen's high-stakes legal gamble ahead of French elections",
-    "url": "https://www.thelocal.fr/20261216/explained-le-pens-high-stakes-legal-gamble-ahead-of-french-elections",
-    "published": "2026-12-16T11:54:54Z",
-    "updated": "2026-12-16T11:54:55Z",
-    "gathered": "2026-12-16T14:44:16Z"
-   },
    {
     "h": "Far right to attend Holocaust survivor tribute despite family",
     "b": "The Rassemblement National says it will join the national tribute to Ginette Kolinka, who died last week at 101, despite her family's objections and Macron's call for decency.",
@@ -662,7 +651,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "goodnews": []
  },
  {
@@ -676,33 +665,21 @@
     "h": "Seattle superintendent emails families on school closures",
     "b": "Ben Shuldiner told some affected families about his final campus-closure plan ahead of the announcement, including at least one surprise change.",
     "date": "2026-12-16",
-    "publisher": "KUOW",
-    "title": "Seattle school merger news starts to leak ahead of announcement",
     "url": "https://www.kuow.org/education/2026-12-16/seattle-school-merger-news-starts-to-leak-ahead-of-announcement",
-    "published": "2026-12-16T17:40:33Z",
-    "updated": "2026-12-16T17:40:33Z",
     "gathered": "2026-12-16T23:02:10Z"
    },
    {
     "h": "WA Supreme Court shelves cash bail restrictions for now",
     "b": "The court declined public defenders' proposed limits on cash bail but may consider a revised version next year.",
     "date": "2026-12-16",
-    "publisher": "KUOW",
-    "title": "WA Supreme Court shelves new restrictions on cash bail — for now",
     "url": "https://www.kuow.org/law/2026-12-16/wa-supreme-court-shelves-new-restrictions-on-cash-bail-for-now",
-    "published": "2026-12-16T18:24:32Z",
-    "updated": "2026-12-16T18:24:32Z",
     "gathered": "2026-12-16T23:02:10Z"
    },
    {
     "h": "Microsoft's voluntary buyout closes for US workers",
     "b": "Microsoft offered 60,000 employees a buyout in October, its third headcount cut of 2026; the deadline to back out is Thursday.",
     "date": "2026-12-16",
-    "publisher": "KUOW",
-    "title": "Microsoft’s voluntary employee exit deal comes to a close",
     "url": "https://www.kuow.org/technology/2026-12-16/microsofts-voluntary-employee-exit-deal-comes-to-a-close",
-    "published": "2026-12-16T18:02:38Z",
-    "updated": "2026-12-16T18:02:38Z",
     "gathered": "2026-12-16T23:02:10Z"
    },
    {
@@ -710,28 +687,22 @@
     "b": "Ricardo Larrondo Mendoza, 56, could be freed on a $15,000 bond, but the judge denied bond for his daughter, Sofia, 25, who remains in custody in Tacoma.",
     "date": "2026-12-16",
     "publisher": "KUOW",
-    "title": "Father arrested by ICE at Sea-Tac to be released. Daughter remains in custody",
+    "title": "Father wins release after Sea-Tac ICE arrest, reluctant to leave daughter still in detention",
     "url": "https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody",
     "published": "2026-12-16T22:31:57Z",
-    "updated": "2026-12-16T22:31:57Z",
+    "updated": "2026-12-17T01:48:02Z",
     "gathered": "2026-12-16T22:43:36Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "light rain,mist",
+    "temp": 45,
+    "cond": "Overcast",
     "wind": "SSE 8 mph",
-    "humidity": 86,
-    "obs": "16 Dec 02:35 PM PST"
+    "humidity": 93,
+    "obs": "16 Dec 07:05 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 46,
-     "text": "Rain, mainly before 3pm.  High near 46. South wind 7 to 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -760,7 +731,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Rain.  Low around 41. Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  Low around 41. South southwest wind 10 to 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 45,
+     "text": "Rain.  High near 45. Chance of precipitation is 80%. New precipitation amounts between a quarter and half of an inch possible."
     }
    ]
   },
@@ -776,7 +753,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-17T02:03:00Z",
+  "updatedAt": "2026-12-17T05:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
