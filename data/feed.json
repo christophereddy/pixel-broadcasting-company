@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T02:02:00Z",
+ "updatedAt": "2026-12-18T05:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -55,11 +55,18 @@
  ],
  "national": [
   {
+   "h": "Maduro seeks dismissal of US charges, citing immunity",
+   "b": "The ousted Venezuelan president and his wife asked a federal judge in New York to throw out the case, arguing sovereign immunity protects them.",
+   "date": "2026-12-17",
+   "publisher": "Al Jazeera",
+   "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+   "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity",
+   "gathered": "2026-12-18T02:05:34Z"
+  },
+  {
    "h": "Census: more people left the US than arrived",
    "b": "The lowest migration rate in 72 years helped drive the most state population losses since World War II.",
    "date": "2026-12-17",
-   "publisher": "Al Jazeera",
-   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
    "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
    "gathered": "2026-12-18T00:53:43Z"
   },
@@ -124,15 +131,22 @@
    "h": "Congress overrides Trump veto; Epstein bill becomes law",
    "b": "A second Epstein transparency bill compelling release of more Justice Department records is now law after an overwhelming override vote.",
    "date": "2026-12-17",
-   "publisher": "KUOW",
-   "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
    "url": "https://www.kuow.org/npr-news/2026-12-17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law",
-   "published": "2026-12-17T19:04:18Z",
-   "updated": "2026-12-17T19:25:40Z",
    "gathered": "2026-12-17T21:26:23Z"
   }
  ],
  "international": [
+  {
+   "h": "Canada's spy chief suggests Iran behind Toronto shootings",
+   "b": "CSIS director Dan Rogers said drive-by attacks on synagogues, Jewish businesses and the US consulate bear the hallmarks of Iranian tradecraft.",
+   "date": "2026-12-17",
+   "place": "Toronto, Canada",
+   "tz": "America/Toronto",
+   "publisher": "Al Jazeera",
+   "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details",
+   "gathered": "2026-12-18T02:05:34Z"
+  },
   {
    "h": "Egypt to train new Gaza police force under Board of Peace deal",
    "b": "The US-backed board and Gaza's administering committee signed the agreement with Egypt.",
@@ -192,15 +206,6 @@
    "tz": "Europe/London",
    "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
    "gathered": "2026-12-17T16:48:29Z"
-  },
-  {
-   "h": "Ex-Marine pilot extradited from Australia to US",
-   "b": "Daniel Duggan faces allegations that he illegally trained Chinese military pilots, his wife confirmed.",
-   "date": "2026-12-17",
-   "place": "Canberra, Australia",
-   "tz": "Australia/Sydney",
-   "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations",
-   "gathered": "2026-12-17T10:19:45Z"
   }
  ],
  "business": [
@@ -227,8 +232,6 @@
    "h": "Senators grill Lutnick over Nvidia chip scandal",
    "b": "The commerce secretary faced combative questioning from the Senate Banking Committee over his handling of the scandal engulfing the administration.",
    "date": "2026-12-17",
-   "publisher": "Al Jazeera",
-   "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
    "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
    "gathered": "2026-12-17T21:26:23Z"
   },
@@ -420,11 +423,11 @@
  ],
  "weather": {
   "now": {
-   "temp": 41,
+   "temp": 40,
    "cond": "Fair",
-   "wind": "WSW 9 mph",
-   "humidity": 55,
-   "obs": "17 Dec 19:51 pm EST"
+   "wind": "WSW 5 mph",
+   "humidity": 53,
+   "obs": "17 Dec 20:51 pm EST"
   },
   "periods": [
    {
