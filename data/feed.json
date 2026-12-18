@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:02:00Z",
+ "updatedAt": "2026-12-18T23:03:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -20,8 +20,6 @@
    "b": "Rescuers recovered six more bodies Friday at the Chinakuri No 3 mine in West Bengal, where up to 60 people were trapped after Sunday's explosion.",
    "date": "2026-12-18",
    "place": "Asansol, India",
-   "publisher": "Al Jazeera",
-   "title": "Death toll from India coal mine explosion rises to 42",
    "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
    "gathered": "2026-12-18T08:04:51Z"
   },
@@ -73,6 +71,16 @@
   }
  ],
  "national": [
+  {
+   "h": "Elizabeth Holmes seeks release, citing new 'critical data'",
+   "b": "The Theranos founder's lawyers asked a federal court to vacate her fraud conviction or hold a hearing.",
+   "date": "2026-12-18",
+   "publisher": "PBS NewsHour",
+   "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case",
+   "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case",
+   "published": "2026-12-18T19:11:59Z",
+   "gathered": "2026-12-18T20:02:37Z"
+  },
   {
    "h": "CDC begins tracking vitamin K shot refusals",
    "b": "Lawmakers say it's not enough: the agency stopped short of tracking cases of deficiency bleeding in newborns, ProPublica reports.",
@@ -129,16 +137,19 @@
    "date": "2026-12-17",
    "url": "https://www.wbur.org/news/2026/12/17/aluminum-fragments-bread-recall-massachusetts",
    "gathered": "2026-12-17T16:48:29Z"
-  },
-  {
-   "h": "Record 30,000 unaccompanied migrant kids ordered deported",
-   "b": "Immigration judges have ordered more children who entered alone to leave in 2026 than in any year of the past decade, after faster hearings and a disruption to their legal aid.",
-   "date": "2026-12-17",
-   "url": "https://www.kuow.org/npr-news/2026-12-17/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-   "gathered": "2026-12-17T10:19:45Z"
   }
  ],
  "politics": [
+  {
+   "h": "State Dept. disputes China's account of Trump Taiwan remark",
+   "b": "Beijing said Trump told Xi the US did not support Taiwan's leader; the State Department pushed back.",
+   "date": "2026-12-18",
+   "publisher": "PBS NewsHour",
+   "title": "State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi",
+   "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+   "published": "2026-12-18T19:23:08Z",
+   "gathered": "2026-12-18T20:02:37Z"
+  },
   {
    "h": "Senate passes farm bill 88-9, sending it to Trump",
    "b": "The bipartisan five-year bill funds farm and nutrition programs, including SNAP, after years of gridlock.",
@@ -152,10 +163,7 @@
    "h": "House Ethics refers Rep. Cory Mills to Justice Dept.",
    "b": "The panel cites possible crimes tied to more than $450,000 in cash the Florida Republican got from an unknown source.",
    "date": "2026-12-18",
-   "publisher": "PBS NewsHour",
-   "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
    "url": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits",
-   "published": "2026-12-18T15:33:12Z",
    "gathered": "2026-12-18T19:09:40Z"
   },
   {
@@ -181,6 +189,52 @@
   }
  ],
  "international": [
+  {
+   "h": "UN approves drawdown terms for Lebanon peacekeepers",
+   "b": "The Security Council voted 13-0 to let UNIFIL escort aid and assist Lebanon's army during a yearlong wind-down starting Dec. 31.",
+   "date": "2026-12-18",
+   "place": "New York, US",
+   "tz": "America/New_York",
+   "publisher": "PBS NewsHour",
+   "title": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+   "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
+   "published": "2026-12-18T19:51:09Z",
+   "gathered": "2026-12-18T20:02:37Z"
+  },
+  {
+   "h": "Sara Duterte accepts removal, asks backers not to protest",
+   "b": "The ousted Philippine vice president says the post was stolen from her and will weigh next steps in the new year.",
+   "date": "2026-12-18",
+   "place": "Manila, Philippines",
+   "tz": "Asia/Manila",
+   "publisher": "PBS NewsHour",
+   "title": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
+   "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
+   "published": "2026-12-18T19:35:37Z",
+   "gathered": "2026-12-18T20:02:37Z"
+  },
+  {
+   "h": "Netanyahu calls new protest against Israel's government",
+   "b": "The ousted prime minister urged supporters to rally in Tel Aviv on Saturday after violent protests in Jerusalem.",
+   "date": "2026-12-18",
+   "place": "Jerusalem, Israel",
+   "tz": "Asia/Jerusalem",
+   "publisher": "Al Jazeera",
+   "title": "Ousted Netanyahu calls new protest following violent rally in Jerusalem",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent",
+   "gathered": "2026-12-18T20:02:37Z"
+  },
+  {
+   "h": "Belgian forgery probe seizes thousands of artworks",
+   "b": "Liege prosecutors say 5,500 to 6,500 pieces were seized after a Picasso show was found to be nearly all fakes.",
+   "date": "2026-12-18",
+   "place": "Liege, Belgium",
+   "tz": "Europe/Brussels",
+   "publisher": "Al Jazeera",
+   "title": "Belgian forgery investigators seize thousands of artworks",
+   "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks",
+   "gathered": "2026-12-18T20:02:37Z"
+  },
   {
    "h": "Migrant boat sinks off Lampedusa, killing at least 15",
    "b": "A rubber dinghy hit rocks; 32 of 49 aboard were rescued, and the dead include eight women and seven children.",
@@ -222,42 +276,6 @@
    "tz": "America/New_York",
    "url": "https://www.kuow.org/npr-news/2026-12-18/secretary-general-antonio-guterres-bids-farewell-to-the-u-n-deeply-troubled",
    "gathered": "2026-12-18T14:13:58Z"
-  },
-  {
-   "h": "Qatar says it is still mediating between US and Iran",
-   "b": "The prime minister said Doha is working with partners to keep dialogue open and find a way to end the war on all fronts.",
-   "date": "2026-12-18",
-   "place": "Doha, Qatar",
-   "tz": "Asia/Qatar",
-   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
-   "gathered": "2026-12-18T11:01:42Z"
-  },
-  {
-   "h": "Cuba bolsters defenses, braces for possible US strikes",
-   "b": "A top military official told the National Assembly Cuba has revised emergency plans and accused the US of stepping up surveillance around the island.",
-   "date": "2026-12-17",
-   "place": "Havana, Cuba",
-   "tz": "America/Havana",
-   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
-   "gathered": "2026-12-18T06:58:47Z"
-  },
-  {
-   "h": "Romania says it foiled Russian-linked sabotage plots",
-   "b": "Targets since late November included a key NATO airbase, drone and explosives makers, and energy sites in Bucharest, the defense ministry said.",
-   "date": "2026-12-17",
-   "place": "Bucharest, Romania",
-   "tz": "Europe/Bucharest",
-   "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
-   "gathered": "2026-12-18T06:58:47Z"
-  },
-  {
-   "h": "Israeli settlers try to burn mosque near Tulkarem",
-   "b": "The attack is the latest arson targeting Palestinian places of worship across the occupied West Bank.",
-   "date": "2026-12-17",
-   "place": "Tulkarem, West Bank",
-   "tz": "Asia/Hebron",
-   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank",
-   "gathered": "2026-12-17T21:26:23Z"
   }
  ],
  "business": [
@@ -486,18 +504,12 @@
  "weather": {
   "now": {
    "temp": 46,
-   "cond": "Fair",
-   "wind": "W 5 mph",
-   "humidity": 44,
-   "obs": "18 Dec 13:51 pm EST"
+   "cond": "Mostly Cloudy",
+   "wind": "W 7 mph",
+   "humidity": 50,
+   "obs": "18 Dec 14:51 pm EST"
   },
   "periods": [
-   {
-    "name": "This Afternoon",
-    "kind": "high",
-    "temp": 49,
-    "text": "Mostly sunny, with a high near 49. West wind around 10 mph."
-   },
    {
     "name": "Tonight",
     "kind": "low",
@@ -526,7 +538,13 @@
     "name": "Sunday Night",
     "kind": "low",
     "temp": 46,
-    "text": "Partly cloudy, with a steady temperature around 46."
+    "text": "Partly cloudy, with a steady temperature around 46. Southwest wind 11 to 15 mph."
+   },
+   {
+    "name": "Monday",
+    "kind": "high",
+    "temp": 50,
+    "text": "Sunny, with a high near 50."
    }
   ]
  },

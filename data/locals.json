@@ -99,7 +99,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -132,8 +132,6 @@
     "h": "Feds weigh dropping speed limits that protect right whales",
     "b": "Fewer than 400 North Atlantic right whales remain, and ship strikes are a major threat as the speed rules face review.",
     "date": "2026-12-18",
-    "publisher": "WBUR",
-    "title": "Speed limits protect whales but cost money. Should the feds get rid of them?",
     "url": "https://www.wbur.org/news/2026/12/18/right-whales-noaa-seasonal-management-areas-speed-limits-trump",
     "gathered": "2026-12-18T11:01:42Z"
    },
@@ -175,24 +173,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 44,
     "cond": "Fair",
-    "wind": "W 10 mph, gusts to 22 mph",
-    "humidity": 43,
-    "obs": "18 Dec 13:54 pm EST"
+    "wind": "W 10 mph",
+    "humidity": 40,
+    "obs": "18 Dec 14:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 43,
-     "text": "Sunny, with a high near 43. Southwest wind around 7 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly cloudy during the early evening, then gradual clearing, with a low around 31. Southwest wind 6 to 9 mph."
+     "text": "Mostly cloudy during the early evening, then gradual clearing, with a low around 31. Southwest wind 5 to 9 mph."
     },
     {
      "name": "Saturday",
@@ -217,6 +209,12 @@
      "kind": "low",
      "temp": 31,
      "text": "A slight chance of snow between 11pm and 4am.  Partly cloudy, with a low around 31. Southwest wind 3 to 8 mph.  Chance of precipitation is 20%."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 47,
+     "text": "Mostly sunny, with a high near 47. West wind 9 to 13 mph, with gusts as high as 24 mph."
     }
    ]
   },
@@ -232,7 +230,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -304,18 +302,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
+    "temp": 34,
     "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 45,
-    "obs": "18 Dec 12:53 pm CST"
+    "wind": "NW 8 mph",
+    "humidity": 50,
+    "obs": "18 Dec 13:53 pm CST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 35,
-     "text": "Mostly sunny, with a high near 35. North northwest wind 5 to 10 mph."
+     "text": "Mostly sunny, with a high near 35. North northwest wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -361,7 +359,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -439,7 +437,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -487,10 +485,7 @@
     "h": "Newsom to commute 166 death sentences",
     "b": "The governor will move 166 death row prisoners to life without parole while awaiting a court decision on others.",
     "date": "2026-12-17",
-    "publisher": "LAist",
-    "title": "California governor says he will commute 166 death sentences while awaiting court decision on others",
     "url": "https://laist.com/news/criminal-justice/california-governor-says-he-will-commute-166-death-sentences-while-awaiting-court-decision-on-others",
-    "published": "2026-12-18T00:56:21Z",
     "gathered": "2026-12-18T02:05:34Z"
    },
    {
@@ -520,17 +515,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 69,
-    "wind": "Calm",
-    "humidity": 21,
-    "obs": "18 Dec 10:00 AM PST"
+    "temp": 76,
+    "wind": "S 2 mph",
+    "humidity": 20,
+    "obs": "18 Dec 11:55 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 78,
-     "text": "Sunny, with a high near 78. North northeast wind around 5 mph becoming northwest in the afternoon."
+     "text": "Sunny, with a high near 78. North northeast wind around 5 mph becoming northwest."
     },
     {
      "name": "Tonight",
@@ -576,7 +571,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -680,18 +675,12 @@
   "weather": {
    "now": {
     "temp": 46,
-    "cond": "Fair",
-    "wind": "W 5 mph",
-    "humidity": 44,
-    "obs": "18 Dec 13:51 pm EST"
+    "cond": "Mostly Cloudy",
+    "wind": "W 7 mph",
+    "humidity": 50,
+    "obs": "18 Dec 14:51 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Mostly sunny, with a high near 49. West wind around 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -720,7 +709,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 46,
-     "text": "Partly cloudy, with a steady temperature around 46."
+     "text": "Partly cloudy, with a steady temperature around 46. Southwest wind 11 to 15 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 50,
+     "text": "Sunny, with a high near 50."
     }
    ]
   },
@@ -736,7 +731,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -752,28 +747,42 @@
     "h": "Macron convenes defense council ahead of Saturday protests",
     "b": "The president and Prime Minister Lecornu meet ministers Friday amid fears of disorder at protests planned for Dec. 19.",
     "date": "2026-12-18",
+    "publisher": "The Local France",
+    "title": "Macron holds defence meeting amid fears in France of 'high risk' Saturday protests",
     "url": "https://www.thelocal.fr/20261218/macron-to-chair-defence-meeting-amid-fears-of-high-risk-saturday-protests",
+    "published": "2026-12-18T07:39:13Z",
+    "updated": "2026-12-18T07:39:13Z",
     "gathered": "2026-12-18T08:04:51Z"
    },
    {
     "h": "France ends notion of a marital duty to have sex",
     "b": "A new law states marriage carries no sexual obligation, after the European Court of Human Rights condemned France in 2025.",
     "date": "2026-12-18",
+    "publisher": "The Local France",
+    "title": "France scraps notion of marital duty to have sex",
     "url": "https://www.thelocal.fr/20261218/france-scraps-notion-of-marital-duty-to-have-sex",
+    "published": "2026-12-18T07:41:58Z",
+    "updated": "2026-12-18T07:41:58Z",
     "gathered": "2026-12-18T08:04:51Z"
    },
    {
     "h": "France's 2027 budget tightens benefits for some foreigners",
     "b": "The newly passed budget brings tougher rules for some foreign residents to access healthcare and social security.",
     "date": "2026-12-17",
+    "publisher": "The Local France",
+    "title": "France toughens rules for foreigners in 2027 Budget",
     "url": "https://www.thelocal.fr/20261217/france-toughens-rules-for-foreigners-in-2027-budget",
+    "published": "2026-12-17T14:13:29Z",
     "gathered": "2026-12-17T16:48:29Z"
    },
    {
     "h": "Le Pen says she'd campaign wearing an electronic tag",
     "b": "The far-right frontrunner, fighting her embezzlement conviction, said she would run with a 'ball and chain' around her ankle if needed.",
     "date": "2026-12-17",
+    "publisher": "The Local France",
+    "title": "France's Le Pen says would campaign with 'ball and chain' around ankle",
     "url": "https://www.thelocal.fr/20261217/frances-le-pen-says-would-campaign-with-ball-and-chain-around-ankle",
+    "published": "2026-12-17T07:48:14Z",
     "gathered": "2026-12-17T16:48:29Z"
    }
   ],
@@ -793,7 +802,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "goodnews": []
  },
  {
@@ -835,17 +844,17 @@
   "weather": {
    "now": {
     "temp": 50,
-    "cond": "Clear",
+    "cond": "Mostly Cloudy",
     "wind": "S 12 mph",
-    "humidity": 81,
-    "obs": "18 Dec 10:15 AM PST"
+    "humidity": 76,
+    "obs": "18 Dec 11:53 AM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 50,
-     "text": "Rain likely, mainly after 4pm.  Mostly cloudy, with a high near 50. South wind 11 to 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly after 4pm.  Mostly cloudy, with a temperature falling to around 47 by 5pm. South wind 11 to 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
@@ -891,7 +900,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T20:02:00Z",
+  "updatedAt": "2026-12-18T23:03:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
