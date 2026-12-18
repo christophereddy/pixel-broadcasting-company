@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:01:00Z",
+ "updatedAt": "2026-12-18T14:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Iran struck at least eight oil tankers in 24 hours, the most in a single day since the US-Israel war began nearly a year ago.",
    "date": "2026-12-17",
    "publisher": "Al Jazeera",
-   "title": "Iran hits at least eight oil tankers in record daily tally since war began",
+   "title": "Iran will not back down, seeks dignified end to war, says FM Araghchi",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
    "gathered": "2026-12-18T00:53:43Z"
   },
@@ -81,6 +81,17 @@
  ],
  "national": [
   {
+   "h": "Utah Compact leaders aid Trump deportations, ProPublica finds",
+   "b": "Most backers of the 2010 Utah Compact have stayed silent amid the mass deportation push; 19 of 31 who answered ProPublica said they still support it.",
+   "date": "2026-12-18",
+   "publisher": "ProPublica",
+   "title": "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
+   "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
+   "published": "2026-12-18T10:30:00Z",
+   "updated": "2026-12-18T10:30:05Z",
+   "gathered": "2026-12-18T11:01:42Z"
+  },
+  {
    "h": "Maduro seeks dismissal of US charges, citing immunity",
    "b": "The ousted Venezuelan president and his wife asked a federal judge in New York to throw out the case, arguing sovereign immunity protects them.",
    "date": "2026-12-17",
@@ -120,8 +131,6 @@
    "h": "Bread recalled in 12 states over aluminum fragments",
    "b": "Flowers Foods is recalling 36 products, including Dave's Killer Bread, Nature's Own and some Great Value loaves, after finding pieces of aluminum.",
    "date": "2026-12-17",
-   "publisher": "WBUR",
-   "title": "Aluminum fragments in loaves of bread trigger a recall in 12 states",
    "url": "https://www.wbur.org/news/2026/12/17/aluminum-fragments-bread-recall-massachusetts",
    "gathered": "2026-12-17T16:48:29Z"
   },
@@ -160,6 +169,17 @@
   }
  ],
  "international": [
+  {
+   "h": "Qatar says it is still mediating between US and Iran",
+   "b": "The prime minister said Doha is working with partners to keep dialogue open and find a way to end the war on all fronts.",
+   "date": "2026-12-18",
+   "place": "Doha, Qatar",
+   "tz": "Asia/Qatar",
+   "publisher": "Al Jazeera",
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+   "gathered": "2026-12-18T11:01:42Z"
+  },
   {
    "h": "Cuba bolsters defenses, braces for possible US strikes",
    "b": "A top military official told the National Assembly Cuba has revised emergency plans and accused the US of stepping up surveillance around the island.",
@@ -445,27 +465,21 @@
  ],
  "weather": {
   "now": {
-   "temp": 38,
+   "temp": 36,
    "cond": "Fair",
-   "wind": "WNW 3 mph",
-   "humidity": 65,
-   "obs": "18 Dec 02:51 am EST"
+   "wind": "Calm",
+   "humidity": 67,
+   "obs": "18 Dec 05:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 38,
-    "text": "Partly cloudy, with a low around 38. West wind around 5 mph."
-   },
-   {
-    "name": "Friday",
+    "name": "Today",
     "kind": "high",
     "temp": 49,
     "text": "Increasing clouds, with a high near 49. West wind 5 to 9 mph."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "kind": "low",
     "temp": 39,
     "text": "Mostly cloudy, with a low around 39. West wind 9 to 11 mph."
@@ -486,7 +500,13 @@
     "name": "Sunday",
     "kind": "high",
     "temp": 46,
-    "text": "Sunny, with a high near 46."
+    "text": "Sunny, with a high near 46. West wind 5 to 10 mph."
+   },
+   {
+    "name": "Sunday Night",
+    "kind": "low",
+    "temp": 41,
+    "text": "Partly cloudy, with a low around 41."
    }
   ]
  },

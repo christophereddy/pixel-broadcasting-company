@@ -31,27 +31,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 33,
     "cond": "Fair",
-    "wind": "Calm",
-    "humidity": 97,
-    "obs": "18 Dec 02:52 am EST"
+    "wind": "WNW 6 mph",
+    "humidity": 96,
+    "obs": "18 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 35,
-     "text": "Patchy fog after 5am.  Otherwise, partly cloudy, with a low around 35. Calm wind."
-    },
-    {
-     "name": "Friday",
+     "name": "Today",
      "kind": "high",
      "temp": 53,
-     "text": "Areas of fog before 10am.  Otherwise, sunny, with a high near 53. Calm wind becoming west around 5 mph in the afternoon."
+     "text": "Areas of fog before 10am.  Otherwise, sunny, with a high near 53. Northwest wind around 5 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 34,
      "text": "Mostly clear, with a low around 34. Northwest wind around 5 mph."
@@ -72,7 +66,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 57,
-     "text": "Sunny, with a high near 57."
+     "text": "Sunny, with a high near 57. Calm wind becoming west around 5 mph in the afternoon."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 38,
+     "text": "Mostly clear, with a low around 38."
     }
    ]
   },
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -100,11 +100,18 @@
   },
   "local": [
    {
+    "h": "Feds weigh dropping speed limits that protect right whales",
+    "b": "Fewer than 400 North Atlantic right whales remain, and ship strikes are a major threat as the speed rules face review.",
+    "date": "2026-12-18",
+    "publisher": "WBUR",
+    "title": "Speed limits protect whales but cost money. Should the feds get rid of them?",
+    "url": "https://www.wbur.org/news/2026/12/18/right-whales-noaa-seasonal-management-areas-speed-limits-trump",
+    "gathered": "2026-12-18T11:01:42Z"
+   },
+   {
     "h": "Woman alleges 1970s abuse by late Haitian community priest",
     "b": "Marie, 77, says Monsignor Léandre Jeannot, a leading figure in Boston's Haitian community, repeatedly abused her.",
     "date": "2026-12-17",
-    "publisher": "WBUR",
-    "title": "Woman alleges years of sexual abuse in 1970s by late Dorchester priest, a prominent leader in the Haitian community",
     "url": "https://www.wbur.org/news/2026/12/17/leandre-jeannot-sexual-abuse-allegation-dorchester",
     "gathered": "2026-12-18T02:05:34Z"
    },
@@ -112,8 +119,6 @@
     "h": "Report: 94% of Cape Cod's coastal waters are degraded",
     "b": "Septic nutrients keep fouling inlets and estuaries, but the report sees signs of improvement within a decade.",
     "date": "2026-12-17",
-    "publisher": "WBUR",
-    "title": "94% of Cape Cod's coastal waters are degraded, report shows. But interventions could soon bear fruit",
     "url": "https://www.wbur.org/news/2026/12/17/cape-cod-coastal-water-quality-report",
     "gathered": "2026-12-18T00:53:43Z"
    },
@@ -121,8 +126,6 @@
     "h": "Celtics extend Brad Stevens's contract",
     "b": "The multiyear deal for the president of basketball operations comes six days after Boston won the NBA Cup.",
     "date": "2026-12-17",
-    "publisher": "WBUR",
-    "title": "Celtics sign president of basketball operations Brad Stevens to multiyear contract extension",
     "url": "https://www.wbur.org/news/2026/12/17/brad-stevens-contract-extension-basketball-operations",
     "gathered": "2026-12-17T21:26:23Z"
    },
@@ -137,8 +140,6 @@
     "h": "Michlewitz showered campaign cash on colleagues",
     "b": "The incoming House speaker spent heavily on fellow lawmakers' campaigns on his way to securing the votes to succeed Ron Mariano.",
     "date": "2026-12-17",
-    "publisher": "WBUR",
-    "title": "On rise to the top, Michlewitz showered campaign cash on colleagues",
     "url": "https://www.wbur.org/news/2026/12/17/aaron-michlewitz-campaign-spending-lawmakers-house-speaker",
     "gathered": "2026-12-17T16:48:29Z"
    },
@@ -146,8 +147,6 @@
     "h": "Revolution face Whitecaps for MLS championship Friday",
     "b": "New England is back in the title game after losing in past trips, and hopes to make history against Vancouver.",
     "date": "2026-12-17",
-    "publisher": "WBUR",
-    "title": "The New England Revolution wants to make history with a championship win",
     "url": "https://www.wbur.org/news/2026/12/17/new-england-revolution-championship-mls-vancouver-whitecaps",
     "gathered": "2026-12-17T16:48:29Z"
    }
@@ -155,26 +154,20 @@
   "weather": {
    "now": {
     "temp": 33,
-    "cond": "A Few Clouds",
-    "wind": "N 6 mph",
-    "humidity": 75,
-    "obs": "18 Dec 02:54 am EST"
+    "cond": "Partly Cloudy",
+    "wind": "SW 6 mph",
+    "humidity": 78,
+    "obs": "18 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 32,
-     "text": "Partly cloudy, with a low around 32. Calm wind."
-    },
-    {
-     "name": "Friday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
      "text": "Partly sunny, then gradually becoming sunny, with a high near 44. Calm wind becoming west 5 to 7 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 29,
      "text": "Mostly clear, with a low around 29. West wind 3 to 6 mph."
@@ -196,6 +189,12 @@
      "kind": "high",
      "temp": 39,
      "text": "Mostly sunny, with a high near 39. Northwest wind 3 to 5 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 31,
+     "text": "Partly cloudy, with a low around 31. Southwest wind 3 to 7 mph."
     }
    ]
   },
@@ -211,9 +210,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "boston-ma",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Somerville's Festivus will let residents air grievances to 311",
+    "b": "On Dec. 23 in Davis Square, city 311 staff will take note of residents' complaints, from potholes to crosswalk requests.",
+    "date": "2026-12-18",
+    "publisher": "WBUR",
+    "title": "Somerville’s Festivus will include the miracle of 311",
+    "url": "https://www.wbur.org/news/2026/12/18/somerville-311-festivus",
+    "gathered": "2026-12-18T11:01:42Z"
+   }
+  ]
  },
  {
   "location": {
@@ -270,18 +279,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 34,
+    "temp": 33,
     "cond": "Overcast",
     "wind": "W 8 mph",
-    "humidity": 70,
-    "obs": "18 Dec 01:53 am CST"
+    "humidity": 78,
+    "obs": "18 Dec 04:53 am CST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 34,
-     "text": "Isolated flurries.  Cloudy, with a steady temperature around 34. West northwest wind around 10 mph."
+     "temp": 31,
+     "text": "Isolated flurries.  Mostly cloudy, with a low around 31. West northwest wind around 10 mph."
     },
     {
      "name": "Friday",
@@ -327,7 +336,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -348,11 +357,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 30,
-    "cond": "A Few Clouds",
-    "wind": "WSW 3 mph",
-    "humidity": 37,
-    "obs": "17 Dec 23:58 pm MST"
+    "temp": 25,
+    "cond": "Fair",
+    "wind": "SSW 8 mph",
+    "humidity": 45,
+    "obs": "18 Dec 01:58 am MST"
    },
    "periods": [
     {
@@ -405,7 +414,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -469,10 +478,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
-    "wind": "NNW 1 mph",
-    "humidity": 45,
-    "obs": "17 Dec 11:55 PM PST"
+    "temp": 50,
+    "wind": "Calm",
+    "humidity": 43,
+    "obs": "18 Dec 02:55 AM PST"
    },
    "periods": [
     {
@@ -525,7 +534,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -623,27 +632,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 36,
     "cond": "Fair",
-    "wind": "WNW 3 mph",
-    "humidity": 65,
-    "obs": "18 Dec 02:51 am EST"
+    "wind": "Calm",
+    "humidity": 67,
+    "obs": "18 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 38,
-     "text": "Partly cloudy, with a low around 38. West wind around 5 mph."
-    },
-    {
-     "name": "Friday",
+     "name": "Today",
      "kind": "high",
      "temp": 49,
      "text": "Increasing clouds, with a high near 49. West wind 5 to 9 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 39,
      "text": "Mostly cloudy, with a low around 39. West wind 9 to 11 mph."
@@ -664,7 +667,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 46,
-     "text": "Sunny, with a high near 46."
+     "text": "Sunny, with a high near 46. West wind 5 to 10 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 41,
+     "text": "Partly cloudy, with a low around 41."
     }
    ]
   },
@@ -680,7 +689,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -752,7 +761,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "goodnews": []
  },
  {
@@ -788,11 +797,7 @@
     "h": "Longtime State Patrol chief John Batiste dies",
     "b": "Batiste led the Washington State Patrol for more than two decades and was its first Black chief.",
     "date": "2026-12-17",
-    "publisher": "KUOW",
-    "title": "Longtime Washington State Patrol chief dies",
     "url": "https://www.kuow.org/governing/2026-12-17/longtime-washington-state-patrol-chief-dies",
-    "published": "2026-12-17T19:28:58Z",
-    "updated": "2026-12-17T19:29:46Z",
     "gathered": "2026-12-17T21:26:23Z"
    },
    {
@@ -805,18 +810,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 49,
-    "cond": "light rain,mist",
-    "wind": "S 6 mph",
-    "humidity": 89,
-    "obs": "17 Dec 11:53 PM PST"
+    "temp": 50,
+    "cond": "Overcast",
+    "wind": "S 11 mph",
+    "humidity": 86,
+    "obs": "18 Dec 02:53 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 50,
-     "text": "Rain, mainly before 1am.  Steady temperature around 50. South southwest wind 13 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 47,
+     "text": "A 30 percent chance of rain.  Cloudy, with a low around 47. South southwest wind around 13 mph, with gusts as high as 23 mph."
     },
     {
      "name": "Friday",
@@ -862,7 +867,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-18T11:01:00Z",
+  "updatedAt": "2026-12-18T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
