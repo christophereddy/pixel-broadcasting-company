@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:01:00Z",
+ "updatedAt": "2026-12-18T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -31,8 +31,6 @@
    "b": "The call follows an Israeli attack that killed four Nepalese UN peacekeepers near the Golan Heights buffer zone.",
    "date": "2026-12-17",
    "place": "Quneitra, Syria",
-   "publisher": "Al Jazeera",
-   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
    "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
    "gathered": "2026-12-17T21:26:23Z"
   },
@@ -112,8 +110,6 @@
    "h": "House Ethics refers Rep. Andy Ogles to Justice Department",
    "b": "A two-year probe found substantial evidence the Tennessee Republican broke federal law financing his 2022 campaign.",
    "date": "2026-12-17",
-   "publisher": "Al Jazeera",
-   "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
    "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds",
    "gathered": "2026-12-18T00:53:43Z"
   },
@@ -136,6 +132,28 @@
   }
  ],
  "international": [
+  {
+   "h": "Cuba bolsters defenses, braces for possible US strikes",
+   "b": "A top military official told the National Assembly Cuba has revised emergency plans and accused the US of stepping up surveillance around the island.",
+   "date": "2026-12-17",
+   "place": "Havana, Cuba",
+   "tz": "America/Havana",
+   "publisher": "Al Jazeera",
+   "title": "Cuba strengthens defences as US military pressure mounts",
+   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+   "gathered": "2026-12-18T06:58:47Z"
+  },
+  {
+   "h": "Romania says it foiled Russian-linked sabotage plots",
+   "b": "Targets since late November included a key NATO airbase, drone and explosives makers, and energy sites in Bucharest, the defense ministry said.",
+   "date": "2026-12-17",
+   "place": "Bucharest, Romania",
+   "tz": "Europe/Bucharest",
+   "publisher": "Al Jazeera",
+   "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+   "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+   "gathered": "2026-12-18T06:58:47Z"
+  },
   {
    "h": "Canada's spy chief suggests Iran behind Toronto shootings",
    "b": "CSIS director Dan Rogers said drive-by attacks on synagogues, Jewish businesses and the US consulate bear the hallmarks of Iranian tradecraft.",
@@ -188,24 +206,6 @@
    "published": "2026-12-17T18:50:00Z",
    "updated": "2026-12-17T18:50:08Z",
    "gathered": "2026-12-17T21:26:23Z"
-  },
-  {
-   "h": "Philippine Senate convicts VP Sara Duterte",
-   "b": "Senators reached the 14 votes needed to find the vice president guilty of having unexplained wealth, which carries removal from office and a ban from public office.",
-   "date": "2026-12-17",
-   "place": "Pasay, Philippines",
-   "tz": "Asia/Manila",
-   "url": "https://www.kuow.org/npr-news/2026-12-17/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth",
-   "gathered": "2026-12-17T16:48:29Z"
-  },
-  {
-   "h": "Burnham plans elected senate to replace House of Lords",
-   "b": "The UK prime minister set out plans to abolish the unelected upper chamber as part of reforms to 'rewire' the British state.",
-   "date": "2026-12-17",
-   "place": "London, UK",
-   "tz": "Europe/London",
-   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
-   "gathered": "2026-12-17T16:48:29Z"
   }
  ],
  "business": [
@@ -213,8 +213,6 @@
    "h": "Newsweek sues OpenAI over AI training",
    "b": "The class-action suit alleges OpenAI violated copyright by scraping Newsweek's site to train its models.",
    "date": "2026-12-17",
-   "publisher": "Al Jazeera",
-   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
    "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
    "gathered": "2026-12-18T00:53:43Z"
   },
@@ -277,8 +275,6 @@
    "h": "New Michigan coach Dickert urges Wake Forest to finish job",
    "b": "At his introduction, Jake Dickert told his former players to 'stay in the submarine' as they head to the Rose Bowl without him.",
    "date": "2026-12-17",
-   "publisher": "CBS Sports",
-   "title": "Jake Dickert casts vision for Michigan while imploring Wake Forest to 'stay in the submarine'",
    "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-press-conference-wake-forest-cfp/",
    "gathered": "2026-12-18T00:53:43Z"
   },
@@ -423,42 +419,42 @@
  ],
  "weather": {
   "now": {
-   "temp": 40,
-   "cond": "Fair",
-   "wind": "WSW 5 mph",
-   "humidity": 53,
-   "obs": "17 Dec 20:51 pm EST"
+   "temp": 39,
+   "cond": "A Few Clouds",
+   "wind": "Calm",
+   "humidity": 57,
+   "obs": "18 Dec 01:51 am EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
-    "temp": 35,
-    "text": "Partly cloudy, with a low around 35. Southwest wind 3 to 7 mph."
+    "temp": 38,
+    "text": "Partly cloudy, with a low around 38. West wind around 5 mph."
    },
    {
     "name": "Friday",
     "kind": "high",
     "temp": 49,
-    "text": "Sunny, with a high near 49. Light west wind increasing to 5 to 10 mph in the morning."
+    "text": "Increasing clouds, with a high near 49. West wind 5 to 9 mph."
    },
    {
     "name": "Friday Night",
     "kind": "low",
-    "temp": 36,
-    "text": "Partly cloudy, with a low around 36. Northwest wind 8 to 10 mph."
+    "temp": 39,
+    "text": "Mostly cloudy, with a low around 39. West wind 9 to 11 mph."
    },
    {
     "name": "Saturday",
     "kind": "high",
-    "temp": 42,
-    "text": "Mostly sunny, with a high near 42. Northwest wind 7 to 9 mph."
+    "temp": 41,
+    "text": "Cloudy through mid morning, then gradual clearing, with a high near 41. Northwest wind 7 to 9 mph."
    },
    {
     "name": "Saturday Night",
     "kind": "low",
-    "temp": 33,
-    "text": "Mostly clear, with a low around 33. Northwest wind 5 to 7 mph."
+    "temp": 32,
+    "text": "Mostly clear, with a low around 32. Northwest wind 5 to 7 mph."
    },
    {
     "name": "Sunday",
