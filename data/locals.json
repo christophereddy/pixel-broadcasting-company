@@ -31,18 +31,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 49,
-    "cond": "Mostly Cloudy",
-    "wind": "NNW 7 mph",
-    "humidity": 59,
-    "obs": "18 Dec 17:52 pm EST"
+    "temp": 45,
+    "cond": "Partly Cloudy",
+    "wind": "N 6 mph",
+    "humidity": 66,
+    "obs": "18 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "Increasing clouds, with a low around 32. Northwest wind around 5 mph."
+     "text": "Cloudy, then gradually becoming partly cloudy, with a low around 32. Northwest wind around 5 mph."
     },
     {
      "name": "Saturday",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -125,18 +125,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "A Few Clouds",
-    "wind": "WSW 10 mph",
-    "humidity": 45,
-    "obs": "18 Dec 17:54 pm EST"
+    "temp": 41,
+    "cond": "Partly Cloudy",
+    "wind": "WSW 13 mph, gusts to 23 mph",
+    "humidity": 51,
+    "obs": "18 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly cloudy during the early evening, then gradual clearing, with a low around 31. Southwest wind 5 to 9 mph."
+     "text": "Mostly cloudy, then gradually becoming clear, with a low around 31. Southwest wind 6 to 9 mph."
     },
     {
      "name": "Saturday",
@@ -182,7 +182,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -233,18 +233,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 31,
-    "cond": "Partly Cloudy",
-    "wind": "WNW 5 mph",
-    "humidity": 52,
-    "obs": "18 Dec 16:53 pm CST"
+    "temp": 30,
+    "cond": "Fair",
+    "wind": "N 6 mph",
+    "humidity": 54,
+    "obs": "18 Dec 19:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 25,
-     "text": "Partly cloudy, with a low around 25. Northwest wind around 5 mph becoming southwest after midnight."
+     "text": "Partly cloudy, with a low around 25. West northwest wind around 5 mph becoming south southwest after midnight."
     },
     {
      "name": "Saturday",
@@ -290,7 +290,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -303,19 +303,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 49,
+    "temp": 44,
     "cond": "Mostly Cloudy",
-    "wind": "NW 3 mph",
-    "humidity": 25,
-    "obs": "18 Dec 14:58 pm MST"
+    "wind": "W 10 mph",
+    "humidity": 40,
+    "obs": "18 Dec 18:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 51,
-     "text": "Mostly sunny, with a high near 51. South southwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -344,7 +338,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 36,
-     "text": "Partly cloudy, with a low around 36. Breezy."
+     "text": "Partly cloudy, with a low around 36. Breezy, with a south southwest wind 10 to 15 mph, with gusts as high as 24 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 62,
+     "text": "Mostly sunny, with a high near 62. Windy."
     }
    ]
   },
@@ -360,7 +360,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -371,6 +371,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "High tides, mountain snow and cold head for SoCal",
+    "b": "Temperatures drop from Sunday night, with snow as low as 2,500 feet that could snarl the Grapevine.",
+    "date": "2026-12-18",
+    "publisher": "LAist",
+    "title": "Get ready for high tides, mountain snow and cold weather — just in time for Christmas",
+    "url": "https://laist.com/news/climate-environment/high-tides-mountain-snow-cold-weather-christmas-forecast",
+    "published": "2026-12-18T23:49:04Z",
+    "updated": "2026-12-18T23:49:04Z",
+    "gathered": "2026-12-19T02:28:54Z"
+   },
    {
     "h": "Inglewood quietly records crowds near SoFi Stadium",
     "b": "About 20 cameras on public property have streamed busy intersections since at least July's World Cup matches.",
@@ -390,29 +401,23 @@
     "title": "SoCalGas to close half of its branch locations. Here’s what you should know",
     "url": "https://laist.com/news/politics/la-county-socalgas-branch-closure-cpuc-approved",
     "published": "2026-12-18T13:00:00Z",
-    "updated": "2026-12-18T13:31:49Z",
+    "updated": "2026-12-19T00:04:59Z",
     "gathered": "2026-12-18T14:13:58Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 79,
-    "wind": "Calm",
-    "humidity": 16,
-    "obs": "18 Dec 01:50 PM PST"
+    "temp": 61,
+    "wind": "NNW 3 mph",
+    "humidity": 65,
+    "obs": "18 Dec 06:25 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 78,
-     "text": "Sunny, with a high near 78. Northwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 53,
-     "text": "Mostly clear, with a low around 53. North northeast wind around 5 mph."
+     "text": "Mostly clear, with a low around 53. West northwest wind around 5 mph becoming north northeast after midnight."
     },
     {
      "name": "Saturday",
@@ -430,13 +435,19 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 74,
-     "text": "Sunny, with a high near 74. East northeast wind 5 to 10 mph becoming south in the afternoon."
+     "text": "Increasing clouds, with a high near 74. East northeast wind 5 to 10 mph becoming south in the afternoon."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 52,
-     "text": "Rain likely, mainly between 10pm and 4am.  Mostly cloudy, with a low around 52. Chance of precipitation is 70%."
+     "text": "Rain likely, mainly between 10pm and 4am.  Mostly cloudy, with a low around 52. Southwest wind around 10 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 63,
+     "text": "A 50 percent chance of rain, mainly before 10am.  Mostly sunny, with a high near 63."
     }
    ]
   },
@@ -452,7 +463,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -467,10 +478,7 @@
     "h": "Mangione gets more than 35 years for UnitedHealthcare killing",
     "b": "Brian Thompson's family told the Manhattan court he was not a symbol of corporate greed.",
     "date": "2026-12-18",
-    "publisher": "PBS NewsHour",
-    "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
     "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
-    "published": "2026-12-18T21:34:54Z",
     "gathered": "2026-12-18T23:03:52Z"
    },
    {
@@ -518,22 +526,23 @@
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Overcast",
-    "humidity": 60,
-    "obs": "18 Dec 17:51 pm EST"
+    "cond": "A Few Clouds",
+    "wind": "W 8 mph",
+    "humidity": 58,
+    "obs": "18 Dec 19:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 38,
-     "text": "Mostly cloudy, with a low around 38. West wind 9 to 11 mph."
+     "text": "Mostly cloudy, with a low around 38. Northwest wind 5 to 10 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 41,
-     "text": "Partly sunny, with a high near 41. Northwest wind 7 to 9 mph."
+     "text": "Partly sunny, with a high near 41. Northwest wind 8 to 11 mph."
     },
     {
      "name": "Saturday Night",
@@ -573,7 +582,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -589,14 +598,22 @@
     "h": "Macron convenes defense council ahead of Saturday protests",
     "b": "The president and Prime Minister Lecornu meet ministers Friday amid fears of disorder at protests planned for Dec. 19.",
     "date": "2026-12-18",
+    "publisher": "The Local France",
+    "title": "Macron holds defence meeting amid fears in France of 'high risk' Saturday protests",
     "url": "https://www.thelocal.fr/20261218/macron-to-chair-defence-meeting-amid-fears-of-high-risk-saturday-protests",
+    "published": "2026-12-18T07:39:13Z",
+    "updated": "2026-12-18T07:39:13Z",
     "gathered": "2026-12-18T08:04:51Z"
    },
    {
     "h": "France ends notion of a marital duty to have sex",
     "b": "A new law states marriage carries no sexual obligation, after the European Court of Human Rights condemned France in 2025.",
     "date": "2026-12-18",
+    "publisher": "The Local France",
+    "title": "France scraps notion of marital duty to have sex",
     "url": "https://www.thelocal.fr/20261218/france-scraps-notion-of-marital-duty-to-have-sex",
+    "published": "2026-12-18T07:41:58Z",
+    "updated": "2026-12-18T07:41:58Z",
     "gathered": "2026-12-18T08:04:51Z"
    }
   ],
@@ -616,7 +633,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "goodnews": []
  },
  {
@@ -625,27 +642,55 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Ferguson's $83B budget: no new taxes, many cuts",
+    "b": "The plan freezes salaries, closes a psychiatric hospital and halves a low-income tax refund to close a gap.",
+    "date": "2026-12-18",
+    "publisher": "KUOW",
+    "title": "No new taxes, lots of cuts, and a few plums in WA governor's budget proposal",
+    "url": "https://www.kuow.org/governing/2026-12-18/no-new-taxes-lots-of-cuts-and-a-few-plums-in-wa-governors-budget-proposal",
+    "published": "2026-12-19T00:44:24Z",
+    "updated": "2026-12-19T01:01:30Z",
+    "gathered": "2026-12-19T02:28:54Z"
+   },
+   {
+    "h": "Early flu season fills Washington hospitals",
+    "b": "Flu hospitalization rates are about nine times higher than at this point in the last two years.",
+    "date": "2026-12-18",
+    "publisher": "KUOW",
+    "title": "The flu came early to Washington state, and it's putting many people in the hospital",
+    "url": "https://www.kuow.org/health/2026-12-18/the-flu-came-early-to-wa-and-its-putting-lots-of-people-in-the-hospital",
+    "published": "2026-12-18T23:32:28Z",
+    "updated": "2026-12-19T00:40:42Z",
+    "gathered": "2026-12-19T02:28:54Z"
+   },
+   {
+    "h": "Volunteers aid wayward brown pelicans in Washington",
+    "b": "At least 100 have been found dead since Thanksgiving; about 20 cold, starving birds are in rehab.",
+    "date": "2026-12-18",
+    "publisher": "KUOW",
+    "title": "Volunteers step up to help Northwest’s wayward pelicans",
+    "url": "https://www.kuow.org/environment/2026-12-18/volunteers-step-up-to-help-northwests-wayward-pelicans",
+    "published": "2026-12-19T01:13:25Z",
+    "updated": "2026-12-19T02:01:56Z",
+    "gathered": "2026-12-19T02:28:54Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Rain",
-    "wind": "SSW 6 mph",
-    "humidity": 76,
-    "obs": "18 Dec 02:53 PM PST"
+    "temp": 46,
+    "cond": "Overcast",
+    "wind": "S 11 mph",
+    "humidity": 87,
+    "obs": "18 Dec 06:15 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "Rain likely, mainly after 4pm.  Mostly cloudy, with a high near 50. South wind around 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Rain, mainly before 11pm.  Low around 41. South wind 7 to 13 mph becoming west in the evening. Winds could gust as high as 20 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly before 11pm.  Low around 41. South wind 7 to 14 mph becoming west in the evening. Winds could gust as high as 22 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Saturday",
@@ -669,7 +714,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 35,
-     "text": "Rain and snow likely, mainly before 10pm.  Mostly cloudy, with a low around 35. Chance of precipitation is 70%. Little or no snow accumulation expected."
+     "text": "Rain and snow likely, mainly before 10pm.  Mostly cloudy, with a low around 35. South southwest wind around 6 mph.  Chance of precipitation is 70%. Little or no snow accumulation expected."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 41,
+     "text": "A slight chance of rain and snow.  Partly sunny, with a high near 41. Chance of precipitation is 20%."
     }
    ]
   },
@@ -685,7 +736,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T02:01:00Z",
+  "updatedAt": "2026-12-19T05:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
