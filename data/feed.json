@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:02:00Z",
+ "updatedAt": "2026-12-19T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -146,6 +146,17 @@
  ],
  "international": [
   {
+   "h": "UN to name caretaker after failing to pick new chief",
+   "b": "Security Council members will consult capitals and meet Monday; the General Assembly makes the final decision.",
+   "date": "2026-12-19",
+   "place": "New York, US",
+   "tz": "America/New_York",
+   "publisher": "Al Jazeera",
+   "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+   "gathered": "2026-12-19T05:02:14Z"
+  },
+  {
    "h": "Drones hit three ships off Romania; one captain missing",
    "b": "One vessel caught fire off Romania's Black Sea coast, south of the Sulina Canal, authorities said.",
    "date": "2026-12-18",
@@ -162,8 +173,6 @@
    "date": "2026-12-18",
    "place": "Gaza border, Israel",
    "tz": "Asia/Jerusalem",
-   "publisher": "Al Jazeera",
-   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
    "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
    "gathered": "2026-12-18T23:03:52Z"
   },
@@ -210,15 +219,6 @@
    "place": "Lampedusa, Italy",
    "tz": "Europe/Rome",
    "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
-   "gathered": "2026-12-18T19:09:40Z"
-  },
-  {
-   "h": "Iraqi PM visits ex-Kataib Hezbollah stronghold",
-   "b": "Ali al-Zaidi said there is no place for armed groups as forces took full control of Jurf al-Sakhar.",
-   "date": "2026-12-18",
-   "place": "Jurf al-Sakhar, Iraq",
-   "tz": "Asia/Baghdad",
-   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
    "gathered": "2026-12-18T19:09:40Z"
   }
  ],
@@ -274,6 +274,15 @@
  ],
  "sports": [
   {
+   "h": "USMNT reportedly hiring Roberto Martinez as coach",
+   "b": "Martinez reportedly picked the US over Algeria and Qatar after Pochettino left for Manchester United.",
+   "date": "2026-12-19",
+   "publisher": "CBS Sports",
+   "title": "USMNT go for flash over substance with Roberto Martinez hire",
+   "url": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/",
+   "gathered": "2026-12-19T05:02:14Z"
+  },
+  {
    "h": "NCAA appeals to block Castellanos from Texas Tech CFP game",
    "b": "The emergency filing asks an Amarillo appeals court to freeze the order and rule by noon Saturday, before the Miami game.",
    "date": "2026-12-18",
@@ -306,6 +315,15 @@
  ],
  "goodnews": [],
  "local": [
+  {
+   "h": "Hundreds mourn chef Jacky Liang in Brooklyn",
+   "b": "The 42-year-old Chinese immigrant died after being beaten in a subway station last month.",
+   "date": "2026-12-18",
+   "publisher": "Al Jazeera",
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+   "gathered": "2026-12-19T05:02:14Z"
+  },
   {
    "h": "Mangione gets more than 35 years for UnitedHealthcare killing",
    "b": "Brian Thompson's family told the Manhattan court he was not a symbol of corporate greed.",
@@ -357,18 +375,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 43,
-   "cond": "A Few Clouds",
-   "wind": "W 8 mph",
-   "humidity": 58,
-   "obs": "18 Dec 19:51 pm EST"
+   "temp": 40,
+   "cond": "Fair",
+   "wind": "W 3 mph",
+   "humidity": 63,
+   "obs": "18 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 38,
-    "text": "Mostly cloudy, with a low around 38. Northwest wind 5 to 10 mph."
+    "text": "Mostly cloudy, with a low around 38. Northwest wind around 10 mph."
    },
    {
     "name": "Saturday",
