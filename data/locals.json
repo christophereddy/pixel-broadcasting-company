@@ -31,19 +31,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 46,
     "cond": "Fair",
-    "wind": "NW 12 mph",
-    "humidity": 42,
-    "obs": "19 Dec 12:52 pm EST"
+    "wind": "NW 13 mph",
+    "humidity": 38,
+    "obs": "19 Dec 16:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 46,
-     "text": "Sunny, with a high near 46. Northwest wind around 10 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -72,7 +66,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 39,
-     "text": "Mostly clear, with a low around 39."
+     "text": "Mostly clear, with a low around 39. Calm wind."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 59,
+     "text": "A 30 percent chance of showers after 1pm.  Mostly sunny, with a high near 59."
     }
    ]
   },
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -127,19 +127,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "Partly Cloudy",
-    "wind": "WNW 10 mph",
-    "humidity": 41,
-    "obs": "19 Dec 12:54 pm EST"
+    "temp": 39,
+    "cond": "Mostly Cloudy",
+    "wind": "N 7 mph",
+    "humidity": 46,
+    "obs": "19 Dec 16:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 40,
-     "text": "Partly sunny, with a high near 40. Northwest wind 5 to 7 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -162,13 +156,19 @@
      "name": "Monday",
      "kind": "high",
      "temp": 47,
-     "text": "A slight chance of rain and snow before 8am.  Mostly sunny, with a high near 47. West wind 8 to 14 mph, with gusts as high as 29 mph.  Chance of precipitation is 20%."
+     "text": "A slight chance of rain and snow before 8am.  Mostly cloudy, then gradually becoming sunny, with a high near 47. West wind 8 to 14 mph, with gusts as high as 29 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 29,
      "text": "Mostly clear, with a low around 29. West wind 5 to 8 mph, with gusts as high as 20 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 43,
+     "text": "Sunny, with a high near 43. Northwest wind around 6 mph becoming calm  in the afternoon."
     }
    ]
   },
@@ -184,7 +184,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -211,7 +211,7 @@
     "title": "Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester",
     "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
     "published": "2026-12-19T10:00:00Z",
-    "updated": "2026-12-19T10:00:12Z",
+    "updated": "2026-12-19T20:06:59Z",
     "gathered": "2026-12-19T11:01:50Z"
    },
    {
@@ -246,19 +246,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
-    "cond": "Overcast",
-    "wind": "SSW 15 mph, gusts to 28 mph",
-    "humidity": 72,
-    "obs": "19 Dec 11:53 am CST"
+    "temp": 38,
+    "cond": "Mostly Cloudy",
+    "wind": "SW 16 mph, gusts to 26 mph",
+    "humidity": 73,
+    "obs": "19 Dec 15:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 41,
-     "text": "Mostly cloudy, with a high near 41. Breezy, with a south southwest wind 15 to 20 mph, with gusts as high as 35 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -287,7 +281,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Mostly cloudy, with a low around 41. Breezy."
+     "text": "Mostly cloudy, with a low around 41. Breezy, with a south wind 15 to 20 mph, with gusts as high as 25 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 57,
+     "text": "A 30 percent chance of rain, mainly after 3pm.  Mostly cloudy, with a high near 57. Breezy."
     }
    ]
   },
@@ -303,7 +303,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -316,48 +316,48 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 59,
+    "temp": 55,
     "cond": "Mostly Cloudy",
-    "wind": "WSW 18 mph",
-    "humidity": 23,
-    "obs": "19 Dec 10:58 am MST"
+    "wind": "WNW 3 mph",
+    "humidity": 26,
+    "obs": "19 Dec 14:58 pm MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 61,
-     "text": "Mostly cloudy, with a high near 61. Southwest wind 9 to 11 mph, with gusts as high as 18 mph."
+     "text": "Partly sunny, with a high near 61. Southwest wind 8 to 10 mph, with gusts as high as 17 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 33,
-     "text": "Mostly cloudy, with a low around 33. South southwest wind 8 to 11 mph, with gusts as high as 17 mph."
+     "temp": 34,
+     "text": "Mostly cloudy, with a low around 34. South southwest wind around 9 mph, with gusts as high as 16 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 61,
-     "text": "Mostly cloudy, with a high near 61. South wind 9 to 11 mph, with gusts as high as 17 mph."
+     "temp": 62,
+     "text": "Partly sunny, with a high near 62. South wind around 10 mph, with gusts as high as 17 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 36,
-     "text": "Mostly cloudy, with a low around 36. South southwest wind 10 to 14 mph, with gusts as high as 22 mph."
+     "temp": 37,
+     "text": "Mostly cloudy, with a low around 37. South southwest wind 9 to 13 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 65,
-     "text": "Mostly sunny, with a high near 65. Breezy, with a south southwest wind 14 to 24 mph, with gusts as high as 37 mph."
+     "temp": 64,
+     "text": "Mostly sunny, with a high near 64. Breezy, with a south southwest wind 15 to 23 mph, with gusts as high as 39 mph."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 25,
-     "text": "A 30 percent chance of snow after 11pm.  Partly cloudy, with a low around 25. Blustery."
+     "text": "A 20 percent chance of snow after 11pm.  Partly cloudy, with a low around 25."
     }
    ]
   },
@@ -373,7 +373,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -410,27 +410,23 @@
     "h": "SoCalGas cleared to close about half its branch offices",
     "b": "State regulators approved closing roughly half of 42 locations, most in LA County, after the utility first sought to close them all.",
     "date": "2026-12-18",
-    "publisher": "LAist",
-    "title": "SoCalGas to close half of its branch locations. Here’s what you should know",
     "url": "https://laist.com/news/politics/la-county-socalgas-branch-closure-cpuc-approved",
-    "published": "2026-12-18T13:00:00Z",
-    "updated": "2026-12-19T00:04:59Z",
     "gathered": "2026-12-18T14:13:58Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 71,
-    "wind": "SE 3 mph",
-    "humidity": 28,
-    "obs": "19 Dec 10:00 AM PST"
+    "temp": 78,
+    "wind": "SSE 2 mph",
+    "humidity": 26,
+    "obs": "19 Dec 01:50 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 79,
-     "text": "Sunny, with a high near 79. Northeast wind around 5 mph becoming south southwest in the afternoon."
+     "text": "Sunny, with a high near 79. South southwest wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -476,7 +472,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -505,6 +501,7 @@
     "title": "Trump admin says its Penn Station overhaul could snarl subways and trains for years",
     "url": "https://gothamist.com/news/trump-admin-says-its-penn-station-overhaul-could-snarl-subways-and-trains-for-years",
     "published": "2026-12-19T17:36:00Z",
+    "updated": "2026-12-19T21:03:00Z",
     "gathered": "2026-12-19T18:40:19Z"
    },
    {
@@ -564,47 +561,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
+    "temp": 38,
     "cond": "Fair",
-    "humidity": 35,
-    "obs": "19 Dec 12:51 pm EST"
+    "wind": "W 3 mph",
+    "humidity": 41,
+    "obs": "19 Dec 16:51 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 41,
-     "text": "Mostly cloudy, with a high near 41. Northwest wind around 10 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 32,
-     "text": "Partly cloudy, with a low around 32. North wind 8 to 10 mph."
+     "temp": 34,
+     "text": "Mostly cloudy, then gradually becoming clear, with a low around 34. North wind 6 to 9 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 47,
-     "text": "Sunny, with a high near 47. West wind 6 to 10 mph."
+     "temp": 46,
+     "text": "Sunny, with a high near 46. Light west wind increasing to 5 to 10 mph in the morning."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Mostly cloudy, with a low around 43. Southwest wind 10 to 15 mph."
+     "text": "Cloudy, then gradual clearing toward daybreak, with a low around 43. Southwest wind 9 to 16 mph."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 50,
-     "text": "Sunny, with a high near 50. West wind 14 to 16 mph."
+     "temp": 47,
+     "text": "Sunny, with a steady temperature around 47. West wind 14 to 17 mph."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 40,
-     "text": "Mostly clear, with a low around 40."
+     "text": "Mostly clear, with a low around 40. West wind 7 to 10 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 49,
+     "text": "Sunny, with a high near 49."
     }
    ]
   },
@@ -620,7 +618,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -699,7 +697,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "goodnews": []
  },
  {
@@ -734,17 +732,17 @@
   "weather": {
    "now": {
     "temp": 39,
-    "cond": "light rain,mist",
-    "wind": "E 3 mph",
+    "cond": "Overcast",
+    "wind": "E 5 mph",
     "humidity": 93,
-    "obs": "19 Dec 10:10 AM PST"
+    "obs": "19 Dec 01:55 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 45,
-     "text": "A chance of rain before 2pm, then a slight chance of rain after 4pm.  Mostly cloudy, with a high near 45. South wind 3 to 5 mph.  Chance of precipitation is 40%."
+     "text": "A 10 percent chance of rain after 4pm.  Mostly cloudy, with a high near 45. Light south wind."
     },
     {
      "name": "Tonight",
@@ -790,7 +788,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T20:01:00Z",
+  "updatedAt": "2026-12-19T23:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
