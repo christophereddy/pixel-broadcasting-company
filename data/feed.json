@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:01:00Z",
+ "updatedAt": "2026-12-19T14:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -50,8 +50,6 @@
    "h": "Judge bars holding immigrants at Guantanamo Bay",
    "b": "A federal judge ruled the law does not let DHS use sites abroad as immigration detention centers.",
    "date": "2026-12-19",
-   "publisher": "Al Jazeera",
-   "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
    "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation",
    "gathered": "2026-12-19T08:21:04Z"
   },
@@ -160,6 +158,28 @@
  ],
  "international": [
   {
+   "h": "Israel shuts 50-plus West Bank checkpoints in major operation",
+   "b": "Forces closed entrances to cities including Ramallah and Nablus after deploying additional troops.",
+   "date": "2026-12-19",
+   "place": "Nablus, West Bank",
+   "tz": "Asia/Hebron",
+   "publisher": "Al Jazeera",
+   "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank",
+   "gathered": "2026-12-19T11:01:50Z"
+  },
+  {
+   "h": "Israeli strike in central Gaza kills mother and daughter",
+   "b": "The pre-dawn attack hit a home in Maghazi camp, medical sources said, despite a 14-month ceasefire.",
+   "date": "2026-12-19",
+   "place": "Maghazi, Gaza",
+   "tz": "Asia/Gaza",
+   "publisher": "Al Jazeera",
+   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+   "gathered": "2026-12-19T11:01:50Z"
+  },
+  {
    "h": "UN renews DR Congo peacekeeping mission for a year",
    "b": "The Security Council vote was unanimous as fighting continues in the east despite a US-brokered ceasefire.",
    "date": "2026-12-19",
@@ -216,27 +236,20 @@
    "tz": "Asia/Manila",
    "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
    "gathered": "2026-12-18T20:02:37Z"
-  },
-  {
-   "h": "Netanyahu calls new protest against Israel's government",
-   "b": "The ousted prime minister urged supporters to rally in Tel Aviv on Saturday after violent protests in Jerusalem.",
-   "date": "2026-12-18",
-   "place": "Jerusalem, Israel",
-   "tz": "Asia/Jerusalem",
-   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent",
-   "gathered": "2026-12-18T20:02:37Z"
-  },
-  {
-   "h": "Belgian forgery probe seizes thousands of artworks",
-   "b": "Liege prosecutors say 5,500 to 6,500 pieces were seized after a Picasso show was found to be nearly all fakes.",
-   "date": "2026-12-18",
-   "place": "Liege, Belgium",
-   "tz": "Europe/Brussels",
-   "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks",
-   "gathered": "2026-12-18T20:02:37Z"
   }
  ],
  "business": [
+  {
+   "h": "Ex-OpenAI, Anthropic staff say firms put winning over safety",
+   "b": "Lawsuit filings from former employees describe leadership relaxing safety and security commitments.",
+   "date": "2026-12-19",
+   "publisher": "KUOW",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.kuow.org/npr-news/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+   "published": "2026-12-19T10:00:00Z",
+   "updated": "2026-12-19T10:53:41Z",
+   "gathered": "2026-12-19T11:01:50Z"
+  },
   {
    "h": "Retailers pull AI chatbot toys after explicit, risky talk",
    "b": "Amazon, Walmart and Macy's stopped selling some AI toys after groups documented mature and dangerous conversations.",
@@ -340,8 +353,6 @@
    "h": "Hundreds mourn chef Jacky Liang in Brooklyn",
    "b": "The 42-year-old Chinese immigrant died after being beaten in a subway station last month.",
    "date": "2026-12-18",
-   "publisher": "Al Jazeera",
-   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
    "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
    "gathered": "2026-12-19T05:02:14Z"
   },
@@ -396,27 +407,21 @@
  ],
  "weather": {
   "now": {
-   "temp": 38,
+   "temp": 36,
    "cond": "Fair",
    "wind": "W 5 mph",
-   "humidity": 65,
-   "obs": "19 Dec 02:51 am EST"
+   "humidity": 64,
+   "obs": "19 Dec 05:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 42,
-    "text": "Mostly cloudy, with a steady temperature around 42. Northwest wind around 8 mph."
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "kind": "high",
     "temp": 41,
     "text": "Mostly cloudy, with a high near 41. Northwest wind 7 to 10 mph."
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "kind": "low",
     "temp": 32,
     "text": "Partly cloudy, with a low around 32. North wind 8 to 10 mph."
@@ -437,7 +442,13 @@
     "name": "Monday",
     "kind": "high",
     "temp": 50,
-    "text": "Sunny, with a high near 50."
+    "text": "Sunny, with a high near 50. West wind 14 to 16 mph."
+   },
+   {
+    "name": "Monday Night",
+    "kind": "low",
+    "temp": 40,
+    "text": "Mostly clear, with a low around 40."
    }
   ]
  },
