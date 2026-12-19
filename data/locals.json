@@ -31,11 +31,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "A Few Clouds",
-    "wind": "NW 10 mph",
-    "humidity": 82,
-    "obs": "19 Dec 05:52 am EST"
+    "temp": 34,
+    "cond": "Fair",
+    "wind": "NW 13 mph",
+    "humidity": 76,
+    "obs": "19 Dec 08:52 am EST"
    },
    "periods": [
     {
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -112,6 +112,8 @@
     "h": "Healey signs law protecting healthcare workers from violence",
     "b": "Nurses who have been spit at, bitten and kicked on the job hailed the new protections.",
     "date": "2026-12-18",
+    "publisher": "WBUR",
+    "title": "Mass. healthcare workers hail new law to prevent violence in hospitals",
     "url": "https://www.wbur.org/news/2026/12/18/healthcare-worker-violence-protections-bill-signed",
     "gathered": "2026-12-18T14:13:58Z"
    },
@@ -126,10 +128,10 @@
   "weather": {
    "now": {
     "temp": 37,
-    "cond": "Fair",
-    "wind": "W 10 mph, gusts to 22 mph",
-    "humidity": 57,
-    "obs": "19 Dec 05:54 am EST"
+    "cond": "Partly Cloudy",
+    "wind": "W 12 mph, gusts to 18 mph",
+    "humidity": 54,
+    "obs": "19 Dec 08:54 am EST"
    },
    "periods": [
     {
@@ -182,7 +184,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -244,18 +246,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 24,
+    "temp": 26,
     "cond": "Overcast",
-    "wind": "S 5 mph",
-    "humidity": 77,
-    "obs": "19 Dec 04:53 am CST"
+    "wind": "SSW 9 mph",
+    "humidity": 71,
+    "obs": "19 Dec 07:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 41,
-     "text": "Mostly cloudy, with a high near 41. Breezy, with a south southwest wind 10 to 15 mph increasing to 15 to 20 mph in the afternoon. Winds could gust as high as 30 mph."
+     "text": "Mostly cloudy, with a high near 41. Breezy, with a south southwest wind 10 to 20 mph, with gusts as high as 30 mph."
     },
     {
      "name": "Tonight",
@@ -301,7 +303,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -314,27 +316,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 40,
     "cond": "Mostly Cloudy",
-    "wind": "SW 12 mph",
-    "humidity": 37,
-    "obs": "19 Dec 02:58 am MST"
+    "wind": "S 9 mph",
+    "humidity": 52,
+    "obs": "19 Dec 06:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 39,
-     "text": "Mostly cloudy, with a low around 39. West southwest wind around 10 mph, with gusts as high as 16 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 61,
      "text": "Mostly cloudy, with a high near 61. Breezy, with a southwest wind 9 to 15 mph, with gusts as high as 24 mph."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 33,
      "text": "Mostly cloudy, with a low around 33. South southwest wind 8 to 11 mph, with gusts as high as 17 mph."
@@ -355,7 +351,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 65,
-     "text": "Mostly sunny, with a high near 65. Breezy."
+     "text": "Mostly sunny, with a high near 65. Breezy, with a south southwest wind 14 to 24 mph, with gusts as high as 37 mph."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 25,
+     "text": "A 30 percent chance of snow after 11pm.  Partly cloudy, with a low around 25. Blustery."
     }
    ]
   },
@@ -371,7 +373,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -418,26 +420,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 58,
-    "wind": "N 4 mph",
-    "humidity": 35,
-    "obs": "19 Dec 02:55 AM PST"
+    "temp": 53,
+    "wind": "NNW 2 mph",
+    "humidity": 44,
+    "obs": "19 Dec 06:25 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 53,
-     "text": "Mostly clear, with a low around 53. North northeast wind around 5 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 79,
-     "text": "Sunny, with a high near 79. North wind around 5 mph becoming south southwest in the afternoon."
+     "text": "Sunny, with a high near 79. North northeast wind around 5 mph becoming south southwest in the afternoon."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 54,
      "text": "Clear, with a low around 54. Calm wind becoming east northeast around 5 mph."
@@ -458,7 +454,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 63,
-     "text": "A 40 percent chance of rain before 10am.  Mostly sunny, with a high near 63."
+     "text": "A 40 percent chance of rain before 10am.  Mostly sunny, with a high near 63. North northwest wind 10 to 15 mph, with gusts as high as 25 mph.  New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 43,
+     "text": "Mostly clear, with a low around 43."
     }
    ]
   },
@@ -474,7 +476,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -485,6 +487,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "St. John's Episcopal staff call for CEO's ouster",
+    "b": "Regulators found an obstetrician gave pregnant patients drugs in an unauthorized study they never consented to.",
+    "date": "2026-12-19",
+    "publisher": "Gothamist",
+    "title": "St. John’s Episcopal staff in Far Rockaway call for CEO's ouster amid research scandal",
+    "url": "https://gothamist.com/news/st-johns-episcopal-staff-in-far-rockaway-call-for-ceos-ouster-amid-research-scandal",
+    "published": "2026-12-19T13:00:58Z",
+    "gathered": "2026-12-19T14:28:14Z"
+   },
    {
     "h": "Hundreds mourn chef Jacky Liang in Brooklyn",
     "b": "The 42-year-old Chinese immigrant died after being beaten in a subway station last month.",
@@ -545,16 +557,16 @@
    "now": {
     "temp": 36,
     "cond": "Fair",
-    "wind": "W 5 mph",
-    "humidity": 64,
-    "obs": "19 Dec 05:51 am EST"
+    "wind": "WNW 7 mph",
+    "humidity": 50,
+    "obs": "19 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 41,
-     "text": "Mostly cloudy, with a high near 41. Northwest wind 7 to 10 mph."
+     "text": "Mostly cloudy, with a high near 41. Northwest wind around 10 mph."
     },
     {
      "name": "Tonight",
@@ -600,7 +612,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -616,28 +628,42 @@
     "h": "French parliament passes 2027 budget",
     "b": "Four far-left no-confidence motions failed to win enough support late Friday.",
     "date": "2026-12-19",
+    "publisher": "The Local France",
+    "title": "French parliament passes 2027 budget as no-confidence measures fail",
     "url": "https://www.thelocal.fr/20261219/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+    "published": "2026-12-19T08:10:46Z",
+    "updated": "2026-12-19T08:10:47Z",
     "gathered": "2026-12-19T08:21:04Z"
    },
    {
     "h": "France braces for protests during Christmas shopping",
     "b": "Heavy security is deployed Saturday, fearing a repeat of riots and looting from two months ago.",
     "date": "2026-12-19",
+    "publisher": "The Local France",
+    "title": "UPDATED: France deploys mass police presence for new protests in Christmas rush",
     "url": "https://www.thelocal.fr/20261219/france-faces-fresh-protests-amid-christmas-shopping-rush",
+    "published": "2026-12-19T07:56:18Z",
+    "updated": "2026-12-19T12:36:36Z",
     "gathered": "2026-12-19T08:21:04Z"
    },
    {
     "h": "Macron convenes defense council ahead of Saturday protests",
     "b": "The president and Prime Minister Lecornu meet ministers Friday amid fears of disorder at protests planned for Dec. 19.",
     "date": "2026-12-18",
+    "publisher": "The Local France",
+    "title": "Macron holds defence meeting amid fears in France of 'high risk' Saturday protests",
     "url": "https://www.thelocal.fr/20261218/macron-to-chair-defence-meeting-amid-fears-of-high-risk-saturday-protests",
+    "published": "2026-12-18T07:39:13Z",
     "gathered": "2026-12-18T08:04:51Z"
    },
    {
     "h": "France ends notion of a marital duty to have sex",
     "b": "A new law states marriage carries no sexual obligation, after the European Court of Human Rights condemned France in 2025.",
     "date": "2026-12-18",
+    "publisher": "The Local France",
+    "title": "France scraps notion of marital duty to have sex",
     "url": "https://www.thelocal.fr/20261218/france-scraps-notion-of-marital-duty-to-have-sex",
+    "published": "2026-12-18T07:41:58Z",
     "gathered": "2026-12-18T08:04:51Z"
    }
   ],
@@ -657,7 +683,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "goodnews": []
  },
  {
@@ -699,27 +725,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Overcast",
-    "wind": "Calm",
-    "humidity": 75,
-    "obs": "19 Dec 02:35 AM PST"
+    "temp": 41,
+    "cond": "Rain",
+    "wind": "ENE 6 mph",
+    "humidity": 86,
+    "obs": "19 Dec 06:15 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 44,
-     "text": "Rain likely, mainly after 3am.  Cloudy, with a steady temperature around 44. Southwest wind around 6 mph becoming south southeast.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 45,
-     "text": "Rain likely, mainly before 9am.  Cloudy, with a high near 45. Light and variable wind becoming south southwest around 6 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly before 9am.  Cloudy, with a high near 45. Light and variable wind becoming south southwest around 6 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 37,
      "text": "A chance of rain and snow before 2am, then a chance of rain and snow after 3am.  Cloudy, with a low around 37. Light north wind.  Chance of precipitation is 40%. Little or no snow accumulation expected."
@@ -740,7 +760,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 40,
-     "text": "Partly sunny, with a high near 40."
+     "text": "Partly sunny, with a high near 40. South wind around 5 mph becoming calm  in the morning."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 30,
+     "text": "Mostly cloudy, with a low around 30."
     }
    ]
   },
@@ -756,7 +782,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T14:01:00Z",
+  "updatedAt": "2026-12-19T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
