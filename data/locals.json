@@ -31,15 +31,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 34,
+    "temp": 47,
     "cond": "Fair",
-    "wind": "NW 13 mph",
-    "humidity": 76,
-    "obs": "19 Dec 08:52 am EST"
+    "wind": "NW 12 mph",
+    "humidity": 42,
+    "obs": "19 Dec 12:52 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 46,
      "text": "Sunny, with a high near 46. Northwest wind around 10 mph, with gusts as high as 20 mph."
@@ -47,32 +47,32 @@
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 31,
-     "text": "Clear, with a low around 31. Northwest wind around 5 mph becoming calm  in the evening."
+     "temp": 30,
+     "text": "Clear, with a low around 30. Northwest wind around 5 mph becoming calm  in the evening."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 55,
-     "text": "Sunny, with a high near 55. Calm wind becoming west around 5 mph in the afternoon."
+     "text": "Sunny, with a high near 55. Northwest wind around 5 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly clear, with a low around 35. Calm wind becoming west around 5 mph."
+     "temp": 36,
+     "text": "Mostly clear, with a low around 36. Calm wind becoming southwest around 5 mph."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 59,
-     "text": "Sunny, with a high near 59. Calm wind becoming west around 5 mph."
+     "text": "Sunny, with a high near 59. West wind around 5 mph."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 40,
-     "text": "Mostly clear, with a low around 40."
+     "temp": 39,
+     "text": "Mostly clear, with a low around 39."
     }
    ]
   },
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -127,48 +127,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 42,
     "cond": "Partly Cloudy",
-    "wind": "W 12 mph, gusts to 18 mph",
-    "humidity": 54,
-    "obs": "19 Dec 08:54 am EST"
+    "wind": "WNW 10 mph",
+    "humidity": 41,
+    "obs": "19 Dec 12:54 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 40,
-     "text": "Partly sunny, with a high near 40. West wind around 6 mph becoming calm  in the afternoon."
+     "text": "Partly sunny, with a high near 40. Northwest wind 5 to 7 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 25,
-     "text": "Mostly cloudy, with a low around 25. Northwest wind 3 to 5 mph."
+     "temp": 27,
+     "text": "Mostly cloudy, with a low around 27. Northwest wind 5 to 8 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 39,
-     "text": "Mostly sunny, with a high near 39. Northwest wind 3 to 6 mph."
+     "temp": 38,
+     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 38. Northwest wind 5 to 7 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 31,
-     "text": "A chance of snow, mainly after 9pm.  Mostly cloudy, with a low around 31. Southwest wind 3 to 8 mph.  Chance of precipitation is 50%. New snow accumulation of less than a half inch possible."
+     "temp": 30,
+     "text": "A chance of rain and snow before 4am, then a chance of snow.  Patchy fog after 4am.  Otherwise, increasing clouds, with a low around 30. Southwest wind 3 to 6 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 46,
-     "text": "Sunny, with a high near 46. West wind 9 to 14 mph, with gusts as high as 25 mph."
+     "temp": 47,
+     "text": "A slight chance of rain and snow before 8am.  Mostly sunny, with a high near 47. West wind 8 to 14 mph, with gusts as high as 29 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 28,
-     "text": "Mostly clear, with a low around 28. West wind 5 to 8 mph."
+     "temp": 29,
+     "text": "Mostly clear, with a low around 29. West wind 5 to 8 mph, with gusts as high as 20 mph."
     }
    ]
   },
@@ -184,7 +184,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "boston-ma",
   "goodnews": [
    {
@@ -246,48 +246,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 26,
+    "temp": 35,
     "cond": "Overcast",
-    "wind": "SSW 9 mph",
-    "humidity": 71,
-    "obs": "19 Dec 07:53 am CST"
+    "wind": "SSW 15 mph, gusts to 28 mph",
+    "humidity": 72,
+    "obs": "19 Dec 11:53 am CST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 41,
-     "text": "Mostly cloudy, with a high near 41. Breezy, with a south southwest wind 10 to 20 mph, with gusts as high as 30 mph."
+     "text": "Mostly cloudy, with a high near 41. Breezy, with a south southwest wind 15 to 20 mph, with gusts as high as 35 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 34,
-     "text": "Mostly cloudy, with a low around 34. Southwest wind 10 to 15 mph, with gusts as high as 30 mph."
+     "text": "Mostly cloudy, with a low around 34. Breezy, with a west southwest wind 15 to 20 mph decreasing to 10 to 15 mph after midnight. Winds could gust as high as 30 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 46,
-     "text": "Mostly sunny, with a high near 46. Southwest wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Partly sunny, with a high near 46. South southwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32. West northwest wind 5 to 10 mph."
+     "text": "Partly cloudy, with a low around 32. West northwest wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 43,
-     "text": "Mostly sunny, with a high near 43. Northwest wind 5 to 15 mph becoming southeast in the afternoon. Winds could gust as high as 20 mph."
+     "temp": 44,
+     "text": "Mostly sunny, with a high near 44. West northwest wind 5 to 15 mph becoming southeast in the afternoon."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Mostly cloudy, with a low around 41."
+     "text": "Mostly cloudy, with a low around 41. Breezy."
     }
    ]
   },
@@ -303,7 +303,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -316,18 +316,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 40,
+    "temp": 59,
     "cond": "Mostly Cloudy",
-    "wind": "S 9 mph",
-    "humidity": 52,
-    "obs": "19 Dec 06:58 am MST"
+    "wind": "WSW 18 mph",
+    "humidity": 23,
+    "obs": "19 Dec 10:58 am MST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 61,
-     "text": "Mostly cloudy, with a high near 61. Breezy, with a southwest wind 9 to 15 mph, with gusts as high as 24 mph."
+     "text": "Mostly cloudy, with a high near 61. Southwest wind 9 to 11 mph, with gusts as high as 18 mph."
     },
     {
      "name": "Tonight",
@@ -373,7 +373,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -420,23 +420,23 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "wind": "NNW 2 mph",
-    "humidity": 44,
-    "obs": "19 Dec 06:25 AM PST"
+    "temp": 71,
+    "wind": "SE 3 mph",
+    "humidity": 28,
+    "obs": "19 Dec 10:00 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 79,
-     "text": "Sunny, with a high near 79. North northeast wind around 5 mph becoming south southwest in the afternoon."
+     "text": "Sunny, with a high near 79. Northeast wind around 5 mph becoming south southwest in the afternoon."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 54,
-     "text": "Clear, with a low around 54. Calm wind becoming east northeast around 5 mph."
+     "text": "Mostly clear, with a low around 54. Calm wind becoming east northeast around 5 mph."
     },
     {
      "name": "Sunday",
@@ -459,8 +459,8 @@
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 43,
-     "text": "Mostly clear, with a low around 43."
+     "temp": 44,
+     "text": "Mostly clear, with a low around 44."
     }
    ]
   },
@@ -476,7 +476,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -487,6 +487,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Power back in Sunset Park after sinkhole; water still out",
+    "b": "Con Edison restored electricity; residents of four evacuated buildings were allowed back after safety checks.",
+    "date": "2026-12-19",
+    "publisher": "Gothamist",
+    "title": "Power back on in Sunset Park after sinkhole, but water still not fully restored",
+    "url": "https://gothamist.com/news/power-back-on-in-sunset-park-after-sinkhole-but-water-still-not-fully-restored",
+    "published": "2026-12-19T16:38:58Z",
+    "gathered": "2026-12-19T18:40:19Z"
+   },
+   {
+    "h": "Penn Station overhaul could snarl trains for years, feds say",
+    "b": "A federal draft assessment says the roughly seven-year project may seriously disrupt train and subway service.",
+    "date": "2026-12-19",
+    "publisher": "Gothamist",
+    "title": "Trump admin says its Penn Station overhaul could snarl subways and trains for years",
+    "url": "https://gothamist.com/news/trump-admin-says-its-penn-station-overhaul-could-snarl-subways-and-trains-for-years",
+    "published": "2026-12-19T17:36:00Z",
+    "gathered": "2026-12-19T18:40:19Z"
+   },
    {
     "h": "St. John's Episcopal staff call for CEO's ouster",
     "b": "Regulators found an obstetrician gave pregnant patients drugs in an unauthorized study they never consented to.",
@@ -522,17 +542,6 @@
     "gathered": "2026-12-18T23:03:52Z"
    },
    {
-    "h": "Brooklyn sinkhole shifts building, halts subway service",
-    "b": "An 1890 water main broke under Fourth Avenue in Sunset Park, opening a 15-by-25-foot hole and forcing evacuations.",
-    "date": "2026-12-18",
-    "publisher": "Gothamist",
-    "title": "Roads closed, subways backed up after Brooklyn sinkhole leaves building 'off center'",
-    "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
-    "published": "2026-12-18T17:01:00Z",
-    "updated": "2026-12-18T22:40:00Z",
-    "gathered": "2026-12-18T19:09:40Z"
-   },
-   {
     "h": "Over half of NYC schools face enrollment budget cuts",
     "b": "The education department revived a policy paused since the pandemic, cutting budgets at schools with fewer students.",
     "date": "2026-12-18",
@@ -555,15 +564,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 40,
     "cond": "Fair",
-    "wind": "WNW 7 mph",
-    "humidity": 50,
-    "obs": "19 Dec 08:51 am EST"
+    "humidity": 35,
+    "obs": "19 Dec 12:51 pm EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 41,
      "text": "Mostly cloudy, with a high near 41. Northwest wind around 10 mph."
@@ -612,7 +620,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -624,6 +632,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Macron declares over $1 million in earnings this term",
+    "b": "He also spent more than €1 million renovating a house he bought for €2.3 million, the Official Journal shows.",
+    "date": "2026-12-19",
+    "publisher": "The Local France",
+    "title": "Macron earns more than $1 million in second term",
+    "url": "https://www.thelocal.fr/20261219/macron-earns-more-than-1-million-in-second-term",
+    "published": "2026-12-19T15:16:44Z",
+    "updated": "2026-12-19T15:16:46Z",
+    "gathered": "2026-12-19T18:40:19Z"
+   },
    {
     "h": "French parliament passes 2027 budget",
     "b": "Four far-left no-confidence motions failed to win enough support late Friday.",
@@ -640,20 +659,17 @@
     "b": "Heavy security is deployed Saturday, fearing a repeat of riots and looting from two months ago.",
     "date": "2026-12-19",
     "publisher": "The Local France",
-    "title": "UPDATED: France deploys mass police presence for new protests in Christmas rush",
+    "title": "LATEST: France deploys mass police presence for new protests in Christmas rush",
     "url": "https://www.thelocal.fr/20261219/france-faces-fresh-protests-amid-christmas-shopping-rush",
     "published": "2026-12-19T07:56:18Z",
-    "updated": "2026-12-19T12:36:36Z",
+    "updated": "2026-12-19T15:18:36Z",
     "gathered": "2026-12-19T08:21:04Z"
    },
    {
     "h": "Macron convenes defense council ahead of Saturday protests",
     "b": "The president and Prime Minister Lecornu meet ministers Friday amid fears of disorder at protests planned for Dec. 19.",
     "date": "2026-12-18",
-    "publisher": "The Local France",
-    "title": "Macron holds defence meeting amid fears in France of 'high risk' Saturday protests",
     "url": "https://www.thelocal.fr/20261218/macron-to-chair-defence-meeting-amid-fears-of-high-risk-saturday-protests",
-    "published": "2026-12-18T07:39:13Z",
     "gathered": "2026-12-18T08:04:51Z"
    },
    {
@@ -683,7 +699,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "goodnews": []
  },
  {
@@ -697,11 +713,7 @@
     "h": "Ferguson's $83B budget: no new taxes, many cuts",
     "b": "The plan freezes salaries, closes a psychiatric hospital and halves a low-income tax refund to close a gap.",
     "date": "2026-12-18",
-    "publisher": "KUOW",
-    "title": "No new taxes, lots of cuts, and a few plums in WA governor's budget proposal",
     "url": "https://www.kuow.org/governing/2026-12-18/no-new-taxes-lots-of-cuts-and-a-few-plums-in-wa-governors-budget-proposal",
-    "published": "2026-12-19T00:44:24Z",
-    "updated": "2026-12-19T01:01:30Z",
     "gathered": "2026-12-19T02:28:54Z"
    },
    {
@@ -715,58 +727,54 @@
     "h": "Volunteers aid wayward brown pelicans in Washington",
     "b": "At least 100 have been found dead since Thanksgiving; about 20 cold, starving birds are in rehab.",
     "date": "2026-12-18",
-    "publisher": "KUOW",
-    "title": "Volunteers step up to help Northwest’s wayward pelicans",
     "url": "https://www.kuow.org/environment/2026-12-18/volunteers-step-up-to-help-northwests-wayward-pelicans",
-    "published": "2026-12-19T01:13:25Z",
-    "updated": "2026-12-19T02:01:56Z",
     "gathered": "2026-12-19T02:28:54Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "Rain",
-    "wind": "ENE 6 mph",
-    "humidity": 86,
-    "obs": "19 Dec 06:15 AM PST"
+    "temp": 39,
+    "cond": "light rain,mist",
+    "wind": "E 3 mph",
+    "humidity": 93,
+    "obs": "19 Dec 10:10 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 45,
-     "text": "Rain likely, mainly before 9am.  Cloudy, with a high near 45. Light and variable wind becoming south southwest around 6 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A chance of rain before 2pm, then a slight chance of rain after 4pm.  Mostly cloudy, with a high near 45. South wind 3 to 5 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 37,
-     "text": "A chance of rain and snow before 2am, then a chance of rain and snow after 3am.  Cloudy, with a low around 37. Light north wind.  Chance of precipitation is 40%. Little or no snow accumulation expected."
+     "temp": 40,
+     "text": "A 30 percent chance of rain, mainly after 5am.  Cloudy, with a steady temperature around 40. Light and variable wind."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 40,
-     "text": "Rain and snow likely, mainly after 10am.  Cloudy, with a high near 40. North wind 7 to 11 mph, with gusts as high as 21 mph.  Chance of precipitation is 60%. Little or no snow accumulation expected."
+     "text": "Rain and snow.  High near 40. North wind 7 to 14 mph, with gusts as high as 22 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "Rain and snow likely, mainly before 10pm.  Mostly cloudy, with a low around 35. North northwest wind 7 to 11 mph becoming south southwest after midnight.  Chance of precipitation is 70%. Little or no snow accumulation expected."
+     "temp": 34,
+     "text": "Rain and snow before midnight, then a slight chance of rain and snow after 3am.  Low around 34. North wind 6 to 13 mph becoming south southwest after midnight. Winds could gust as high as 21 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 40,
-     "text": "Partly sunny, with a high near 40. South wind around 5 mph becoming calm  in the morning."
+     "text": "A chance of rain and snow.  Partly sunny, with a high near 40. South southwest wind 3 to 5 mph.  Chance of precipitation is 40%. Little or no snow accumulation expected."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 30,
-     "text": "Mostly cloudy, with a low around 30."
+     "temp": 31,
+     "text": "Partly cloudy, with a low around 31."
     }
    ]
   },
@@ -782,7 +790,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-19T17:01:00Z",
+  "updatedAt": "2026-12-19T20:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
