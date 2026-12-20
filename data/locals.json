@@ -8,27 +8,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Fair",
-    "wind": "NW 9 mph",
-    "humidity": 70,
-    "obs": "20 Dec 02:52 am EST"
+    "temp": 31,
+    "cond": "A Few Clouds",
+    "wind": "WNW 5 mph",
+    "humidity": 76,
+    "obs": "20 Dec 07:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 30,
-     "text": "Clear, with a low around 30. Northwest wind around 5 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 55,
      "text": "Sunny, with a high near 55. Calm wind becoming west around 5 mph in the afternoon."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 34,
      "text": "Mostly clear, with a low around 34. Calm wind becoming west around 5 mph."
@@ -49,7 +43,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 60,
-     "text": "A 30 percent chance of showers after 1pm.  Mostly sunny, with a high near 60."
+     "text": "A 30 percent chance of showers after 1pm.  Mostly sunny, with a high near 60. East wind 5 to 10 mph, with gusts as high as 20 mph."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 53,
+     "text": "Showers, with thunderstorms also possible after 1am.  Low around 53. Chance of precipitation is 100%."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -90,46 +90,46 @@
    "now": {
     "temp": 31,
     "cond": "Mostly Cloudy",
-    "wind": "NNW 12 mph",
+    "wind": "NNW 9 mph",
     "humidity": 67,
-    "obs": "20 Dec 02:54 am EST"
+    "obs": "20 Dec 07:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 27,
-     "text": "Mostly cloudy, with a low around 27. Northwest wind around 7 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
-     "temp": 38,
-     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 38. Northwest wind 5 to 7 mph."
+     "temp": 39,
+     "text": "Sunny, with a high near 39. West wind 3 to 6 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 30,
-     "text": "A chance of rain and snow before 4am, then a chance of snow.  Patchy fog after 4am.  Otherwise, increasing clouds, with a low around 30. Southwest wind 3 to 6 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected."
+     "temp": 32,
+     "text": "A chance of rain between 1am and 3am, then rain and snow likely.  Patchy fog after 4am.  Otherwise, increasing clouds, with a low around 32. Southwest wind 3 to 5 mph.  Chance of precipitation is 60%. Little or no snow accumulation expected."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 47,
-     "text": "A slight chance of rain and snow before 8am.  Mostly cloudy, then gradually becoming sunny, with a high near 47. West wind 8 to 14 mph, with gusts as high as 29 mph.  Chance of precipitation is 20%."
+     "text": "A chance of rain and snow, mainly before 7am.  Patchy fog before 9am.  Otherwise, mostly cloudy, then gradually becoming sunny, with a high near 47. West wind 7 to 15 mph, with gusts as high as 31 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 29,
-     "text": "Mostly clear, with a low around 29. West wind 5 to 8 mph, with gusts as high as 20 mph."
+     "temp": 30,
+     "text": "Mostly clear, with a low around 30. West wind 5 to 8 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 43,
-     "text": "Sunny, with a high near 43. Northwest wind around 6 mph becoming calm  in the afternoon."
+     "temp": 42,
+     "text": "Sunny, with a high near 42. Northwest wind around 6 mph becoming calm  in the afternoon."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 33,
+     "text": "Partly cloudy, with a low around 33. Light south wind."
     }
    ]
   },
@@ -145,7 +145,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -192,48 +192,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 34,
     "cond": "Mostly Cloudy",
-    "wind": "SW 8 mph",
-    "humidity": 76,
-    "obs": "20 Dec 01:53 am CST"
+    "wind": "SSW 8 mph",
+    "humidity": 85,
+    "obs": "20 Dec 06:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 34,
-     "text": "Mostly cloudy, with a low around 34. Southwest wind around 10 mph, with gusts as high as 15 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 45,
      "text": "Partly sunny, with a high near 45. Southwest wind around 10 mph, with gusts as high as 15 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
-     "temp": 31,
-     "text": "Partly cloudy, with a low around 31. West northwest wind 5 to 10 mph."
+     "temp": 33,
+     "text": "Partly cloudy, with a low around 33. West northwest wind 5 to 10 mph."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 45,
-     "text": "Mostly sunny, with a high near 45. Light and variable wind becoming southeast 10 to 15 mph in the afternoon."
+     "temp": 44,
+     "text": "Mostly sunny, with a high near 44. Light and variable wind becoming southeast 10 to 15 mph in the afternoon."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 40,
-     "text": "Mostly cloudy, with a low around 40. Breezy, with a south wind 15 to 20 mph, with gusts as high as 25 mph."
+     "temp": 42,
+     "text": "Mostly cloudy, with a low around 42. Breezy, with a south wind 15 to 20 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 57,
-     "text": "A 30 percent chance of rain after noon.  Cloudy, with a high near 57. Breezy."
+     "temp": 56,
+     "text": "A 30 percent chance of showers after noon.  Cloudy, with a high near 56. Breezy, with a south wind around 20 mph, with gusts as high as 30 mph."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 49,
+     "text": "Occasional showers.  Low around 49. Breezy.  Chance of precipitation is 80%."
     }
    ]
   },
@@ -249,7 +249,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -262,27 +262,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Partly Cloudy",
-    "wind": "SW 13 mph",
-    "humidity": 30,
-    "obs": "20 Dec 00:58 am MST"
+    "temp": 41,
+    "cond": "Mostly Cloudy",
+    "wind": "ESE 9 mph",
+    "humidity": 32,
+    "obs": "20 Dec 05:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 37,
-     "text": "Mostly cloudy, with a steady temperature around 37. South southwest wind around 9 mph, with gusts as high as 18 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 63,
      "text": "Mostly cloudy, with a high near 63. South southwest wind around 9 mph, with gusts as high as 17 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 36,
      "text": "Mostly cloudy, with a low around 36. South southwest wind 8 to 11 mph, with gusts as high as 21 mph."
@@ -297,13 +291,19 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 26,
-     "text": "A 20 percent chance of snow after 11pm.  Partly cloudy, with a low around 26. Southwest wind 5 to 9 mph becoming light and variable. Winds could gust as high as 22 mph."
+     "text": "A 20 percent chance of snow after 11pm.  Increasing clouds, with a low around 26. Southwest wind 5 to 9 mph becoming light and variable. Winds could gust as high as 22 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 34,
-     "text": "A 50 percent chance of snow.  Mostly cloudy, with a high near 34."
+     "text": "A 50 percent chance of snow.  Mostly cloudy, with a high near 34. North wind 7 to 9 mph, with gusts as high as 21 mph."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 15,
+     "text": "A 20 percent chance of snow before 11pm.  Mostly cloudy, with a low around 15."
     }
    ]
   },
@@ -319,7 +319,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -329,29 +329,35 @@
    "short": "LA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "California minimum wage rises to $17.40 on Jan. 1",
+    "b": "The 50-cent inflation adjustment rivals Washington and Connecticut for the nation's highest rate.",
+    "date": "2026-12-20",
+    "publisher": "LAist",
+    "title": "California’s minimum wage is climbing above $17 an hour",
+    "url": "https://laist.com/news/politics/californias-minimum-wage-is-climbing-above-17-an-hour",
+    "published": "2026-12-20T13:00:00Z",
+    "updated": "2026-12-20T13:00:06Z",
+    "gathered": "2026-12-20T13:38:50Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 53,
-    "wind": "NNW 3 mph",
-    "humidity": 86,
-    "obs": "19 Dec 11:45 PM PST"
+    "temp": 52,
+    "wind": "NNW 2 mph",
+    "humidity": 67,
+    "obs": "20 Dec 04:20 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 54,
-     "text": "Mostly clear, with a low around 54. Calm wind becoming east northeast around 5 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 71,
-     "text": "Increasing clouds, with a high near 71. East northeast wind 5 to 10 mph becoming south in the afternoon."
+     "text": "Increasing clouds, with a high near 71. East wind 5 to 10 mph becoming south in the afternoon."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 52,
      "text": "Rain likely, mainly between 10pm and 4am.  Mostly cloudy, with a low around 52. South southwest wind 5 to 10 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
@@ -372,7 +378,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 60,
-     "text": "Sunny, with a high near 60."
+     "text": "Sunny, with a high near 60. North northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 40,
+     "text": "Clear, with a low around 40."
     }
    ]
   },
@@ -388,7 +400,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -443,27 +455,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 32,
+    "temp": 31,
     "cond": "Fair",
-    "wind": "N 3 mph",
-    "humidity": 52,
-    "obs": "20 Dec 02:51 am EST"
+    "wind": "WNW 3 mph",
+    "humidity": 56,
+    "obs": "20 Dec 07:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 37,
-     "text": "Mostly clear, with a steady temperature around 37. Northwest wind around 6 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 46,
-     "text": "Sunny, with a high near 46. Light west wind increasing to 6 to 11 mph in the morning."
+     "text": "Sunny, with a high near 46. West wind 5 to 11 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 43,
      "text": "A slight chance of showers between 10pm and 1am.  Cloudy, then gradually becoming partly cloudy, with a low around 43. Southwest wind 10 to 14 mph.  Chance of precipitation is 20%."
@@ -484,7 +490,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 49,
-     "text": "Sunny, with a high near 49."
+     "text": "Sunny, with a high near 49. Calm wind becoming southeast 5 to 7 mph in the afternoon."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 47,
+     "text": "Mostly cloudy, with a temperature rising to around 50 by 3am."
     }
    ]
   },
@@ -500,7 +512,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -516,33 +528,21 @@
     "h": "Macron declares over $1 million in earnings this term",
     "b": "He also spent more than €1 million renovating a house he bought for €2.3 million, the Official Journal shows.",
     "date": "2026-12-19",
-    "publisher": "The Local France",
-    "title": "Macron earns more than $1 million in second term",
     "url": "https://www.thelocal.fr/20261219/macron-earns-more-than-1-million-in-second-term",
-    "published": "2026-12-19T15:16:44Z",
-    "updated": "2026-12-19T15:16:46Z",
     "gathered": "2026-12-19T18:40:19Z"
    },
    {
     "h": "French parliament passes 2027 budget",
     "b": "Four far-left no-confidence motions failed to win enough support late Friday.",
     "date": "2026-12-19",
-    "publisher": "The Local France",
-    "title": "French parliament passes 2027 budget as no-confidence measures fail",
     "url": "https://www.thelocal.fr/20261219/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-    "published": "2026-12-19T08:10:46Z",
-    "updated": "2026-12-19T08:10:47Z",
     "gathered": "2026-12-19T08:21:04Z"
    },
    {
     "h": "France braces for protests during Christmas shopping",
     "b": "Heavy security is deployed Saturday, fearing a repeat of riots and looting from two months ago.",
     "date": "2026-12-19",
-    "publisher": "The Local France",
-    "title": "LATEST: France deploys mass police presence for new protests in Christmas rush",
     "url": "https://www.thelocal.fr/20261219/france-faces-fresh-protests-amid-christmas-shopping-rush",
-    "published": "2026-12-19T07:56:18Z",
-    "updated": "2026-12-19T15:18:36Z",
     "gathered": "2026-12-19T08:21:04Z"
    }
   ],
@@ -562,7 +562,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "goodnews": []
  },
  {
@@ -576,25 +576,19 @@
    "now": {
     "temp": 39,
     "cond": "Clear",
-    "wind": "Calm",
-    "humidity": 100,
-    "obs": "19 Dec 11:30 PM PST"
+    "wind": "ENE 4 mph",
+    "humidity": 93,
+    "obs": "20 Dec 05:35 AM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
-     "kind": "low",
-     "temp": 40,
-     "text": "Cloudy, with a steady temperature around 40. Light and variable wind."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 40,
-     "text": "Snow, possibly mixed with rain.  High near 40. North wind 7 to 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
+     "text": "Snow, possibly mixed with rain, mainly after 11am.  High near 40. North wind 6 to 14 mph, with gusts as high as 23 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 33,
      "text": "Rain and snow before 1am, then a slight chance of rain and snow after 4am.  Low around 33. North northwest wind 6 to 14 mph becoming south after midnight. Winds could gust as high as 22 mph.  Chance of precipitation is 80%. Little or no snow accumulation expected."
@@ -615,7 +609,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 38,
-     "text": "Partly sunny, with a high near 38."
+     "text": "Partly sunny, with a high near 38. Calm wind."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 32,
+     "text": "A slight chance of rain after 10pm, mixing with snow after 1am.  Mostly cloudy, with a low around 32. Chance of precipitation is 20%."
     }
    ]
   },
@@ -631,7 +631,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-20T11:01:00Z",
+  "updatedAt": "2026-12-20T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
