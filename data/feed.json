@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:01:00Z",
+ "updatedAt": "2026-12-21T23:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -69,13 +69,20 @@
  ],
  "national": [
   {
+   "h": "Border wall plan threatens sacred saguaro cacti",
+   "b": "Officials plan to uproot potentially hundreds of the plants; many relocated in Trump's first term died.",
+   "date": "2026-12-21",
+   "publisher": "PBS NewsHour",
+   "title": "Border wall threatens cacti of spiritual importance for Native American tribe",
+   "url": "https://www.pbs.org/newshour/nation/border-wall-threatens-cacti-of-spiritual-importance-for-native-american-tribe",
+   "published": "2026-12-21T19:11:44Z",
+   "gathered": "2026-12-21T20:01:41Z"
+  },
+  {
    "h": "Northwest storm knocks out power to 500,000, snarls travel",
    "b": "Snow and rain stalled Seattle's airport, with more severe weather forecast for the Midwest and East.",
    "date": "2026-12-21",
-   "publisher": "PBS NewsHour",
-   "title": "Heavy snow snarls Christmas travel, knocks out power in Pacific Northwest",
    "url": "https://www.pbs.org/newshour/nation/heavy-snow-snarls-christmas-travel-knocks-out-power-in-pacific-northwest",
-   "published": "2026-12-21T18:18:53Z",
    "gathered": "2026-12-21T19:19:30Z"
   },
   {
@@ -116,6 +123,16 @@
   }
  ],
  "politics": [
+  {
+   "h": "Congress bans prediction market bets on deaths and wars",
+   "b": "The bipartisan bill cleared the House by voice vote and heads to Trump after unanimous Senate passage.",
+   "date": "2026-12-21",
+   "publisher": "PBS NewsHour",
+   "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
+   "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
+   "published": "2026-12-21T19:55:16Z",
+   "gathered": "2026-12-21T20:01:41Z"
+  },
   {
    "h": "Klobuchar names Rep. Kelly Morrison to her Senate seat",
    "b": "Morrison would serve until a November special election for the rest of the term.",
@@ -171,16 +188,32 @@
    "date": "2026-12-20",
    "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination",
    "gathered": "2026-12-20T18:42:53Z"
-  },
-  {
-   "h": "Senate bans sexual relations between senators and staff",
-   "b": "The unanimous rules change by Sens. Katie Britt and Adam Schiff passed during an all-night session.",
-   "date": "2026-12-20",
-   "url": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
-   "gathered": "2026-12-20T18:42:53Z"
   }
  ],
  "international": [
+  {
+   "h": "Eisenkot meets Gaza peace board before Trump visit",
+   "b": "Israel's new leader also spoke with Egypt's president ahead of his trip to Florida.",
+   "date": "2026-12-21",
+   "place": "Jerusalem, Israel",
+   "tz": "Asia/Jerusalem",
+   "publisher": "PBS NewsHour",
+   "title": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
+   "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+   "published": "2026-12-21T18:52:42Z",
+   "gathered": "2026-12-21T20:01:41Z"
+  },
+  {
+   "h": "EU team probes Serbia factory blasts; Russia denies links",
+   "b": "Moscow's economy minister, in Belgrade, called for Russia to be part of any investigation.",
+   "date": "2026-12-21",
+   "place": "Belgrade, Serbia",
+   "tz": "Europe/Belgrade",
+   "publisher": "Al Jazeera",
+   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
+   "gathered": "2026-12-21T20:01:41Z"
+  },
   {
    "h": "Israeli shells hit UNRWA shelter in Gaza City, killing 3",
    "b": "A five-year-old boy was among those killed at the UN aid warehouse sheltering displaced people.",
@@ -245,26 +278,6 @@
    "tz": "Asia/Beirut",
    "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
    "gathered": "2026-12-21T14:01:37Z"
-  },
-  {
-   "h": "Thousands rally in Melbourne to save First Nations treaty",
-   "b": "Protesters oppose Victoria's plan to repeal a historic treaty with Indigenous Australians.",
-   "date": "2026-12-21",
-   "place": "Melbourne, Australia",
-   "tz": "Australia/Melbourne",
-   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty",
-   "gathered": "2026-12-21T14:01:37Z"
-  },
-  {
-   "h": "Lebanon judge seeks arrest of ex-army chief over port blast",
-   "b": "Warrants target former commander Jean Kahwaji and ex-intelligence chief Camille Daher over the 2020 explosion.",
-   "date": "2026-12-21",
-   "place": "Beirut, Lebanon",
-   "tz": "Asia/Beirut",
-   "publisher": "Al Jazeera",
-   "title": "Arrest warrant issued for Lebanese ex-president in Beirut explosion probe",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
-   "gathered": "2026-12-21T09:25:58Z"
   }
  ],
  "business": [
@@ -481,21 +494,16 @@
   "now": {
    "temp": 52,
    "cond": "Fair",
-   "humidity": 23,
-   "obs": "21 Dec 13:51 pm EST"
+   "wind": "WNW 8 mph",
+   "humidity": 18,
+   "obs": "21 Dec 14:51 pm EST"
   },
   "periods": [
-   {
-    "name": "This Afternoon",
-    "kind": "high",
-    "temp": 52,
-    "text": "Sunny, with a high near 52. West wind around 14 mph, with gusts as high as 31 mph."
-   },
    {
     "name": "Tonight",
     "kind": "low",
     "temp": 40,
-    "text": "Clear, with a low around 40. West wind 9 to 13 mph."
+    "text": "Clear, with a low around 40. West wind 9 to 13 mph, with gusts as high as 23 mph."
    },
    {
     "name": "Tuesday",
@@ -519,7 +527,13 @@
     "name": "Wednesday Night",
     "kind": "low",
     "temp": 58,
-    "text": "Rain.  Low around 58. Windy.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+    "text": "Rain.  Low around 58. Windy, with a southeast wind 21 to 30 mph, with gusts as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+   },
+   {
+    "name": "Thursday",
+    "kind": "high",
+    "temp": 63,
+    "text": "Rain.  High near 63. Windy.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
    }
   ]
  },
