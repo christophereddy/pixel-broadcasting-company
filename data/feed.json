@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T05:01:00Z",
+ "updatedAt": "2026-12-21T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -19,8 +19,6 @@
    "h": "India coal mine blast death toll rises to 50",
    "b": "Army divers joined the final push to recover bodies near Asansol, West Bengal, a week after the explosion.",
    "date": "2026-12-20",
-   "publisher": "Al Jazeera",
-   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
    "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
    "gathered": "2026-12-21T02:28:18Z"
   },
@@ -111,6 +109,28 @@
  ],
  "international": [
   {
+   "h": "Key coalition pulls support for Malaysia PM Anwar",
+   "b": "Barisan Nasional will withdraw its ministers from government, a move that could trigger an early election.",
+   "date": "2026-12-21",
+   "place": "Kuala Lumpur, Malaysia",
+   "tz": "Asia/Kuala_Lumpur",
+   "publisher": "Al Jazeera",
+   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+   "gathered": "2026-12-21T05:01:46Z"
+  },
+  {
+   "h": "Iraq and Kurdish authorities reach border security deal",
+   "b": "They agreed to coordinate operations after Baghdad ordered federal forces to take over Kurdish-run crossings.",
+   "date": "2026-12-21",
+   "place": "Baghdad, Iraq",
+   "tz": "Asia/Baghdad",
+   "publisher": "Al Jazeera",
+   "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions",
+   "gathered": "2026-12-21T05:01:46Z"
+  },
+  {
    "h": "Cyberattack disrupts Libya government websites",
    "b": "Saturday's attack on the state telecom company's servers triggered an emergency response plan.",
    "date": "2026-12-20",
@@ -127,8 +147,6 @@
    "date": "2026-12-20",
    "place": "Brasília, Brazil",
    "tz": "America/Sao_Paulo",
-   "publisher": "Al Jazeera",
-   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
    "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister",
    "gathered": "2026-12-21T02:28:18Z"
   },
@@ -149,8 +167,6 @@
    "date": "2026-12-20",
    "place": "Havana, Cuba",
    "tz": "America/Havana",
-   "publisher": "Al Jazeera",
-   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
    "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
    "gathered": "2026-12-20T18:42:53Z"
   },
@@ -171,27 +187,19 @@
    "tz": "Asia/Gaza",
    "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
    "gathered": "2026-12-20T18:42:53Z"
-  },
-  {
-   "h": "Russian attacks on Zaporizhzhia kill 4, wound 65",
-   "b": "Russia struck seven regions overnight, Zelenskyy said; Ukraine again targeted the Crimea bridge.",
-   "date": "2026-12-20",
-   "place": "Zaporizhzhia, Ukraine",
-   "tz": "Europe/Kyiv",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
-   "gathered": "2026-12-20T13:38:50Z"
-  },
-  {
-   "h": "Hezbollah rallies near Lebanon government HQ",
-   "b": "Supporters gathered in central Beirut, escalating a protest campaign in a growing power struggle.",
-   "date": "2026-12-20",
-   "place": "Beirut, Lebanon",
-   "tz": "Asia/Beirut",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
-   "gathered": "2026-12-20T13:38:50Z"
   }
  ],
- "business": [],
+ "business": [
+  {
+   "h": "Anglo American's Chile copper mine still spilling into river",
+   "b": "Contaminated water keeps flowing from Los Bronces despite a 10-day suspension, Chile's mining minister said.",
+   "date": "2026-12-21",
+   "publisher": "Al Jazeera",
+   "title": "Copper mine in Chile still spilling contaminated water into river",
+   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
+   "gathered": "2026-12-21T05:01:46Z"
+  }
+ ],
  "science": [
   {
    "h": "Fuel leak halts SpaceX Starship launch countdown",
@@ -331,17 +339,17 @@
  "weather": {
   "now": {
    "temp": 43,
-   "cond": "Partly Cloudy",
-   "wind": "WSW 5 mph",
-   "humidity": 51,
-   "obs": "20 Dec 20:51 pm EST"
+   "cond": "Overcast",
+   "wind": "SW 6 mph, gusts to 16 mph",
+   "humidity": 53,
+   "obs": "20 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
-    "temp": 42,
-    "text": "Cloudy, then gradually becoming partly cloudy, with a low around 42. Southwest wind 10 to 15 mph."
+    "temp": 45,
+    "text": "Mostly cloudy, with a steady temperature around 45. Southwest wind 10 to 15 mph."
    },
    {
     "name": "Monday",
