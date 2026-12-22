@@ -8,19 +8,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 62,
-    "cond": "A Few Clouds",
-    "wind": "WNW 9 mph",
-    "humidity": 26,
-    "obs": "21 Dec 14:52 pm EST"
+    "temp": 51,
+    "cond": "Fair",
+    "wind": "SW 3 mph",
+    "humidity": 43,
+    "obs": "21 Dec 19:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 59,
-     "text": "Sunny, with a high near 59. West wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -37,19 +31,25 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 54,
-     "text": "A chance of showers, then showers and possibly a thunderstorm after 1am.  Low around 54. East wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%."
+     "text": "Showers and possibly a thunderstorm before 4am, then showers likely.  Low around 54. East wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 67,
-     "text": "Showers and possibly a thunderstorm.  High near 67. South wind around 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%."
+     "text": "Showers, with thunderstorms also possible after 7am.  High near 67. South wind around 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Showers and possibly a thunderstorm.  Low around 41. Chance of precipitation is 90%."
+     "text": "Showers and possibly a thunderstorm.  Low around 41. South wind 10 to 15 mph becoming west after midnight. Winds could gust as high as 25 mph.  Chance of precipitation is 90%."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 46,
+     "text": "A 20 percent chance of showers after 1pm.  Mostly cloudy, with a high near 46."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,30 +78,30 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "A Few Clouds and Breezy",
-    "wind": "WNW 22 mph, gusts to 33 mph",
-    "humidity": 34,
-    "obs": "21 Dec 14:54 pm EST"
+    "temp": 41,
+    "cond": "A Few Clouds",
+    "wind": "W 16 mph, gusts to 33 mph",
+    "humidity": 55,
+    "obs": "21 Dec 19:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 30,
-     "text": "Mostly clear, with a low around 30. West wind 5 to 11 mph, with gusts as high as 25 mph."
+     "temp": 32,
+     "text": "Mostly clear, with a low around 32. West wind 11 to 15 mph, with gusts as high as 26 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 42,
-     "text": "Increasing clouds, with a high near 42. Northwest wind 5 to 8 mph becoming calm  in the afternoon."
+     "temp": 41,
+     "text": "Sunny, with a high near 41. West wind 6 to 11 mph becoming north in the afternoon."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 31,
-     "text": "Partly cloudy, with a low around 31. Calm wind."
+     "temp": 33,
+     "text": "Partly cloudy, with a low around 33. East wind 5 to 8 mph becoming light and variable."
     },
     {
      "name": "Wednesday",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -146,6 +146,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Charlie Trotter's to reopen in Lincoln Park on Jan. 9",
+    "b": "Dylan Trotter is permanently reopening his late father's landmark Lincoln Park restaurant on Jan. 9.",
+    "date": "2026-12-21",
+    "publisher": "WBEZ",
+    "title": "Charlie Trotter’s son to permanently reopen his father’s Lincoln Park restaurant in January",
+    "url": "https://www.wbez.org/food-drink/2026/12/21/charlie-trotters-restaurant-reopening-lincoln-park",
+    "published": "2026-12-21T20:37:07Z",
+    "updated": "2026-12-21T20:37:07Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
    {
     "h": "Chicago's partly appointed school board holds final meeting",
     "b": "Eight of 21 members ended their terms as the board moves to fully elected.",
@@ -159,34 +170,24 @@
     "h": "Chuck Smith, Goodman Theatre resident director, dies at 88",
     "b": "His work included 'Two Trains Running' and 'Pullman Porter Blues' at the Goodman.",
     "date": "2026-12-21",
-    "publisher": "WBEZ",
-    "title": "Chuck Smith, longtime resident director at the Goodman Theatre, dies at 88",
     "url": "https://www.wbez.org/theater-stages/2026/12/21/chuck-smith-longtime-resident-director-goodman-theatre-dies-88",
-    "published": "2026-12-21T15:01:28Z",
-    "updated": "2026-12-21T15:01:28Z",
     "gathered": "2026-12-21T19:19:30Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 42,
     "cond": "Overcast",
-    "wind": "SSE 3 mph",
-    "humidity": 39,
-    "obs": "21 Dec 13:53 pm CST"
+    "wind": "ESE 10 mph",
+    "humidity": 60,
+    "obs": "21 Dec 18:53 pm CST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 43,
-     "text": "Partly sunny, with a high near 43. Southeast wind 5 to 10 mph, with gusts as high as 15 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 42,
-     "text": "A 20 percent chance of showers or drizzle after 3am.  Mostly cloudy, with a temperature rising to around 46 by 5am. Breezy, with a south southeast wind 15 to 20 mph, with gusts as high as 25 mph."
+     "temp": 41,
+     "text": "A 20 percent chance of showers or drizzle after 3am.  Mostly cloudy, with a temperature rising to around 46 by 4am. Breezy, with a south southeast wind 15 to 20 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tuesday",
@@ -198,19 +199,25 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 50,
-     "text": "Periods of showers.  Low around 50. Breezy, with a south wind 15 to 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%."
+     "text": "Periods of showers.  Low around 50. Breezy, with a south wind 15 to 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 58,
-     "text": "Periods of showers, with thunderstorms also possible after 3pm.  High near 58. Breezy, with a south southeast wind 20 to 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 100%."
+     "text": "Periods of showers, with thunderstorms also possible after noon.  High near 58. Breezy, with a south southeast wind 20 to 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 100%."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 25,
-     "text": "A chance of rain showers before midnight, then a slight chance of snow showers.  Mostly cloudy, with a low around 25. Breezy.  Chance of precipitation is 50%."
+     "text": "A chance of rain showers before midnight, then a slight chance of snow showers.  Mostly cloudy, with a low around 25. Breezy, with a west southwest wind 20 to 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 50%."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 27,
+     "text": "Scattered snow showers before noon, then scattered flurries with isolated snow showers after noon.  Mostly cloudy, with a high near 27. Breezy.  Chance of precipitation is 30%."
     }
    ]
   },
@@ -226,7 +233,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -239,24 +246,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 62,
-    "cond": "Mostly Cloudy and Breezy",
-    "wind": "SW 22 mph, gusts to 29 mph",
-    "humidity": 11,
-    "obs": "21 Dec 11:58 am MST"
+    "temp": 49,
+    "cond": "Partly Cloudy",
+    "wind": "SSW 12 mph",
+    "humidity": 30,
+    "obs": "21 Dec 17:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 65,
-     "text": "Mostly sunny, with a high near 65. Breezy, with a west southwest wind 15 to 18 mph, with gusts as high as 29 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 25,
-     "text": "A slight chance of rain and snow between 11pm and midnight, then a chance of snow.  Increasing clouds, with a low around 25. Southwest wind 5 to 9 mph becoming northeast in the evening. Winds could gust as high as 15 mph.  Chance of precipitation is 50%. New snow accumulation of less than a half inch possible."
+     "text": "A slight chance of rain and snow between 11pm and midnight, then a chance of snow.  Increasing clouds, with a low around 25. Southwest wind 5 to 10 mph becoming northeast in the evening. Winds could gust as high as 16 mph.  Chance of precipitation is 50%. Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Tuesday",
@@ -280,7 +281,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 11,
-     "text": "Mostly clear, with a low around 11."
+     "text": "Mostly clear, with a low around 11. West southwest wind around 9 mph, with gusts as high as 18 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 44,
+     "text": "Sunny, with a high near 44."
     }
    ]
   },
@@ -296,7 +303,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -308,6 +315,28 @@
   },
   "local": [
    {
+    "h": "Mental health groups cut programs after Newsom measure",
+    "b": "NAMI chapters across California face layoffs and program closures after the 2024 ballot measure changed how counties can use mental health funds.",
+    "date": "2026-12-21",
+    "publisher": "LAist",
+    "title": "On-the-ground mental health services lose funding in fallout from Newsom ballot measure",
+    "url": "https://laist.com/news/health/on-the-ground-mental-health-services-lose-funding-in-fallout-from-newsom-ballot-measure",
+    "published": "2026-12-21T20:30:00Z",
+    "updated": "2026-12-21T22:42:59Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
+   {
+    "h": "California's plastic law could raise prices before cuts",
+    "b": "The packaging law calls for 10% less plastic by Jan. 1, a goal now expected in 2030, while producers may pay about $1.1 billion in fees next year.",
+    "date": "2026-12-21",
+    "publisher": "LAist",
+    "title": "Who pays for California’s plastic law? Shoppers could feel the pinch before they see less plastic",
+    "url": "https://laist.com/news/climate-environment/california-plastic-law-shoppers-could-feel-the-pinch",
+    "published": "2026-12-21T22:22:55Z",
+    "updated": "2026-12-21T22:26:48Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
+   {
     "h": "California kids' social media law faces First Amendment fight",
     "b": "Big Tech is suing to block limits on infinite scroll and autoplay for users under 16.",
     "date": "2026-12-21",
@@ -317,65 +346,21 @@
     "published": "2026-12-21T17:46:56Z",
     "updated": "2026-12-21T17:46:56Z",
     "gathered": "2026-12-21T19:19:30Z"
-   },
-   {
-    "h": "LAX expects 4.1 million holiday travelers",
-    "b": "Sunday is the busiest day, with more than 249,000 people, up nearly 6% from last year's period.",
-    "date": "2026-12-20",
-    "publisher": "LAist",
-    "title": "4.1 million people expected to travel through LAX this holiday period. Here's what to know",
-    "url": "https://laist.com/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know",
-    "published": "2026-12-20T20:18:16Z",
-    "updated": "2026-12-20T20:18:16Z",
-    "gathered": "2026-12-20T22:39:44Z"
-   },
-   {
-    "h": "Protesters demand answers on Long Beach Airport ICE arrest",
-    "b": "Dozens rallied after a Texas firefighter was detained between gates.",
-    "date": "2026-12-20",
-    "publisher": "LAist",
-    "title": "Protesters demand answers after ICE arrest at Long Beach Airport, ahead of nationwide rallies Monday",
-    "url": "https://laist.com/news/protesters-demand-answers-after-ice-arrest-at-long-beach-airport-ahead-of-nationwide-rallies-monday",
-    "published": "2026-12-20T15:12:17Z",
-    "updated": "2026-12-20T15:12:17Z",
-    "gathered": "2026-12-20T18:42:53Z"
-   },
-   {
-    "h": "LA fire survivors offered 12 free therapy sessions",
-    "b": "Didi Hirsch doubled its offer ahead of the fires' two-year anniversary on Jan. 7.",
-    "date": "2026-12-20",
-    "publisher": "LAist",
-    "title": "Nearly 2 years after the fires, survivors can get more free therapy",
-    "url": "https://laist.com/news/climate-environment/fire-survivors-therapy",
-    "published": "2026-12-20T13:00:00Z",
-    "updated": "2026-12-20T15:37:27Z",
-    "gathered": "2026-12-20T18:42:53Z"
-   },
-   {
-    "h": "California minimum wage rises to $17.40 on Jan. 1",
-    "b": "The 50-cent inflation adjustment rivals Washington and Connecticut for the nation's highest rate.",
-    "date": "2026-12-20",
-    "publisher": "LAist",
-    "title": "California’s minimum wage is climbing above $17 an hour",
-    "url": "https://laist.com/news/politics/californias-minimum-wage-is-climbing-above-17-an-hour",
-    "published": "2026-12-20T13:00:00Z",
-    "updated": "2026-12-20T13:00:06Z",
-    "gathered": "2026-12-20T13:38:50Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "N 7 mph",
-    "humidity": 38,
-    "obs": "21 Dec 11:55 AM PST"
+    "temp": 58,
+    "wind": "NNW 7 mph",
+    "humidity": 37,
+    "obs": "21 Dec 05:40 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 63,
-     "text": "Mostly sunny, with a high near 63. North northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Mostly sunny, with a high near 63. Northwest wind around 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -421,7 +406,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -432,6 +417,27 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "AG: Babylon school failed to protect students from teachers",
+    "b": "A 200-page report found the Long Island district repeatedly failed to protect students from sexual misconduct by educators, who relied on a whisper network.",
+    "date": "2026-12-21",
+    "publisher": "Gothamist",
+    "title": "Babylon students used ‘whisper network’ to warn of sexual harassment by teachers: AG",
+    "url": "https://gothamist.com/news/long-island-students-parents-relied-on-whisper-network",
+    "published": "2026-12-22T00:44:00Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
+   {
+    "h": "NY lets high-end gyms charge more than $300 a month",
+    "b": "Gov. Hochul signed a bill raising the state's $3,600-a-year cap on health club contracts by inflation each year, the first change in three decades.",
+    "date": "2026-12-21",
+    "publisher": "Gothamist",
+    "title": "NY to let Equinox, other high-end fitness clubs charge more than $300 a month",
+    "url": "https://gothamist.com/news/ny-to-let-equinox-other-high-end-fitness-clubs-charge-more-than-300-a-month",
+    "published": "2026-12-21T20:30:00Z",
+    "updated": "2026-12-21T22:33:00Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
    {
     "h": "Port Authority tolls and PATH fares rise Jan. 3",
     "b": "Peak E-ZPass car tolls go from $16.79 to $17.67 at the Hudson crossings.",
@@ -481,53 +487,22 @@
     "url": "https://gothamist.com/news/we-placed-a-tracker-in-a-stolen-amazon-package-18-months-later-it-moved-to-jersey",
     "published": "2026-12-21T11:00:58Z",
     "gathered": "2026-12-21T11:01:35Z"
-   },
-   {
-    "h": "Port Authority Bus Terminal reopens after device scare",
-    "b": "The North Wing was evacuated Sunday evening; police arrested a man whose backpack held a suspicious device.",
-    "date": "2026-12-20",
-    "publisher": "Gothamist",
-    "title": "Port Authority Bus Terminal reopens after suspicious device prompts evacuation",
-    "url": "https://gothamist.com/news/police-activity-partially-shuts-down-port-authority-bus-terminal-in-manhattan",
-    "published": "2026-12-20T23:55:00Z",
-    "updated": "2026-12-21T00:28:00Z",
-    "gathered": "2026-12-21T02:28:18Z"
-   },
-   {
-    "h": "Christmas Eve rain and wind could snarl NYC travel",
-    "b": "Forecasters expect heavy rain, strong winds and possible coastal flooding, with temperatures in the 60s.",
-    "date": "2026-12-20",
-    "publisher": "Gothamist",
-    "title": "Heavy rain, strong winds in NYC could hamper holiday travel on Christmas Eve",
-    "url": "https://gothamist.com/news/heavy-rain-strong-winds-in-nyc-could-hamper-holiday-travel-on-christmas-eve",
-    "published": "2026-12-20T23:38:32Z",
-    "gathered": "2026-12-21T02:28:18Z"
-   },
-   {
-    "h": "Water and gas restored in Sunset Park after sinkhole",
-    "b": "A new pipe was installed under 49th Street and Fourth Avenue, the city said Sunday.",
-    "date": "2026-12-20",
-    "publisher": "Gothamist",
-    "title": "Water and gas back on in Sunset Park after broken water main caused Fourth Ave. sinkhole",
-    "url": "https://gothamist.com/news/water-and-gas-back-on-in-sunset-park-after-broken-water-main-caused-fourth-ave-sinkhole",
-    "published": "2026-12-20T17:29:00Z",
-    "gathered": "2026-12-20T18:42:53Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 52,
+    "temp": 47,
     "cond": "Fair",
-    "wind": "WNW 8 mph",
-    "humidity": 18,
-    "obs": "21 Dec 14:51 pm EST"
+    "wind": "W 7 mph",
+    "humidity": 23,
+    "obs": "21 Dec 19:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 40,
-     "text": "Clear, with a low around 40. West wind 9 to 13 mph, with gusts as high as 23 mph."
+     "text": "Clear, with a low around 40. West wind 9 to 13 mph."
     },
     {
      "name": "Tuesday",
@@ -573,7 +548,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -584,19 +559,7 @@
    "short": "PAR",
    "tz": "Europe/Paris"
   },
-  "local": [
-   {
-    "h": "French cities clean up after protest clashes; 660+ arrested",
-    "b": "Saturday's nationwide cost-of-living protests turned into clashes with police in Paris and other cities.",
-    "date": "2026-12-20",
-    "publisher": "The Local France",
-    "title": "French cities stage new cleanup after protest clashes",
-    "url": "https://www.thelocal.fr/20261220/french-cities-stage-new-cleanup-after-protest-clashes",
-    "published": "2026-12-20T12:01:15Z",
-    "updated": "2026-12-20T12:01:16Z",
-    "gathered": "2026-12-20T14:01:40Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": null,
    "periods": []
@@ -613,7 +576,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "goodnews": []
  },
  {
@@ -623,6 +586,39 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Money for Washington's new ferries is hard to come by",
+    "b": "Tight budgets leave the state with funding for just three new hybrid-electric ferries, due from 2030, as aging boats near retirement.",
+    "date": "2026-12-21",
+    "publisher": "KUOW",
+    "title": "Money for Washington's badly needed ferries is hard to come by",
+    "url": "https://www.kuow.org/governing/2026-12-21/money-for-washingtons-badly-needed-ferries-is-hard-to-come-by",
+    "published": "2026-12-22T00:49:42Z",
+    "updated": "2026-12-22T00:49:42Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
+   {
+    "h": "Sound Transit digs 250-foot test shaft on Harbor Island",
+    "b": "Load testing in the deep shaft will help refine the bridge design for the West Seattle light rail extension.",
+    "date": "2026-12-21",
+    "publisher": "KUOW",
+    "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
+    "url": "https://www.kuow.org/transportation/2026-12-21/why-sound-transit-is-digging-a-250-foot-hole-on-seattles-harbor-island",
+    "published": "2026-12-21T23:53:53Z",
+    "updated": "2026-12-21T23:53:53Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
+   {
+    "h": "Sumas flood victims still recovering a year later",
+    "b": "A year after floods displaced thousands in Western Washington, Sumas homeowners race to elevate homes before the next flood.",
+    "date": "2026-12-21",
+    "publisher": "KUOW",
+    "title": "Western Washington flood victims still recovering 1 year later",
+    "url": "https://www.kuow.org/environment/2026-12-21/western-washington-flood-victims-still-recovering-one-year-later",
+    "published": "2026-12-21T23:20:36Z",
+    "updated": "2026-12-21T23:55:42Z",
+    "gathered": "2026-12-22T01:44:02Z"
+   },
    {
     "h": "Heavy snow snarls Christmas travel, cuts power in Northwest",
     "b": "The storm came down harder and faster than expected, WSDOT said; some roads remained closed.",
@@ -637,19 +633,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Partly Cloudy",
-    "wind": "WNW 3 mph",
-    "humidity": 73,
-    "obs": "21 Dec 11:53 AM PST"
+    "temp": 37,
+    "cond": "Overcast",
+    "wind": "SE 4 mph",
+    "humidity": 80,
+    "obs": "21 Dec 05:35 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 40,
-     "text": "Sunny, with a high near 40. Calm wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -665,8 +655,8 @@
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 32,
-     "text": "A 10 percent chance of rain after 4am.  Increasing clouds, with a low around 32. Light southeast wind."
+     "temp": 35,
+     "text": "A 10 percent chance of rain after 4am.  Increasing clouds, with a steady temperature around 35. Light southeast wind."
     },
     {
      "name": "Wednesday",
@@ -678,7 +668,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 40,
-     "text": "Rain.  Low around 40. Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Rain.  Low around 40. South southeast wind 9 to 16 mph, with gusts as high as 28 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 46,
+     "text": "Rain.  High near 46. Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     }
    ]
   },
@@ -694,7 +690,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-21T23:01:00Z",
+  "updatedAt": "2026-12-22T02:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
