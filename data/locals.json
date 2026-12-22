@@ -8,11 +8,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 43,
     "cond": "Fair",
-    "wind": "ENE 5 mph",
-    "humidity": 73,
-    "obs": "22 Dec 05:52 am EST"
+    "wind": "E 8 mph",
+    "humidity": 63,
+    "obs": "22 Dec 08:52 am EST"
    },
    "periods": [
     {
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,11 +78,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 38,
     "cond": "A Few Clouds",
-    "wind": "W 9 mph",
-    "humidity": 67,
-    "obs": "22 Dec 05:54 am EST"
+    "wind": "WNW 9 mph",
+    "humidity": 57,
+    "obs": "22 Dec 08:54 am EST"
    },
    "periods": [
     {
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -147,22 +147,49 @@
   },
   "local": [
    {
+    "h": "Kids in Chicago immigration court face tight deadlines",
+    "b": "Children face inexperienced judges and short deadlines, and since May fewer child asylum seekers in Chicago have had a lawyer than not.",
+    "date": "2026-12-22",
+    "publisher": "WBEZ",
+    "title": "Kids in Chicago immigration court face inexperienced judges and short deadlines that ignore Christmas",
+    "url": "https://www.wbez.org/immigration/2026/12/22/kids-in-chicago-immigration-court-face-inexperienced-judges-and-short-deadlines-that-ignore-christmas",
+    "published": "2026-12-22T11:35:00Z",
+    "updated": "2026-12-22T11:35:06Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
+   {
+    "h": "Chicago is losing its 50-year battle with flooding",
+    "b": "The McCook Reservoir, part of the Deep Tunnel system, filled an unprecedented 10 times this year after storms.",
+    "date": "2026-12-22",
+    "publisher": "WBEZ",
+    "title": "Chicago is losing its 50-year battle with flooding; some saw it coming",
+    "url": "https://www.wbez.org/wbez-investigations/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change",
+    "published": "2026-12-22T11:35:00Z",
+    "updated": "2026-12-22T11:35:13Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
+   {
+    "h": "Cook County advocates brace for Jan. 1 Medicaid changes",
+    "b": "Illinois delayed enforcing new work requirements, but advocates warn confusion could still cost some people their coverage.",
+    "date": "2026-12-22",
+    "publisher": "WBEZ",
+    "title": "Cook County health advocates ‘keeping our foot on the gas’ ahead of Jan. 1 changes to Medicaid",
+    "url": "https://www.wbez.org/health-medicine/2026/12/22/cook-county-health-advocates-jan-1-medicaid-changes",
+    "published": "2026-12-22T11:35:00Z",
+    "updated": "2026-12-22T11:35:16Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
+   {
     "h": "Charlie Trotter's to reopen in Lincoln Park on Jan. 9",
     "b": "Dylan Trotter is permanently reopening his late father's landmark Lincoln Park restaurant on Jan. 9.",
     "date": "2026-12-21",
-    "publisher": "WBEZ",
-    "title": "Charlie Trotter’s son to permanently reopen his father’s Lincoln Park restaurant in January",
     "url": "https://www.wbez.org/food-drink/2026/12/21/charlie-trotters-restaurant-reopening-lincoln-park",
-    "published": "2026-12-21T20:37:07Z",
-    "updated": "2026-12-21T20:37:07Z",
     "gathered": "2026-12-22T01:44:02Z"
    },
    {
     "h": "Chicago's partly appointed school board holds final meeting",
     "b": "Eight of 21 members ended their terms as the board moves to fully elected.",
     "date": "2026-12-21",
-    "publisher": "WBEZ",
-    "title": "As Chicago School Board becomes fully elected, some sign off on defiant note",
     "url": "https://www.wbez.org/wbez-news/2026/12/21/as-chicago-school-board-becomes-fully-elected-some-sign-off-on-defiant-note",
     "gathered": "2026-12-21T20:01:41Z"
    },
@@ -176,11 +203,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
+    "temp": 52,
     "cond": "Overcast",
-    "wind": "S 16 mph, gusts to 26 mph",
+    "wind": "S 17 mph, gusts to 30 mph",
     "humidity": 86,
-    "obs": "22 Dec 04:53 am CST"
+    "obs": "22 Dec 07:53 am CST"
    },
    "periods": [
     {
@@ -233,7 +260,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -246,27 +273,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 27,
-    "cond": "Mostly Cloudy",
-    "wind": "E 9 mph",
-    "humidity": 55,
-    "obs": "22 Dec 03:58 am MST"
+    "temp": 24,
+    "cond": "Light Snow Fog/Mist",
+    "wind": "NNE 9 mph",
+    "humidity": 84,
+    "obs": "22 Dec 05:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 32,
-     "text": "A 50 percent chance of snow.  Cloudy, with a steady temperature around 32. North northeast wind around 9 mph.  Total nighttime snow accumulation of less than a half inch possible."
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 34,
-     "text": "Snow likely, mainly before 11am.  Cloudy, with a high near 34. North northeast wind 6 to 8 mph.  Chance of precipitation is 60%. New snow accumulation of less than one inch possible."
+     "text": "Snow likely, mainly before 11am.  Cloudy, with a high near 34. North northeast wind 6 to 8 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of less than one inch possible."
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 14,
      "text": "A 50 percent chance of snow, mainly after 11pm.  Mostly cloudy, with a low around 14. North wind 7 to 11 mph, with gusts as high as 21 mph.  New snow accumulation of less than a half inch possible."
@@ -281,13 +302,19 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 13,
-     "text": "Partly cloudy, with a low around 13. West wind 8 to 10 mph, with gusts as high as 23 mph."
+     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 13. West wind 8 to 10 mph, with gusts as high as 23 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 44,
-     "text": "Sunny, with a high near 44."
+     "text": "Sunny, with a high near 44. West wind 8 to 11 mph, with gusts as high as 18 mph."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 26,
+     "text": "Partly cloudy, with a low around 26."
     }
    ]
   },
@@ -303,7 +330,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -314,6 +341,39 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "USC ordered to pay about $25M in rankings scandal",
+    "b": "A federal jury found USC used misleading U.S. News rankings to lure Rossier School of Education students, awarding damages to more than 2,000.",
+    "date": "2026-12-22",
+    "publisher": "LAist",
+    "title": "University of Southern California found liable in rankings scandal and ordered to pay around $25M",
+    "url": "https://laist.com/news/education/usc-rossier-school-us-news-world-report-rankings-liable-25m",
+    "published": "2026-12-22T13:00:00Z",
+    "updated": "2026-12-22T13:00:04Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
+   {
+    "h": "Long Beach braces for 8-foot tides through Christmas",
+    "b": "A cold storm and some of the year's highest tides threaten to push seawater into low-lying streets and beach paths.",
+    "date": "2026-12-22",
+    "publisher": "LAist",
+    "title": "Long Beach's coastal neighborhoods brace for 8-foot tides predicted through Christmas",
+    "url": "https://laist.com/news/climate-environment/long-beachs-coastal-neighborhoods-christmas-tides",
+    "published": "2026-12-22T13:00:00Z",
+    "updated": "2026-12-22T13:00:06Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
+   {
+    "h": "El Niño devastates Southern California kelp forests",
+    "b": "Kelp usually recovers after El Niño, but this year's damage may be irreversible.",
+    "date": "2026-12-22",
+    "publisher": "LAist",
+    "title": "Southern California kelp forests look like 'a bomb went off' because of El Niño",
+    "url": "https://laist.com/news/climate-environment/southern-california-kelp-forests-el-nino",
+    "published": "2026-12-22T13:00:00Z",
+    "updated": "2026-12-22T13:00:00Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
    {
     "h": "Mental health groups cut programs after Newsom measure",
     "b": "NAMI chapters across California face layoffs and program closures after the 2024 ballot measure changed how counties can use mental health funds.",
@@ -344,32 +404,25 @@
     "title": "How a California law to protect kids online turned into a First Amendment battle",
     "url": "https://laist.com/news/politics/how-a-california-law-to-protect-kids-online-turned-into-a-first-amendment-battle",
     "published": "2026-12-21T17:46:56Z",
-    "updated": "2026-12-21T17:46:56Z",
     "gathered": "2026-12-21T19:19:30Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 51,
-    "wind": "NW 5 mph",
-    "humidity": 46,
-    "obs": "22 Dec 02:55 AM PST"
+    "wind": "NNW 10 mph",
+    "humidity": 43,
+    "obs": "22 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 45,
-     "text": "Mostly clear, with a low around 45. North northwest wind around 15 mph, with gusts as high as 20 mph."
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 60,
      "text": "Sunny, with a high near 60. North northwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 39,
      "text": "Mostly clear, with a low around 39. North wind 5 to 15 mph."
@@ -390,7 +443,13 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 65,
-     "text": "Mostly sunny, with a high near 65."
+     "text": "Mostly sunny, with a high near 65. Calm wind becoming southwest around 5 mph in the afternoon."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 45,
+     "text": "Partly cloudy, with a low around 45."
     }
    ]
   },
@@ -406,7 +465,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -417,6 +476,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Measles outbreak tests NY officials with Amish communities",
+    "b": "A monthslong outbreak in upstate New York has left many unvaccinated residents immune through infection, health officials say.",
+    "date": "2026-12-22",
+    "publisher": "Gothamist",
+    "title": "Measles outbreak tests NY health officials’ sway with Amish and Mennonite communities",
+    "url": "https://gothamist.com/news/measles-outbreak-tests-ny-health-officials-sway-with-amish-and-mennonite-communities",
+    "published": "2026-12-22T13:01:01Z",
+    "gathered": "2026-12-22T14:01:53Z"
+   },
    {
     "h": "New Yorkers haggle for bargains on Christmas trees",
     "b": "Sidewalk sellers are seeing shoppers bargain hard, with one West Village couple talking a $225 tree down to $150.",
@@ -487,32 +556,22 @@
     "url": "https://gothamist.com/news/19-year-old-shot-and-killed-in-bronx-precinct-where-murders-have-doubled-this-year",
     "published": "2026-12-21T13:32:31Z",
     "gathered": "2026-12-21T14:01:37Z"
-   },
-   {
-    "h": "Tracker in a stolen Amazon package ends up in New Jersey",
-    "b": "A Gothamist reporter followed the stolen parcel's 18-month trip across the region.",
-    "date": "2026-12-21",
-    "publisher": "Gothamist",
-    "title": "We placed a tracker in a stolen Amazon package. 18 months later, it moved to Jersey.",
-    "url": "https://gothamist.com/news/we-placed-a-tracker-in-a-stolen-amazon-package-18-months-later-it-moved-to-jersey",
-    "published": "2026-12-21T11:00:58Z",
-    "gathered": "2026-12-21T11:01:35Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 39,
     "cond": "Fair",
-    "wind": "W 7 mph",
-    "humidity": 51,
-    "obs": "22 Dec 05:51 am EST"
+    "wind": "W 3 mph",
+    "humidity": 50,
+    "obs": "22 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 48,
-     "text": "Increasing clouds, with a high near 48. West wind 5 to 7 mph becoming light and variable."
+     "text": "Increasing clouds, with a high near 48. Light and variable wind becoming south around 6 mph in the afternoon."
     },
     {
      "name": "Tonight",
@@ -558,7 +617,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -609,7 +668,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "goodnews": []
  },
  {
@@ -623,8 +682,6 @@
     "h": "Surprise snow brings Seattle to a standstill",
     "b": "About 5 inches of snow slicked roads and led to hundreds of cancelled flights at Sea-Tac, where passengers were still stranded Monday.",
     "date": "2026-12-22",
-    "publisher": "Al Jazeera",
-    "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
     "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
     "gathered": "2026-12-22T11:01:47Z"
    },
@@ -632,33 +689,21 @@
     "h": "Judge orders release of woman arrested by ICE at Sea-Tac",
     "b": "A federal judge ordered the release of Sofia Larrondo Hernandez Mejia, held since she and her father were arrested on a Sea-Tac jet bridge last month.",
     "date": "2026-12-21",
-    "publisher": "KUOW",
-    "title": "Judge orders release of woman arrested by ICE at Sea-Tac airport",
     "url": "https://www.kuow.org/immigration/2026-12-21/judge-orders-release-of-woman-arrested-by-ice-at-sea-tac-airport",
-    "published": "2026-12-22T03:06:09Z",
-    "updated": "2026-12-22T03:06:09Z",
     "gathered": "2026-12-22T05:01:51Z"
    },
    {
     "h": "Money for Washington's new ferries is hard to come by",
     "b": "Tight budgets leave the state with funding for just three new hybrid-electric ferries, due from 2030, as aging boats near retirement.",
     "date": "2026-12-21",
-    "publisher": "KUOW",
-    "title": "Money for Washington's badly needed ferries is hard to come by",
     "url": "https://www.kuow.org/governing/2026-12-21/money-for-washingtons-badly-needed-ferries-is-hard-to-come-by",
-    "published": "2026-12-22T00:49:42Z",
-    "updated": "2026-12-22T00:49:42Z",
     "gathered": "2026-12-22T01:44:02Z"
    },
    {
     "h": "Sound Transit digs 250-foot test shaft on Harbor Island",
     "b": "Load testing in the deep shaft will help refine the bridge design for the West Seattle light rail extension.",
     "date": "2026-12-21",
-    "publisher": "KUOW",
-    "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
     "url": "https://www.kuow.org/transportation/2026-12-21/why-sound-transit-is-digging-a-250-foot-hole-on-seattles-harbor-island",
-    "published": "2026-12-21T23:53:53Z",
-    "updated": "2026-12-21T23:53:53Z",
     "gathered": "2026-12-22T01:44:02Z"
    },
    {
@@ -678,27 +723,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "Mostly Cloudy",
-    "wind": "SSE 4 mph",
-    "humidity": 92,
-    "obs": "22 Dec 02:53 AM PST"
+    "temp": 33,
+    "cond": "Mist",
+    "wind": "S 3 mph",
+    "humidity": 91,
+    "obs": "22 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 28,
-     "text": "Mostly clear, with a low around 28. Calm wind."
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 37,
-     "text": "Increasing clouds, with a high near 37. Calm wind."
+     "text": "Mostly sunny, with a high near 37. Calm wind."
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 34,
      "text": "A 10 percent chance of rain after 5am.  Increasing clouds, with a low around 34. Light southeast wind."
@@ -719,7 +758,13 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 47,
-     "text": "Rain.  High near 47. Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain.  High near 47. South wind 8 to 13 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 40,
+     "text": "Rain.  Low around 40. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -735,7 +780,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T14:01:00Z",
+  "updatedAt": "2026-12-22T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
