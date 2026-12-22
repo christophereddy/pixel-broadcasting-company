@@ -5,45 +5,68 @@
    "short": "ATL",
    "tz": "America/New_York"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Decatur advances Scott Boulevard and PATH link plans",
+    "b": "The city commission approved nearly $3.4 million in engineering contracts for two street safety projects, though construction is years away.",
+    "date": "2026-12-22",
+    "publisher": "WABE",
+    "title": "Decatur advances plans for Scott Boulevard, new PATH link",
+    "url": "https://www.wabe.org/decatur-advances-plans-for-scott-boulevard-new-path-link/",
+    "published": "2026-12-22T16:12:30Z",
+    "updated": "2026-12-22T16:12:34Z",
+    "gathered": "2026-12-22T17:04:49Z"
+   },
+   {
+    "h": "How Coca-Cola shaped the modern image of Santa",
+    "b": "The Atlanta company's ads, starting in 1931, helped fix the look of Santa with a white beard, rosy cheeks and a twinkle in his eye.",
+    "date": "2026-12-22",
+    "publisher": "WABE",
+    "title": "How Atlanta-based Coca-Cola helped develop the modern image of Santa Claus",
+    "url": "https://www.wabe.org/how-atlanta-based-coca-cola-helped-develop-the-modern-image-of-santa-claus/",
+    "published": "2026-12-22T15:05:23Z",
+    "updated": "2026-12-22T15:05:27Z",
+    "gathered": "2026-12-22T17:04:49Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Fair",
-    "wind": "E 8 mph",
-    "humidity": 63,
-    "obs": "22 Dec 08:52 am EST"
+    "temp": 57,
+    "cond": "A Few Clouds",
+    "wind": "ESE 8 mph",
+    "humidity": 42,
+    "obs": "22 Dec 11:52 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 62,
-     "text": "Increasing clouds, with a high near 62. Southeast wind 5 to 10 mph, with gusts as high as 20 mph."
+     "text": "Increasing clouds, with a high near 62. Southeast wind around 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 54,
-     "text": "Showers before 1am, then showers and possibly a thunderstorm between 1am and 4am, then showers likely after 4am.  Low around 54. East wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+     "text": "Showers, with thunderstorms also possible after 1am.  Low around 54. East wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 67,
-     "text": "Showers before 1pm, then showers and possibly a thunderstorm between 1pm and 2pm, then a chance of showers and thunderstorms after 2pm.  High near 67. Southeast wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+     "text": "Showers and possibly a thunderstorm.  High near 67. South wind 10 to 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Showers and possibly a thunderstorm.  Low around 41. South wind 10 to 15 mph becoming west after midnight. Winds could gust as high as 25 mph.  Chance of precipitation is 90%."
+     "text": "Showers and thunderstorms before 1am, then a slight chance of showers between 1am and 5am.  Low around 41. South wind around 10 mph becoming west after midnight. Winds could gust as high as 25 mph.  Chance of precipitation is 100%."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 48,
-     "text": "A 40 percent chance of showers after 1pm.  Mostly cloudy, with a high near 48. West wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "A 50 percent chance of showers, mainly after 1pm.  Mostly cloudy, with a high near 48. West wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Thursday Night",
@@ -65,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +101,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 38,
-    "cond": "A Few Clouds",
-    "wind": "WNW 9 mph",
-    "humidity": 57,
-    "obs": "22 Dec 08:54 am EST"
+    "temp": 42,
+    "cond": "Partly Cloudy",
+    "wind": "NNW 13 mph",
+    "humidity": 43,
+    "obs": "22 Dec 11:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 42,
-     "text": "Sunny, with a high near 42. Northwest wind 5 to 7 mph becoming calm  in the afternoon."
+     "text": "Sunny, with a high near 42. Northwest wind 5 to 7 mph becoming calm."
     },
     {
      "name": "Tonight",
@@ -135,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -203,11 +226,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
+    "temp": 54,
     "cond": "Overcast",
-    "wind": "S 17 mph, gusts to 30 mph",
-    "humidity": 86,
-    "obs": "22 Dec 07:53 am CST"
+    "wind": "S 16 mph, gusts to 30 mph",
+    "humidity": 77,
+    "obs": "22 Dec 10:53 am CST"
    },
    "periods": [
     {
@@ -260,7 +283,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -273,11 +296,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 24,
-    "cond": "Light Snow Fog/Mist",
-    "wind": "NNE 9 mph",
-    "humidity": 84,
-    "obs": "22 Dec 05:58 am MST"
+    "temp": 26,
+    "cond": "Light Snow",
+    "wind": "W 6 mph",
+    "humidity": 63,
+    "obs": "22 Dec 08:58 am MST"
    },
    "periods": [
     {
@@ -330,7 +353,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -409,10 +432,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
-    "wind": "NNW 10 mph",
-    "humidity": 43,
-    "obs": "22 Dec 05:55 AM PST"
+    "temp": 53,
+    "wind": "NNW 4 mph",
+    "humidity": 39,
+    "obs": "22 Dec 08:55 AM PST"
    },
    "periods": [
     {
@@ -465,7 +488,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -476,6 +499,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NYC travelers brace for another rainy holiday on the roads",
+    "b": "About 10.5 million people in New York and New Jersey are expected to travel through New Year's, most by car, as another rainstorm looms.",
+    "date": "2026-12-22",
+    "publisher": "Gothamist",
+    "title": "NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic",
+    "url": "https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic",
+    "published": "2026-12-22T16:02:09Z",
+    "gathered": "2026-12-22T17:04:49Z"
+   },
+   {
+    "h": "Vineland data center to pay NJ $2M over illegal generators",
+    "b": "The DataONE settlement requires removal of the gas generators, but lets them keep running until April.",
+    "date": "2026-12-22",
+    "publisher": "Gothamist",
+    "title": "Vineland data center to pay NJ $2M for illegal generators, but will run them until April",
+    "url": "https://gothamist.com/news/vineland-data-center-to-pay-nj-2m-for-illegal-generators-but-will-run-them-until-april",
+    "published": "2026-12-22T16:47:27Z",
+    "gathered": "2026-12-22T17:04:49Z"
+   },
    {
     "h": "Measles outbreak tests NY officials with Amish communities",
     "b": "A monthslong outbreak in upstate New York has left many unvaccinated residents immune through infection, health officials say.",
@@ -513,8 +556,7 @@
     "publisher": "Gothamist",
     "title": "NY to let Equinox, other high-end fitness clubs charge more than $300 a month",
     "url": "https://gothamist.com/news/ny-to-let-equinox-other-high-end-fitness-clubs-charge-more-than-300-a-month",
-    "published": "2026-12-21T20:30:00Z",
-    "updated": "2026-12-21T22:33:00Z",
+    "published": "2026-12-21T22:33:00Z",
     "gathered": "2026-12-22T01:44:02Z"
    },
    {
@@ -536,42 +578,22 @@
     "url": "https://gothamist.com/news/nyc-can-build-82k-new-homes-with-this-one-trick-council-says",
     "published": "2026-12-21T17:48:01Z",
     "gathered": "2026-12-21T19:19:30Z"
-   },
-   {
-    "h": "Queens man charged with kidnapping four boys in Rockaway",
-    "b": "Police say he forced the kids into a box truck and tried to hold them for ransom.",
-    "date": "2026-12-21",
-    "publisher": "Gothamist",
-    "title": "Queens man kidnapped 4 boys and tried to hold them for ransom in Rockaway, NYPD says",
-    "url": "https://gothamist.com/news/queens-man-kidnapped-4-boys-and-tried-to-hold-them-for-ransom-in-rockaway-nypd-says",
-    "published": "2026-12-21T18:08:56Z",
-    "gathered": "2026-12-21T19:19:30Z"
-   },
-   {
-    "h": "Teen shot dead in Bronx precinct where murders doubled",
-    "b": "Police say Rashean Ennis, 19, was killed at Richman Plaza; they are seeking three suspects.",
-    "date": "2026-12-21",
-    "publisher": "Gothamist",
-    "title": "19-year-old shot and killed in Bronx precinct where murders have doubled this year",
-    "url": "https://gothamist.com/news/19-year-old-shot-and-killed-in-bronx-precinct-where-murders-have-doubled-this-year",
-    "published": "2026-12-21T13:32:31Z",
-    "gathered": "2026-12-21T14:01:37Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 44,
     "cond": "Fair",
     "wind": "W 3 mph",
-    "humidity": 50,
-    "obs": "22 Dec 08:51 am EST"
+    "humidity": 43,
+    "obs": "22 Dec 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 48,
-     "text": "Increasing clouds, with a high near 48. Light and variable wind becoming south around 6 mph in the afternoon."
+     "text": "Increasing clouds, with a high near 48. Light and variable wind becoming south around 6 mph."
     },
     {
      "name": "Tonight",
@@ -617,7 +639,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -629,6 +651,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Map shows the biggest climate risks across France",
+    "b": "A new government portal shows each area's greatest climate threats, from extreme heat to drought, floods and rising seas.",
+    "date": "2026-12-22",
+    "publisher": "The Local France",
+    "title": "MAPS: What are the biggest climate change risks for your part of France?",
+    "url": "https://www.thelocal.fr/20261222/maps-what-are-the-biggest-climate-change-risks-for-your-part-of-france",
+    "published": "2026-12-22T15:48:55Z",
+    "updated": "2026-12-22T15:48:55Z",
+    "gathered": "2026-12-22T17:04:49Z"
+   },
    {
     "h": "Paris to double tax on vacant homes from January 2027",
     "b": "Owners who leave Paris homes empty face much higher tax bills next year as the city pushes to ease its housing shortage.",
@@ -668,7 +701,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "goodnews": []
  },
  {
@@ -723,18 +756,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
+    "temp": 34,
     "cond": "Mist",
-    "wind": "S 3 mph",
-    "humidity": 91,
-    "obs": "22 Dec 05:53 AM PST"
+    "wind": "SSE 5 mph",
+    "humidity": 92,
+    "obs": "22 Dec 08:53 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 37,
-     "text": "Mostly sunny, with a high near 37. Calm wind."
+     "text": "Partly sunny, with a high near 37. Calm wind."
     },
     {
      "name": "Tonight",
@@ -780,7 +813,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-22T17:01:00Z",
+  "updatedAt": "2026-12-22T20:03:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
