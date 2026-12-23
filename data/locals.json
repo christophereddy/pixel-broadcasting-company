@@ -43,26 +43,20 @@
   "weather": {
    "now": {
     "temp": 57,
-    "cond": "Rain Fog/Mist",
-    "wind": "ESE 9 mph, gusts to 22 mph",
+    "cond": "Light Rain Fog/Mist",
+    "wind": "ESE 10 mph",
     "humidity": 100,
-    "obs": "23 Dec 04:52 am EST"
+    "obs": "23 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 53,
-     "text": "Showers likely and possibly a thunderstorm.  Cloudy, with a low around 53. Southeast wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 67,
      "text": "Showers and possibly a thunderstorm, mainly before noon, then a chance of showers and thunderstorms after noon.  High near 67. Southeast wind around 10 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 40,
      "text": "Showers and possibly a thunderstorm before 3am, then a slight chance of showers between 3am and 4am.  Low around 40. South wind around 10 mph becoming west after midnight. Winds could gust as high as 20 mph.  Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
@@ -71,7 +65,7 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 46,
-     "text": "A chance of rain showers before 5pm, then a chance of rain and snow showers.  Cloudy, with a high near 46. West wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%."
+     "text": "A chance of rain showers before 5pm, then a chance of rain and snow showers.  Cloudy, with a temperature falling to around 39 by 3pm. West wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected."
     },
     {
      "name": "Thursday Night",
@@ -83,7 +77,13 @@
      "name": "Christmas Day",
      "kind": "high",
      "temp": 44,
-     "text": "Sunny, with a high near 44."
+     "text": "Sunny, with a high near 44. West wind around 10 mph, with gusts as high as 20 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 29,
+     "text": "Mostly clear, with a low around 29."
     }
    ]
   },
@@ -99,7 +99,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -112,11 +112,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Mostly Cloudy",
-    "wind": "S 5 mph",
+    "temp": 39,
+    "cond": "Overcast",
+    "wind": "SSE 8 mph",
     "humidity": 76,
-    "obs": "23 Dec 04:54 am EST"
+    "obs": "23 Dec 05:54 am EST"
    },
    "periods": [
     {
@@ -169,7 +169,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -181,14 +181,21 @@
   },
   "local": [
    {
+    "h": "Meet the Chicagoan who popularized Krampus in America",
+    "b": "Comics publisher Monte Beauchamp ran images of the Christmas demon in his magazine Blab! and later wrote a book that helped the craze snowball.",
+    "date": "2026-12-23",
+    "publisher": "WBEZ",
+    "title": "Meet the Chicagoan who popularized Krampus in America",
+    "url": "https://www.wbez.org/curious-city/2026/12/23/meet-the-chicagoan-who-popularized-krampus-in-america",
+    "published": "2026-12-23T11:00:00Z",
+    "updated": "2026-12-23T11:00:01Z",
+    "gathered": "2026-12-23T11:02:18Z"
+   },
+   {
     "h": "Prairie Grass Cafe to close after 22 years in Northbrook",
     "b": "Chefs Sarah Stegner and George Bumbaris are closing their influential suburban fine-dining restaurant.",
     "date": "2026-12-22",
-    "publisher": "WBEZ",
-    "title": "Prairie Grass Cafe to close after 22 years, marking end of era of suburban fine dining",
     "url": "https://www.wbez.org/food-drink/2026/12/22/prairie-grass-cafe-closes-northbrook-fine-dining-sarah-stegner-george-bumbaris",
-    "published": "2026-12-22T19:24:04Z",
-    "updated": "2026-12-22T19:24:04Z",
     "gathered": "2026-12-22T22:18:00Z"
    },
    {
@@ -222,18 +229,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
+    "temp": 51,
     "cond": "Overcast",
-    "wind": "S 8 mph",
-    "humidity": 75,
-    "obs": "23 Dec 03:53 am CST"
+    "wind": "S 16 mph, gusts to 24 mph",
+    "humidity": 80,
+    "obs": "23 Dec 04:53 am CST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 50,
-     "text": "Showers likely, mainly after 5am.  Cloudy, with a low around 50. Breezy, with a south southeast wind 15 to 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Showers likely.  Cloudy, with a low around 50. Breezy, with a south southeast wind around 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Wednesday",
@@ -279,7 +286,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -292,18 +299,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 16,
+    "temp": 15,
     "cond": "Overcast",
-    "wind": "N 13 mph",
-    "humidity": 56,
-    "obs": "23 Dec 02:58 am MST"
+    "wind": "N 6 mph",
+    "humidity": 62,
+    "obs": "23 Dec 03:58 am MST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 15,
-     "text": "A 30 percent chance of snow showers.  Mostly cloudy, with a low around 15. North wind around 8 mph.  Total nighttime snow accumulation of less than a half inch possible."
+     "text": "A 30 percent chance of snow showers.  Mostly cloudy, with a low around 15. North wind around 7 mph.  Total nighttime snow accumulation of less than a half inch possible."
     },
     {
      "name": "Wednesday",
@@ -349,7 +356,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -417,10 +424,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "wind": "NNW 3 mph",
-    "humidity": 49,
-    "obs": "23 Dec 02:25 AM PST"
+    "temp": 41,
+    "wind": "NNW 4 mph",
+    "humidity": 54,
+    "obs": "23 Dec 02:55 AM PST"
    },
    "periods": [
     {
@@ -473,7 +480,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -484,6 +491,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NYC bill aims to keep pets out of crowded shelters",
+    "b": "A Council bill would study why owners give up animals, especially older New Yorkers, and connect them with help to keep their pets.",
+    "date": "2026-12-23",
+    "publisher": "Gothamist",
+    "title": "NYC bill aims to help pet owners keep their animals out of shelters",
+    "url": "https://gothamist.com/news/nyc-bill-aims-to-help-pet-owners-keep-their-animals-out-of-shelters",
+    "published": "2026-12-23T11:00:57Z",
+    "gathered": "2026-12-23T11:02:18Z"
+   },
    {
     "h": "Bronx man faces federal hate crime charges in subway attack",
     "b": "Prosecutors say Mark Davis yelled homophobic slurs and punched a queer man on a Manhattan train in August.",
@@ -553,25 +570,15 @@
     "url": "https://gothamist.com/news/measles-outbreak-tests-ny-health-officials-sway-with-amish-and-mennonite-communities",
     "published": "2026-12-22T13:01:01Z",
     "gathered": "2026-12-22T14:01:53Z"
-   },
-   {
-    "h": "New Yorkers haggle for bargains on Christmas trees",
-    "b": "Sidewalk sellers are seeing shoppers bargain hard, with one West Village couple talking a $225 tree down to $150.",
-    "date": "2026-12-22",
-    "publisher": "Gothamist",
-    "title": "One thing’s fir-sure: New Yorkers are hunting for bargains on their Christmas trees",
-    "url": "https://gothamist.com/news/one-things-fir-sure-new-yorkers-are-hunting-for-bargains-on-their-christmas-trees",
-    "published": "2026-12-22T17:02:00Z",
-    "gathered": "2026-12-22T11:01:47Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Light Rain",
-    "wind": "ESE 5 mph",
-    "humidity": 73,
-    "obs": "23 Dec 04:51 am EST"
+    "temp": 45,
+    "cond": "Overcast",
+    "wind": "ENE 6 mph",
+    "humidity": 80,
+    "obs": "23 Dec 05:51 am EST"
    },
    "periods": [
     {
@@ -624,7 +631,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -695,7 +702,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "goodnews": []
  },
  {
@@ -724,9 +731,9 @@
    "now": {
     "temp": 37,
     "cond": "Overcast",
-    "wind": "SSE 4 mph",
-    "humidity": 86,
-    "obs": "23 Dec 02:15 AM PST"
+    "wind": "SSE 3 mph",
+    "humidity": 85,
+    "obs": "23 Dec 02:53 AM PST"
    },
    "periods": [
     {
@@ -779,7 +786,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T11:02:00Z",
+  "updatedAt": "2026-12-23T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
