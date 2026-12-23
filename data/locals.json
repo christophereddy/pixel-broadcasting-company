@@ -42,18 +42,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 57,
+    "temp": 59,
     "cond": "Light Rain Fog/Mist",
-    "wind": "ESE 10 mph",
-    "humidity": 100,
-    "obs": "23 Dec 05:52 am EST"
+    "wind": "SSE 7 mph",
+    "humidity": 96,
+    "obs": "23 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 67,
-     "text": "Showers and possibly a thunderstorm, mainly before noon, then a chance of showers and thunderstorms after noon.  High near 67. Southeast wind around 10 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
+     "text": "Showers and possibly a thunderstorm, mainly before noon, then a chance of showers and thunderstorms after noon.  High near 67. Southeast wind around 10 mph, with gusts as high as 25 mph.  Chance of precipitation is 80%. New rainfall amounts between three quarters and one inch possible."
     },
     {
      "name": "Tonight",
@@ -99,7 +99,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -112,18 +112,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 42,
     "cond": "Overcast",
-    "wind": "SSE 8 mph",
+    "wind": "SE 9 mph",
     "humidity": 76,
-    "obs": "23 Dec 05:54 am EST"
+    "obs": "23 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 56,
-     "text": "Partly sunny, with a high near 56. Southeast wind 5 to 8 mph."
+     "text": "Mostly cloudy, with a high near 56. South wind 6 to 8 mph."
     },
     {
      "name": "Tonight",
@@ -169,7 +169,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -180,6 +180,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Perkins & Will gives 65 years of designs to Art Institute",
+    "b": "Records of 2,000 projects, including Chase Tower, go to the museum for researchers and the public.",
+    "date": "2026-12-23",
+    "publisher": "WBEZ",
+    "title": "Perkins & Will donates 65 years of design history to the Art Institute of Chicago",
+    "url": "https://www.wbez.org/architecture/2026/12/23/perkins-will-donates-65-years-design-history-art-institute-chicago",
+    "published": "2026-12-23T12:01:00Z",
+    "updated": "2026-12-23T12:01:00Z",
+    "gathered": "2026-12-23T14:01:59Z"
+   },
    {
     "h": "Meet the Chicagoan who popularized Krampus in America",
     "b": "Comics publisher Monte Beauchamp ran images of the Christmas demon in his magazine Blab! and later wrote a book that helped the craze snowball.",
@@ -229,27 +240,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
+    "temp": 50,
     "cond": "Overcast",
-    "wind": "S 16 mph, gusts to 24 mph",
-    "humidity": 80,
-    "obs": "23 Dec 04:53 am CST"
+    "wind": "SSE 10 mph, gusts to 24 mph",
+    "humidity": 93,
+    "obs": "23 Dec 07:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 50,
-     "text": "Showers likely.  Cloudy, with a low around 50. Breezy, with a south southeast wind around 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
-     "temp": 57,
-     "text": "Showers, with thunderstorms also possible after 3pm.  High near 57. Breezy, with a south southeast wind 20 to 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+     "temp": 58,
+     "text": "Showers, with thunderstorms also possible after 3pm.  High near 58. Breezy, with a south southeast wind 20 to 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 25,
      "text": "Rain showers likely before 11pm, then scattered snow showers.  Cloudy, with a low around 25. Breezy, with a west southwest wind 20 to 25 mph, with gusts as high as 40 mph.  Chance of precipitation is 70%. New snow accumulation of less than a half inch possible."
@@ -270,7 +275,13 @@
      "name": "Christmas Day",
      "kind": "high",
      "temp": 37,
-     "text": "Sunny, with a high near 37."
+     "text": "Sunny, with a high near 37. Breezy, with a west southwest wind 15 to 20 mph, with gusts as high as 30 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 34,
+     "text": "Mostly cloudy, with a low around 34."
     }
    ]
   },
@@ -286,7 +297,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -299,27 +310,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 15,
-    "cond": "Overcast",
-    "wind": "N 6 mph",
-    "humidity": 62,
-    "obs": "23 Dec 03:58 am MST"
+    "temp": 13,
+    "cond": "Partly Cloudy",
+    "wind": "Calm",
+    "humidity": 76,
+    "obs": "23 Dec 05:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 15,
-     "text": "A 30 percent chance of snow showers.  Mostly cloudy, with a low around 15. North wind around 7 mph.  Total nighttime snow accumulation of less than a half inch possible."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 26,
-     "text": "Mostly cloudy, with a high near 26. Light and variable wind becoming north northwest 6 to 11 mph in the afternoon. Winds could gust as high as 24 mph."
+     "text": "Mostly cloudy, with a high near 26. Light north northeast wind becoming north northwest 6 to 11 mph in the afternoon. Winds could gust as high as 24 mph."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 10,
      "text": "Mostly cloudy during the early evening, then becoming clear, with a low around 10. Southwest wind 6 to 9 mph, with gusts as high as 18 mph."
@@ -340,7 +345,13 @@
      "name": "Christmas Day",
      "kind": "high",
      "temp": 52,
-     "text": "Mostly sunny, with a high near 52."
+     "text": "Mostly sunny, with a high near 52. Southwest wind 5 to 8 mph becoming light and variable. Winds could gust as high as 15 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 26,
+     "text": "Partly cloudy, with a low around 26."
     }
    ]
   },
@@ -356,7 +367,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -367,6 +378,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "New loan program aims to help Altadena fire survivors",
+    "b": "Eaton Fire survivors can apply for zero-interest $100,000 loans for temporary housing as savings dwindle and rebuilding drags on.",
+    "date": "2026-12-23",
+    "publisher": "LAist",
+    "title": "New loan program aims to help Altadena fire survivors as temporary housing funds dry out",
+    "url": "https://laist.com/news/climate-environment/loan-program-altadena-fire-survivors",
+    "published": "2026-12-23T13:00:00Z",
+    "updated": "2026-12-23T13:00:05Z",
+    "gathered": "2026-12-23T14:01:59Z"
+   },
    {
     "h": "Man badly hurt in San Onofre bluff collapse",
     "b": "A 29-year-old suffered a severe spinal injury when an embankment collapsed on him at San Onofre State Beach, a sign of El Niño's toll on the coast.",
@@ -382,11 +404,7 @@
     "h": "Human composting comes to California on Jan. 1",
     "b": "A new law lets Californians choose to have their remains turned into soil.",
     "date": "2026-12-22",
-    "publisher": "LAist",
-    "title": "Pushing up daisies, literally: Human composting is coming to California on Jan. 1",
     "url": "https://laist.com/news/climate-environment/human-composting-is-coming-to-california-jan-1",
-    "published": "2026-12-22T19:00:00Z",
-    "updated": "2026-12-22T19:00:01Z",
     "gathered": "2026-12-22T22:18:00Z"
    },
    {
@@ -414,36 +432,26 @@
     "h": "El Niño devastates Southern California kelp forests",
     "b": "Kelp usually recovers after El Niño, but this year's damage may be irreversible.",
     "date": "2026-12-22",
-    "publisher": "LAist",
-    "title": "Southern California kelp forests look like 'a bomb went off' because of El Niño",
     "url": "https://laist.com/news/climate-environment/southern-california-kelp-forests-el-nino",
-    "published": "2026-12-22T13:00:00Z",
-    "updated": "2026-12-22T19:20:14Z",
     "gathered": "2026-12-22T14:01:53Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 41,
-    "wind": "NNW 4 mph",
-    "humidity": 54,
-    "obs": "23 Dec 02:55 AM PST"
+    "temp": 38,
+    "wind": "N 2 mph",
+    "humidity": 62,
+    "obs": "23 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 39,
-     "text": "Clear, with a low around 39. North wind around 5 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 62,
      "text": "Sunny, with a high near 62. North northeast wind around 5 mph becoming west southwest in the afternoon."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 42,
      "text": "Increasing clouds, with a low around 42. North northeast wind around 5 mph."
@@ -464,7 +472,13 @@
      "name": "Christmas Day",
      "kind": "high",
      "temp": 66,
-     "text": "Mostly sunny, with a high near 66."
+     "text": "Mostly sunny, with a high near 66. Calm wind becoming west southwest around 5 mph."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 47,
+     "text": "Mostly clear, with a low around 47."
     }
    ]
   },
@@ -480,7 +494,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -491,6 +505,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Body of missing Brooklyn clubgoer found in Newtown Creek",
+    "b": "Keith Nakanishi, 35, was last seen leaving Pacha New York in East Williamsburg; his club confirmed his death.",
+    "date": "2026-12-23",
+    "publisher": "Gothamist",
+    "title": "Brooklyn club confirms missing man is dead after NYPD finds body in Newtown Creek",
+    "url": "https://gothamist.com/news/body-found-in-newtown-creek-where-brooklyn-club-goer-went-missing",
+    "published": "2026-12-23T13:51:39Z",
+    "gathered": "2026-12-23T14:01:59Z"
+   },
+   {
+    "h": "Teen dies after subway surfing on Brooklyn J train",
+    "b": "A 15-year-old fell from the top of a J train and was found on the tracks at Marcy Avenue, police said.",
+    "date": "2026-12-23",
+    "publisher": "Gothamist",
+    "title": "Teen dead after subway surfing on Brooklyn J train, police said",
+    "url": "https://gothamist.com/news/teen-dead-after-subway-surfing-on-brooklyn-j-train-police-said",
+    "published": "2026-12-23T13:02:00Z",
+    "gathered": "2026-12-23T14:01:59Z"
+   },
    {
     "h": "NYC bill aims to keep pets out of crowded shelters",
     "b": "A Council bill would study why owners give up animals, especially older New Yorkers, and connect them with help to keep their pets.",
@@ -550,42 +584,22 @@
     "url": "https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic",
     "published": "2026-12-22T20:16:00Z",
     "gathered": "2026-12-22T17:04:49Z"
-   },
-   {
-    "h": "Vineland data center to pay NJ $2M over illegal generators",
-    "b": "The DataONE settlement requires removal of the gas generators, but lets them keep running until April.",
-    "date": "2026-12-22",
-    "publisher": "Gothamist",
-    "title": "Vineland data center to pay NJ $2M for illegal generators, but will run them until April",
-    "url": "https://gothamist.com/news/vineland-data-center-to-pay-nj-2m-for-illegal-generators-but-will-run-them-until-april",
-    "published": "2026-12-22T16:47:27Z",
-    "gathered": "2026-12-22T17:04:49Z"
-   },
-   {
-    "h": "Measles outbreak tests NY officials with Amish communities",
-    "b": "A monthslong outbreak in upstate New York has left many unvaccinated residents immune through infection, health officials say.",
-    "date": "2026-12-22",
-    "publisher": "Gothamist",
-    "title": "Measles outbreak tests NY health officials’ sway with Amish and Mennonite communities",
-    "url": "https://gothamist.com/news/measles-outbreak-tests-ny-health-officials-sway-with-amish-and-mennonite-communities",
-    "published": "2026-12-22T13:01:01Z",
-    "gathered": "2026-12-22T14:01:53Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Overcast",
-    "wind": "ENE 6 mph",
+    "temp": 50,
+    "cond": "Mostly Cloudy",
+    "wind": "ENE 5 mph",
     "humidity": 80,
-    "obs": "23 Dec 05:51 am EST"
+    "obs": "23 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 60,
-     "text": "Mostly cloudy, with a high near 60. Breezy, with a northeast wind 8 to 13 mph becoming southeast 15 to 20 mph in the afternoon."
+     "text": "Mostly cloudy, with a high near 60. Breezy, with an east wind 11 to 20 mph becoming southeast in the afternoon."
     },
     {
      "name": "Tonight",
@@ -631,7 +645,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -647,42 +661,28 @@
     "h": "French teacher to stand trial over forged gold medal",
     "b": "Florent Montaclair is accused of fabricating a philology award and a doctorate from a fictitious US university.",
     "date": "2026-12-23",
-    "publisher": "The Local France",
-    "title": "French teacher faces trial accused of medal fraud",
     "url": "https://www.thelocal.fr/20261223/french-teacher-faces-trial-accused-of-medal-fraud",
-    "published": "2026-12-23T07:37:28Z",
-    "updated": "2026-12-23T07:37:28Z",
     "gathered": "2026-12-23T10:40:35Z"
    },
    {
     "h": "Map shows the biggest climate risks across France",
     "b": "A new government portal shows each area's greatest climate threats, from extreme heat to drought, floods and rising seas.",
     "date": "2026-12-22",
-    "publisher": "The Local France",
-    "title": "MAPS: What are the biggest climate change risks for your part of France?",
     "url": "https://www.thelocal.fr/20261222/maps-what-are-the-biggest-climate-change-risks-for-your-part-of-france",
-    "published": "2026-12-22T15:48:55Z",
-    "updated": "2026-12-22T15:48:55Z",
     "gathered": "2026-12-22T17:04:49Z"
    },
    {
     "h": "Paris to double tax on vacant homes from January 2027",
     "b": "Owners who leave Paris homes empty face much higher tax bills next year as the city pushes to ease its housing shortage.",
     "date": "2026-12-22",
-    "publisher": "The Local France",
-    "title": "Paris to double tax on vacant homes from January 2027",
     "url": "https://www.thelocal.fr/20261222/paris-to-double-tax-on-vacant-homes-from-january-2027",
-    "published": "2026-12-22T09:19:04Z",
     "gathered": "2026-12-22T11:01:47Z"
    },
    {
     "h": "Traffic warnings issued for France's Christmas holidays",
     "b": "Bison Futé expects heavy traffic across France as families travel and schools break for the holidays.",
     "date": "2026-12-22",
-    "publisher": "The Local France",
-    "title": "Traffic warnings in France for Christmas holidays",
     "url": "https://www.thelocal.fr/20261222/traffic-warnings-in-france-for-christmas-holidays",
-    "published": "2026-12-22T09:24:51Z",
     "gathered": "2026-12-22T11:01:47Z"
    }
   ],
@@ -702,7 +702,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "goodnews": []
  },
  {
@@ -731,25 +731,19 @@
    "now": {
     "temp": 37,
     "cond": "Overcast",
-    "wind": "SSE 3 mph",
-    "humidity": 85,
-    "obs": "23 Dec 02:53 AM PST"
+    "wind": "SE 4 mph",
+    "humidity": 81,
+    "obs": "23 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 38,
-     "text": "A 20 percent chance of rain.  Cloudy, with a steady temperature around 38. Light southeast wind."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
      "text": "Rain likely, mainly after 3pm.  Cloudy, with a high near 44. South wind 3 to 7 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 42,
      "text": "Rain.  Temperature rising to around 45 by 4am. South southeast wind 13 to 16 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
@@ -770,7 +764,13 @@
      "name": "Christmas Day",
      "kind": "high",
      "temp": 47,
-     "text": "Rain.  High near 47. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain.  High near 47. South wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 40,
+     "text": "A 30 percent chance of rain after 4am.  Mostly cloudy, with a low around 40."
     }
    ]
   },
@@ -786,7 +786,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-23T14:01:00Z",
+  "updatedAt": "2026-12-23T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
