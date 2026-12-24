@@ -8,27 +8,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 56,
-    "cond": "Mostly Cloudy",
-    "wind": "W 18 mph, gusts to 30 mph",
-    "humidity": 87,
-    "obs": "24 Dec 02:52 am EST"
+    "temp": 51,
+    "cond": "Overcast",
+    "wind": "NW 9 mph",
+    "humidity": 83,
+    "obs": "24 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 41,
-     "text": "A 20 percent chance of showers after 4am.  Cloudy, with a low around 41. West wind around 10 mph, with gusts as high as 20 mph."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 45,
      "text": "Mostly cloudy, with a temperature falling to around 39 by 3pm. West wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 27,
      "text": "Mostly clear, with a low around 27. West wind around 10 mph, with gusts as high as 20 mph."
@@ -49,7 +43,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 52,
-     "text": "Mostly sunny, with a high near 52."
+     "text": "Mostly sunny, with a high near 52. Calm wind becoming south around 5 mph in the afternoon."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 33,
+     "text": "A 20 percent chance of showers after 1am.  Partly cloudy, with a low around 33."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -79,26 +79,20 @@
   "weather": {
    "now": {
     "temp": 52,
-    "cond": "Mostly Cloudy",
-    "wind": "SE 10 mph",
-    "humidity": 89,
-    "obs": "24 Dec 02:54 am EST"
+    "cond": "Overcast",
+    "wind": "ESE 16 mph",
+    "humidity": 93,
+    "obs": "24 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 51,
-     "text": "A chance of rain, mainly after 5am.  Cloudy, with a steady temperature around 51. Southeast wind around 11 mph, with gusts as high as 25 mph.  Chance of precipitation is 30%."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 65,
-     "text": "Rain, mainly after 9am.  High near 65. Windy, with a southeast wind 18 to 26 mph, with gusts as high as 48 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Rain, mainly after 9am.  High near 65. Windy, with a southeast wind 13 to 18 mph increasing to 21 to 26 mph in the afternoon. Winds could gust as high as 48 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 43,
      "text": "Rain and possibly a thunderstorm.  Low around 43. Breezy, with a south wind 16 to 25 mph, with gusts as high as 44 mph.  Chance of precipitation is 100%. New precipitation amounts between 2 and 3 inches possible."
@@ -107,7 +101,7 @@
      "name": "Christmas Day",
      "kind": "high",
      "temp": 50,
-     "text": "Rain, mainly before noon.  Patchy fog before 11am. High near 50. West wind 8 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Rain, mainly before noon.  Patchy fog before 11am. Temperature falling to around 38 by 5pm. West wind 8 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Friday Night",
@@ -120,6 +114,12 @@
      "kind": "high",
      "temp": 44,
      "text": "Sunny, with a high near 44. Southwest wind 8 to 11 mph."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 34,
+     "text": "Partly cloudy, with a low around 34. Southwest wind 3 to 8 mph."
     }
    ]
   },
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -146,6 +146,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Duckworth takes charge as Illinois' senior senator",
+    "b": "With Dick Durbin retiring, Tammy Duckworth says she's ready to step up despite fears Illinois may lose some clout.",
+    "date": "2026-12-24",
+    "publisher": "WBEZ",
+    "title": "Duckworth takes charge as senior senator of Illinois — ‘You step up and you meet the challenge’",
+    "url": "https://www.wbez.org/government-politics/2026/12/24/tammy-duckworth-senior-us-senator-illinois-dick-durbin-retirement",
+    "published": "2026-12-24T11:35:00Z",
+    "updated": "2026-12-24T11:35:00Z",
+    "gathered": "2026-12-24T11:49:48Z"
+   },
    {
     "h": "Chicago plunges into a deep freeze for Christmas Eve",
     "b": "After a record 58 degrees Tuesday, Thursday's high of 27 and gusts to 40 mph could push wind chills to zero.",
@@ -183,30 +194,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 26,
-    "cond": "Light Snow and Breezy",
-    "wind": "WSW 23 mph, gusts to 35 mph",
-    "humidity": 69,
-    "obs": "24 Dec 01:53 am CST"
+    "temp": 23,
+    "cond": "Light Snow Fog/Mist and Breezy",
+    "wind": "WSW 24 mph, gusts to 39 mph",
+    "humidity": 68,
+    "obs": "24 Dec 04:53 am CST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 24,
-     "text": "Scattered snow showers.  Cloudy, with a low around 24. Windy, with a west southwest wind around 30 mph, with gusts as high as 40 mph.  Chance of precipitation is 50%."
+     "text": "Scattered snow showers.  Cloudy, with a low around 24. Windy, with a west southwest wind around 30 mph, with gusts as high as 40 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 28,
-     "text": "Scattered snow showers.  Mostly cloudy, with a high near 28. Windy, with a west southwest wind 25 to 30 mph, with gusts as high as 40 mph.  Chance of precipitation is 40%."
+     "temp": 27,
+     "text": "Scattered snow showers, mainly before 3pm.  Mostly cloudy, with a high near 27. Windy, with a west southwest wind 25 to 30 mph, with gusts as high as 40 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 22,
-     "text": "Isolated snow showers before 10pm.  Mostly cloudy, with a low around 22. Breezy, with a west southwest wind 20 to 25 mph, with gusts as high as 30 mph.  Chance of precipitation is 20%."
+     "text": "Isolated snow showers before 9pm.  Mostly cloudy, with a low around 22. Breezy, with a west southwest wind 20 to 25 mph, with gusts as high as 30 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Christmas Day",
@@ -240,7 +251,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -253,36 +264,30 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 12,
+    "temp": 9,
     "cond": "Fair",
-    "wind": "SW 7 mph",
-    "humidity": 39,
-    "obs": "23 Dec 23:58 pm MST"
+    "wind": "S 7 mph",
+    "humidity": 48,
+    "obs": "24 Dec 03:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 12,
-     "text": "Mostly clear, with a low around 12. West southwest wind around 8 mph."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
-     "text": "Sunny, with a high near 44. Breezy, with a southwest wind 7 to 15 mph becoming west northwest in the afternoon. Winds could gust as high as 25 mph."
+     "text": "Sunny, with a high near 44. Breezy, with a west wind 7 to 12 mph increasing to 15 to 20 mph in the afternoon. Winds could gust as high as 25 mph."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 26,
-     "text": "Increasing clouds, with a low around 26. South wind around 8 mph."
+     "text": "Increasing clouds, with a low around 26. West southwest wind 8 to 13 mph."
     },
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 54,
-     "text": "Partly sunny, with a high near 54. South southwest wind 5 to 9 mph becoming light and variable  in the afternoon. Winds could gust as high as 16 mph."
+     "text": "Partly sunny, with a high near 54. Southwest wind 5 to 8 mph becoming calm  in the afternoon. Winds could gust as high as 16 mph."
     },
     {
      "name": "Friday Night",
@@ -294,7 +299,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 49,
-     "text": "Sunny, with a high near 49."
+     "text": "Sunny, with a high near 49. West southwest wind 5 to 7 mph, with gusts as high as 16 mph."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 24,
+     "text": "Mostly clear, with a low around 24."
     }
    ]
   },
@@ -310,7 +321,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -400,17 +411,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "wind": "NNW 2 mph",
-    "humidity": 56,
-    "obs": "23 Dec 11:55 PM PST"
+    "temp": 46,
+    "wind": "NNW 5 mph",
+    "humidity": 36,
+    "obs": "24 Dec 03:40 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 41,
-     "text": "Mostly clear, with a low around 41. North northeast wind around 5 mph."
+     "text": "Partly cloudy, with a low around 41. North northeast wind around 5 mph."
     },
     {
      "name": "Thursday",
@@ -456,7 +467,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -467,6 +478,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "How investigators traced a parking meter QR code scam",
+    "b": "Investigators say a trail of online clues led to a man accused of putting fake QR codes on Manhattan parking meters.",
+    "date": "2026-12-24",
+    "publisher": "Gothamist",
+    "title": "How NYC investigators traced a parking meter QR code scam to a suspect",
+    "url": "https://gothamist.com/news/how-nyc-investigators-traced-a-parking-meter-qr-code-scam-to-a-suspect",
+    "published": "2026-12-24T11:00:57Z",
+    "gathered": "2026-12-24T11:49:48Z"
+   },
    {
     "h": "Hochul seeks criminal probe of Queens hospital",
     "b": "Investigators say an obstetrician at St. John's Episcopal gave 46 pregnant women muscle relaxants and barbiturates without consent.",
@@ -525,8 +546,7 @@
     "publisher": "Gothamist",
     "title": "Man who went missing from Brooklyn club found dead in Newtown Creek, NYPD says",
     "url": "https://gothamist.com/news/body-found-in-newtown-creek-where-brooklyn-club-goer-went-missing",
-    "published": "2026-12-23T13:51:00Z",
-    "updated": "2026-12-23T19:27:00Z",
+    "published": "2026-12-23T19:27:00Z",
     "gathered": "2026-12-23T14:01:59Z"
    },
    {
@@ -538,40 +558,25 @@
     "url": "https://gothamist.com/news/teen-dead-after-subway-surfing-on-brooklyn-j-train-police-said",
     "published": "2026-12-23T15:45:00Z",
     "gathered": "2026-12-23T14:01:59Z"
-   },
-   {
-    "h": "NYC bill aims to keep pets out of crowded shelters",
-    "b": "A Council bill would study why owners give up animals, especially older New Yorkers, and connect them with help to keep their pets.",
-    "date": "2026-12-23",
-    "publisher": "Gothamist",
-    "title": "NYC bill aims to help pet owners keep their animals out of shelters",
-    "url": "https://gothamist.com/news/nyc-bill-aims-to-help-pet-owners-keep-their-animals-out-of-shelters",
-    "published": "2026-12-23T11:00:57Z",
-    "gathered": "2026-12-23T11:02:18Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 60,
     "cond": "Rain Fog/Mist",
-    "humidity": 93,
-    "obs": "24 Dec 02:51 am EST"
+    "wind": "SE 12 mph, gusts to 29 mph",
+    "humidity": 96,
+    "obs": "24 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 59,
-     "text": "Rain, with thunderstorms also possible after 4am.  Low around 59. Windy, with a southeast wind around 32 mph, with gusts as high as 44 mph.  Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 63,
      "text": "Rain and possibly a thunderstorm.  High near 63. Windy, with a southeast wind 24 to 34 mph, with gusts as high as 49 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 40,
      "text": "Rain.  Low around 40. West wind 15 to 18 mph.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
@@ -592,7 +597,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 47,
-     "text": "Sunny, with a high near 47."
+     "text": "Sunny, with a high near 47. Southwest wind around 13 mph."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 39,
+     "text": "Partly cloudy, with a low around 39."
     }
    ]
   },
@@ -608,7 +619,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -625,10 +636,10 @@
     "b": "Three-month-old twin girls were left fighting for their lives after being thrown from a third-floor window in Pantin, prosecutors said.",
     "date": "2026-12-24",
     "publisher": "The Local France",
-    "title": "Man allegedly throws twin babies from third-floor apartment window in Paris suburb",
+    "title": "Man throws twin babies from third-floor apartment in Paris suburb",
     "url": "https://www.thelocal.fr/20261224/man-allegedly-throws-twin-babies-from-third-floor-apartment-window-in-paris-suburb",
     "published": "2026-12-24T07:26:19Z",
-    "updated": "2026-12-24T07:26:20Z",
+    "updated": "2026-12-24T10:14:31Z",
     "gathered": "2026-12-24T08:01:51Z"
    },
    {
@@ -661,7 +672,6 @@
     "title": "French teacher faces trial accused of medal fraud",
     "url": "https://www.thelocal.fr/20261223/french-teacher-faces-trial-accused-of-medal-fraud",
     "published": "2026-12-23T07:37:28Z",
-    "updated": "2026-12-23T07:37:28Z",
     "gathered": "2026-12-23T10:40:35Z"
    }
   ],
@@ -681,7 +691,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "goodnews": []
  },
  {
@@ -706,28 +716,24 @@
     "h": "Judge overturns convictions of 2 Spokane ICE protesters",
     "b": "A federal judge tossed conspiracy convictions for two of three people charged after a 2025 protest outside Spokane's ICE office.",
     "date": "2026-12-23",
-    "publisher": "KUOW",
-    "title": "Judge overturns conviction for 2 of 3 Spokane protesters charged with conspiracy",
     "url": "https://www.kuow.org/immigration/2026-12-23/judge-overturns-conviction-for-2-of-3-spokane-protesters-charged-with-conspiracy",
-    "published": "2026-12-23T22:33:42Z",
-    "updated": "2026-12-23T23:09:13Z",
     "gathered": "2026-12-23T23:23:33Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 45,
     "cond": "Rain",
-    "wind": "SSE 6 mph",
-    "humidity": 88,
-    "obs": "23 Dec 11:53 PM PST"
+    "wind": "SSE 12 mph",
+    "humidity": 87,
+    "obs": "24 Dec 03:35 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 44,
-     "text": "Rain, mainly before 3am.  Steady temperature around 44. South wind around 15 mph, with gusts as high as 29 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 45,
+     "text": "Rain likely, mainly after 5am.  Cloudy, with a steady temperature around 45. South wind around 15 mph, with gusts as high as 29 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Thursday",
@@ -773,18 +779,14 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T11:01:00Z",
+  "updatedAt": "2026-12-24T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
     "h": "Seattle opens RV safe lot and tiny home village",
     "b": "Glassyard Commons in West Seattle offers 20 tiny houses and 72 RV spaces for about 150 people, with a shared kitchen and laundry.",
     "date": "2026-12-23",
-    "publisher": "KUOW",
-    "title": "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village",
     "url": "https://www.kuow.org/news-stories/2026-12-23/a-home-for-the-holidays-inside-seattles-newest-rv-safe-lot-and-tiny-home-village",
-    "published": "2026-12-23T22:50:59Z",
-    "updated": "2026-12-23T23:41:39Z",
     "gathered": "2026-12-23T23:23:33Z"
    }
   ]
