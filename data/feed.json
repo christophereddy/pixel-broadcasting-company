@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:02:00Z",
+ "updatedAt": "2026-12-24T23:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Houthi drones launched at Riyadh were downed as four tankers hit sea mines and caught fire in the Strait of Hormuz.",
    "date": "2026-12-24",
    "publisher": "Al Jazeera",
-   "title": "2 Indian crew members missing, 3 injured in tanker attack off Oman",
+   "title": "Another tanker hits mine in Hormuz as Iran claims it downed US drones",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
    "gathered": "2026-12-24T03:35:28Z"
   },
@@ -48,7 +48,11 @@
    "h": "European leaders urge two-week extension of Ukraine truce",
    "b": "France, Italy, Germany, Poland, the UK and the EU called the Christmas ceasefire a unique chance to move toward lasting peace.",
    "date": "2026-12-24",
+   "publisher": "The Local France",
+   "title": "European powers call to extend Ukraine Christmas truce",
    "url": "https://www.thelocal.fr/20261224/european-powers-call-to-extend-ukraine-christmas-truce",
+   "published": "2026-12-24T12:54:51Z",
+   "updated": "2026-12-24T12:54:54Z",
    "gathered": "2026-12-24T14:02:01Z"
   },
   {
@@ -73,13 +77,22 @@
    "h": "Saudi forces down Houthi missile as Taiz fighting rages",
    "b": "Saudi Arabia intercepted a missile and drones as the Houthis claimed hits on energy sites in Riyadh and Yanbu.",
    "date": "2026-12-24",
-   "publisher": "Al Jazeera",
-   "title": "Saudi forces intercept Houthi missile as fighting rages in Yemen’s Taiz",
    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
    "gathered": "2026-12-24T08:01:51Z"
   }
  ],
  "national": [
+  {
+   "h": "DHS admits detaining thousands of US citizens",
+   "b": "After a ProPublica investigation, DHS told Congress immigration agents have arrested far more Americans than previously known.",
+   "date": "2026-12-24",
+   "publisher": "ProPublica",
+   "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+   "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+   "published": "2026-12-24T19:15:00Z",
+   "updated": "2026-12-24T19:15:09Z",
+   "gathered": "2026-12-24T20:02:12Z"
+  },
   {
    "h": "Judge halts plan to deport thousands of Somali refugees",
    "b": "A federal judge in Boston paused the administration's plan through Jan. 8, a day after refugee groups sued.",
@@ -122,13 +135,20 @@
  ],
  "politics": [
   {
+   "h": "Trump says he'll sign bill curbing chip exports to China",
+   "b": "Trump told NBC he will sign the bipartisan export bill, even as the US and China extend their trade truce.",
+   "date": "2026-12-24",
+   "publisher": "PBS NewsHour",
+   "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+   "published": "2026-12-24T19:51:30Z",
+   "gathered": "2026-12-24T20:02:12Z"
+  },
+  {
    "h": "US and China extend trade truce by six months",
    "b": "The truce, now running to July 10, 2027, keeps tariffs low and eases export limits such as on Chinese rare earths.",
    "date": "2026-12-23",
-   "publisher": "PBS NewsHour",
-   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
    "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-   "published": "2026-12-23T22:24:08Z",
    "gathered": "2026-12-23T23:23:33Z"
   },
   {
@@ -171,6 +191,17 @@
   }
  ],
  "international": [
+  {
+   "h": "Hezbollah pauses protests for Christmas",
+   "b": "Hezbollah suspended demonstrations on Dec. 24 and 25 as Lebanon's prime minister condemned rioters; Beirut's torched tree was redecorated.",
+   "date": "2026-12-24",
+   "place": "Beirut",
+   "tz": "Asia/Beirut",
+   "publisher": "Al Jazeera",
+   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+   "gathered": "2026-12-24T20:02:12Z"
+  },
   {
    "h": "Two Indian crew missing after tanker attacked off Oman",
    "b": "India condemned the attack on the Nicaragua-flagged MT Al Tarf; eight Indian crew members were rescued and three injured.",
@@ -219,8 +250,6 @@
    "date": "2026-12-24",
    "place": "Kuala Lumpur",
    "tz": "Asia/Kuala_Lumpur",
-   "publisher": "Al Jazeera",
-   "title": "Malaysia’s UMNO defies king’s order to keep ministers in office",
    "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
    "gathered": "2026-12-24T08:01:51Z"
   },
@@ -240,15 +269,6 @@
    "place": "Lima",
    "tz": "America/Lima",
    "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
-   "gathered": "2026-12-23T23:23:33Z"
-  },
-  {
-   "h": "Chile shuts Anglo American's Los Bronces copper mine",
-   "b": "The mining regulator ordered the mine northeast of Santiago closed until it shows it can operate safely amid a contamination crisis.",
-   "date": "2026-12-23",
-   "place": "Santiago",
-   "tz": "America/Santiago",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
    "gathered": "2026-12-23T23:23:33Z"
   }
  ],
@@ -300,14 +320,19 @@
  ],
  "science": [
   {
+   "h": "Astronauts spacewalk to fix space station cooling pump",
+   "b": "NASA's Anil Menon and Canada's Joshua Kutryk spent more than five hours outside the ISS beginning to replace a failed pump.",
+   "date": "2026-12-24",
+   "publisher": "Al Jazeera",
+   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+   "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+   "gathered": "2026-12-24T20:02:12Z"
+  },
+  {
    "h": "SpaceX AI data center plan could transform the night sky",
    "b": "Astronomers warn that launching a million orbiting AI data centers would dramatically change what people see overhead.",
    "date": "2026-12-24",
-   "publisher": "KUOW",
-   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
    "url": "https://www.kuow.org/npr-news/2026-12-24/the-night-sky-will-change-dramatically-if-spacex-launches-1-million-ai-data-centers",
-   "published": "2026-12-24T10:01:00Z",
-   "updated": "2026-12-24T10:26:24Z",
    "gathered": "2026-12-24T11:49:48Z"
   },
   {
@@ -427,8 +452,7 @@
    "publisher": "Gothamist",
    "title": "Flights resume at NYC and NJ airports as holiday travelers slog through storm",
    "url": "https://gothamist.com/news/nyc-and-nj-brace-for-heavy-winds-rain-as-last-minute-travelers-scramble-through-storm",
-   "published": "2026-12-24T12:37:00Z",
-   "updated": "2026-12-24T18:11:00Z",
+   "published": "2026-12-24T18:11:00Z",
    "gathered": "2026-12-24T14:02:01Z"
   },
   {
@@ -474,18 +498,17 @@
  ],
  "weather": {
   "now": {
-   "temp": 63,
+   "temp": 64,
    "cond": "Light Rain Fog/Mist",
-   "wind": "W 6 mph",
-   "humidity": 97,
-   "obs": "24 Dec 13:51 pm EST"
+   "humidity": 96,
+   "obs": "24 Dec 14:51 pm EST"
   },
   "periods": [
    {
     "name": "This Afternoon",
     "kind": "high",
     "temp": 63,
-    "text": "Rain and possibly a thunderstorm before 4pm, then rain likely.  High near 63. Breezy, with a south wind 21 to 23 mph, with gusts as high as 34 mph.  Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
+    "text": "Rain and possibly a thunderstorm before 4pm, then rain likely.  High near 63. Breezy, with a south wind 21 to 23 mph.  Chance of precipitation is 90%. New rainfall amounts of less than a tenth of an inch, except higher amounts possible in thunderstorms."
    },
    {
     "name": "Tonight",
