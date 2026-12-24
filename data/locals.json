@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 63,
-    "cond": "Overcast",
-    "wind": "SSE 10 mph",
-    "humidity": 97,
-    "obs": "23 Dec 21:52 pm EST"
+    "temp": 64,
+    "cond": "Light Rain",
+    "wind": "SSW 9 mph",
+    "humidity": 96,
+    "obs": "23 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 41,
-     "text": "A 50 percent chance of showers, mainly before 1am.  Mostly cloudy, with a low around 41. South wind around 10 mph becoming west after midnight. Winds could gust as high as 20 mph.  New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "A 30 percent chance of showers, mainly before 1am.  Mostly cloudy, with a low around 41. West wind around 10 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Thursday",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 54,
     "cond": "Overcast",
-    "wind": "SSE 3 mph",
-    "humidity": 89,
-    "obs": "23 Dec 21:54 pm EST"
+    "wind": "SE 15 mph",
+    "humidity": 87,
+    "obs": "23 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
-     "temp": 45,
-     "text": "A chance of rain, mainly after 5am.  Cloudy, with a temperature rising to around 53 by 5am. Light southeast wind increasing to 6 to 11 mph after midnight. Winds could gust as high as 24 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 43,
+     "text": "A chance of rain, mainly after 5am.  Cloudy, with a low around 43. Southeast wind 9 to 11 mph, with gusts as high as 24 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Thursday",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -146,6 +146,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Chicago plunges into a deep freeze for Christmas Eve",
+    "b": "After a record 58 degrees Tuesday, Thursday's high of 27 and gusts to 40 mph could push wind chills to zero.",
+    "date": "2026-12-24",
+    "publisher": "WBEZ",
+    "title": "Christmas Eve forecast set to put Chicago area in deep freeze",
+    "url": "https://www.wbez.org/weather/2026/12/23/damaging-winds-severe-storms-ahead-of-christmas-eve",
+    "published": "2026-12-24T04:11:57Z",
+    "updated": "2026-12-24T04:11:57Z",
+    "gathered": "2026-12-24T05:02:23Z"
+   },
    {
     "h": "Chicago's iconic pizza puff turns 50",
     "b": "The fried pocket created by an immigrant family's tamale pushcart company has powered Chicagoans for half a century.",
@@ -159,11 +170,7 @@
     "h": "Perkins & Will gives 65 years of designs to Art Institute",
     "b": "Records of 2,000 projects, including Chase Tower, go to the museum for researchers and the public.",
     "date": "2026-12-23",
-    "publisher": "WBEZ",
-    "title": "Perkins & Will donates 65 years of design history to the Art Institute of Chicago",
     "url": "https://www.wbez.org/architecture/2026/12/23/perkins-will-donates-65-years-design-history-art-institute-chicago",
-    "published": "2026-12-23T12:01:00Z",
-    "updated": "2026-12-23T12:01:00Z",
     "gathered": "2026-12-23T14:01:59Z"
    },
    {
@@ -176,18 +183,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "Overcast and Breezy",
-    "wind": "WSW 23 mph, gusts to 31 mph",
-    "humidity": 88,
-    "obs": "23 Dec 20:53 pm CST"
+    "temp": 28,
+    "cond": "Light Snow and Breezy",
+    "wind": "WSW 25 mph, gusts to 35 mph",
+    "humidity": 81,
+    "obs": "23 Dec 22:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 25,
-     "text": "A chance of rain and snow before 11pm, then a slight chance of flurries between 11pm and midnight, then a chance of snow after midnight.  Cloudy, with a low around 25. Windy, with a west southwest wind 20 to 30 mph, with gusts as high as 40 mph.  Chance of precipitation is 50%."
+     "text": "A slight chance of flurries before midnight, then a chance of snow after midnight.  Cloudy, with a low around 25. Windy, with a west southwest wind 25 to 30 mph, with gusts as high as 40 mph.  Chance of precipitation is 50%."
     },
     {
      "name": "Thursday",
@@ -233,7 +240,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -246,18 +253,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 16,
+    "temp": 15,
     "cond": "Fair",
-    "wind": "W 14 mph",
-    "humidity": 31,
-    "obs": "23 Dec 19:58 pm MST"
+    "wind": "W 9 mph",
+    "humidity": 33,
+    "obs": "23 Dec 20:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 13,
-     "text": "Mostly clear, with a low around 13. Southwest wind 7 to 9 mph, with gusts as high as 16 mph."
+     "temp": 18,
+     "text": "Mostly clear, with a steady temperature around 18. Southwest wind 7 to 9 mph, with gusts as high as 16 mph."
     },
     {
      "name": "Thursday",
@@ -303,7 +310,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -393,10 +400,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "wind": "NNW 2 mph",
-    "humidity": 52,
-    "obs": "23 Dec 07:20 PM PST"
+    "temp": 49,
+    "wind": "NNW 6 mph",
+    "humidity": 46,
+    "obs": "23 Dec 08:55 PM PST"
    },
    "periods": [
     {
@@ -409,7 +416,7 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 65,
-     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 65. Northeast wind around 5 mph becoming west southwest in the afternoon."
+     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 65. North northeast wind around 5 mph becoming calm  in the afternoon."
     },
     {
      "name": "Thursday Night",
@@ -449,7 +456,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -545,17 +552,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 61,
+    "temp": 62,
     "cond": "Overcast",
-    "humidity": 81,
-    "obs": "23 Dec 21:51 pm EST"
+    "wind": "W 6 mph, gusts to 17 mph",
+    "humidity": 78,
+    "obs": "23 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 59,
-     "text": "Rain.  Low around 59. Windy, with a southeast wind 23 to 29 mph, with gusts as high as 40 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Rain.  Low around 59. Windy, with a southeast wind 26 to 29 mph, with gusts as high as 40 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Thursday",
@@ -601,7 +609,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -617,33 +625,21 @@
     "h": "France moves 2027 presidential election up a week",
     "b": "The first round moves to April 11 and the runoff to April 25 over fears of disorder before polling day.",
     "date": "2026-12-23",
-    "publisher": "The Local France",
-    "title": "France to move dates of 2027 presidential election",
     "url": "https://www.thelocal.fr/20261223/france-to-move-dates-of-2027-presidential-election",
-    "published": "2026-12-23T15:19:34Z",
-    "updated": "2026-12-23T15:19:35Z",
     "gathered": "2026-12-23T18:04:11Z"
    },
    {
     "h": "IT failure causes 'massive queues' at Paris airports",
     "b": "An outage hit automated passport gates at Charles de Gaulle and Orly, causing waits of up to 90 minutes on a busy travel day.",
     "date": "2026-12-23",
-    "publisher": "The Local France",
-    "title": "'Massive queues' at Paris airports due to IT failure",
     "url": "https://www.thelocal.fr/20261223/massive-queues-at-paris-airports-due-to-it-failure",
-    "published": "2026-12-23T13:38:42Z",
-    "updated": "2026-12-23T13:38:42Z",
     "gathered": "2026-12-23T18:04:11Z"
    },
    {
     "h": "French teacher to stand trial over forged gold medal",
     "b": "Florent Montaclair is accused of fabricating a philology award and a doctorate from a fictitious US university.",
     "date": "2026-12-23",
-    "publisher": "The Local France",
-    "title": "French teacher faces trial accused of medal fraud",
     "url": "https://www.thelocal.fr/20261223/french-teacher-faces-trial-accused-of-medal-fraud",
-    "published": "2026-12-23T07:37:28Z",
-    "updated": "2026-12-23T07:37:28Z",
     "gathered": "2026-12-23T10:40:35Z"
    }
   ],
@@ -663,7 +659,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "goodnews": []
  },
  {
@@ -700,16 +696,16 @@
    "now": {
     "temp": 41,
     "cond": "Rain",
-    "wind": "SSE 6 mph",
-    "humidity": 86,
-    "obs": "23 Dec 06:55 PM PST"
+    "wind": "SSE 9 mph",
+    "humidity": 88,
+    "obs": "23 Dec 08:53 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 42,
-     "text": "Rain, mainly before 2am.  Temperature rising to around 45 by 3am. South southeast wind 11 to 18 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "temp": 44,
+     "text": "Rain, mainly before 2am.  Steady temperature around 44. South wind 14 to 18 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Thursday",
@@ -755,7 +751,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-24T05:02:00Z",
+  "updatedAt": "2026-12-24T08:01:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
