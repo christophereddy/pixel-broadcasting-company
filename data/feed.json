@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:01:00Z",
+ "updatedAt": "2026-12-25T11:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -14,6 +14,15 @@
    "title": "Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
    "gathered": "2026-12-25T02:02:03Z"
+  },
+  {
+   "h": "Iraq's prime minister says army will deploy nationwide",
+   "b": "Ali al-Zaidi said his government aims to end uncontrolled weapons within six months and separate factions from the PMF.",
+   "date": "2026-12-25",
+   "publisher": "Al Jazeera",
+   "title": "Iraq’s prime minister says army to be deployed across country",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
+   "gathered": "2026-12-25T08:01:33Z"
   },
   {
    "h": "Iran's president rejects French cyberattack accusations",
@@ -37,8 +46,6 @@
    "h": "Explosions hit former Kataib Hezbollah stronghold in Iraq",
    "b": "Reuters reported five killed in blasts involving vehicles in Jurf al-Sakhar as Baghdad tries to reassert control of the area.",
    "date": "2026-12-24",
-   "publisher": "Al Jazeera",
-   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
    "gathered": "2026-12-24T23:40:39Z"
   },
@@ -64,17 +71,6 @@
    "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
    "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
    "gathered": "2026-12-24T19:06:06Z"
-  },
-  {
-   "h": "European leaders urge two-week extension of Ukraine truce",
-   "b": "France, Italy, Germany, Poland, the UK and the EU called the Christmas ceasefire a unique chance to move toward lasting peace.",
-   "date": "2026-12-24",
-   "publisher": "The Local France",
-   "title": "European powers call to extend Ukraine Christmas truce",
-   "url": "https://www.thelocal.fr/20261224/european-powers-call-to-extend-ukraine-christmas-truce",
-   "published": "2026-12-24T12:54:51Z",
-   "updated": "2026-12-24T12:54:54Z",
-   "gathered": "2026-12-24T14:02:01Z"
   }
  ],
  "national": [
@@ -115,8 +111,6 @@
    "h": "Trump says Rubio talks to Cuba 'a lot'",
    "b": "Trump called Cuba a 'failed nation' as Washington ramps up pressure on Havana's government to leave power.",
    "date": "2026-12-25",
-   "publisher": "Al Jazeera",
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
    "gathered": "2026-12-25T06:45:30Z"
   },
@@ -132,6 +126,17 @@
   }
  ],
  "international": [
+  {
+   "h": "Peru landslide death toll climbs to 64",
+   "b": "Authorities in southern Peru confirmed the new toll as the country battles heavy rains from the strongest El Niño on record.",
+   "date": "2026-12-25",
+   "place": "San Gabán",
+   "tz": "America/Lima",
+   "publisher": "Al Jazeera",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+   "gathered": "2026-12-25T08:01:33Z"
+  },
   {
    "h": "Floods kill at least 115 in DR Congo's capital",
    "b": "Days of torrential rain caused flooding and landslides in Kinshasa, affecting about 5,600 households, local authorities said.",
@@ -195,15 +200,6 @@
    "place": "Kuala Lumpur",
    "tz": "Asia/Kuala_Lumpur",
    "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
-   "gathered": "2026-12-24T08:01:51Z"
-  },
-  {
-   "h": "Serbia asks ex-central bank chief Soskic to form government",
-   "b": "Dejan Soskic, the student movement's pick after it won October's election, was asked by the parliament speaker to form a cabinet.",
-   "date": "2026-12-24",
-   "place": "Belgrade",
-   "tz": "Europe/Belgrade",
-   "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
    "gathered": "2026-12-24T08:01:51Z"
   }
  ],
@@ -353,42 +349,42 @@
  ],
  "weather": {
   "now": {
-   "temp": 51,
+   "temp": 48,
    "cond": "Light Rain",
-   "wind": "W 6 mph, gusts to 21 mph",
-   "humidity": 92,
-   "obs": "25 Dec 00:51 am EST"
+   "wind": "WNW 8 mph, gusts to 18 mph",
+   "humidity": 89,
+   "obs": "25 Dec 02:51 am EST"
   },
   "periods": [
    {
     "name": "Overnight",
     "kind": "low",
     "temp": 39,
-    "text": "Rain.  Low around 39. West wind around 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+    "text": "Rain.  Low around 39. West wind around 17 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Christmas Day",
     "kind": "high",
-    "temp": 43,
-    "text": "Rain likely before 10am.  Cloudy, then gradually becoming mostly sunny, with a temperature falling to around 39 by 10am. Breezy, with a west wind 17 to 22 mph, with gusts as high as 33 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+    "temp": 44,
+    "text": "Rain before 10am.  Temperature falling to around 39 by 4pm. Breezy, with a west wind 16 to 22 mph, with gusts as high as 36 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
    },
    {
     "name": "Friday Night",
     "kind": "low",
     "temp": 37,
-    "text": "Mostly clear, with a low around 37. Breezy, with a west wind 14 to 20 mph."
+    "text": "Mostly clear, with a low around 37. West wind 13 to 18 mph, with gusts as high as 28 mph."
    },
    {
     "name": "Saturday",
     "kind": "high",
     "temp": 48,
-    "text": "Increasing clouds, with a high near 48. Southwest wind around 13 mph."
+    "text": "Increasing clouds, with a high near 48. Southwest wind 11 to 13 mph."
    },
    {
     "name": "Saturday Night",
     "kind": "low",
     "temp": 40,
-    "text": "Partly cloudy, with a low around 40. Southwest wind 5 to 10 mph becoming light  after midnight."
+    "text": "Mostly cloudy, with a low around 40. Southwest wind 5 to 10 mph becoming light  after midnight."
    },
    {
     "name": "Sunday",
