@@ -8,11 +8,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 35,
+    "temp": 42,
     "cond": "Fair",
-    "wind": "W 9 mph",
-    "humidity": 44,
-    "obs": "25 Dec 09:52 am EST"
+    "wind": "WNW 20 mph, gusts to 28 mph",
+    "humidity": 32,
+    "obs": "25 Dec 11:52 am EST"
    },
    "periods": [
     {
@@ -25,25 +25,25 @@
      "name": "Tonight",
      "kind": "low",
      "temp": 26,
-     "text": "Mostly clear, with a low around 26. Calm wind."
+     "text": "Mostly clear, with a low around 26. West wind around 5 mph becoming calm."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 51,
-     "text": "Mostly sunny, with a high near 51. Calm wind becoming south around 5 mph in the afternoon."
+     "text": "Sunny, with a high near 51. Calm wind becoming south around 5 mph in the afternoon."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 34,
-     "text": "A 40 percent chance of showers after 1am.  Partly cloudy, with a low around 34. Calm wind becoming south around 5 mph after midnight."
+     "text": "Partly cloudy, with a low around 34. Calm wind becoming southeast around 5 mph after midnight."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 51,
-     "text": "Showers likely before 1pm.  Partly sunny, with a high near 51. South wind 5 to 10 mph becoming northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 70%."
+     "text": "Showers, mainly between 7am and 1pm.  High near 51. Southeast wind 5 to 10 mph becoming northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 90%."
     },
     {
      "name": "Sunday Night",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 47,
+    "temp": 44,
     "cond": "Overcast",
-    "wind": "W 13 mph, gusts to 22 mph",
-    "humidity": 86,
-    "obs": "25 Dec 09:54 am EST"
+    "wind": "WNW 12 mph",
+    "humidity": 76,
+    "obs": "25 Dec 11:54 am EST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 51,
-     "text": "Rain, mainly before noon.  Temperature falling to around 37 by 5pm. Breezy, with a west wind 15 to 20 mph, with gusts as high as 36 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "A slight chance of rain before 1pm.  Partly sunny, with a high near 51. Breezy, with a west wind 16 to 20 mph, with gusts as high as 36 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Tonight",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -174,48 +174,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 23,
+    "temp": 28,
     "cond": "A Few Clouds",
-    "wind": "WSW 20 mph, gusts to 30 mph",
-    "humidity": 57,
-    "obs": "25 Dec 08:53 am CST"
+    "wind": "W 17 mph, gusts to 29 mph",
+    "humidity": 44,
+    "obs": "25 Dec 10:53 am CST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
-     "temp": 38,
-     "text": "Increasing clouds, with a high near 38. Breezy, with a west southwest wind 15 to 20 mph, with gusts as high as 30 mph."
+     "temp": 36,
+     "text": "Mostly sunny, with a high near 36. Breezy, with a west southwest wind 15 to 20 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 34,
-     "text": "Increasing clouds, with a temperature rising to around 38 by 4am. Breezy, with a south southwest wind 15 to 20 mph, with gusts as high as 30 mph."
+     "temp": 35,
+     "text": "Increasing clouds, with a low around 35. Breezy, with a southwest wind 15 to 20 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 43,
-     "text": "Mostly cloudy, with a high near 43. Southwest wind 10 to 15 mph decreasing to 5 to 10 mph in the afternoon."
+     "temp": 44,
+     "text": "Mostly cloudy, with a high near 44. Southwest wind 5 to 15 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 33,
-     "text": "A chance of rain before 9pm, then a chance of rain and snow between 9pm and 3am, then a chance of rain after 3am.  Mostly cloudy, with a low around 33. Southwest wind 5 to 10 mph becoming north northwest after midnight.  Chance of precipitation is 50%."
+     "temp": 35,
+     "text": "A chance of rain before 9pm, then a chance of rain and snow between 9pm and 3am, then a chance of rain after 3am.  Mostly cloudy, with a low around 35. Calm wind becoming north around 5 mph after midnight.  Chance of precipitation is 50%."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 41,
-     "text": "Mostly sunny, with a high near 41. North northwest wind 5 to 10 mph."
+     "temp": 42,
+     "text": "Mostly sunny, with a high near 42. North wind 5 to 10 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 29,
-     "text": "Mostly clear, with a low around 29."
+     "temp": 31,
+     "text": "Mostly clear, with a low around 31."
     }
    ]
   },
@@ -231,7 +231,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -244,18 +244,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Partly Cloudy",
-    "wind": "WSW 10 mph",
-    "humidity": 37,
-    "obs": "25 Dec 06:58 am MST"
+    "temp": 42,
+    "cond": "Mostly Cloudy",
+    "wind": "S 6 mph",
+    "humidity": 32,
+    "obs": "25 Dec 08:58 am MST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 54,
-     "text": "Partly sunny, with a high near 54. South southwest wind 5 to 9 mph becoming calm. Winds could gust as high as 15 mph."
+     "text": "Partly sunny, with a high near 54. South southwest wind 5 to 8 mph becoming calm."
     },
     {
      "name": "Tonight",
@@ -301,7 +301,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -326,10 +326,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "wind": "NNW 3 mph",
-    "humidity": 58,
-    "obs": "25 Dec 06:05 AM PST"
+    "temp": 54,
+    "wind": "SW 1 mph",
+    "humidity": 40,
+    "obs": "25 Dec 08:55 AM PST"
    },
    "periods": [
     {
@@ -382,7 +382,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -393,6 +393,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Man fatally struck by F train near 14th Street",
+    "b": "Uptown F trains ran express between West 4th Street and Herald Square as emergency teams responded Friday morning.",
+    "date": "2026-12-25",
+    "publisher": "Gothamist",
+    "title": "Man fatally struck by F train near 14th Street in Manhattan, NYPD says",
+    "url": "https://gothamist.com/news/man-fatally-struck-by-f-train-near-14th-street-in-manhattan-nypd-says",
+    "published": "2026-12-25T16:41:42Z",
+    "gathered": "2026-12-25T17:01:50Z"
+   },
+   {
+    "h": "Injured Mamdani confronts NYC's lack of accessibility",
+    "b": "The mayor, in a boot after tearing his Achilles, now faces struggles shared by about 580,000 New Yorkers with limited mobility.",
+    "date": "2026-12-25",
+    "publisher": "Gothamist",
+    "title": "A hobbled Mamdani is forced to reckon with NYC's lack of accessibility",
+    "url": "https://gothamist.com/news/a-hobbled-mamdani-is-forced-to-reckon-with-nycs-lack-of-accessibility",
+    "published": "2026-12-25T16:00:48Z",
+    "gathered": "2026-12-25T17:01:50Z"
+   },
    {
     "h": "Fire at Queens Con Ed substation sends smoke over the city",
     "b": "More than 140 fire and EMS personnel responded to the early Christmas blaze on Vernon Boulevard; no ongoing outages were reported.",
@@ -432,6 +452,7 @@
     "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
     "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
     "published": "2026-12-24T22:13:00Z",
+    "updated": "2026-12-25T15:28:00Z",
     "gathered": "2026-12-24T23:40:39Z"
    },
    {
@@ -441,8 +462,7 @@
     "publisher": "Gothamist",
     "title": "Brooklyn man's subway assault death ruled another subway homicide amid train safety fears",
     "url": "https://gothamist.com/news/brooklyn-mans-subway-assault-death-ruled-another-subway-homicide-amid-train-safety-fears",
-    "published": "2026-12-24T17:21:00Z",
-    "updated": "2026-12-24T22:33:00Z",
+    "published": "2026-12-24T22:33:00Z",
     "gathered": "2026-12-24T19:06:06Z"
    },
    {
@@ -454,48 +474,28 @@
     "url": "https://gothamist.com/news/ecologists-seek-emergency-protections-for-nycs-night-herons",
     "published": "2026-12-24T15:00:57Z",
     "gathered": "2026-12-24T19:06:06Z"
-   },
-   {
-    "h": "Hochul signs expanded data center moratorium",
-    "b": "The governor reached a deal with lawmakers just before a midnight deadline to widen the temporary ban on large new data centers.",
-    "date": "2026-12-24",
-    "publisher": "Gothamist",
-    "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
-    "url": "https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
-    "published": "2026-12-24T16:42:00Z",
-    "gathered": "2026-12-24T14:02:01Z"
-   },
-   {
-    "h": "NYC and NJ face heavy winds and rain on Christmas Eve",
-    "b": "Gusts up to 50 mph and up to 3 more inches of rain are forecast through Friday morning, with a flood watch in effect.",
-    "date": "2026-12-24",
-    "publisher": "Gothamist",
-    "title": "Flights resume at NYC and NJ airports as holiday travelers slog through storm",
-    "url": "https://gothamist.com/news/nyc-and-nj-brace-for-heavy-winds-rain-as-last-minute-travelers-scramble-through-storm",
-    "published": "2026-12-24T18:11:00Z",
-    "gathered": "2026-12-24T14:02:01Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 38,
     "cond": "Overcast",
-    "wind": "W 12 mph, gusts to 30 mph",
-    "humidity": 67,
-    "obs": "25 Dec 09:51 am EST"
+    "wind": "W 13 mph, gusts to 22 mph",
+    "humidity": 46,
+    "obs": "25 Dec 11:51 am EST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
-     "temp": 41,
-     "text": "Partly sunny, with a steady temperature around 41. Breezy, with a west wind 20 to 22 mph, with gusts as high as 36 mph."
+     "temp": 39,
+     "text": "Partly sunny, with a steady temperature around 39. Breezy, with a west wind around 23 mph, with gusts as high as 39 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 37,
-     "text": "Mostly clear, with a low around 37. West wind 13 to 18 mph, with gusts as high as 28 mph."
+     "temp": 41,
+     "text": "Mostly cloudy, then gradually becoming clear, with a steady temperature around 41. Breezy, with a west wind 15 to 23 mph, with gusts as high as 39 mph."
     },
     {
      "name": "Saturday",
@@ -513,13 +513,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 50,
-     "text": "A 20 percent chance of rain after 1pm.  Mostly cloudy, with a high near 50. Calm wind becoming northeast around 6 mph in the afternoon."
+     "text": "Mostly cloudy, with a high near 50. Calm wind becoming east around 6 mph in the afternoon."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 44,
-     "text": "Rain.  Low around 44. Windy.  Chance of precipitation is 90%. New precipitation amounts between 1 and 2 inches possible."
+     "temp": 45,
+     "text": "Rain.  Low around 45. Breezy.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
     }
    ]
   },
@@ -535,7 +535,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -597,7 +597,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "goodnews": []
  },
  {
@@ -636,17 +636,17 @@
   "weather": {
    "now": {
     "temp": 44,
-    "cond": "Mostly Cloudy",
-    "wind": "S 5 mph",
-    "humidity": 82,
-    "obs": "25 Dec 06:53 AM PST"
+    "cond": "Rain",
+    "wind": "S 12 mph",
+    "humidity": 85,
+    "obs": "25 Dec 08:53 AM PST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 48,
-     "text": "A chance of rain before 11am, then a slight chance of rain after 3pm.  Partly sunny, with a high near 48. South wind 5 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%."
+     "text": "A slight chance of rain before 11am, then a slight chance of rain after 3pm.  Partly sunny, with a high near 48. South wind 7 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Tonight",
@@ -692,7 +692,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T17:01:00Z",
+  "updatedAt": "2026-12-25T20:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }

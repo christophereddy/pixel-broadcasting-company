@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:01:00Z",
+ "updatedAt": "2026-12-25T20:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -14,6 +14,15 @@
    "title": "Iran’s IRGC threatens to target US AI infrastructure if hostilities resume",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
    "gathered": "2026-12-25T02:02:03Z"
+  },
+  {
+   "h": "Finland says it likely downed an armed Russian cruise missile",
+   "b": "President Alexander Stubb said the object intercepted over central Finland was 'highly likely' an air-launched Russian cruise missile.",
+   "date": "2026-12-25",
+   "publisher": "Al Jazeera",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "gathered": "2026-12-25T17:01:50Z"
   },
   {
    "h": "Pope Leo XIV laments children's suffering in Christmas message",
@@ -48,8 +57,6 @@
    "h": "Israeli probe finds army likely killed captive soldier in Gaza",
    "b": "The military found a soldier taken by Hamas on October 7, 2023, was most likely killed by its own strikes early in the war.",
    "date": "2026-12-25",
-   "publisher": "Al Jazeera",
-   "title": "Israel finds its military most likely killed captive soldier in Gaza",
    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
    "gathered": "2026-12-25T11:01:32Z"
   },
@@ -68,24 +75,24 @@
    "date": "2026-12-24",
    "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
    "gathered": "2026-12-25T06:45:30Z"
-  },
-  {
-   "h": "China accuses US of 'weaponising' trade over chip bill",
-   "b": "China's embassy urged Washington to halt legislation restricting Beijing's access to advanced AI chips, which Trump says he will sign.",
-   "date": "2026-12-25",
-   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-   "gathered": "2026-12-25T06:45:30Z"
   }
  ],
  "national": [
   {
+   "h": "Storms disrupt Christmas travel on both coasts",
+   "b": "Hundreds of flights were canceled and many lost power as storms continued into the long weekend, with more threatening.",
+   "date": "2026-12-25",
+   "publisher": "PBS NewsHour",
+   "title": "Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power",
+   "url": "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
+   "published": "2026-12-25T16:45:03Z",
+   "gathered": "2026-12-25T17:01:50Z"
+  },
+  {
    "h": "Military to provide planes and Guard troops for deportations",
    "b": "Defense Department documents authorize nine flights a week to move immigrants, AP reports, showing closer ties with DHS.",
    "date": "2026-12-24",
-   "publisher": "PBS NewsHour",
-   "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
    "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-   "published": "2026-12-24T21:14:30Z",
    "gathered": "2026-12-24T23:40:39Z"
   },
   {
@@ -146,8 +153,6 @@
    "date": "2026-12-25",
    "place": "Gaza City",
    "tz": "Asia/Gaza",
-   "publisher": "Al Jazeera",
-   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
    "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
    "gathered": "2026-12-25T15:00:54Z"
   },
@@ -298,6 +303,26 @@
  "goodnews": [],
  "local": [
   {
+   "h": "Man fatally struck by F train near 14th Street",
+   "b": "Uptown F trains ran express between West 4th Street and Herald Square as emergency teams responded Friday morning.",
+   "date": "2026-12-25",
+   "publisher": "Gothamist",
+   "title": "Man fatally struck by F train near 14th Street in Manhattan, NYPD says",
+   "url": "https://gothamist.com/news/man-fatally-struck-by-f-train-near-14th-street-in-manhattan-nypd-says",
+   "published": "2026-12-25T16:41:42Z",
+   "gathered": "2026-12-25T17:01:50Z"
+  },
+  {
+   "h": "Injured Mamdani confronts NYC's lack of accessibility",
+   "b": "The mayor, in a boot after tearing his Achilles, now faces struggles shared by about 580,000 New Yorkers with limited mobility.",
+   "date": "2026-12-25",
+   "publisher": "Gothamist",
+   "title": "A hobbled Mamdani is forced to reckon with NYC's lack of accessibility",
+   "url": "https://gothamist.com/news/a-hobbled-mamdani-is-forced-to-reckon-with-nycs-lack-of-accessibility",
+   "published": "2026-12-25T16:00:48Z",
+   "gathered": "2026-12-25T17:01:50Z"
+  },
+  {
    "h": "Fire at Queens Con Ed substation sends smoke over the city",
    "b": "More than 140 fire and EMS personnel responded to the early Christmas blaze on Vernon Boulevard; no ongoing outages were reported.",
    "date": "2026-12-25",
@@ -336,6 +361,7 @@
    "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
    "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
    "published": "2026-12-24T22:13:00Z",
+   "updated": "2026-12-25T15:28:00Z",
    "gathered": "2026-12-24T23:40:39Z"
   },
   {
@@ -345,8 +371,7 @@
    "publisher": "Gothamist",
    "title": "Brooklyn man's subway assault death ruled another subway homicide amid train safety fears",
    "url": "https://gothamist.com/news/brooklyn-mans-subway-assault-death-ruled-another-subway-homicide-amid-train-safety-fears",
-   "published": "2026-12-24T17:21:00Z",
-   "updated": "2026-12-24T22:33:00Z",
+   "published": "2026-12-24T22:33:00Z",
    "gathered": "2026-12-24T19:06:06Z"
   },
   {
@@ -358,48 +383,28 @@
    "url": "https://gothamist.com/news/ecologists-seek-emergency-protections-for-nycs-night-herons",
    "published": "2026-12-24T15:00:57Z",
    "gathered": "2026-12-24T19:06:06Z"
-  },
-  {
-   "h": "Hochul signs expanded data center moratorium",
-   "b": "The governor reached a deal with lawmakers just before a midnight deadline to widen the temporary ban on large new data centers.",
-   "date": "2026-12-24",
-   "publisher": "Gothamist",
-   "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
-   "url": "https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
-   "published": "2026-12-24T16:42:00Z",
-   "gathered": "2026-12-24T14:02:01Z"
-  },
-  {
-   "h": "NYC and NJ face heavy winds and rain on Christmas Eve",
-   "b": "Gusts up to 50 mph and up to 3 more inches of rain are forecast through Friday morning, with a flood watch in effect.",
-   "date": "2026-12-24",
-   "publisher": "Gothamist",
-   "title": "Flights resume at NYC and NJ airports as holiday travelers slog through storm",
-   "url": "https://gothamist.com/news/nyc-and-nj-brace-for-heavy-winds-rain-as-last-minute-travelers-scramble-through-storm",
-   "published": "2026-12-24T18:11:00Z",
-   "gathered": "2026-12-24T14:02:01Z"
   }
  ],
  "weather": {
   "now": {
-   "temp": 37,
+   "temp": 38,
    "cond": "Overcast",
-   "wind": "W 12 mph, gusts to 30 mph",
-   "humidity": 67,
-   "obs": "25 Dec 09:51 am EST"
+   "wind": "W 13 mph, gusts to 22 mph",
+   "humidity": 46,
+   "obs": "25 Dec 11:51 am EST"
   },
   "periods": [
    {
     "name": "Christmas Day",
     "kind": "high",
-    "temp": 41,
-    "text": "Partly sunny, with a steady temperature around 41. Breezy, with a west wind 20 to 22 mph, with gusts as high as 36 mph."
+    "temp": 39,
+    "text": "Partly sunny, with a steady temperature around 39. Breezy, with a west wind around 23 mph, with gusts as high as 39 mph."
    },
    {
     "name": "Tonight",
     "kind": "low",
-    "temp": 37,
-    "text": "Mostly clear, with a low around 37. West wind 13 to 18 mph, with gusts as high as 28 mph."
+    "temp": 41,
+    "text": "Mostly cloudy, then gradually becoming clear, with a steady temperature around 41. Breezy, with a west wind 15 to 23 mph, with gusts as high as 39 mph."
    },
    {
     "name": "Saturday",
@@ -417,13 +422,13 @@
     "name": "Sunday",
     "kind": "high",
     "temp": 50,
-    "text": "A 20 percent chance of rain after 1pm.  Mostly cloudy, with a high near 50. Calm wind becoming northeast around 6 mph in the afternoon."
+    "text": "Mostly cloudy, with a high near 50. Calm wind becoming east around 6 mph in the afternoon."
    },
    {
     "name": "Sunday Night",
     "kind": "low",
-    "temp": 44,
-    "text": "Rain.  Low around 44. Windy.  Chance of precipitation is 90%. New precipitation amounts between 1 and 2 inches possible."
+    "temp": 45,
+    "text": "Rain.  Low around 45. Breezy.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
    }
   ]
  },
