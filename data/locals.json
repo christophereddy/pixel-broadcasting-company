@@ -8,19 +8,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 31,
-    "cond": "Fair",
-    "wind": "NW 18 mph, gusts to 29 mph",
-    "humidity": 52,
-    "obs": "25 Dec 02:52 am EST"
+    "temp": 28,
+    "cond": "A Few Clouds",
+    "wind": "W 8 mph",
+    "humidity": 58,
+    "obs": "25 Dec 05:52 am EST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 27,
-     "text": "Clear, with a low around 27. West wind around 10 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
@@ -28,7 +22,7 @@
      "text": "Sunny, with a high near 44. West wind around 10 mph, with gusts as high as 20 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 26,
      "text": "Mostly clear, with a low around 26. Calm wind."
@@ -49,7 +43,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 51,
-     "text": "Showers likely before 1pm.  Partly sunny, with a high near 51. Chance of precipitation is 70%."
+     "text": "Showers likely before 1pm.  Partly sunny, with a high near 51. South wind 5 to 10 mph becoming northwest in the afternoon. Winds could gust as high as 20 mph.  Chance of precipitation is 70%."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 32,
+     "text": "Partly cloudy, with a low around 32."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,19 +78,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 61,
-    "cond": "Light Rain",
-    "wind": "SSW 15 mph",
-    "humidity": 93,
-    "obs": "25 Dec 02:54 am EST"
+    "temp": 58,
+    "cond": "Rain Fog/Mist",
+    "wind": "S 10 mph",
+    "humidity": 97,
+    "obs": "25 Dec 05:54 am EST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 41,
-     "text": "Rain.  Low around 41. South wind 15 to 18 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
@@ -98,7 +92,7 @@
      "text": "Rain, mainly before noon.  Temperature falling to around 37 by 5pm. Breezy, with a west wind 15 to 20 mph, with gusts as high as 36 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 30,
      "text": "Mostly clear, with a low around 30. Breezy, with a west wind 15 to 20 mph."
@@ -120,6 +114,12 @@
      "kind": "high",
      "temp": 51,
      "text": "Mostly cloudy, with a high near 51. Light and variable wind."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 43,
+     "text": "Rain, mainly after 10pm.  Low around 43. Light east wind increasing to 8 to 13 mph after midnight. Winds could gust as high as 24 mph.  Chance of precipitation is 100%."
     }
    ]
   },
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -178,19 +178,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 22,
-    "cond": "A Few Clouds",
-    "wind": "WSW 18 mph, gusts to 28 mph",
-    "humidity": 68,
-    "obs": "25 Dec 01:53 am CST"
+    "temp": 21,
+    "cond": "Fair",
+    "wind": "WSW 18 mph, gusts to 26 mph",
+    "humidity": 71,
+    "obs": "25 Dec 04:53 am CST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 19,
-     "text": "Partly cloudy, with a low around 19. Breezy, with a west southwest wind 15 to 20 mph, with gusts as high as 25 mph."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
@@ -198,7 +192,7 @@
      "text": "Increasing clouds, with a high near 38. Breezy, with a west southwest wind 15 to 20 mph, with gusts as high as 30 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 34,
      "text": "Increasing clouds, with a temperature rising to around 38 by 4am. Breezy, with a south southwest wind 15 to 20 mph, with gusts as high as 30 mph."
@@ -219,7 +213,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 41,
-     "text": "Mostly sunny, with a high near 41."
+     "text": "Mostly sunny, with a high near 41. North northwest wind 5 to 10 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 29,
+     "text": "Mostly clear, with a low around 29."
     }
    ]
   },
@@ -235,7 +235,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -247,20 +247,8 @@
   },
   "local": [],
   "weather": {
-   "now": {
-    "temp": 34,
-    "cond": "Partly Cloudy",
-    "wind": "SW 9 mph",
-    "humidity": 41,
-    "obs": "24 Dec 22:58 pm MST"
-   },
+   "now": null,
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 26,
-     "text": "Mostly cloudy, with a low around 26. Southwest wind around 9 mph, with gusts as high as 16 mph."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
@@ -268,7 +256,7 @@
      "text": "Partly sunny, with a high near 54. South southwest wind 5 to 9 mph becoming calm. Winds could gust as high as 15 mph."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 27,
      "text": "Mostly cloudy, with a low around 27. West northwest wind around 6 mph."
@@ -289,7 +277,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 54,
-     "text": "Sunny, with a high near 54."
+     "text": "Sunny, with a high near 54. South southwest wind 6 to 14 mph becoming northwest in the afternoon. Winds could gust as high as 22 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 25,
+     "text": "Mostly clear, with a low around 25."
     }
    ]
   },
@@ -305,7 +299,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -330,10 +324,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 51,
-    "wind": "N 4 mph",
-    "humidity": 44,
-    "obs": "24 Dec 11:55 PM PST"
+    "temp": 47,
+    "wind": "Calm",
+    "humidity": 43,
+    "obs": "25 Dec 01:50 AM PST"
    },
    "periods": [
     {
@@ -386,7 +380,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -397,6 +391,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Upper Manhattan, Brooklyn Heights pay most for groceries",
+    "b": "New city data shows monthly grocery costs there ran $1,500 to $1,800 this year.",
+    "date": "2026-12-25",
+    "publisher": "Gothamist",
+    "title": "What NYC neighborhoods pay more for groceries? This dashboard has the answer.",
+    "url": "https://gothamist.com/news/what-nyc-neighborhoods-pay-more-for-groceries-this-dashboard-has-the-answer",
+    "published": "2026-12-25T11:00:57Z",
+    "gathered": "2026-12-25T11:01:32Z"
+   },
    {
     "h": "NYC has its wettest Christmas Eve on record",
     "b": "Central Park recorded 2.5 inches of rain by late afternoon, the National Weather Service said.",
@@ -461,27 +465,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Light Rain",
-    "wind": "WNW 8 mph, gusts to 18 mph",
-    "humidity": 89,
-    "obs": "25 Dec 02:51 am EST"
+    "temp": 43,
+    "cond": "Overcast",
+    "wind": "W 7 mph, gusts to 20 mph",
+    "humidity": 80,
+    "obs": "25 Dec 05:51 am EST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 39,
-     "text": "Rain.  Low around 39. West wind around 17 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 44,
-     "text": "Rain before 10am.  Temperature falling to around 39 by 4pm. Breezy, with a west wind 16 to 22 mph, with gusts as high as 36 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain before 10am.  Temperature falling to around 39 by 4pm. Breezy, with a west wind 16 to 22 mph, with gusts as high as 36 mph.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 37,
      "text": "Mostly clear, with a low around 37. West wind 13 to 18 mph, with gusts as high as 28 mph."
@@ -502,7 +500,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 50,
-     "text": "Mostly cloudy, with a high near 50."
+     "text": "A 20 percent chance of rain after 1pm.  Mostly cloudy, with a high near 50. Calm wind becoming northeast around 6 mph in the afternoon."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 44,
+     "text": "Rain.  Low around 44. Windy.  Chance of precipitation is 90%. New precipitation amounts between 1 and 2 inches possible."
     }
    ]
   },
@@ -518,7 +522,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -530,6 +534,28 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "France to get faster access to pancreatic cancer drug",
+    "b": "Macron said Revolution Medicines pledged to speed access to Rasonque, already available elsewhere in Europe.",
+    "date": "2026-12-25",
+    "publisher": "The Local France",
+    "title": "France to get accelerated access to pancreatic cancer treatment",
+    "url": "https://www.thelocal.fr/20261225/france-to-get-accelerated-access-to-pancreatic-cancer-treatment",
+    "published": "2026-12-25T09:49:23Z",
+    "updated": "2026-12-25T09:49:24Z",
+    "gathered": "2026-12-25T11:01:32Z"
+   },
+   {
+    "h": "European producers outraged at US law on 'Camembert' names",
+    "b": "A new US law could let American farmers export goods using names like parmesan, camembert and prosciutto.",
+    "date": "2026-12-25",
+    "publisher": "The Local France",
+    "title": "European food producers outraged at US law allowing American 'Camembert'",
+    "url": "https://www.thelocal.fr/20261225/european-food-producers-outraged-at-us-law-allowing-american-camembert",
+    "published": "2026-12-25T09:41:23Z",
+    "updated": "2026-12-25T09:42:41Z",
+    "gathered": "2026-12-25T11:01:32Z"
+   },
    {
     "h": "Man allegedly throws twin babies from window near Paris",
     "b": "Three-month-old twin girls were left fighting for their lives after being thrown from a third-floor window in Pantin, prosecutors said.",
@@ -558,7 +584,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "goodnews": []
  },
  {
@@ -602,46 +628,46 @@
    "now": {
     "temp": 42,
     "cond": "Overcast",
-    "wind": "SE 8 mph",
-    "humidity": 91,
-    "obs": "24 Dec 11:53 PM PST"
+    "wind": "ESE 4 mph",
+    "humidity": 88,
+    "obs": "25 Dec 02:53 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain, mainly after 4am.  Low around 43. South wind 11 to 13 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 4am.  Low around 43. South wind around 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 48,
-     "text": "Rain likely before 11am, then a slight chance of rain after 3pm.  Partly sunny, with a high near 48. South wind 9 to 13 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A chance of rain before 11am, then a slight chance of rain after 3pm.  Cloudy, then gradually becoming mostly sunny, with a high near 48. South wind 7 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 40,
-     "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 40. East wind 5 to 8 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A 30 percent chance of rain after 4am.  Increasing clouds, with a low around 40. Light southeast wind becoming east 5 to 9 mph in the evening. Winds could gust as high as 30 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 48,
-     "text": "Rain.  High near 48. South wind 13 to 15 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  High near 48. South wind 11 to 16 mph, with gusts as high as 29 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 43,
-     "text": "Rain, mainly before 4am.  Low around 43. South wind around 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 42,
+     "text": "Rain, mainly before 4am.  Low around 42. South wind around 13 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 49,
-     "text": "A 30 percent chance of rain before 10am.  Mostly cloudy, with a high near 49."
+     "text": "A 40 percent chance of rain before 10am.  Mostly cloudy, with a high near 49."
     }
    ]
   },
@@ -657,7 +683,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T11:01:00Z",
+  "updatedAt": "2026-12-25T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
