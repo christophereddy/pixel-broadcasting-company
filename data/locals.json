@@ -8,11 +8,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 28,
-    "cond": "A Few Clouds",
-    "wind": "W 8 mph",
-    "humidity": 58,
-    "obs": "25 Dec 05:52 am EST"
+    "temp": 35,
+    "cond": "Fair",
+    "wind": "W 9 mph",
+    "humidity": 44,
+    "obs": "25 Dec 09:52 am EST"
    },
    "periods": [
     {
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 58,
-    "cond": "Rain Fog/Mist",
-    "wind": "S 10 mph",
-    "humidity": 97,
-    "obs": "25 Dec 05:54 am EST"
+    "temp": 47,
+    "cond": "Overcast",
+    "wind": "W 13 mph, gusts to 22 mph",
+    "humidity": 86,
+    "obs": "25 Dec 09:54 am EST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 51,
-     "text": "Rain, mainly before noon.  Temperature falling to around 37 by 5pm. Breezy, with a west wind 15 to 20 mph, with gusts as high as 36 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "Rain, mainly before noon.  Temperature falling to around 37 by 5pm. Breezy, with a west wind 15 to 20 mph, with gusts as high as 36 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -161,11 +161,7 @@
     "h": "Duckworth takes charge as Illinois' senior senator",
     "b": "With Dick Durbin retiring, Tammy Duckworth says she's ready to step up despite fears Illinois may lose some clout.",
     "date": "2026-12-24",
-    "publisher": "WBEZ",
-    "title": "Duckworth takes charge as senior senator of Illinois — ‘You step up and you meet the challenge’",
     "url": "https://www.wbez.org/government-politics/2026/12/24/tammy-duckworth-senior-us-senator-illinois-dick-durbin-retirement",
-    "published": "2026-12-24T11:35:00Z",
-    "updated": "2026-12-24T11:35:00Z",
     "gathered": "2026-12-24T11:49:48Z"
    },
    {
@@ -178,11 +174,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 21,
-    "cond": "Fair",
-    "wind": "WSW 18 mph, gusts to 26 mph",
-    "humidity": 71,
-    "obs": "25 Dec 04:53 am CST"
+    "temp": 23,
+    "cond": "A Few Clouds",
+    "wind": "WSW 20 mph, gusts to 30 mph",
+    "humidity": 57,
+    "obs": "25 Dec 08:53 am CST"
    },
    "periods": [
     {
@@ -235,7 +231,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -247,7 +243,13 @@
   },
   "local": [],
   "weather": {
-   "now": null,
+   "now": {
+    "temp": 36,
+    "cond": "Partly Cloudy",
+    "wind": "WSW 10 mph",
+    "humidity": 37,
+    "obs": "25 Dec 06:58 am MST"
+   },
    "periods": [
     {
      "name": "Christmas Day",
@@ -299,7 +301,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -324,18 +326,12 @@
   ],
   "weather": {
    "now": {
-    "temp": 47,
-    "wind": "Calm",
-    "humidity": 43,
-    "obs": "25 Dec 01:50 AM PST"
+    "temp": 44,
+    "wind": "NNW 3 mph",
+    "humidity": 58,
+    "obs": "25 Dec 06:05 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 43,
-     "text": "Mostly clear, with a low around 43. North northeast wind around 5 mph."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
@@ -343,7 +339,7 @@
      "text": "Sunny, with a high near 69. Calm wind becoming west southwest around 5 mph in the afternoon."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 46,
      "text": "Mostly clear, with a low around 46. North northeast wind around 5 mph."
@@ -364,7 +360,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 76,
-     "text": "Sunny, with a high near 76."
+     "text": "Sunny, with a high near 76. North wind around 5 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 50,
+     "text": "Mostly clear, with a low around 50."
     }
    ]
   },
@@ -380,7 +382,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -391,6 +393,27 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Fire at Queens Con Ed substation sends smoke over the city",
+    "b": "More than 140 fire and EMS personnel responded to the early Christmas blaze on Vernon Boulevard; no ongoing outages were reported.",
+    "date": "2026-12-25",
+    "publisher": "Gothamist",
+    "title": "Early Christmas fire at Queens Con Edison substation sends smoke into night sky",
+    "url": "https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky",
+    "published": "2026-12-25T13:50:00Z",
+    "updated": "2026-12-25T14:22:00Z",
+    "gathered": "2026-12-25T15:00:54Z"
+   },
+   {
+    "h": "Part of Jersey City's historic train shed to be saved",
+    "b": "The state will restore 60,000 square feet of the Liberty State Park shed, the largest ever built in the US, as the rest comes down.",
+    "date": "2026-12-25",
+    "publisher": "Gothamist",
+    "title": "Massive, crumbling Jersey City train shed could become jewel of Liberty State Park",
+    "url": "https://gothamist.com/news/massive-crumbling-jersey-city-train-shed-could-become-jewel-of-liberty-state-park",
+    "published": "2026-12-25T14:00:59Z",
+    "gathered": "2026-12-25T15:00:54Z"
+   },
    {
     "h": "Upper Manhattan, Brooklyn Heights pay most for groceries",
     "b": "New city data shows monthly grocery costs there ran $1,500 to $1,800 this year.",
@@ -451,32 +474,22 @@
     "url": "https://gothamist.com/news/nyc-and-nj-brace-for-heavy-winds-rain-as-last-minute-travelers-scramble-through-storm",
     "published": "2026-12-24T18:11:00Z",
     "gathered": "2026-12-24T14:02:01Z"
-   },
-   {
-    "h": "How investigators traced a parking meter QR code scam",
-    "b": "Investigators say a trail of online clues led to a man accused of putting fake QR codes on Manhattan parking meters.",
-    "date": "2026-12-24",
-    "publisher": "Gothamist",
-    "title": "How NYC investigators traced a parking meter QR code scam to a suspect",
-    "url": "https://gothamist.com/news/how-nyc-investigators-traced-a-parking-meter-qr-code-scam-to-a-suspect",
-    "published": "2026-12-24T11:00:57Z",
-    "gathered": "2026-12-24T11:49:48Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 37,
     "cond": "Overcast",
-    "wind": "W 7 mph, gusts to 20 mph",
-    "humidity": 80,
-    "obs": "25 Dec 05:51 am EST"
+    "wind": "W 12 mph, gusts to 30 mph",
+    "humidity": 67,
+    "obs": "25 Dec 09:51 am EST"
    },
    "periods": [
     {
      "name": "Christmas Day",
      "kind": "high",
-     "temp": 44,
-     "text": "Rain before 10am.  Temperature falling to around 39 by 4pm. Breezy, with a west wind 16 to 22 mph, with gusts as high as 36 mph.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 41,
+     "text": "Partly sunny, with a steady temperature around 41. Breezy, with a west wind 20 to 22 mph, with gusts as high as 36 mph."
     },
     {
      "name": "Tonight",
@@ -522,7 +535,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -584,7 +597,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "goodnews": []
  },
  {
@@ -609,11 +622,7 @@
     "h": "Judge rules ICE violated rights of man arrested at Sea-Tac",
     "b": "Agents who detained a man and his daughter on a jet bridge last month violated his rights by holding him without a hearing, a judge ruled.",
     "date": "2026-12-24",
-    "publisher": "KUOW",
-    "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
     "url": "https://www.kuow.org/immigration/2026-12-24/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained",
-    "published": "2026-12-24T23:32:54Z",
-    "updated": "2026-12-24T23:32:54Z",
     "gathered": "2026-12-24T23:40:39Z"
    },
    {
@@ -626,27 +635,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "Overcast",
-    "wind": "ESE 4 mph",
-    "humidity": 88,
-    "obs": "25 Dec 02:53 AM PST"
+    "temp": 44,
+    "cond": "Mostly Cloudy",
+    "wind": "S 5 mph",
+    "humidity": 82,
+    "obs": "25 Dec 06:53 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 43,
-     "text": "Rain, mainly after 4am.  Low around 43. South wind around 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 48,
-     "text": "A chance of rain before 11am, then a slight chance of rain after 3pm.  Cloudy, then gradually becoming mostly sunny, with a high near 48. South wind 7 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%."
+     "text": "A chance of rain before 11am, then a slight chance of rain after 3pm.  Partly sunny, with a high near 48. South wind 5 to 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 30%."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 40,
      "text": "A 30 percent chance of rain after 4am.  Increasing clouds, with a low around 40. Light southeast wind becoming east 5 to 9 mph in the evening. Winds could gust as high as 30 mph."
@@ -667,7 +670,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 49,
-     "text": "A 40 percent chance of rain before 10am.  Mostly cloudy, with a high near 49."
+     "text": "A 40 percent chance of rain before 10am.  Mostly cloudy, with a high near 49. Southeast wind 6 to 8 mph."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 42,
+     "text": "Mostly cloudy, with a low around 42."
     }
    ]
   },
@@ -683,7 +692,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T14:01:00Z",
+  "updatedAt": "2026-12-25T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
