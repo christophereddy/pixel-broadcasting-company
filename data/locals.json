@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Mostly Cloudy",
-    "wind": "W 9 mph",
-    "humidity": 62,
-    "obs": "24 Dec 17:52 pm EST"
+    "temp": 33,
+    "cond": "A Few Clouds",
+    "wind": "W 8 mph",
+    "humidity": 66,
+    "obs": "24 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 28,
-     "text": "Mostly cloudy, then gradually becoming clear, with a low around 28. West wind around 10 mph, with gusts as high as 20 mph."
+     "text": "Mostly clear, with a low around 28. West wind around 10 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Christmas Day",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,24 +78,24 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 61,
-    "cond": "Rain Fog/Mist and Windy",
-    "wind": "SSE 33 mph, gusts to 46 mph",
-    "humidity": 90,
-    "obs": "24 Dec 17:54 pm EST"
+    "temp": 62,
+    "cond": "Heavy Rain Fog/Mist and Windy",
+    "wind": "S 33 mph, gusts to 47 mph",
+    "humidity": 93,
+    "obs": "24 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Rain before 7pm, then rain and possibly a thunderstorm between 7pm and 10pm, then rain after 10pm.  Patchy fog. Low around 41. Breezy, with a south wind 16 to 25 mph, with gusts as high as 45 mph.  Chance of precipitation is 100%. New precipitation amounts between 2 and 3 inches possible."
+     "text": "Rain and possibly a thunderstorm.  Patchy fog. Low around 41. Breezy, with a south wind 11 to 21 mph, with gusts as high as 41 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
     },
     {
      "name": "Christmas Day",
      "kind": "high",
      "temp": 50,
-     "text": "Rain, mainly before noon.  Patchy fog before noon. Temperature falling to around 37 by 5pm. West wind 8 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Rain, mainly before noon.  Patchy fog before noon. Temperature falling to around 37 by 5pm. West wind 8 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Friday Night",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -178,24 +178,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 23,
-    "cond": "Light Snow",
-    "wind": "W 18 mph, gusts to 29 mph",
-    "humidity": 68,
-    "obs": "24 Dec 16:53 pm CST"
+    "temp": 22,
+    "cond": "Light Snow and Breezy",
+    "wind": "W 24 mph, gusts to 35 mph",
+    "humidity": 66,
+    "obs": "24 Dec 19:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 26,
-     "text": "Snow likely.  Cloudy, with a high near 26. Breezy, with a west southwest wind around 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 60%. Total daytime snow accumulation of less than a half inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 21,
-     "text": "Snow likely before 1am, then a slight chance of flurries between 1am and 3am.  Cloudy during the early evening, then gradual clearing, with a low around 21. Breezy, with a west southwest wind 20 to 25 mph, with gusts as high as 35 mph.  Chance of precipitation is 60%. New snow accumulation of less than a half inch possible."
+     "text": "A chance of snow before 1am, then a slight chance of flurries between 1am and 3am.  Mostly cloudy, then gradually becoming mostly clear, with a low around 21. Breezy, with a west southwest wind 20 to 25 mph, with gusts as high as 30 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Christmas Day",
@@ -206,8 +200,8 @@
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly cloudy, with a low around 35. Breezy, with a south southwest wind 15 to 20 mph, with gusts as high as 30 mph."
+     "temp": 34,
+     "text": "Mostly cloudy, with a temperature rising to around 38 by 3am. Breezy, with a south southwest wind 15 to 20 mph, with gusts as high as 30 mph."
     },
     {
      "name": "Saturday",
@@ -219,7 +213,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 31,
-     "text": "A chance of rain and snow before 9pm, then a chance of snow.  Mostly cloudy, with a low around 31. Chance of precipitation is 40%."
+     "text": "A chance of rain and snow before 9pm, then a chance of snow.  Mostly cloudy, with a low around 31. West southwest wind 5 to 10 mph becoming north northwest after midnight.  Chance of precipitation is 40%."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 41,
+     "text": "Sunny, with a high near 41."
     }
    ]
   },
@@ -235,7 +235,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -248,11 +248,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 37,
     "cond": "Partly Cloudy",
-    "wind": "WNW 16 mph",
-    "humidity": 24,
-    "obs": "24 Dec 15:58 pm MST"
+    "wind": "NW 9 mph",
+    "humidity": 28,
+    "obs": "24 Dec 16:58 pm MST"
    },
    "periods": [
     {
@@ -305,7 +305,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -330,23 +330,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 63,
-    "wind": "Calm",
-    "humidity": 18,
-    "obs": "24 Dec 03:25 PM PST"
+    "temp": 54,
+    "wind": "NNW 3 mph",
+    "humidity": 39,
+    "obs": "24 Dec 05:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 68,
-     "text": "Mostly sunny, with a high near 68. Calm wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "Mostly clear, with a low around 43. North northeast wind around 5 mph."
+     "text": "Mostly clear, with a low around 43. West southwest wind around 5 mph becoming north northeast after midnight."
     },
     {
      "name": "Christmas Day",
@@ -370,7 +364,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 48,
-     "text": "Mostly clear, with a low around 48."
+     "text": "Mostly clear, with a low around 48. West northwest wind around 5 mph becoming calm  in the evening."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 76,
+     "text": "Sunny, with a high near 76."
     }
    ]
   },
@@ -386,7 +386,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -461,18 +461,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "cond": "Fog/Mist",
-    "wind": "Calm",
-    "humidity": 96,
-    "obs": "24 Dec 17:51 pm EST"
+    "temp": 61,
+    "cond": "Rain Fog/Mist",
+    "wind": "W 5 mph",
+    "humidity": 97,
+    "obs": "24 Dec 20:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 39,
-     "text": "Rain.  Low around 39. South wind 14 to 18 mph becoming northwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
+     "text": "Rain.  Low around 39. Southwest wind 15 to 18 mph becoming northwest after midnight.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Christmas Day",
@@ -518,7 +518,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -558,7 +558,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "goodnews": []
  },
  {
@@ -568,6 +568,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Thousands in Washington still without power on Christmas",
+    "b": "Puget Sound Energy says many households, especially on the Eastside, likely won't have lights back in time for Christmas.",
+    "date": "2026-12-25",
+    "publisher": "KUOW",
+    "title": "‘Maybe a Christmas miracle will come’: Thousands of people in Washington still without power",
+    "url": "https://www.kuow.org/governing/2026-12-24/maybe-a-christmas-miracle-will-come-thousands-of-people-in-washington-still-without-power",
+    "published": "2026-12-25T00:18:04Z",
+    "updated": "2026-12-25T00:18:04Z",
+    "gathered": "2026-12-25T02:02:03Z"
+   },
    {
     "h": "Judge rules ICE violated rights of man arrested at Sea-Tac",
     "b": "Agents who detained a man and his daughter on a jet bridge last month violated his rights by holding him without a hearing, a judge ruled.",
@@ -583,34 +594,24 @@
     "h": "Port of Seattle apologizes for Sea-Tac snowstorm chaos",
     "b": "The port commission will review its response after travelers were stranded by last weekend's storm.",
     "date": "2026-12-24",
-    "publisher": "KUOW",
-    "title": "'We apologize.' Port of Seattle addresses recent snowstorm delays",
     "url": "https://www.kuow.org/governing/2026-12-24/we-apologize-port-of-seattle-addresses-recent-snow-storm-delays",
-    "published": "2026-12-24T18:53:44Z",
-    "updated": "2026-12-24T19:03:36Z",
     "gathered": "2026-12-24T19:06:06Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Mostly Cloudy",
-    "wind": "ESE 3 mph",
-    "humidity": 93,
-    "obs": "24 Dec 03:15 PM PST"
+    "temp": 44,
+    "cond": "Overcast",
+    "wind": "SE 9 mph",
+    "humidity": 88,
+    "obs": "24 Dec 05:53 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 46,
-     "text": "A 50 percent chance of rain, mainly before 5pm.  Mostly cloudy, with a high near 46. Southwest wind around 7 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain, mainly after 3am.  Low around 43. South wind 9 to 13 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 3am.  Low around 43. South wind 8 to 13 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Christmas Day",
@@ -634,7 +635,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Rain, mainly before 4am.  Low around 43. Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly before 4am.  Low around 43. South wind around 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 49,
+     "text": "A 30 percent chance of rain before 10am.  Mostly cloudy, with a high near 49."
     }
    ]
   },
@@ -650,7 +657,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T02:01:00Z",
+  "updatedAt": "2026-12-25T05:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
