@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:01:00Z",
+ "updatedAt": "2026-12-26T14:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,9 +11,38 @@
    "b": "An air strike hit a vessel at Yemen's Houthi-run Ras Isa port as tankers struck mines near the Strait of Hormuz.",
    "date": "2026-12-25",
    "publisher": "Al Jazeera",
-   "title": "Iran says no serious ceasefire talks under way with US since midterms",
+   "title": "Iranian naval forces says 3 tankers ablaze after hitting mines near Hormuz",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
    "gathered": "2026-12-26T01:28:59Z"
+  },
+  {
+   "h": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "b": "One person was killed, more than a dozen wounded and water supply knocked out across large parts of the city, officials said.",
+   "date": "2026-12-26",
+   "publisher": "KUOW",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.kuow.org/npr-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "published": "2026-12-26T09:09:57Z",
+   "updated": "2026-12-26T09:18:07Z",
+   "gathered": "2026-12-26T11:01:44Z"
+  },
+  {
+   "h": "Sudan calls Ethiopia's RSF-led attacks a 'declaration of war'",
+   "b": "Sudan's foreign minister denounced attacks by RSF fighters crossing from Ethiopia as 'brutal aggression against Sudanese territory.'",
+   "date": "2026-12-26",
+   "publisher": "Al Jazeera",
+   "title": "‘Declaration of war’: Sudan alleges Ethiopian ‘aggression’ through RSF",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+   "gathered": "2026-12-26T11:01:44Z"
+  },
+  {
+   "h": "Chad says 56 soldiers killed in Boko Haram attack",
+   "b": "Another 145 were injured in a nearly five-hour battle near the Niger border on Thursday, the army said.",
+   "date": "2026-12-26",
+   "publisher": "Al Jazeera",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+   "gathered": "2026-12-26T11:01:44Z"
   },
   {
    "h": "US warship spotted off Cuban coast as strike fears grow",
@@ -49,32 +78,6 @@
    "date": "2026-12-25",
    "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
    "gathered": "2026-12-26T01:28:59Z"
-  },
-  {
-   "h": "Russian attack kills 2 amid claims of Christmas truce breaches",
-   "b": "Kyiv and Moscow accused each other of violating the US-brokered two-day ceasefire; two more 48-hour pauses are planned.",
-   "date": "2026-12-25",
-   "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
-   "gathered": "2026-12-25T20:45:23Z"
-  },
-  {
-   "h": "Japan approves record $82.8bn defense budget",
-   "b": "The budget jumps nearly 50 percent, focusing on drones and stealth strike capability as Japan accelerates its military buildup.",
-   "date": "2026-12-25",
-   "publisher": "PBS NewsHour",
-   "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
-   "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
-   "published": "2026-12-25T19:20:03Z",
-   "gathered": "2026-12-25T20:45:23Z"
-  },
-  {
-   "h": "Pakistan orders Al Jazeera's Islamabad bureau closed",
-   "b": "Al Jazeera called the move a serious escalation against press freedom after weeks of disruptions to its broadcasts in Pakistan.",
-   "date": "2026-12-25",
-   "publisher": "Al Jazeera",
-   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
-   "gathered": "2026-12-25T20:45:23Z"
   }
  ],
  "national": [
@@ -133,8 +136,6 @@
    "date": "2026-12-26",
    "place": "West Melton",
    "tz": "Pacific/Auckland",
-   "publisher": "Al Jazeera",
-   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
    "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
    "gathered": "2026-12-26T07:38:59Z"
   },
@@ -144,8 +145,6 @@
    "date": "2026-12-26",
    "place": "Esmeraldas",
    "tz": "America/Guayaquil",
-   "publisher": "Al Jazeera",
-   "title": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
    "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
    "gathered": "2026-12-26T07:38:59Z"
   },
@@ -306,26 +305,21 @@
  ],
  "weather": {
   "now": {
-   "temp": 35,
+   "temp": 34,
    "cond": "Fair",
+   "wind": "W 7 mph, gusts to 20 mph",
    "humidity": 50,
-   "obs": "26 Dec 01:51 am EST"
+   "obs": "26 Dec 05:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 37,
-    "text": "Clear, with a low around 37. West wind 13 to 15 mph."
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "kind": "high",
     "temp": 47,
     "text": "Increasing clouds, with a high near 47. Southwest wind 11 to 13 mph."
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "kind": "low",
     "temp": 39,
     "text": "Increasing clouds, with a low around 39. Southwest wind 5 to 10 mph becoming light  after midnight."
@@ -346,7 +340,13 @@
     "name": "Monday",
     "kind": "high",
     "temp": 48,
-    "text": "Rain.  High near 48. Windy.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+    "text": "Rain.  High near 48. Windy, with a northeast wind 29 to 31 mph, with gusts as high as 46 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+   },
+   {
+    "name": "Monday Night",
+    "kind": "low",
+    "temp": 40,
+    "text": "A 30 percent chance of rain before 1am.  Cloudy, then gradually becoming partly cloudy, with a low around 40. Windy."
    }
   ]
  },

@@ -8,27 +8,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 32,
+    "temp": 31,
     "cond": "A Few Clouds",
-    "wind": "Calm",
-    "humidity": 59,
-    "obs": "26 Dec 01:52 am EST"
+    "wind": "NW 6 mph",
+    "humidity": 64,
+    "obs": "26 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 26,
-     "text": "Clear, with a low around 26. Calm wind."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 53,
      "text": "Sunny, with a high near 53. Calm wind becoming south around 5 mph in the afternoon."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 33,
      "text": "Mostly cloudy, with a low around 33. Calm wind becoming southeast around 5 mph after midnight."
@@ -37,7 +31,7 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 48,
-     "text": "Showers, mainly before 2pm.  High near 48. Southeast wind around 5 mph becoming northwest in the afternoon.  Chance of precipitation is 100%."
+     "text": "Showers, mainly before 2pm.  High near 48. Southeast wind around 5 mph becoming northwest in the afternoon.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Sunday Night",
@@ -49,7 +43,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 52,
-     "text": "Sunny, with a high near 52."
+     "text": "Sunny, with a high near 52. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 30,
+     "text": "Mostly clear, with a low around 30."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,27 +78,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 34,
-    "cond": "A Few Clouds",
-    "wind": "SW 13 mph, gusts to 23 mph",
-    "humidity": 59,
-    "obs": "26 Dec 01:54 am EST"
+    "temp": 33,
+    "cond": "Fair",
+    "wind": "SW 17 mph",
+    "humidity": 56,
+    "obs": "26 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 32,
-     "text": "Mostly clear, with a low around 32. Southwest wind around 8 mph, with gusts as high as 26 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
      "text": "Increasing clouds, with a high near 44. Southwest wind 8 to 10 mph, with gusts as high as 25 mph."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 33,
      "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 33. Southwest wind 3 to 8 mph. Winds could gust as high as 20 mph."
@@ -113,13 +107,19 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Rain, mainly after 2am.  Low around 41. Light east wind becoming northeast 9 to 14 mph in the evening. Winds could gust as high as 28 mph.  Chance of precipitation is 80%."
+     "text": "Rain, mainly after 2am.  Low around 41. Light east wind becoming northeast 9 to 14 mph in the evening. Winds could gust as high as 28 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Monday",
      "kind": "high",
      "temp": 53,
      "text": "Rain.  High near 53. Windy, with an east wind 20 to 29 mph, with gusts as high as 48 mph.  Chance of precipitation is 100%."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 37,
+     "text": "Rain, mainly before 1am.  Low around 37. East wind 11 to 16 mph becoming west after midnight. Winds could gust as high as 40 mph.  Chance of precipitation is 90%."
     }
    ]
   },
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -160,27 +160,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Mostly Cloudy",
-    "wind": "SSW 10 mph",
-    "humidity": 59,
-    "obs": "26 Dec 00:53 am CST"
+    "temp": 37,
+    "cond": "Overcast",
+    "wind": "SW 9 mph",
+    "humidity": 62,
+    "obs": "26 Dec 04:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 36,
-     "text": "Mostly cloudy, with a low around 36. Breezy, with a southwest wind 15 to 20 mph, with gusts as high as 25 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
      "text": "Mostly cloudy, with a high near 44. West southwest wind 5 to 10 mph becoming south southeast in the afternoon."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 36,
      "text": "A slight chance of rain before 9pm, then a chance of rain and snow.  Cloudy, with a low around 36. Calm wind becoming north around 5 mph after midnight.  Chance of precipitation is 50%."
@@ -201,7 +195,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 42,
-     "text": "Partly sunny, with a high near 42."
+     "text": "Partly sunny, with a high near 42. Calm wind becoming east around 5 mph."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 33,
+     "text": "Mostly cloudy, with a low around 33."
     }
    ]
   },
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -230,18 +230,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 35,
+    "temp": 32,
     "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 35,
-    "obs": "25 Dec 23:58 pm MST"
+    "wind": "SW 9 mph",
+    "humidity": 40,
+    "obs": "26 Dec 01:58 am MST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 30,
-     "text": "Mostly cloudy, with a steady temperature around 30. West wind around 6 mph."
+     "temp": 27,
+     "text": "Partly cloudy, with a low around 27. West northwest wind around 6 mph."
     },
     {
      "name": "Saturday",
@@ -287,7 +287,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -323,14 +323,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "wind": "NNW 3 mph",
-    "humidity": 88,
-    "obs": "25 Dec 11:25 PM PST"
+    "temp": 53,
+    "wind": "NNW 1 mph",
+    "humidity": 61,
+    "obs": "26 Dec 02:55 AM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 46,
      "text": "Mostly clear, with a low around 46. North northeast wind around 5 mph."
@@ -379,7 +379,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -466,26 +466,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
+    "temp": 34,
     "cond": "Fair",
+    "wind": "W 7 mph, gusts to 20 mph",
     "humidity": 50,
-    "obs": "26 Dec 01:51 am EST"
+    "obs": "26 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 37,
-     "text": "Clear, with a low around 37. West wind 13 to 15 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 47,
      "text": "Increasing clouds, with a high near 47. Southwest wind 11 to 13 mph."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 39,
      "text": "Increasing clouds, with a low around 39. Southwest wind 5 to 10 mph becoming light  after midnight."
@@ -506,7 +501,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 48,
-     "text": "Rain.  High near 48. Windy.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+     "text": "Rain.  High near 48. Windy, with a northeast wind 29 to 31 mph, with gusts as high as 46 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 40,
+     "text": "A 30 percent chance of rain before 1am.  Cloudy, then gradually becoming partly cloudy, with a low around 40. Windy."
     }
    ]
   },
@@ -522,7 +523,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -584,7 +585,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "goodnews": []
  },
  {
@@ -604,18 +605,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Clear",
+    "temp": 42,
+    "cond": "Partly Cloudy",
     "wind": "Calm",
-    "humidity": 93,
-    "obs": "25 Dec 11:15 PM PST"
+    "humidity": 75,
+    "obs": "26 Dec 02:53 AM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 40,
-     "text": "Rain, mainly after 5am.  Temperature rising to around 43 by 4am. East southeast wind 5 to 8 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 5am.  Low around 40. East southeast wind around 8 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Saturday",
@@ -661,7 +662,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T11:01:00Z",
+  "updatedAt": "2026-12-26T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
