@@ -8,11 +8,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 36,
     "cond": "Fair",
-    "wind": "WSW 3 mph",
-    "humidity": 46,
-    "obs": "25 Dec 19:52 pm EST"
+    "wind": "SW 3 mph",
+    "humidity": 52,
+    "obs": "25 Dec 20:52 pm EST"
    },
    "periods": [
     {
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -80,9 +80,9 @@
    "now": {
     "temp": 36,
     "cond": "A Few Clouds",
-    "wind": "W 18 mph, gusts to 26 mph",
-    "humidity": 46,
-    "obs": "25 Dec 19:54 pm EST"
+    "wind": "WSW 16 mph, gusts to 25 mph",
+    "humidity": 50,
+    "obs": "25 Dec 20:54 pm EST"
    },
    "periods": [
     {
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -160,24 +160,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
+    "temp": 36,
     "cond": "Mostly Cloudy",
-    "wind": "SSW 13 mph, gusts to 23 mph",
-    "humidity": 61,
-    "obs": "25 Dec 18:53 pm CST"
+    "wind": "SSW 13 mph",
+    "humidity": 59,
+    "obs": "25 Dec 19:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly cloudy, with a low around 35. Breezy, with a southwest wind 15 to 20 mph, with gusts as high as 25 mph."
+     "temp": 36,
+     "text": "Mostly cloudy, with a low around 36. Breezy, with a southwest wind 15 to 20 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 44,
-     "text": "Cloudy, with a high near 44. Southwest wind 5 to 15 mph."
+     "text": "Mostly cloudy, with a high near 44. Southwest wind 10 to 15 mph decreasing to 5 to 10 mph in the afternoon."
     },
     {
      "name": "Saturday Night",
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -287,7 +287,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -379,7 +379,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -466,11 +466,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "A Few Clouds",
-    "wind": "W 6 mph, gusts to 20 mph",
+    "temp": 36,
+    "cond": "Fair",
+    "wind": "W 8 mph, gusts to 17 mph",
     "humidity": 46,
-    "obs": "25 Dec 19:51 pm EST"
+    "obs": "25 Dec 20:51 pm EST"
    },
    "periods": [
     {
@@ -523,7 +523,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -574,7 +574,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "goodnews": []
  },
  {
@@ -594,11 +594,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 46,
     "cond": "Partly Cloudy",
-    "wind": "SE 5 mph",
-    "humidity": 81,
-    "obs": "25 Dec 05:15 PM PST"
+    "wind": "ESE 4 mph",
+    "humidity": 79,
+    "obs": "25 Dec 05:53 PM PST"
    },
    "periods": [
     {
@@ -651,7 +651,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T02:01:00Z",
+  "updatedAt": "2026-12-26T05:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
