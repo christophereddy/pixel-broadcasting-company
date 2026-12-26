@@ -8,24 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 53,
-    "cond": "A Few Clouds",
-    "wind": "SW 3 mph",
-    "humidity": 25,
-    "obs": "26 Dec 13:52 pm EST"
+    "temp": 51,
+    "cond": "Mostly Cloudy",
+    "wind": "S 6 mph",
+    "humidity": 31,
+    "obs": "26 Dec 16:52 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 53,
-     "text": "Sunny, with a high near 53. South wind around 5 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly cloudy, with a low around 35. Calm wind becoming southeast around 5 mph after midnight."
+     "temp": 37,
+     "text": "Mostly cloudy, with a low around 37. Calm wind becoming southeast around 5 mph after midnight."
     },
     {
      "name": "Sunday",
@@ -49,7 +43,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly clear, with a low around 31."
+     "text": "Mostly clear, with a low around 31. West wind around 5 mph."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 51,
+     "text": "Mostly sunny, with a high near 51."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,19 +78,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "A Few Clouds",
-    "wind": "SW 16 mph",
-    "humidity": 40,
-    "obs": "26 Dec 13:54 pm EST"
+    "temp": 44,
+    "cond": "Overcast",
+    "wind": "WSW 16 mph, gusts to 26 mph",
+    "humidity": 45,
+    "obs": "26 Dec 17:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 44,
-     "text": "Sunny early, then becoming mostly cloudy, with a high near 44. Southwest wind around 10 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -113,13 +107,19 @@
      "name": "Monday",
      "kind": "high",
      "temp": 52,
-     "text": "Rain.  High near 52. Windy, with a northeast wind 17 to 22 mph increasing to 24 to 29 mph in the afternoon. Winds could gust as high as 55 mph.  Chance of precipitation is 100%."
+     "text": "Rain.  High near 52. Windy, with a northeast wind 17 to 22 mph increasing to 24 to 29 mph in the afternoon. Winds could gust as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
     },
     {
      "name": "Monday Night",
      "kind": "low",
      "temp": 39,
      "text": "Rain, mainly before 5am.  Low around 39. Breezy, with a northeast wind 13 to 20 mph becoming northwest after midnight. Winds could gust as high as 39 mph.  Chance of precipitation is 100%."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 46,
+     "text": "A chance of rain before 7am.  Mostly sunny, with a high near 46. West wind 10 to 14 mph, with gusts as high as 25 mph.  Chance of precipitation is 30%."
     }
    ]
   },
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -173,16 +173,16 @@
    "now": {
     "temp": 43,
     "cond": "Mostly Cloudy",
-    "wind": "W 6 mph",
+    "wind": "Calm",
     "humidity": 51,
-    "obs": "26 Dec 12:53 pm CST"
+    "obs": "26 Dec 16:53 pm CST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 44,
-     "text": "A 30 percent chance of showers, mainly after 5pm.  Cloudy, with a high near 44. West southwest wind around 5 mph becoming south. Winds could gust as high as 10 mph."
+     "text": "A 30 percent chance of showers.  Cloudy, with a high near 44. South wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -228,7 +228,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -241,24 +241,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "A Few Clouds",
-    "wind": "NNE 8 mph, gusts to 17 mph",
-    "humidity": 22,
-    "obs": "26 Dec 11:58 am MST"
+    "temp": 42,
+    "cond": "Fair",
+    "wind": "NNE 7 mph",
+    "humidity": 17,
+    "obs": "26 Dec 14:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "Sunny, with a high near 47. North northwest wind 5 to 9 mph becoming east northeast. Winds could gust as high as 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 25,
-     "text": "Partly cloudy, with a low around 25. South southwest wind around 7 mph."
+     "text": "Partly cloudy, with a low around 25. South southwest wind 5 to 7 mph."
     },
     {
      "name": "Sunday",
@@ -282,7 +276,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 26,
-     "text": "Partly cloudy, with a low around 26."
+     "text": "Partly cloudy, with a low around 26. Light southwest wind."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 48,
+     "text": "Partly sunny, with a high near 48."
     }
    ]
   },
@@ -298,7 +298,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -334,17 +334,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 67,
-    "wind": "SSE 2 mph",
-    "humidity": 32,
-    "obs": "26 Dec 11:00 AM PST"
+    "temp": 70,
+    "wind": "NNE 2 mph",
+    "humidity": 22,
+    "obs": "26 Dec 02:55 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 68,
-     "text": "Sunny, with a high near 68. Calm wind becoming south southwest around 5 mph."
+     "text": "Sunny, with a high near 68. South southwest wind around 5 mph."
     },
     {
      "name": "Tonight",
@@ -390,7 +390,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -496,24 +496,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 46,
     "cond": "Fair",
-    "wind": "WSW 9 mph",
-    "humidity": 33,
-    "obs": "26 Dec 13:51 pm EST"
+    "wind": "W 5 mph",
+    "humidity": 34,
+    "obs": "26 Dec 17:51 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "Partly sunny, with a high near 47. Southwest wind around 13 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 39,
-     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 39. Southwest wind 5 to 10 mph becoming light  after midnight."
+     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 39. Southwest wind 6 to 11 mph becoming light  after midnight."
     },
     {
      "name": "Sunday",
@@ -537,7 +531,13 @@
      "name": "Monday Night",
      "kind": "low",
      "temp": 42,
-     "text": "Rain likely before 1am.  Cloudy, then gradually becoming partly cloudy, with a low around 42. Windy.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain likely, mainly before 1am.  Cloudy, then gradually becoming partly cloudy, with a low around 42. Windy, with a west wind 20 to 28 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Tuesday",
+     "kind": "high",
+     "temp": 48,
+     "text": "Mostly sunny, with a high near 48."
     }
    ]
   },
@@ -553,7 +553,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -561,9 +561,10 @@
     "b": "Birders found a dovekie, a small black-and-white seabird that normally lives on North Atlantic sea cliffs.",
     "date": "2026-12-26",
     "publisher": "Gothamist",
-    "title": "Elusive Arctic seabird found in Brooklyn on Christmas Eve",
+    "title": "Elusive Arctic seabird found in Brooklyn on Christmas Eve has died",
     "url": "https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve",
-    "published": "2026-12-26T17:13:40Z",
+    "published": "2026-12-26T17:13:00Z",
+    "updated": "2026-12-26T20:10:00Z",
     "gathered": "2026-12-26T19:34:01Z"
    }
   ]
@@ -606,7 +607,6 @@
     "title": "France to get accelerated access to pancreatic cancer treatment",
     "url": "https://www.thelocal.fr/20261225/france-to-get-accelerated-access-to-pancreatic-cancer-treatment",
     "published": "2026-12-25T09:49:23Z",
-    "updated": "2026-12-25T09:49:24Z",
     "gathered": "2026-12-25T11:01:32Z"
    },
    {
@@ -617,7 +617,6 @@
     "title": "European food producers outraged at US law allowing American 'Camembert'",
     "url": "https://www.thelocal.fr/20261225/european-food-producers-outraged-at-us-law-allowing-american-camembert",
     "published": "2026-12-25T09:41:23Z",
-    "updated": "2026-12-25T09:42:41Z",
     "gathered": "2026-12-25T11:01:32Z"
    }
   ],
@@ -637,7 +636,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "goodnews": []
  },
  {
@@ -668,18 +667,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Overcast",
-    "wind": "Calm",
-    "humidity": 87,
-    "obs": "26 Dec 11:15 AM PST"
+    "temp": 48,
+    "cond": "Mostly Cloudy",
+    "wind": "S 12 mph",
+    "humidity": 76,
+    "obs": "26 Dec 02:53 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 47,
-     "text": "Rain.  High near 47. South wind 9 to 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  High near 47. South wind around 13 mph, with gusts as high as 22 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
@@ -725,7 +724,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T20:01:00Z",
+  "updatedAt": "2026-12-26T23:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
