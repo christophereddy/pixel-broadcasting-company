@@ -8,24 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 46,
+    "temp": 37,
     "cond": "Fair",
-    "wind": "W 14 mph",
-    "humidity": 26,
-    "obs": "25 Dec 14:52 pm EST"
+    "wind": "WSW 3 mph",
+    "humidity": 46,
+    "obs": "25 Dec 19:52 pm EST"
    },
    "periods": [
-    {
-     "name": "Christmas Day",
-     "kind": "high",
-     "temp": 44,
-     "text": "Sunny, with a high near 44. West wind around 10 mph, with gusts as high as 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 26,
-     "text": "Mostly clear, with a low around 26. West wind around 5 mph becoming calm."
+     "text": "Mostly clear, with a low around 26. Calm wind."
     },
     {
      "name": "Saturday",
@@ -49,7 +43,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 34,
-     "text": "Partly cloudy, with a low around 34."
+     "text": "Partly cloudy, with a low around 34. Northwest wind 5 to 10 mph, with gusts as high as 20 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 52,
+     "text": "Sunny, with a high near 52."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,36 +78,36 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Mostly Cloudy",
-    "wind": "W 18 mph, gusts to 36 mph",
-    "humidity": 53,
-    "obs": "25 Dec 14:54 pm EST"
+    "temp": 36,
+    "cond": "A Few Clouds",
+    "wind": "W 18 mph, gusts to 26 mph",
+    "humidity": 46,
+    "obs": "25 Dec 19:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 30,
-     "text": "Mostly clear, with a low around 30. Southwest wind around 9 mph, with gusts as high as 20 mph."
+     "temp": 31,
+     "text": "Mostly clear, with a low around 31. West wind 16 to 18 mph, with gusts as high as 30 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 44,
-     "text": "Increasing clouds, with a high near 44. Southwest wind 8 to 10 mph, with gusts as high as 20 mph."
+     "temp": 47,
+     "text": "Increasing clouds, with a high near 47. Southwest wind 14 to 17 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 34,
-     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 34. Southwest wind 3 to 8 mph."
+     "temp": 36,
+     "text": "Mostly cloudy during the early evening, then gradual clearing, with a low around 36. Southwest wind 9 to 16 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 48,
-     "text": "Mostly cloudy, with a high near 48. Light and variable wind."
+     "text": "Mostly cloudy, with a high near 48. Southwest wind 6 to 11 mph becoming light and variable  in the morning."
     },
     {
      "name": "Sunday Night",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -147,46 +147,26 @@
   },
   "local": [
    {
-    "h": "Two Chicago chefs blindsided by Michelin star demotions",
-    "b": "The guide gave out its fewest Chicago stars ever this year amid national criticism of its ratings process.",
-    "date": "2026-12-24",
+    "h": "Cardinal Cupich celebrates Christmas Mass at Cook County Jail",
+    "b": "The archbishop urged reaching out to people marginalized by society.",
+    "date": "2026-12-25",
     "publisher": "WBEZ",
-    "title": "With Michelin under a microscope, 2 Chicago chefs say they were surprised by their demotion",
-    "url": "https://www.wbez.org/food-drink/2026/12/24/michelin-guide-stars-process-chicago-restaurants-schwa-el-ideas",
-    "published": "2026-12-24T20:15:06Z",
-    "updated": "2026-12-24T20:15:06Z",
-    "gathered": "2026-12-24T23:40:39Z"
-   },
-   {
-    "h": "Duckworth takes charge as Illinois' senior senator",
-    "b": "With Dick Durbin retiring, Tammy Duckworth says she's ready to step up despite fears Illinois may lose some clout.",
-    "date": "2026-12-24",
-    "url": "https://www.wbez.org/government-politics/2026/12/24/tammy-duckworth-senior-us-senator-illinois-dick-durbin-retirement",
-    "gathered": "2026-12-24T11:49:48Z"
-   },
-   {
-    "h": "Chicago plunges into a deep freeze for Christmas Eve",
-    "b": "After a record 58 degrees Tuesday, Thursday's high of 27 and gusts to 40 mph could push wind chills to zero.",
-    "date": "2026-12-24",
-    "url": "https://www.wbez.org/weather/2026/12/23/damaging-winds-severe-storms-ahead-of-christmas-eve",
-    "gathered": "2026-12-24T05:02:23Z"
+    "title": "Cardinal Blase Cupich delivers Christmas Mass for Cook County Jail detainees",
+    "url": "https://www.wbez.org/communities/2026/12/25/cook-county-jail-archbishop-blase-cupich-christmas-mass",
+    "published": "2026-12-25T21:04:37Z",
+    "updated": "2026-12-25T21:04:37Z",
+    "gathered": "2026-12-26T01:28:59Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 34,
-    "cond": "Partly Cloudy",
-    "wind": "SW 15 mph",
-    "humidity": 40,
-    "obs": "25 Dec 13:53 pm CST"
+    "temp": 35,
+    "cond": "Mostly Cloudy",
+    "wind": "SSW 13 mph, gusts to 23 mph",
+    "humidity": 61,
+    "obs": "25 Dec 18:53 pm CST"
    },
    "periods": [
-    {
-     "name": "Christmas Day",
-     "kind": "high",
-     "temp": 36,
-     "text": "Mostly sunny, with a high near 36. West southwest wind around 15 mph, with gusts as high as 25 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -203,19 +183,25 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 35,
-     "text": "A chance of rain before 9pm, then a chance of rain and snow between 9pm and 3am, then a chance of rain after 3am.  Cloudy, with a low around 35. Calm wind becoming north around 5 mph after midnight.  Chance of precipitation is 50%."
+     "text": "Rain likely, mainly between 9pm and 1am.  Cloudy, with a low around 35. Calm wind becoming north around 5 mph after midnight.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 42,
-     "text": "Partly sunny, with a high near 42. North wind 5 to 10 mph."
+     "text": "A chance of rain and snow before 9am, then a chance of rain between 9am and noon.  Cloudy through mid morning, then gradual clearing, with a high near 42. North wind 5 to 10 mph.  Chance of precipitation is 30%."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly clear, with a low around 31."
+     "text": "Mostly clear, with a low around 31. North northwest wind around 5 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 42,
+     "text": "Mostly sunny, with a high near 42."
     }
    ]
   },
@@ -231,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -244,24 +230,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 53,
+    "temp": 40,
     "cond": "Mostly Cloudy",
-    "wind": "SSE 8 mph",
-    "humidity": 18,
-    "obs": "25 Dec 12:58 pm MST"
+    "wind": "N 8 mph",
+    "humidity": 31,
+    "obs": "25 Dec 17:58 pm MST"
    },
    "periods": [
-    {
-     "name": "Christmas Day",
-     "kind": "high",
-     "temp": 53,
-     "text": "Partly sunny, with a high near 53. Southwest wind around 5 mph becoming light and variable."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly cloudy, with a low around 27. West wind 6 to 8 mph."
+     "text": "Mostly cloudy, with a low around 27. Northwest wind 6 to 8 mph becoming west southwest after midnight."
     },
     {
      "name": "Saturday",
@@ -285,7 +265,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 22,
-     "text": "Mostly clear, with a low around 22."
+     "text": "Mostly clear, with a low around 22. Northwest wind 5 to 9 mph becoming southwest after midnight. Winds could gust as high as 16 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 50,
+     "text": "Sunny, with a high near 50."
     }
    ]
   },
@@ -301,7 +287,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -313,6 +299,17 @@
   },
   "local": [
    {
+    "h": "Atmospheric river could soak SoCal by New Year's Day",
+    "b": "The weather service says a broad swath of Pacific moisture could arrive around the holiday.",
+    "date": "2026-12-25",
+    "publisher": "LAist",
+    "title": "A storm could soak SoCal by New Year's Day",
+    "url": "https://laist.com/news/climate-environment/a-storm-could-soak-socal-by-new-years-day",
+    "published": "2026-12-26T00:53:17Z",
+    "updated": "2026-12-26T00:53:41Z",
+    "gathered": "2026-12-26T01:28:59Z"
+   },
+   {
     "h": "Some LA speed cameras start issuing tickets Saturday",
     "b": "The 60-day warning period ends for 26 cameras installed in October near crash sites and children.",
     "date": "2026-12-25",
@@ -322,38 +319,21 @@
     "published": "2026-12-25T18:36:34Z",
     "updated": "2026-12-25T18:47:13Z",
     "gathered": "2026-12-25T20:45:23Z"
-   },
-   {
-    "h": "New California law exempts some classic cars from smog checks",
-    "b": "Under 'Jay Leno's Law,' collector cars from 1976 to 1985 will begin aging out of smog checks in 2028, one model year at a time.",
-    "date": "2026-12-24",
-    "publisher": "LAist",
-    "title": "Some classic cars no longer need smog checks under a new California law. Thank Jay Leno",
-    "url": "https://laist.com/news/transportation/some-classic-cars-no-longer-need-smog-checks-under-a-new-california-law-thank-jay-leno",
-    "published": "2026-12-24T21:30:00Z",
-    "updated": "2026-12-24T21:29:59Z",
-    "gathered": "2026-12-24T23:40:39Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 64,
-    "wind": "SSW 1 mph",
-    "humidity": 46,
-    "obs": "25 Dec 12:35 PM PST"
+    "temp": 62,
+    "wind": "SE 1 mph",
+    "humidity": 64,
+    "obs": "25 Dec 04:35 PM PST"
    },
    "periods": [
-    {
-     "name": "Christmas Day",
-     "kind": "high",
-     "temp": 69,
-     "text": "Sunny, with a high near 69. West southwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 46,
-     "text": "Mostly clear, with a low around 46. North northeast wind around 5 mph."
+     "text": "Mostly clear, with a low around 46. Northwest wind around 5 mph becoming north northeast in the evening."
     },
     {
      "name": "Saturday",
@@ -377,7 +357,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 49,
-     "text": "Mostly clear, with a low around 49."
+     "text": "Mostly clear, with a low around 49. North wind 5 to 10 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 72,
+     "text": "Mostly sunny, with a high near 72."
     }
    ]
   },
@@ -393,7 +379,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -404,6 +390,7 @@
     "title": "This teacher of the year built a tool to ensure each student got the help they needed",
     "url": "https://laist.com/news/education/long-beach-teacher-of-the-year-deniseramirez-a-nguiano",
     "published": "2026-12-25T19:00:00Z",
+    "updated": "2026-12-25T19:00:00Z",
     "gathered": "2026-12-25T20:45:23Z"
    }
   ]
@@ -475,42 +462,22 @@
     "url": "https://gothamist.com/news/what-nyc-neighborhoods-pay-more-for-groceries-this-dashboard-has-the-answer",
     "published": "2026-12-25T11:00:57Z",
     "gathered": "2026-12-25T11:01:32Z"
-   },
-   {
-    "h": "NYC has its wettest Christmas Eve on record",
-    "b": "Central Park recorded 2.5 inches of rain by late afternoon, the National Weather Service said.",
-    "date": "2026-12-24",
-    "publisher": "Gothamist",
-    "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
-    "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
-    "published": "2026-12-25T15:28:00Z",
-    "gathered": "2026-12-24T23:40:39Z"
-   },
-   {
-    "h": "Brooklyn man's subway assault death ruled a homicide",
-    "b": "Felipe Suchite was punched during an argument at the Grant Avenue station last month, police said.",
-    "date": "2026-12-24",
-    "publisher": "Gothamist",
-    "title": "Brooklyn man's subway assault death ruled another subway homicide amid train safety fears",
-    "url": "https://gothamist.com/news/brooklyn-mans-subway-assault-death-ruled-another-subway-homicide-amid-train-safety-fears",
-    "published": "2026-12-24T22:33:00Z",
-    "gathered": "2026-12-24T19:06:06Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 37,
-    "cond": "Overcast",
-    "wind": "W 12 mph, gusts to 28 mph",
-    "humidity": 39,
-    "obs": "25 Dec 14:51 pm EST"
+    "cond": "A Few Clouds",
+    "wind": "W 6 mph, gusts to 20 mph",
+    "humidity": 46,
+    "obs": "25 Dec 19:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 42,
-     "text": "Mostly clear, with a steady temperature around 42. Breezy, with a west wind 15 to 23 mph, with gusts as high as 39 mph."
+     "temp": 37,
+     "text": "Mostly clear, with a low around 37. Breezy, with a west wind 15 to 23 mph, with gusts as high as 39 mph."
     },
     {
      "name": "Saturday",
@@ -556,7 +523,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -589,16 +556,6 @@
     "published": "2026-12-25T09:41:23Z",
     "updated": "2026-12-25T09:42:41Z",
     "gathered": "2026-12-25T11:01:32Z"
-   },
-   {
-    "h": "Man allegedly throws twin babies from window near Paris",
-    "b": "Three-month-old twin girls were left fighting for their lives after being thrown from a third-floor window in Pantin, prosecutors said.",
-    "date": "2026-12-24",
-    "publisher": "The Local France",
-    "title": "Man throws twin babies from third-floor apartment in Paris suburb",
-    "url": "https://www.thelocal.fr/20261224/man-allegedly-throws-twin-babies-from-third-floor-apartment-window-in-paris-suburb",
-    "published": "2026-12-24T07:26:19Z",
-    "gathered": "2026-12-24T08:01:51Z"
    }
   ],
   "weather": {
@@ -617,7 +574,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "goodnews": []
  },
  {
@@ -633,42 +590,22 @@
     "date": "2026-12-25",
     "url": "https://www.kuow.org/governing/2026-12-24/maybe-a-christmas-miracle-will-come-thousands-of-people-in-washington-still-without-power",
     "gathered": "2026-12-25T02:02:03Z"
-   },
-   {
-    "h": "Judge rules ICE violated rights of man arrested at Sea-Tac",
-    "b": "Agents who detained a man and his daughter on a jet bridge last month violated his rights by holding him without a hearing, a judge ruled.",
-    "date": "2026-12-24",
-    "url": "https://www.kuow.org/immigration/2026-12-24/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained",
-    "gathered": "2026-12-24T23:40:39Z"
-   },
-   {
-    "h": "Port of Seattle apologizes for Sea-Tac snowstorm chaos",
-    "b": "The port commission will review its response after travelers were stranded by last weekend's storm.",
-    "date": "2026-12-24",
-    "url": "https://www.kuow.org/governing/2026-12-24/we-apologize-port-of-seattle-addresses-recent-snow-storm-delays",
-    "gathered": "2026-12-24T19:06:06Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 50,
+    "temp": 45,
     "cond": "Partly Cloudy",
-    "wind": "S 11 mph",
-    "humidity": 66,
-    "obs": "25 Dec 12:35 PM PST"
+    "wind": "SE 5 mph",
+    "humidity": 81,
+    "obs": "25 Dec 05:15 PM PST"
    },
    "periods": [
-    {
-     "name": "Christmas Day",
-     "kind": "high",
-     "temp": 48,
-     "text": "Mostly sunny, with a high near 48. South wind 7 to 9 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 40,
-     "text": "Rain likely, mainly after 5am.  Increasing clouds, with a low around 40. East southeast wind 5 to 15 mph, with gusts as high as 23 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly after 5am.  Increasing clouds, with a low around 40. Southeast wind 5 to 15 mph becoming east northeast in the evening. Winds could gust as high as 23 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Saturday",
@@ -692,7 +629,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 43,
-     "text": "Mostly cloudy, with a low around 43."
+     "text": "Mostly cloudy, with a low around 43. East wind around 6 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 48,
+     "text": "Rain, mainly after 4pm.  High near 48. Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     }
    ]
   },
@@ -708,7 +651,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-25T23:01:00Z",
+  "updatedAt": "2026-12-26T02:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
