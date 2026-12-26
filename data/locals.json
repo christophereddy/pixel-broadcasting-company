@@ -8,11 +8,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 31,
-    "cond": "A Few Clouds",
-    "wind": "NW 6 mph",
-    "humidity": 64,
-    "obs": "26 Dec 05:52 am EST"
+    "temp": 42,
+    "cond": "Mostly Cloudy",
+    "wind": "W 3 mph",
+    "humidity": 47,
+    "obs": "26 Dec 09:52 am EST"
    },
    "periods": [
     {
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Fair",
-    "wind": "SW 17 mph",
-    "humidity": 56,
-    "obs": "26 Dec 05:54 am EST"
+    "temp": 38,
+    "cond": "A Few Clouds",
+    "wind": "SW 14 mph, gusts to 23 mph",
+    "humidity": 48,
+    "obs": "26 Dec 09:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 44,
-     "text": "Increasing clouds, with a high near 44. Southwest wind 8 to 10 mph, with gusts as high as 25 mph."
+     "text": "Increasing clouds, with a high near 44. Southwest wind around 10 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -146,6 +146,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "UIC's Turrell pavilion needs repairs that may be years away",
+    "b": "Two decades after its dedication, Hard Scrabble Sky at Halsted and Roosevelt has fallen into disrepair.",
+    "date": "2026-12-26",
+    "publisher": "WBEZ",
+    "title": "Hard times for UIC's Hard Scrabble Sky pavilion",
+    "url": "https://www.wbez.org/architecture/2026/12/26/hard-times-uic-hard-scrabble-sky-turrell-pavilion",
+    "published": "2026-12-26T12:01:00Z",
+    "updated": "2026-12-26T12:01:00Z",
+    "gathered": "2026-12-26T15:05:10Z"
+   },
    {
     "h": "Cardinal Cupich celebrates Christmas Mass at Cook County Jail",
     "b": "The archbishop urged reaching out to people marginalized by society.",
@@ -160,18 +171,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Overcast",
-    "wind": "SW 9 mph",
-    "humidity": 62,
-    "obs": "26 Dec 04:53 am CST"
+    "temp": 39,
+    "cond": "Mostly Cloudy",
+    "wind": "SSW 10 mph",
+    "humidity": 57,
+    "obs": "26 Dec 08:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 44,
-     "text": "Mostly cloudy, with a high near 44. West southwest wind 5 to 10 mph becoming south southeast in the afternoon."
+     "text": "Mostly cloudy, with a high near 44. Southwest wind 5 to 10 mph becoming south southeast in the afternoon."
     },
     {
      "name": "Tonight",
@@ -217,7 +228,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -230,27 +241,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "Mostly Cloudy",
-    "wind": "SW 9 mph",
-    "humidity": 40,
-    "obs": "26 Dec 01:58 am MST"
+    "temp": 31,
+    "cond": "A Few Clouds",
+    "wind": "Calm",
+    "humidity": 39,
+    "obs": "26 Dec 06:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 27,
-     "text": "Partly cloudy, with a low around 27. West northwest wind around 6 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 47,
      "text": "Sunny, with a high near 47. West northwest wind 5 to 10 mph becoming east northeast in the afternoon. Winds could gust as high as 17 mph."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 25,
      "text": "Partly cloudy, with a low around 25. South southwest wind 5 to 7 mph."
@@ -271,7 +276,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 50,
-     "text": "Sunny, with a high near 50."
+     "text": "Sunny, with a high near 50. South southwest wind 5 to 7 mph becoming calm  in the morning."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 25,
+     "text": "Partly cloudy, with a low around 25."
     }
    ]
   },
@@ -287,7 +298,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -323,26 +334,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 53,
-    "wind": "NNW 1 mph",
-    "humidity": 61,
-    "obs": "26 Dec 02:55 AM PST"
+    "temp": 48,
+    "wind": "NNW 2 mph",
+    "humidity": 69,
+    "obs": "26 Dec 06:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 46,
-     "text": "Mostly clear, with a low around 46. North northeast wind around 5 mph."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 68,
      "text": "Sunny, with a high near 68. Calm wind becoming southwest around 5 mph in the afternoon."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 48,
      "text": "Clear, with a low around 48. West northwest wind around 5 mph becoming north northeast after midnight."
@@ -363,7 +368,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 72,
-     "text": "A 30 percent chance of rain after 4pm.  Mostly sunny, with a high near 72."
+     "text": "A 30 percent chance of rain after 4pm.  Mostly sunny, with a high near 72. North northeast wind around 5 mph becoming south in the afternoon.  New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 52,
+     "text": "Rain likely, mainly between 10pm and 4am.  Mostly cloudy, with a low around 52. Chance of precipitation is 60%."
     }
    ]
   },
@@ -379,7 +390,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -402,6 +413,26 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NY law requiring AI safety disclosures takes effect Jan. 1",
+    "b": "Large AI companies must publish safety protocols and report significant incidents to the state within three days.",
+    "date": "2026-12-26",
+    "publisher": "Gothamist",
+    "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1",
+    "url": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
+    "published": "2026-12-26T15:00:58Z",
+    "gathered": "2026-12-26T15:05:10Z"
+   },
+   {
+    "h": "Sherrill's fight over NJ electricity prices is just beginning",
+    "b": "Her administration held residential rates roughly level through 2026 with bill credits and other adjustments.",
+    "date": "2026-12-26",
+    "publisher": "Gothamist",
+    "title": "Sherrill fought rising NJ electricity prices in 2026. A larger fight is just beginning.",
+    "url": "https://gothamist.com/news/sherrill-fought-rising-nj-electricity-prices-in-2026-a-larger-fight-is-just-beginning",
+    "published": "2026-12-26T13:00:57Z",
+    "gathered": "2026-12-26T15:05:10Z"
+   },
    {
     "h": "Brooklyn family of four killed in Thruway crash",
     "b": "A box truck hit their car on the shoulder in Saugerties on Wednesday night after a flat tire, state police said.",
@@ -466,11 +497,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 34,
+    "temp": 38,
     "cond": "Fair",
-    "wind": "W 7 mph, gusts to 20 mph",
-    "humidity": 50,
-    "obs": "26 Dec 05:51 am EST"
+    "wind": "W 3 mph",
+    "humidity": 39,
+    "obs": "26 Dec 09:51 am EST"
    },
    "periods": [
     {
@@ -523,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -535,6 +566,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "What travellers need to know about ETIAS in 2027",
+    "b": "Visitors from visa-free countries will need travel authorisation before short stays in the Schengen area.",
+    "date": "2026-12-26",
+    "publisher": "The Local France",
+    "title": "Everything travellers in Europe need to know about the start of ETIAS in 2027",
+    "url": "https://www.thelocal.fr/20261226/everything-travellers-in-europe-need-to-know-about-the-start-of-etias-in-2027",
+    "published": "2026-12-26T12:14:09Z",
+    "updated": "2026-12-26T12:14:12Z",
+    "gathered": "2026-12-26T15:05:10Z"
+   },
    {
     "h": "Man accused of throwing twins from Pantin window to face judge",
     "b": "One three-month-old died and the other was critically hurt after being thrown from a third-floor window, a prosecutor said.",
@@ -585,7 +627,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "goodnews": []
  },
  {
@@ -605,27 +647,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "Partly Cloudy",
+    "temp": 46,
+    "cond": "Overcast",
     "wind": "Calm",
-    "humidity": 75,
-    "obs": "26 Dec 02:53 AM PST"
+    "humidity": 70,
+    "obs": "26 Dec 06:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 40,
-     "text": "Rain, mainly after 5am.  Low around 40. East southeast wind around 8 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Saturday",
+     "name": "Today",
      "kind": "high",
      "temp": 47,
      "text": "Rain.  High near 47. South wind 8 to 11 mph, with gusts as high as 22 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
-     "name": "Saturday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 41,
      "text": "Rain, mainly before midnight.  Low around 41. South wind 10 to 14 mph, with gusts as high as 24 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
@@ -646,7 +682,13 @@
      "name": "Monday",
      "kind": "high",
      "temp": 49,
-     "text": "Rain, mainly after 4pm.  High near 49. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 4pm.  High near 49. South southeast wind around 6 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Monday Night",
+     "kind": "low",
+     "temp": 40,
+     "text": "Rain.  Low around 40. Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -662,7 +704,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-26T14:01:00Z",
+  "updatedAt": "2026-12-26T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
