@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:01:00Z",
+ "updatedAt": "2026-12-27T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,9 +11,18 @@
    "b": "Israel claims it killed a Hezbollah official near Beirut as Iraq goes on high alert.",
    "date": "2026-12-27",
    "publisher": "Al Jazeera",
-   "title": "Israel claims killing Hezbollah official; Iraq on alert over militia threat",
+   "title": "Iran backs nuclear treaty; Israel kills Hezbollah commander near Beirut",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
    "gathered": "2026-12-27T02:43:57Z"
+  },
+  {
+   "h": "Hezbollah confirms its chief of staff killed in Israeli strike",
+   "b": "Israel said it struck Bilal Abu Issa south of Beirut, its closest attack to the Lebanese capital in months.",
+   "date": "2026-12-27",
+   "publisher": "Al Jazeera",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "gathered": "2026-12-27T05:02:04Z"
   },
   {
    "h": "Beirut airport suspends flights amid Hezbollah sit-in",
@@ -48,16 +57,6 @@
    "date": "2026-12-26",
    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
    "gathered": "2026-12-26T23:01:48Z"
-  },
-  {
-   "h": "Israel strikes Hezbollah official near Beirut",
-   "b": "The attack in Mount Lebanon was the closest to the Lebanese capital in months, the Israeli military said.",
-   "date": "2026-12-26",
-   "publisher": "PBS NewsHour",
-   "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-   "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-   "published": "2026-12-26T21:09:18Z",
-   "gathered": "2026-12-26T22:58:21Z"
   },
   {
    "h": "Poland and Finland report new Russian airspace violations",
@@ -112,13 +111,22 @@
  ],
  "international": [
   {
+   "h": "Serbia votes for president in shadow of factory blasts",
+   "b": "More than 6.4 million are eligible in Sunday's snap election as a student-led movement seeks to build on its October win.",
+   "date": "2026-12-27",
+   "place": "Belgrade",
+   "tz": "Europe/Belgrade",
+   "publisher": "Al Jazeera",
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+   "gathered": "2026-12-27T05:02:04Z"
+  },
+  {
    "h": "Paraguay evacuates town ahead of El Niño flooding",
    "b": "Authorities ordered a preventive evacuation of Alberdi as the Paraguay River rises to historic levels.",
    "date": "2026-12-26",
    "place": "Alberdi",
    "tz": "America/Asuncion",
-   "publisher": "Al Jazeera",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
    "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding",
    "gathered": "2026-12-26T22:58:21Z"
   },
@@ -176,15 +184,6 @@
    "place": "West Melton",
    "tz": "Pacific/Auckland",
    "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
-   "gathered": "2026-12-26T07:38:59Z"
-  },
-  {
-   "h": "At least 17 dead in Ecuador floods and landslides",
-   "b": "Heavy El Niño-linked rains hit the northern coastal province of Esmeraldas.",
-   "date": "2026-12-26",
-   "place": "Esmeraldas",
-   "tz": "America/Guayaquil",
-   "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
    "gathered": "2026-12-26T07:38:59Z"
   }
  ],
@@ -287,18 +286,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 46,
+   "temp": 44,
    "cond": "Fair",
-   "wind": "W 3 mph",
-   "humidity": 30,
-   "obs": "26 Dec 20:51 pm EST"
+   "wind": "W 5 mph",
+   "humidity": 35,
+   "obs": "26 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 39,
-    "text": "Partly cloudy, with a low around 39. Southwest wind 5 to 9 mph becoming light  after midnight."
+    "text": "Partly cloudy, with a low around 39. Southwest wind 3 to 6 mph."
    },
    {
     "name": "Sunday",
