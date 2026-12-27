@@ -9,17 +9,17 @@
   "weather": {
    "now": {
     "temp": 39,
-    "cond": "Rain Fog/Mist",
-    "wind": "NW 13 mph",
-    "humidity": 89,
-    "obs": "27 Dec 08:52 am EST"
+    "cond": "Light Rain Fog/Mist",
+    "wind": "E 7 mph",
+    "humidity": 93,
+    "obs": "27 Dec 11:52 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 45,
-     "text": "Showers, mainly before noon.  High near 45. East wind around 5 mph becoming north in the afternoon.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+     "text": "A 50 percent chance of showers, mainly before 3pm.  Cloudy, with a high near 45. East wind around 5 mph becoming north.  New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 40,
+    "temp": 49,
     "cond": "Mostly Cloudy",
-    "wind": "SSW 7 mph",
-    "humidity": 55,
-    "obs": "27 Dec 08:54 am EST"
+    "wind": "SSW 6 mph",
+    "humidity": 43,
+    "obs": "27 Dec 11:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 49,
-     "text": "Mostly cloudy, with a high near 49. Light and variable wind."
+     "text": "Mostly cloudy, with a high near 49. Calm wind."
     },
     {
      "name": "Tonight",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -160,48 +160,48 @@
   ],
   "weather": {
    "now": {
-    "temp": 39,
-    "cond": "Overcast",
-    "wind": "NNE 6 mph",
-    "humidity": 89,
-    "obs": "27 Dec 07:53 am CST"
+    "temp": 43,
+    "cond": "Mostly Cloudy",
+    "wind": "NE 12 mph",
+    "humidity": 71,
+    "obs": "27 Dec 10:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
-     "temp": 44,
-     "text": "A 50 percent chance of rain before 10am.  Cloudy through mid morning, then gradual clearing, with a high near 44. North northeast wind 5 to 10 mph."
+     "temp": 45,
+     "text": "Cloudy early, then gradual clearing, with a high near 45. North wind 5 to 10 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 33,
-     "text": "Mostly clear, with a low around 33. North wind around 5 mph becoming calm  after midnight."
+     "temp": 34,
+     "text": "Mostly clear, with a low around 34. North wind around 5 mph becoming calm  after midnight."
     },
     {
      "name": "Monday",
      "kind": "high",
-     "temp": 44,
-     "text": "Partly sunny, with a high near 44. Calm wind becoming east southeast around 5 mph in the afternoon."
+     "temp": 42,
+     "text": "Mostly cloudy, with a high near 42. Calm wind becoming northeast around 5 mph."
     },
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 33,
-     "text": "Mostly cloudy, with a low around 33. East wind around 5 mph becoming north northeast after midnight."
+     "temp": 35,
+     "text": "Mostly cloudy, with a low around 35. East wind around 5 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 44,
-     "text": "Partly sunny, with a high near 44. North northwest wind around 5 mph."
+     "temp": 42,
+     "text": "Partly sunny, with a high near 42. North wind around 5 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
-     "temp": 30,
-     "text": "Mostly clear, with a low around 30."
+     "temp": 32,
+     "text": "Mostly clear, with a low around 32."
     }
    ]
   },
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -230,11 +230,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 34,
+    "temp": 53,
     "cond": "A Few Clouds",
-    "wind": "SSW 14 mph",
-    "humidity": 20,
-    "obs": "27 Dec 05:58 am MST"
+    "wind": "W 9 mph",
+    "humidity": 7,
+    "obs": "27 Dec 09:58 am MST"
    },
    "periods": [
     {
@@ -287,7 +287,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -300,10 +300,10 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 47,
-    "wind": "Calm",
-    "humidity": 63,
-    "obs": "27 Dec 05:55 AM PST"
+    "temp": 58,
+    "wind": "NNW 2 mph",
+    "humidity": 49,
+    "obs": "27 Dec 09:00 AM PST"
    },
    "periods": [
     {
@@ -356,7 +356,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -367,6 +367,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Shoppers evacuated from American Dream mall after gunfire",
+    "b": "Police say one person fired at least one round inside the New Jersey mall Saturday night.",
+    "date": "2026-12-27",
+    "publisher": "Gothamist",
+    "title": "Boxing Day shoppers evacuated from American Dream mall in NJ after reports of shots fired",
+    "url": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
+    "published": "2026-12-27T16:06:39Z",
+    "gathered": "2026-12-27T17:28:11Z"
+   },
    {
     "h": "No minimum wage raise for NY workers on Jan. 1",
     "b": "It's the first year since 2023 without a New Year's increase, though Gov. Hochul has proposed one for March.",
@@ -410,18 +420,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 46,
     "cond": "Fair",
-    "wind": "WNW 3 mph",
-    "humidity": 60,
-    "obs": "27 Dec 08:51 am EST"
+    "wind": "Calm",
+    "humidity": 51,
+    "obs": "27 Dec 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 49,
-     "text": "Cloudy, with a high near 49. Calm wind becoming northeast around 5 mph in the afternoon."
+     "text": "Cloudy, with a high near 49. Calm wind becoming northeast around 5 mph."
     },
     {
      "name": "Tonight",
@@ -467,7 +477,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -492,6 +502,17 @@
   },
   "local": [
    {
+    "h": "France names de Gaulle's home a historic monument",
+    "b": "La Boisserie in Colombey-les-Deux-Eglises will remain in the family, the culture ministry said.",
+    "date": "2026-12-27",
+    "publisher": "The Local France",
+    "title": "France designates de Gaulle home a historic monument",
+    "url": "https://www.thelocal.fr/20261227/france-designates-de-gaulle-home-a-historic-monument",
+    "published": "2026-12-27T15:46:32Z",
+    "updated": "2026-12-27T15:46:33Z",
+    "gathered": "2026-12-27T17:28:11Z"
+   },
+   {
     "h": "Historic Paris department store BHV closes for good",
     "b": "The landmark store shuts Sunday after 170 years of selling everything from pens to doorknobs.",
     "date": "2026-12-27",
@@ -499,7 +520,7 @@
     "title": "Historic Paris department store BHV shuts for good",
     "url": "https://www.thelocal.fr/20261227/historic-paris-department-store-bhv-shuts-for-good",
     "published": "2026-12-27T11:21:33Z",
-    "updated": "2026-12-27T11:21:34Z",
+    "updated": "2026-12-27T14:57:21Z",
     "gathered": "2026-12-27T14:01:29Z"
    },
    {
@@ -541,7 +562,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "goodnews": []
  },
  {
@@ -555,28 +576,24 @@
     "h": "New power outages sweep Seattle area after windstorm",
     "b": "About 500 customers were still without power from last Sunday's snowstorm when the new outages hit.",
     "date": "2026-12-26",
-    "publisher": "KUOW",
-    "title": "New power outages sweep through Seattle area following windstorm",
     "url": "https://www.kuow.org/weather/2026-12-26/new-power-outages-sweep-through-seattle-area-following-windstorm",
-    "published": "2026-12-26T18:53:38Z",
-    "updated": "2026-12-26T19:01:22Z",
     "gathered": "2026-12-26T19:34:01Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 43,
-    "cond": "Rain",
+    "cond": "Overcast",
     "wind": "Calm",
-    "humidity": 88,
-    "obs": "27 Dec 05:53 AM PST"
+    "humidity": 93,
+    "obs": "27 Dec 08:55 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 49,
-     "text": "A 30 percent chance of rain, mainly between 9am and 10am.  Mostly cloudy, with a high near 49. South southeast wind 5 to 8 mph."
+     "text": "A 30 percent chance of rain before 10am.  Mostly cloudy, with a high near 49. South southeast wind 5 to 7 mph."
     },
     {
      "name": "Tonight",
@@ -622,7 +639,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T17:01:00Z",
+  "updatedAt": "2026-12-27T20:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
