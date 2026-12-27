@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Overcast",
-    "wind": "SE 7 mph",
-    "humidity": 51,
-    "obs": "27 Dec 05:52 am EST"
+    "temp": 39,
+    "cond": "Rain Fog/Mist",
+    "wind": "NW 13 mph",
+    "humidity": 89,
+    "obs": "27 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 45,
-     "text": "Showers, mainly before 3pm.  High near 45. Southeast wind around 5 mph becoming north in the afternoon.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Showers, mainly before noon.  High near 45. East wind around 5 mph becoming north in the afternoon.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Tonight",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Partly Cloudy",
+    "temp": 40,
+    "cond": "Mostly Cloudy",
     "wind": "SSW 7 mph",
-    "humidity": 59,
-    "obs": "27 Dec 05:54 am EST"
+    "humidity": 55,
+    "obs": "27 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 49,
-     "text": "Partly sunny, with a high near 49. Light and variable wind."
+     "text": "Mostly cloudy, with a high near 49. Light and variable wind."
     },
     {
      "name": "Tonight",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -161,26 +161,20 @@
   "weather": {
    "now": {
     "temp": 39,
-    "cond": "Light Rain",
-    "wind": "N 5 mph",
+    "cond": "Overcast",
+    "wind": "NNE 6 mph",
     "humidity": 89,
-    "obs": "27 Dec 04:53 am CST"
+    "obs": "27 Dec 07:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 38,
-     "text": "A 30 percent chance of rain.  Cloudy, with a low around 38. North northeast wind around 10 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 44,
      "text": "A 50 percent chance of rain before 10am.  Cloudy through mid morning, then gradual clearing, with a high near 44. North northeast wind 5 to 10 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 33,
      "text": "Mostly clear, with a low around 33. North wind around 5 mph becoming calm  after midnight."
@@ -201,7 +195,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 44,
-     "text": "Partly sunny, with a high near 44."
+     "text": "Partly sunny, with a high near 44. North northwest wind around 5 mph."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 30,
+     "text": "Mostly clear, with a low around 30."
     }
    ]
   },
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -230,27 +230,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Fair and Breezy",
-    "wind": "S 21 mph",
-    "humidity": 27,
-    "obs": "27 Dec 02:58 am MST"
+    "temp": 34,
+    "cond": "A Few Clouds",
+    "wind": "SSW 14 mph",
+    "humidity": 20,
+    "obs": "27 Dec 05:58 am MST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 25,
-     "text": "Partly cloudy, with a low around 25. South southwest wind around 5 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 53,
      "text": "Mostly sunny, with a high near 53. Light and variable wind becoming west northwest 8 to 13 mph in the afternoon. Winds could gust as high as 22 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 24,
      "text": "Mostly clear, with a low around 24. North northwest wind 5 to 7 mph becoming south after midnight."
@@ -271,7 +265,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 46,
-     "text": "Mostly sunny, with a high near 46."
+     "text": "Mostly sunny, with a high near 46. Light and variable wind."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 25,
+     "text": "Mostly clear, with a low around 25."
     }
    ]
   },
@@ -287,7 +287,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -300,26 +300,20 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 51,
-    "wind": "NNW 1 mph",
-    "humidity": 58,
-    "obs": "27 Dec 02:15 AM PST"
+    "temp": 47,
+    "wind": "Calm",
+    "humidity": 63,
+    "obs": "27 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 48,
-     "text": "Clear, with a low around 48. North northeast wind around 5 mph."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 74,
      "text": "Sunny, with a high near 74. Northwest wind around 5 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 49,
      "text": "Mostly clear, with a low around 49. North wind around 5 mph."
@@ -340,7 +334,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 62,
-     "text": "A slight chance of rain before 10am, then a slight chance of rain after 4pm.  Partly sunny, with a high near 62. Chance of precipitation is 20%."
+     "text": "A slight chance of rain before 10am, then a slight chance of rain after 4pm.  Partly sunny, with a high near 62. Calm wind becoming south southwest around 5 mph in the afternoon.  Chance of precipitation is 20%."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 51,
+     "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 51. Chance of precipitation is 60%."
     }
    ]
   },
@@ -356,7 +356,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -367,6 +367,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "No minimum wage raise for NY workers on Jan. 1",
+    "b": "It's the first year since 2023 without a New Year's increase, though Gov. Hochul has proposed one for March.",
+    "date": "2026-12-27",
+    "publisher": "Gothamist",
+    "title": "No minimum wage increase set for NY workers for the first time in years",
+    "url": "https://gothamist.com/news/no-minimum-wage-increase-set-for-ny-workers-for-the-first-time-in-years",
+    "published": "2026-12-27T13:00:58Z",
+    "gathered": "2026-12-27T14:01:29Z"
+   },
    {
     "h": "Missing autistic boy, 5, found dead near Staten Island home",
     "b": "Police do not suspect a crime but are investigating how the nonverbal boy ended up in New York Harbor.",
@@ -400,18 +410,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 41,
     "cond": "Fair",
-    "wind": "Calm",
+    "wind": "WNW 3 mph",
     "humidity": 60,
-    "obs": "27 Dec 05:51 am EST"
+    "obs": "27 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 49,
-     "text": "Mostly cloudy, with a high near 49. Calm wind becoming northeast around 5 mph in the afternoon."
+     "text": "Cloudy, with a high near 49. Calm wind becoming northeast around 5 mph in the afternoon."
     },
     {
      "name": "Tonight",
@@ -457,7 +467,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -481,6 +491,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "Historic Paris department store BHV closes for good",
+    "b": "The landmark store shuts Sunday after 170 years of selling everything from pens to doorknobs.",
+    "date": "2026-12-27",
+    "publisher": "The Local France",
+    "title": "Historic Paris department store BHV shuts for good",
+    "url": "https://www.thelocal.fr/20261227/historic-paris-department-store-bhv-shuts-for-good",
+    "published": "2026-12-27T11:21:33Z",
+    "updated": "2026-12-27T11:21:34Z",
+    "gathered": "2026-12-27T14:01:29Z"
+   },
    {
     "h": "What travellers need to know about ETIAS in 2027",
     "b": "Visitors from visa-free countries will need travel authorisation before short stays in the Schengen area.",
@@ -520,7 +541,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "goodnews": []
  },
  {
@@ -544,27 +565,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 43,
     "cond": "Rain",
-    "wind": "S 10 mph",
-    "humidity": 79,
-    "obs": "27 Dec 02:53 AM PST"
+    "wind": "Calm",
+    "humidity": 88,
+    "obs": "27 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 42,
-     "text": "Rain likely, mainly before 4am.  Mostly cloudy, with a low around 42. South wind around 10 mph, with gusts as high as 20 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "kind": "high",
      "temp": 49,
-     "text": "A 30 percent chance of rain, mainly between 9am and 10am.  Mostly cloudy, with a high near 49. South southeast wind 5 to 7 mph."
+     "text": "A 30 percent chance of rain, mainly between 9am and 10am.  Mostly cloudy, with a high near 49. South southeast wind 5 to 8 mph."
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 45,
      "text": "A 10 percent chance of rain after 5am.  Mostly cloudy, with a steady temperature around 45. East southeast wind 5 to 7 mph."
@@ -585,7 +600,13 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 50,
-     "text": "Rain, mainly after 4pm.  High near 50. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 4pm.  High near 50. East southeast wind 3 to 6 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Tuesday Night",
+     "kind": "low",
+     "temp": 41,
+     "text": "Rain, mainly before 4am.  Low around 41. Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -601,7 +622,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T14:01:00Z",
+  "updatedAt": "2026-12-27T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
