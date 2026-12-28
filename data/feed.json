@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:01:00Z",
+ "updatedAt": "2026-12-28T14:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Trump said a strike destroyed a military facility and naval shipyard in Havana and warned of a more powerful attack if Cuba retaliates.",
    "date": "2026-12-28",
    "publisher": "Al Jazeera",
-   "title": "Trump says US struck Cuba’s ‘drone, missile program’",
+   "title": "Cuba slams ‘unjustified aggression’ after US hits ‘drone, missile program’",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
    "gathered": "2026-12-28T08:42:53Z"
   },
@@ -35,10 +35,7 @@
    "h": "Caribbean nations offer to mediate between US and Cuba",
    "b": "CARICOM said it is willing to act as an 'interlocutor' as the Trump administration steps up pressure on Havana.",
    "date": "2026-12-27",
-   "publisher": "PBS NewsHour",
-   "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
    "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
-   "published": "2026-12-27T17:19:05Z",
    "gathered": "2026-12-27T17:28:11Z"
   },
   {
@@ -72,13 +69,21 @@
  ],
  "national": [
   {
+   "h": "VA hospital investigation finds staff shortages after cuts",
+   "b": "A ProPublica investigation describes a hospital strained by cuts and administration edicts that sent providers fleeing.",
+   "date": "2026-12-28",
+   "publisher": "ProPublica",
+   "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+   "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+   "published": "2026-12-28T10:00:00Z",
+   "updated": "2026-12-28T10:00:03Z",
+   "gathered": "2026-12-28T11:01:52Z"
+  },
+  {
    "h": "Powerful nor'easter set to hit 14 states Monday",
    "b": "The storm could affect about 60 million people from North Carolina to Maine as holiday travelers return.",
    "date": "2026-12-27",
-   "publisher": "PBS NewsHour",
-   "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
    "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
-   "published": "2026-12-27T18:20:57Z",
    "gathered": "2026-12-27T21:31:54Z"
   }
  ],
@@ -205,6 +210,17 @@
  ],
  "science": [
   {
+   "h": "Could GLP-1s be longevity drugs? Science lags the hype",
+   "b": "Studies link the drugs to lower heart and kidney risks, but evidence for healthy people is still limited.",
+   "date": "2026-12-28",
+   "publisher": "KUOW",
+   "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+   "url": "https://www.kuow.org/npr-news/2026-12-28/could-glp-1s-be-a-longevity-drug-or-is-the-hype-ahead-of-the-science",
+   "published": "2026-12-28T10:00:00Z",
+   "updated": "2026-12-28T10:14:41Z",
+   "gathered": "2026-12-28T11:01:52Z"
+  },
+  {
    "h": "Cuba approves homegrown Alzheimer's drug",
    "b": "NeuralCIM improved cognitive scores over 48 weeks in a 170-patient trial; its authors called for longer studies.",
    "date": "2026-12-27",
@@ -263,8 +279,30 @@
    "gathered": "2026-12-26T19:34:01Z"
   }
  ],
- "goodnews": [],
+ "goodnews": [
+  {
+   "h": "US on track for one of its lowest murder rates ever",
+   "b": "Murders are down 15 percent from last year, and researchers credit community violence intervention programs among other factors.",
+   "date": "2026-12-28",
+   "publisher": "KUOW",
+   "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+   "url": "https://www.kuow.org/npr-news/2026-12-28/crime-keeps-falling-researchers-are-studying-ways-to-keep-it-that-way",
+   "published": "2026-12-28T10:00:00Z",
+   "updated": "2026-12-28T10:13:46Z",
+   "gathered": "2026-12-28T11:01:52Z"
+  }
+ ],
  "local": [
+  {
+   "h": "Advocates urge pause on NY Regents exam overhaul",
+   "b": "A coalition of 100 groups wants the state to delay dropping the exams as a diploma requirement starting in 2028.",
+   "date": "2026-12-28",
+   "publisher": "Gothamist",
+   "title": "'Building the plane as they're flying it': Advocates urge pause on NY Regents overhaul",
+   "url": "https://gothamist.com/news/building-the-plane-as-theyre-flying-it-advocates-urge-pause-on-ny-regents-overhaul",
+   "published": "2026-12-28T11:00:48Z",
+   "gathered": "2026-12-28T11:01:52Z"
+  },
   {
    "h": "NYC travel advisory set as nor'easter approaches",
    "b": "Winds up to 55 mph could down trees and power lines, with the worst expected midday Monday.",
@@ -299,26 +337,20 @@
  "weather": {
   "now": {
    "temp": 44,
-   "cond": "Light Rain Fog/Mist",
-   "wind": "NE 12 mph, gusts to 22 mph",
-   "humidity": 93,
-   "obs": "28 Dec 02:51 am EST"
+   "cond": "Overcast",
+   "wind": "ENE 15 mph, gusts to 30 mph",
+   "humidity": 89,
+   "obs": "28 Dec 05:51 am EST"
   },
   "periods": [
    {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 48,
-    "text": "Rain.  Steady temperature around 48. Windy, with a northeast wind 23 to 26 mph, with gusts as high as 37 mph.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible."
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "kind": "high",
     "temp": 51,
-    "text": "Rain.  High near 51. Windy, with a north wind 30 to 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+    "text": "Rain.  High near 51. Windy, with a northeast wind 30 to 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "kind": "low",
     "temp": 44,
     "text": "Rain, mainly before 1am.  Low around 44. Windy, with a northwest wind 26 to 31 mph decreasing to 17 to 22 mph after midnight. Winds could gust as high as 43 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
@@ -339,7 +371,13 @@
     "name": "Wednesday",
     "kind": "high",
     "temp": 42,
-    "text": "Mostly sunny, with a steady temperature around 42."
+    "text": "Mostly sunny, with a steady temperature around 42. West wind 14 to 16 mph."
+   },
+   {
+    "name": "Wednesday Night",
+    "kind": "low",
+    "temp": 37,
+    "text": "Mostly clear, with a low around 37."
    }
   ]
  },

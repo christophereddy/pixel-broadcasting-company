@@ -8,27 +8,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 17 mph, gusts to 31 mph",
-    "humidity": 77,
-    "obs": "28 Dec 02:52 am EST"
+    "temp": 36,
+    "cond": "A Few Clouds",
+    "wind": "NW 13 mph",
+    "humidity": 86,
+    "obs": "28 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 36,
-     "text": "Partly cloudy, with a low around 36. Northwest wind around 10 mph, with gusts as high as 20 mph."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
      "text": "Sunny, with a high near 51. Northwest wind 5 to 10 mph, with gusts as high as 20 mph."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 33,
      "text": "Mostly clear, with a low around 33. Northwest wind around 5 mph."
@@ -49,7 +43,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 52,
-     "text": "Mostly sunny, with a high near 52."
+     "text": "Mostly sunny, with a high near 52. Northwest wind around 5 mph."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 31,
+     "text": "Partly cloudy, with a low around 31."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,27 +78,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Overcast",
-    "wind": "N 12 mph",
-    "humidity": 97,
-    "obs": "28 Dec 02:54 am EST"
+    "temp": 46,
+    "cond": "Light Rain",
+    "wind": "NE 15 mph",
+    "humidity": 89,
+    "obs": "28 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 40,
-     "text": "A chance of rain, mainly after 4am.  Cloudy, with a low around 40. Northeast wind 8 to 10 mph, with gusts as high as 22 mph.  Chance of precipitation is 40%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 53,
-     "text": "Rain, mainly after 7am. The rain could be heavy at times.  High near 53. Windy, with a northeast wind 16 to 21 mph increasing to 26 to 31 mph in the afternoon. Winds could gust as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 2 and 3 inches possible."
+     "text": "Rain, mainly after 7am. The rain could be heavy at times.  High near 53. Windy, with a northeast wind 14 to 19 mph increasing to 26 to 31 mph in the afternoon. Winds could gust as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 2 and 3 inches possible."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 43,
      "text": "Rain.  Low around 43. Windy, with a northeast wind 21 to 26 mph becoming north 14 to 19 mph after midnight. Winds could gust as high as 47 mph.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
@@ -107,7 +101,7 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 48,
-     "text": "Rain likely, mainly before 7am.  Cloudy, then gradually becoming mostly sunny, with a high near 48. West wind 10 to 15 mph, with gusts as high as 28 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly before 7am.  Patchy fog before 9am.  Otherwise, cloudy, then gradually becoming mostly sunny, with a high near 48. West wind 10 to 15 mph, with gusts as high as 28 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday Night",
@@ -120,6 +114,12 @@
      "kind": "high",
      "temp": 40,
      "text": "A slight chance of snow, mixing with rain after 10am, then gradually ending.  Partly sunny, with a high near 40. West wind 6 to 11 mph, with gusts as high as 21 mph.  Chance of precipitation is 20%."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 28,
+     "text": "Mostly clear, with a low around 28. West wind around 8 mph."
     }
    ]
   },
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -148,27 +148,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph",
-    "humidity": 96,
-    "obs": "28 Dec 01:53 am CST"
+    "temp": 29,
+    "cond": "A Few Clouds",
+    "wind": "NNW 3 mph",
+    "humidity": 100,
+    "obs": "28 Dec 04:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 36,
-     "text": "Mostly cloudy, with a steady temperature around 36. North wind around 5 mph becoming calm."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
-     "temp": 41,
-     "text": "Partly sunny, with a high near 41. Calm wind becoming east around 5 mph in the morning."
+     "temp": 39,
+     "text": "Partly sunny, with a high near 39. Calm wind becoming east around 5 mph in the morning."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 35,
      "text": "Mostly cloudy, with a low around 35. East northeast wind around 5 mph."
@@ -189,7 +183,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 42,
-     "text": "Sunny, with a high near 42."
+     "text": "Sunny, with a high near 42. West northwest wind around 5 mph becoming south southwest in the afternoon."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 32,
+     "text": "Partly cloudy, with a low around 32."
     }
    ]
   },
@@ -205,7 +205,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -218,11 +218,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 33,
+    "temp": 24,
     "cond": "Fair",
-    "wind": "Calm",
-    "humidity": 39,
-    "obs": "27 Dec 22:58 pm MST"
+    "wind": "SE 6 mph",
+    "humidity": 52,
+    "obs": "28 Dec 01:58 am MST"
    },
    "periods": [
     {
@@ -275,7 +275,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -288,17 +288,17 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 54,
-    "wind": "Calm",
-    "humidity": 40,
-    "obs": "28 Dec 12:25 AM PST"
+    "temp": 57,
+    "wind": "NNW 4 mph",
+    "humidity": 32,
+    "obs": "28 Dec 02:55 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 49,
-     "text": "Increasing clouds, with a low around 49. North wind around 5 mph."
+     "text": "Clear early, then becoming mostly cloudy, with a low around 49. North wind around 5 mph."
     },
     {
      "name": "Monday",
@@ -344,7 +344,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -355,6 +355,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Advocates urge pause on NY Regents exam overhaul",
+    "b": "A coalition of 100 groups wants the state to delay dropping the exams as a diploma requirement starting in 2028.",
+    "date": "2026-12-28",
+    "publisher": "Gothamist",
+    "title": "'Building the plane as they're flying it': Advocates urge pause on NY Regents overhaul",
+    "url": "https://gothamist.com/news/building-the-plane-as-theyre-flying-it-advocates-urge-pause-on-ny-regents-overhaul",
+    "published": "2026-12-28T11:00:48Z",
+    "gathered": "2026-12-28T11:01:52Z"
+   },
    {
     "h": "NYC travel advisory set as nor'easter approaches",
     "b": "Winds up to 55 mph could down trees and power lines, with the worst expected midday Monday.",
@@ -389,26 +399,20 @@
   "weather": {
    "now": {
     "temp": 44,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "NE 12 mph, gusts to 22 mph",
-    "humidity": 93,
-    "obs": "28 Dec 02:51 am EST"
+    "cond": "Overcast",
+    "wind": "ENE 15 mph, gusts to 30 mph",
+    "humidity": 89,
+    "obs": "28 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 48,
-     "text": "Rain.  Steady temperature around 48. Windy, with a northeast wind 23 to 26 mph, with gusts as high as 37 mph.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
-     "text": "Rain.  High near 51. Windy, with a north wind 30 to 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+     "text": "Rain.  High near 51. Windy, with a northeast wind 30 to 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 44,
      "text": "Rain, mainly before 1am.  Low around 44. Windy, with a northwest wind 26 to 31 mph decreasing to 17 to 22 mph after midnight. Winds could gust as high as 43 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
@@ -429,7 +433,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 42,
-     "text": "Mostly sunny, with a steady temperature around 42."
+     "text": "Mostly sunny, with a steady temperature around 42. West wind 14 to 16 mph."
+    },
+    {
+     "name": "Wednesday Night",
+     "kind": "low",
+     "temp": 37,
+     "text": "Mostly clear, with a low around 37."
     }
    ]
   },
@@ -445,7 +455,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -457,6 +467,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "French tax office to open error-correction tool",
+    "b": "From January 1, people can fix errors and omissions online without hefty penalties.",
+    "date": "2026-12-28",
+    "publisher": "The Local France",
+    "title": "French tax office to open error-correction tool",
+    "url": "https://www.thelocal.fr/20261228/french-tax-office-to-open-error-correction-tool",
+    "published": "2026-12-28T10:00:38Z",
+    "updated": "2026-12-28T10:00:39Z",
+    "gathered": "2026-12-28T11:01:52Z"
+   },
    {
     "h": "France names de Gaulle's home a historic monument",
     "b": "La Boisserie in Colombey-les-Deux-Eglises will remain in the family, the culture ministry said.",
@@ -496,7 +517,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "goodnews": []
  },
  {
@@ -508,11 +529,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Clear",
-    "wind": "Calm",
-    "humidity": 49,
-    "obs": "28 Dec 12:15 AM PST"
+    "temp": 49,
+    "cond": "Mostly Cloudy",
+    "wind": "SSE 8 mph",
+    "humidity": 45,
+    "obs": "28 Dec 02:53 AM PST"
    },
    "periods": [
     {
@@ -565,7 +586,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T11:01:00Z",
+  "updatedAt": "2026-12-28T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
