@@ -5,14 +5,26 @@
    "short": "ATL",
    "tz": "America/New_York"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "New tool helps Georgians fight public records denials",
+    "b": "The Georgia First Amendment Foundation launched an open records case index.",
+    "date": "2026-12-28",
+    "publisher": "WABE",
+    "title": "New resource launched to help Georgians gain access to public records",
+    "url": "https://www.wabe.org/new-resource-launched-to-help-georgians-gain-access-to-public-records/",
+    "published": "2026-12-28T15:14:00Z",
+    "updated": "2026-12-28T15:14:04Z",
+    "gathered": "2026-12-28T17:01:37Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 43,
     "cond": "A Few Clouds",
-    "wind": "WNW 14 mph",
-    "humidity": 83,
-    "obs": "28 Dec 08:52 am EST"
+    "wind": "NNW 16 mph",
+    "humidity": 71,
+    "obs": "28 Dec 10:52 am EST"
    },
    "periods": [
     {
@@ -65,7 +77,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +90,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Rain Fog/Mist and Breezy",
-    "wind": "NNE 23 mph, gusts to 36 mph",
-    "humidity": 97,
-    "obs": "28 Dec 08:54 am EST"
+    "temp": 47,
+    "cond": "Light Rain and Windy",
+    "wind": "NE 29 mph, gusts to 40 mph",
+    "humidity": 93,
+    "obs": "28 Dec 10:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 53,
-     "text": "Rain. The rain could be heavy at times.  High near 53. Windy, with a northeast wind 20 to 25 mph increasing to 26 to 31 mph in the afternoon. Winds could gust as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+     "text": "Rain. The rain could be heavy at times.  High near 53. Windy, with a northeast wind 25 to 31 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
     },
     {
      "name": "Tonight",
@@ -135,7 +147,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -160,42 +172,42 @@
   ],
   "weather": {
    "now": {
-    "temp": 29,
+    "temp": 39,
     "cond": "Mostly Cloudy",
-    "wind": "NW 5 mph",
-    "humidity": 100,
-    "obs": "28 Dec 07:53 am CST"
+    "wind": "NE 3 mph",
+    "humidity": 82,
+    "obs": "28 Dec 09:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
-     "temp": 39,
-     "text": "Partly sunny, with a high near 39. East wind around 5 mph."
+     "temp": 41,
+     "text": "Partly sunny, with a high near 41. East northeast wind 5 to 10 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 35,
-     "text": "Mostly cloudy, with a low around 35. East northeast wind around 5 mph."
+     "text": "Mostly cloudy, with a low around 35. East wind 5 to 10 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 41,
-     "text": "Cloudy, then gradually becoming mostly sunny, with a high near 41. North wind 5 to 10 mph."
+     "text": "Cloudy, then gradually becoming mostly sunny, with a high near 41. North northeast wind around 10 mph."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Partly cloudy, with a low around 31. Northwest wind 5 to 10 mph."
+     "text": "Partly cloudy, with a low around 31. North wind 5 to 10 mph."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 42,
-     "text": "Sunny, with a high near 42. West northwest wind around 5 mph becoming south southwest in the afternoon."
+     "text": "Sunny, with a high near 42. Northwest wind around 5 mph becoming south southwest in the afternoon."
     },
     {
      "name": "Wednesday Night",
@@ -217,7 +229,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -230,11 +242,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 21,
-    "cond": "Fair",
-    "wind": "S 10 mph",
-    "humidity": 52,
-    "obs": "28 Dec 05:58 am MST"
+    "temp": 35,
+    "cond": "A Few Clouds",
+    "wind": "S 7 mph",
+    "humidity": 30,
+    "obs": "28 Dec 08:58 am MST"
    },
    "periods": [
     {
@@ -287,7 +299,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -300,17 +312,17 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 56,
-    "wind": "N 5 mph",
+    "temp": 59,
+    "wind": "S 1 mph",
     "humidity": 30,
-    "obs": "28 Dec 05:30 AM PST"
+    "obs": "28 Dec 08:40 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 71,
-     "text": "Rain likely after 4pm.  Partly sunny, with a high near 71. North northeast wind around 5 mph becoming southeast in the morning.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely after 4pm.  Partly sunny, with a high near 71. Northeast wind around 5 mph becoming southeast in the morning.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
@@ -356,7 +368,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -368,14 +380,24 @@
   },
   "local": [
    {
+    "h": "NY's new social media rules for teens start Jan. 25",
+    "b": "Platforms must stop serving teens algorithm-driven feeds unless parents consent.",
+    "date": "2026-12-28",
+    "publisher": "Gothamist",
+    "title": "NY's new social media rules for teens take effect Jan. 25. Here's what to know.",
+    "url": "https://gothamist.com/news/nys-new-social-media-rules-for-teens-take-effect-jan-25-heres-what-to-know",
+    "published": "2026-12-28T16:00:47Z",
+    "gathered": "2026-12-28T17:01:37Z"
+   },
+   {
     "h": "Dangerous winds and drenching rain hit NYC Monday",
     "b": "The worst of the nor'easter is expected between 9 a.m. and 3 p.m., the National Weather Service said.",
     "date": "2026-12-28",
     "publisher": "Gothamist",
-    "title": "Dangerous winds, drenching rains in NYC Monday. It'll be 'very unpleasant outside.'",
+    "title": "Dangerous winds, floods expected in NY and NJ Monday. It'll be 'very unpleasant outside.'",
     "url": "https://gothamist.com/news/dangerous-winds-drenching-rains-in-nyc-monday-itll-be-very-unpleasant-outside",
     "published": "2026-12-28T12:49:00Z",
-    "updated": "2026-12-28T13:49:00Z",
+    "updated": "2026-12-28T16:20:00Z",
     "gathered": "2026-12-28T14:02:01Z"
    },
    {
@@ -385,7 +407,7 @@
     "publisher": "Gothamist",
     "title": "'Building the plane as they're flying it': Advocates urge pause on NY Regents overhaul",
     "url": "https://gothamist.com/news/building-the-plane-as-theyre-flying-it-advocates-urge-pause-on-ny-regents-overhaul",
-    "published": "2026-12-28T11:00:48Z",
+    "published": "2026-12-28T11:00:00Z",
     "gathered": "2026-12-28T11:01:52Z"
    },
    {
@@ -411,30 +433,30 @@
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Rain Fog/Mist",
-    "wind": "NE 13 mph, gusts to 35 mph",
+    "temp": 45,
+    "cond": "Light Rain Fog/Mist",
+    "wind": "NNE 18 mph, gusts to 31 mph",
     "humidity": 93,
-    "obs": "28 Dec 08:51 am EST"
+    "obs": "28 Dec 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 51,
-     "text": "Rain.  High near 51. Windy, with a north wind around 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+     "temp": 48,
+     "text": "Rain.  High near 48. Windy, with a north wind around 31 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 44,
-     "text": "Rain, mainly before 1am.  Low around 44. Windy, with a northwest wind 26 to 31 mph decreasing to 17 to 22 mph after midnight. Winds could gust as high as 43 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 41,
+     "text": "Rain, mainly before midnight.  Low around 41. Windy, with a northwest wind 26 to 31 mph decreasing to 17 to 22 mph after midnight. Winds could gust as high as 43 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 46,
-     "text": "Partly sunny, with a steady temperature around 46. West wind 11 to 17 mph."
+     "temp": 49,
+     "text": "Partly sunny, with a high near 49. West wind 11 to 17 mph."
     },
     {
      "name": "Tuesday Night",
@@ -468,7 +490,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -484,44 +506,28 @@
     "h": "Alsace introduces new tax on large vehicles",
     "b": "The R-Pass mainly targets foreign lorries in transit but could hit some campervans too.",
     "date": "2026-12-28",
-    "publisher": "The Local France",
-    "title": "French region introduces new tax on large vehicles",
     "url": "https://www.thelocal.fr/20261228/french-region-introduces-new-tax-on-large-vehicles",
-    "published": "2026-12-28T11:43:02Z",
-    "updated": "2026-12-28T11:43:03Z",
     "gathered": "2026-12-28T14:02:01Z"
    },
    {
     "h": "French tax office to open error-correction tool",
     "b": "From January 1, people can fix errors and omissions online without hefty penalties.",
     "date": "2026-12-28",
-    "publisher": "The Local France",
-    "title": "French tax office to open error-correction tool",
     "url": "https://www.thelocal.fr/20261228/french-tax-office-to-open-error-correction-tool",
-    "published": "2026-12-28T10:00:38Z",
-    "updated": "2026-12-28T10:00:39Z",
     "gathered": "2026-12-28T11:01:52Z"
    },
    {
     "h": "France names de Gaulle's home a historic monument",
     "b": "La Boisserie in Colombey-les-Deux-Eglises will remain in the family, the culture ministry said.",
     "date": "2026-12-27",
-    "publisher": "The Local France",
-    "title": "France designates de Gaulle home a historic monument",
     "url": "https://www.thelocal.fr/20261227/france-designates-de-gaulle-home-a-historic-monument",
-    "published": "2026-12-27T15:46:32Z",
-    "updated": "2026-12-27T15:46:33Z",
     "gathered": "2026-12-27T17:28:11Z"
    },
    {
     "h": "Historic Paris department store BHV closes for good",
     "b": "The landmark store shuts Sunday after 170 years of selling everything from pens to doorknobs.",
     "date": "2026-12-27",
-    "publisher": "The Local France",
-    "title": "Historic Paris department store BHV shuts for good",
     "url": "https://www.thelocal.fr/20261227/historic-paris-department-store-bhv-shuts-for-good",
-    "published": "2026-12-27T11:21:33Z",
-    "updated": "2026-12-27T14:57:21Z",
     "gathered": "2026-12-27T14:01:29Z"
    }
   ],
@@ -541,7 +547,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "goodnews": []
  },
  {
@@ -550,21 +556,33 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "New Washington laws take effect Friday, including AI rules",
+    "b": "Chatbot operators must clearly disclose that bots aren't human; tax and pregnancy accommodation changes also start.",
+    "date": "2026-12-28",
+    "publisher": "KUOW",
+    "title": "These new Washington laws take effect Friday",
+    "url": "https://www.kuow.org/governing/2026-12-28/these-new-washington-laws-take-effect-friday",
+    "published": "2026-12-28T16:30:13Z",
+    "updated": "2026-12-28T16:30:13Z",
+    "gathered": "2026-12-28T17:01:37Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 49,
+    "temp": 52,
     "cond": "Clear",
-    "wind": "SSE 8 mph",
-    "humidity": 44,
-    "obs": "28 Dec 05:53 AM PST"
+    "wind": "SE 11 mph",
+    "humidity": 40,
+    "obs": "28 Dec 08:35 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 50,
-     "text": "A slight chance of rain before 2pm, then a chance of rain after 3pm.  Cloudy, with a high near 50. Southeast wind 5 to 7 mph becoming southwest in the afternoon.  Chance of precipitation is 30%."
+     "text": "A slight chance of rain before 2pm, then a chance of rain after 3pm.  Mostly cloudy, with a high near 50. Southeast wind 5 to 7 mph becoming southwest in the afternoon.  Chance of precipitation is 30%."
     },
     {
      "name": "Tonight",
@@ -610,7 +628,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T17:01:00Z",
+  "updatedAt": "2026-12-28T20:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
