@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T05:01:00Z",
+ "updatedAt": "2026-12-28T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,9 +11,18 @@
    "b": "Tehran says it will raise defense spending and claims to have downed a US drone; explosions also rocked Beirut amid Hezbollah protests.",
    "date": "2026-12-27",
    "publisher": "Al Jazeera",
-   "title": "Explosions rock Beirut as Lebanon’s Hezbollah protests government crackdown",
+   "title": "Iran to boost defence spending; blast at Beirut factory prompts panic, fear",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
    "gathered": "2026-12-28T01:31:43Z"
+  },
+  {
+   "h": "Three blasts rock Hezbollah stronghold in Beirut suburbs",
+   "b": "Successive explosions in Dahiyeh's Madi neighbourhood damaged residential buildings and destroyed cars early Monday.",
+   "date": "2026-12-28",
+   "publisher": "Al Jazeera",
+   "title": "Three blasts rock Lebanon’s Beirut suburbs",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+   "gathered": "2026-12-28T05:01:27Z"
   },
   {
    "h": "Russian attacks kill at least 13 across Ukraine",
@@ -59,13 +68,6 @@
    "date": "2026-12-27",
    "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
    "gathered": "2026-12-27T10:38:00Z"
-  },
-  {
-   "h": "Hezbollah confirms its chief of staff killed in Israeli strike",
-   "b": "Israel said it struck Bilal Abu Issa south of Beirut, its closest attack to the Lebanese capital in months.",
-   "date": "2026-12-27",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
-   "gathered": "2026-12-27T05:02:04Z"
   }
  ],
  "national": [
@@ -85,8 +87,6 @@
    "h": "Trump won't sign chip export bill but lets it become law",
    "b": "He reversed plans to sign the Export Controls Modernization Act restricting China's access to advanced AI chips.",
    "date": "2026-12-27",
-   "publisher": "Al Jazeera",
-   "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
    "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
    "gathered": "2026-12-28T01:31:43Z"
   },
@@ -114,6 +114,28 @@
  ],
  "international": [
   {
+   "h": "Bangladesh on edge ahead of Hasina's potential return",
+   "b": "Al Jazeera is tracking live developments as the ousted prime minister's expected return from India approaches, after deadly riots.",
+   "date": "2026-12-28",
+   "place": "Dhaka",
+   "tz": "Asia/Dhaka",
+   "publisher": "Al Jazeera",
+   "title": "Bangladesh on edge ahead of Sheikh Hasina’s potential return",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+   "gathered": "2026-12-28T05:01:27Z"
+  },
+  {
+   "h": "Japan executes two death-row inmates",
+   "b": "One had killed 19 people in a 2016 stabbing rampage at a care home for people with disabilities, local media reported.",
+   "date": "2026-12-28",
+   "place": "Tokyo",
+   "tz": "Asia/Tokyo",
+   "publisher": "Al Jazeera",
+   "title": "Japan executes two death-row inmates, local media report",
+   "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+   "gathered": "2026-12-28T05:01:27Z"
+  },
+  {
    "h": "Third Christmas stampede in Nigeria kills 12",
    "b": "Residents crowded to welcome a local dignitary in Ebonyi State, after two deadly crushes at food handouts earlier in the holiday.",
    "date": "2026-12-27",
@@ -123,17 +145,6 @@
    "title": "Third Christmas stampede in Nigeria kills 12",
    "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
    "gathered": "2026-12-28T02:01:45Z"
-  },
-  {
-   "h": "Deadly riots in Bangladesh ahead of Hasina's return",
-   "b": "A police officer was shot dead and another injured before the ousted PM's expected return from India on Monday.",
-   "date": "2026-12-27",
-   "place": "Dhaka",
-   "tz": "Asia/Dhaka",
-   "publisher": "Al Jazeera",
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
-   "gathered": "2026-12-28T01:31:43Z"
   },
   {
    "h": "Malaysian coalition heeds king, will stay in government",
@@ -277,18 +288,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 45,
-   "cond": "Mostly Cloudy",
-   "wind": "E 9 mph",
+   "temp": 46,
+   "cond": "Overcast",
+   "wind": "ENE 8 mph, gusts to 22 mph",
    "humidity": 66,
-   "obs": "27 Dec 20:51 pm EST"
+   "obs": "27 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
-    "temp": 48,
-    "text": "Rain, mainly after 1am.  Steady temperature around 48. Windy, with a northeast wind 9 to 14 mph increasing to 21 to 26 mph after midnight.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+    "temp": 45,
+    "text": "Rain, mainly after 1am.  Low around 45. Windy, with a northeast wind 11 to 16 mph increasing to 21 to 26 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Monday",
