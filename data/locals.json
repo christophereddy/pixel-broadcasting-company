@@ -10,22 +10,16 @@
    "now": {
     "temp": 42,
     "cond": "Fog/Mist",
-    "wind": "Calm",
-    "humidity": 92,
-    "obs": "27 Dec 15:52 pm EST"
+    "wind": "WNW 14 mph",
+    "humidity": 96,
+    "obs": "27 Dec 19:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 48,
-     "text": "A 30 percent chance of showers.  Patchy fog.  Otherwise, mostly cloudy, with a high near 48. North wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 36,
-     "text": "A 20 percent chance of showers before 8pm.  Patchy fog before 10pm.  Otherwise, mostly cloudy, with a low around 36. Light northwest wind increasing to 5 to 10 mph in the evening. Winds could gust as high as 20 mph."
+     "text": "Patchy fog before 10pm.  Otherwise, mostly cloudy, with a low around 36. Northwest wind 5 to 10 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Monday",
@@ -49,7 +43,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Partly cloudy, with a low around 32."
+     "text": "Partly cloudy, with a low around 32. Northwest wind around 5 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 52,
+     "text": "Mostly sunny, with a high near 52."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 43,
     "cond": "Mostly Cloudy",
-    "wind": "E 7 mph",
-    "humidity": 71,
-    "obs": "27 Dec 15:54 pm EST"
+    "wind": "NNE 3 mph",
+    "humidity": 82,
+    "obs": "27 Dec 19:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 40,
-     "text": "A chance of rain, mainly after 4am.  Mostly cloudy, with a low around 40. Light northeast wind increasing to 5 to 10 mph after midnight. Winds could gust as high as 22 mph.  Chance of precipitation is 40%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A chance of rain, mainly after 4am.  Mostly cloudy, with a low around 40. Light north wind becoming northeast 5 to 10 mph after midnight. Winds could gust as high as 22 mph.  Chance of precipitation is 40%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Monday",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -145,34 +145,16 @@
    "short": "CHI",
    "tz": "America/Chicago"
   },
-  "local": [
-   {
-    "h": "UIC's Turrell pavilion needs repairs that may be years away",
-    "b": "Two decades after its dedication, Hard Scrabble Sky at Halsted and Roosevelt has fallen into disrepair.",
-    "date": "2026-12-26",
-    "publisher": "WBEZ",
-    "title": "Hard times for UIC's Hard Scrabble Sky pavilion",
-    "url": "https://www.wbez.org/architecture/2026/12/26/hard-times-uic-hard-scrabble-sky-turrell-pavilion",
-    "published": "2026-12-26T12:01:00Z",
-    "updated": "2026-12-26T12:01:00Z",
-    "gathered": "2026-12-26T15:05:10Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 37,
     "cond": "A Few Clouds",
-    "wind": "N 7 mph",
-    "humidity": 58,
-    "obs": "27 Dec 14:53 pm CST"
+    "wind": "NNW 5 mph",
+    "humidity": 82,
+    "obs": "27 Dec 18:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 45,
-     "text": "Sunny, with a high near 45. North wind 5 to 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -188,8 +170,8 @@
     {
      "name": "Monday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly cloudy, with a low around 35. East wind around 5 mph."
+     "temp": 38,
+     "text": "Mostly cloudy, with a steady temperature around 38. East wind around 5 mph."
     },
     {
      "name": "Tuesday",
@@ -201,7 +183,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32."
+     "text": "Mostly clear, with a low around 32. West northwest wind around 5 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 42,
+     "text": "Sunny, with a high near 42."
     }
    ]
   },
@@ -217,7 +205,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -230,24 +218,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 54,
-    "cond": "Partly Cloudy and Breezy",
-    "wind": "W 21 mph, gusts to 29 mph",
-    "humidity": 6,
-    "obs": "27 Dec 13:58 pm MST"
+    "temp": 38,
+    "cond": "A Few Clouds",
+    "wind": "NW 17 mph",
+    "humidity": 28,
+    "obs": "27 Dec 17:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 53,
-     "text": "Mostly sunny, with a high near 53. Northwest wind around 14 mph, with gusts as high as 22 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 24,
-     "text": "Mostly clear, with a low around 24. North northwest wind 5 to 9 mph becoming south after midnight. Winds could gust as high as 15 mph."
+     "text": "Mostly clear, with a low around 24. Northwest wind 5 to 10 mph becoming south after midnight. Winds could gust as high as 16 mph."
     },
     {
      "name": "Monday",
@@ -271,7 +253,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly clear, with a low around 27."
+     "text": "Mostly clear, with a low around 27. Southwest wind 3 to 6 mph."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 55,
+     "text": "Mostly sunny, with a high near 55."
     }
    ]
   },
@@ -287,7 +275,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -300,18 +288,12 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 73,
-    "wind": "SW 1 mph",
-    "humidity": 28,
-    "obs": "27 Dec 01:05 PM PST"
+    "temp": 63,
+    "wind": "NNW 3 mph",
+    "humidity": 49,
+    "obs": "27 Dec 04:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 74,
-     "text": "Sunny, with a high near 74. Northwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -340,7 +322,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 52,
-     "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 52. Chance of precipitation is 60%."
+     "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 52. South southwest wind around 5 mph becoming southeast after midnight.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 63,
+     "text": "Rain.  High near 63. Chance of precipitation is 90%."
     }
    ]
   },
@@ -356,7 +344,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -372,7 +360,7 @@
     "b": "Winds up to 55 mph could down trees and power lines, with the worst expected midday Monday.",
     "date": "2026-12-27",
     "publisher": "Gothamist",
-    "title": "Another travel advisory set for Monday as nor’easter barrels toward NYC",
+    "title": "As nor’easter barrels toward NYC, officials urge caution ahead of Monday commute",
     "url": "https://gothamist.com/news/another-travel-advisory-set-for-monday-as-noreaster-barrels-toward-nyc",
     "published": "2026-12-27T21:05:00Z",
     "gathered": "2026-12-27T21:31:54Z"
@@ -382,7 +370,7 @@
     "b": "Police say one person fired at least one round inside the New Jersey mall Saturday night.",
     "date": "2026-12-27",
     "publisher": "Gothamist",
-    "title": "American Dream mall in NJ evacuated on Boxing Day after reported shooting",
+    "title": "‘Pure chaos’ at American Dream mall in NJ after gunfire sends Boxing Day shoppers fleeing",
     "url": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
     "published": "2026-12-27T16:06:00Z",
     "gathered": "2026-12-27T17:28:11Z"
@@ -396,52 +384,22 @@
     "url": "https://gothamist.com/news/no-minimum-wage-increase-set-for-ny-workers-for-the-first-time-in-years",
     "published": "2026-12-27T13:00:58Z",
     "gathered": "2026-12-27T14:01:29Z"
-   },
-   {
-    "h": "Missing autistic boy, 5, found dead near Staten Island home",
-    "b": "Police do not suspect a crime but are investigating how the nonverbal boy ended up in New York Harbor.",
-    "date": "2026-12-26",
-    "publisher": "Gothamist",
-    "title": "Missing autistic boy, 5, found dead near Staten Island home on Christmas",
-    "url": "https://gothamist.com/news/missing-autistic-boy-5-found-dead-near-staten-island-home-on-christmas",
-    "published": "2026-12-26T16:34:32Z",
-    "gathered": "2026-12-26T19:34:01Z"
-   },
-   {
-    "h": "NY law requiring AI safety disclosures takes effect Jan. 1",
-    "b": "Large AI companies must publish safety protocols and report significant incidents to the state within three days.",
-    "date": "2026-12-26",
-    "publisher": "Gothamist",
-    "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1",
-    "url": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
-    "published": "2026-12-26T15:00:58Z",
-    "gathered": "2026-12-26T15:05:10Z"
-   },
-   {
-    "h": "Sherrill's fight over NJ electricity prices is just beginning",
-    "b": "Her administration held residential rates roughly level through 2026 with bill credits and other adjustments.",
-    "date": "2026-12-26",
-    "publisher": "Gothamist",
-    "title": "Sherrill fought rising NJ electricity prices in 2026. A larger fight is just beginning.",
-    "url": "https://gothamist.com/news/sherrill-fought-rising-nj-electricity-prices-in-2026-a-larger-fight-is-just-beginning",
-    "published": "2026-12-26T13:00:57Z",
-    "gathered": "2026-12-26T15:05:10Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 45,
-    "cond": "A Few Clouds",
-    "wind": "NE 5 mph",
-    "humidity": 61,
-    "obs": "27 Dec 15:51 pm EST"
+    "cond": "Overcast",
+    "wind": "ENE 12 mph, gusts to 17 mph",
+    "humidity": 71,
+    "obs": "27 Dec 19:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 48,
-     "text": "Rain, mainly after 1am.  Steady temperature around 48. Windy, with a northeast wind 7 to 12 mph increasing to 21 to 26 mph after midnight.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly after 1am.  Steady temperature around 48. Windy, with a northeast wind 8 to 13 mph increasing to 21 to 26 mph after midnight.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Monday",
@@ -487,21 +445,9 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "new-york-city",
-  "goodnews": [
-   {
-    "h": "Rare Arctic seabird spotted in Brooklyn on Christmas Eve",
-    "b": "Birders found a dovekie, a small black-and-white seabird that normally lives on North Atlantic sea cliffs.",
-    "date": "2026-12-26",
-    "publisher": "Gothamist",
-    "title": "Elusive Arctic seabird found in Brooklyn on Christmas Eve has died",
-    "url": "https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve",
-    "published": "2026-12-26T17:13:00Z",
-    "updated": "2026-12-26T20:10:00Z",
-    "gathered": "2026-12-26T19:34:01Z"
-   }
-  ]
+  "goodnews": []
  },
  {
   "slug": "paris-france",
@@ -532,27 +478,6 @@
     "published": "2026-12-27T11:21:33Z",
     "updated": "2026-12-27T14:57:21Z",
     "gathered": "2026-12-27T14:01:29Z"
-   },
-   {
-    "h": "What travellers need to know about ETIAS in 2027",
-    "b": "Visitors from visa-free countries will need travel authorisation before short stays in the Schengen area.",
-    "date": "2026-12-26",
-    "publisher": "The Local France",
-    "title": "Everything travellers in Europe need to know about the start of ETIAS in 2027",
-    "url": "https://www.thelocal.fr/20261226/everything-travellers-in-europe-need-to-know-about-the-start-of-etias-in-2027",
-    "published": "2026-12-26T12:14:09Z",
-    "updated": "2026-12-26T12:14:12Z",
-    "gathered": "2026-12-26T15:05:10Z"
-   },
-   {
-    "h": "Man accused of throwing twins from Pantin window to face judge",
-    "b": "One three-month-old died and the other was critically hurt after being thrown from a third-floor window, a prosecutor said.",
-    "date": "2026-12-26",
-    "publisher": "The Local France",
-    "title": "Judge formally charges man accused of throwing twin babies out of window in Paris suburb",
-    "url": "https://www.thelocal.fr/20261226/man-accused-of-throwing-babies-out-of-paris-window-to-face-judge",
-    "published": "2026-12-26T07:55:20Z",
-    "gathered": "2026-12-26T08:01:30Z"
    }
   ],
   "weather": {
@@ -571,7 +496,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "goodnews": []
  },
  {
@@ -580,35 +505,21 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [
-   {
-    "h": "New power outages sweep Seattle area after windstorm",
-    "b": "About 500 customers were still without power from last Sunday's snowstorm when the new outages hit.",
-    "date": "2026-12-26",
-    "url": "https://www.kuow.org/weather/2026-12-26/new-power-outages-sweep-through-seattle-area-following-windstorm",
-    "gathered": "2026-12-26T19:34:01Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 50,
-    "cond": "Mostly Cloudy",
-    "wind": "SSE 6 mph",
-    "humidity": 76,
-    "obs": "27 Dec 01:15 PM PST"
+    "temp": 46,
+    "cond": "Clear",
+    "wind": "SE 6 mph",
+    "humidity": 65,
+    "obs": "27 Dec 05:10 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Mostly cloudy, with a high near 49. Southeast wind around 7 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "Mostly cloudy, with a low around 43. East wind around 6 mph becoming south after midnight."
+     "text": "Mostly cloudy, with a low around 43. South wind around 6 mph."
     },
     {
      "name": "Monday",
@@ -632,7 +543,13 @@
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 40,
-     "text": "Rain, mainly before 10pm.  Low around 40. Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly before 10pm.  Low around 40. Southeast wind 5 to 8 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
+    },
+    {
+     "name": "Wednesday",
+     "kind": "high",
+     "temp": 48,
+     "text": "Rain likely, mainly after 10am.  Mostly cloudy, with a high near 48. Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -648,7 +565,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-27T23:01:00Z",
+  "updatedAt": "2026-12-28T02:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
