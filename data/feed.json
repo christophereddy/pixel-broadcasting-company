@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:01:00Z",
+ "updatedAt": "2026-12-28T11:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -7,13 +7,13 @@
  },
  "world": [
   {
-   "h": "LIVE: Iran to boost defense spending, claims US drone downed",
-   "b": "Tehran says it will raise defense spending and claims to have downed a US drone; explosions also rocked Beirut amid Hezbollah protests.",
-   "date": "2026-12-27",
+   "h": "LIVE: Trump says US struck Cuba's drone and missile program",
+   "b": "Trump said a strike destroyed a military facility and naval shipyard in Havana and warned of a more powerful attack if Cuba retaliates.",
+   "date": "2026-12-28",
    "publisher": "Al Jazeera",
-   "title": "Iran to boost defence spending; blast at Beirut factory prompts panic, fear",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
-   "gathered": "2026-12-28T01:31:43Z"
+   "title": "Trump says US struck Cuba’s ‘drone, missile program’",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+   "gathered": "2026-12-28T08:42:53Z"
   },
   {
    "h": "Three blasts rock Hezbollah stronghold in Beirut suburbs",
@@ -84,6 +84,16 @@
  ],
  "politics": [
   {
+   "h": "US strike on Cuba is most direct clash since Bay of Pigs",
+   "b": "Trump said precision strikes aimed to 'eliminate' Cuba's drone and missile program after months of rising tensions.",
+   "date": "2026-12-28",
+   "publisher": "PBS NewsHour",
+   "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+   "published": "2026-12-28T08:35:41Z",
+   "gathered": "2026-12-28T08:42:53Z"
+  },
+  {
    "h": "Trump won't sign chip export bill but lets it become law",
    "b": "He reversed plans to sign the Export Controls Modernization Act restricting China's access to advanced AI chips.",
    "date": "2026-12-27",
@@ -104,15 +114,22 @@
    "h": "President now picks the head of the Copyright Office",
    "b": "A tweak buried in the recent stopgap funding bill gives the president direct power to name the register of copyrights.",
    "date": "2026-12-27",
-   "publisher": "KUOW",
-   "title": "The president is now in charge of picking the head of the Copyright Office",
    "url": "https://www.kuow.org/npr-news/2026-12-27/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-   "published": "2026-12-27T10:00:00Z",
-   "updated": "2026-12-27T10:49:36Z",
    "gathered": "2026-12-27T11:01:43Z"
   }
  ],
  "international": [
+  {
+   "h": "Serbia elects student-backed professor as president",
+   "b": "Radomir Saicic won 84.7 percent of the vote, ending Aleksandar Vucic's more than a decade in power.",
+   "date": "2026-12-28",
+   "place": "Belgrade",
+   "tz": "Europe/Belgrade",
+   "publisher": "Al Jazeera",
+   "title": "Political earthquake: Serbia elects student-backed professor as president",
+   "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+   "gathered": "2026-12-28T08:42:53Z"
+  },
   {
    "h": "Bangladesh on edge ahead of Hasina's potential return",
    "b": "Al Jazeera is tracking live developments as the ousted prime minister's expected return from India approaches, after deadly riots.",
@@ -120,7 +137,7 @@
    "place": "Dhaka",
    "tz": "Asia/Dhaka",
    "publisher": "Al Jazeera",
-   "title": "Bangladesh on edge ahead of Sheikh Hasina’s potential return",
+   "title": "Hasina says ‘not allowed’ to enter Bangladesh, to ‘try again next month’",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
    "gathered": "2026-12-28T05:01:27Z"
   },
@@ -131,7 +148,7 @@
    "place": "Tokyo",
    "tz": "Asia/Tokyo",
    "publisher": "Al Jazeera",
-   "title": "Japan executes two death-row inmates, local media report",
+   "title": "Japan executes two death-row inmates",
    "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
    "gathered": "2026-12-28T05:01:27Z"
   },
@@ -141,8 +158,6 @@
    "date": "2026-12-27",
    "place": "Ebonyi",
    "tz": "Africa/Lagos",
-   "publisher": "Al Jazeera",
-   "title": "Third Christmas stampede in Nigeria kills 12",
    "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
    "gathered": "2026-12-28T02:01:45Z"
   },
@@ -152,8 +167,6 @@
    "date": "2026-12-27",
    "place": "Kuala Lumpur",
    "tz": "Asia/Kuala_Lumpur",
-   "publisher": "Al Jazeera",
-   "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
    "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government",
    "gathered": "2026-12-28T01:31:43Z"
   },
@@ -177,18 +190,19 @@
    "tz": "Africa/Douala",
    "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
    "gathered": "2026-12-27T17:28:11Z"
-  },
-  {
-   "h": "Serbia votes for president in shadow of factory blasts",
-   "b": "More than 6.4 million are eligible in Sunday's snap election as a student-led movement seeks to build on its October win.",
-   "date": "2026-12-27",
-   "place": "Belgrade",
-   "tz": "Europe/Belgrade",
-   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
-   "gathered": "2026-12-27T05:02:04Z"
   }
  ],
- "business": [],
+ "business": [
+  {
+   "h": "Singapore charges Megaspeed in Nvidia chip-smuggling case",
+   "b": "Police say the firm conspired to divert 576 servers with Nvidia chips worth $161.8 million.",
+   "date": "2026-12-28",
+   "publisher": "Al Jazeera",
+   "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+   "gathered": "2026-12-28T08:42:53Z"
+  }
+ ],
  "science": [
   {
    "h": "Cuba approves homegrown Alzheimer's drug",
@@ -203,8 +217,6 @@
    "h": "Steelers turn to Drew Allar after Will Howard's 4-INT debut",
    "b": "Mike McCarthy named Allar the Week 17 starter after a 16-6 loss to Carolina.",
    "date": "2026-12-27",
-   "publisher": "CBS Sports",
-   "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
    "url": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
    "gathered": "2026-12-28T01:31:43Z"
   },
@@ -226,8 +238,6 @@
    "h": "Maryland QB Malik Washington plans to enter transfer portal",
    "b": "One of the most productive underclassmen QBs is expected to draw a big market in a weak quarterback class.",
    "date": "2026-12-27",
-   "publisher": "CBS Sports",
-   "title": "Malik Washington plans to enter transfer portal: Talented Maryland QB expected to draw major interest",
    "url": "https://www.cbssports.com/college-football/news/malik-washington-qb-transfer-portal-maryland/",
    "gathered": "2026-12-27T17:28:11Z"
   },
@@ -288,48 +298,48 @@
  ],
  "weather": {
   "now": {
-   "temp": 46,
-   "cond": "Overcast",
-   "wind": "ENE 8 mph, gusts to 22 mph",
-   "humidity": 66,
-   "obs": "27 Dec 23:51 pm EST"
+   "temp": 44,
+   "cond": "Light Rain Fog/Mist",
+   "wind": "NE 12 mph, gusts to 22 mph",
+   "humidity": 93,
+   "obs": "28 Dec 02:51 am EST"
   },
   "periods": [
    {
     "name": "Overnight",
     "kind": "low",
-    "temp": 45,
-    "text": "Rain, mainly after 1am.  Low around 45. Windy, with a northeast wind 11 to 16 mph increasing to 21 to 26 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
+    "temp": 48,
+    "text": "Rain.  Steady temperature around 48. Windy, with a northeast wind 23 to 26 mph, with gusts as high as 37 mph.  Chance of precipitation is 100%. New precipitation amounts of less than a tenth of an inch possible."
    },
    {
     "name": "Monday",
     "kind": "high",
-    "temp": 50,
-    "text": "Rain.  High near 50. Windy, with a north wind 30 to 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
+    "temp": 51,
+    "text": "Rain.  High near 51. Windy, with a north wind 30 to 32 mph, with gusts as high as 55 mph.  Chance of precipitation is 100%. New precipitation amounts between 1 and 2 inches possible."
    },
    {
     "name": "Monday Night",
     "kind": "low",
     "temp": 44,
-    "text": "Rain, mainly before 1am.  Low around 44. Windy, with a northwest wind 22 to 31 mph, with gusts as high as 41 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+    "text": "Rain, mainly before 1am.  Low around 44. Windy, with a northwest wind 26 to 31 mph decreasing to 17 to 22 mph after midnight. Winds could gust as high as 43 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tuesday",
     "kind": "high",
     "temp": 46,
-    "text": "Mostly sunny, with a steady temperature around 46. Breezy, with a west wind 13 to 20 mph."
+    "text": "Partly sunny, with a steady temperature around 46. West wind 11 to 17 mph."
    },
    {
     "name": "Tuesday Night",
     "kind": "low",
     "temp": 40,
-    "text": "A 20 percent chance of rain after 1am.  Mostly cloudy, with a low around 40. West wind 10 to 14 mph."
+    "text": "A 40 percent chance of rain after 1am.  Mostly cloudy, with a low around 40. West wind 8 to 11 mph."
    },
    {
     "name": "Wednesday",
     "kind": "high",
-    "temp": 47,
-    "text": "Mostly sunny, with a high near 47."
+    "temp": 42,
+    "text": "Mostly sunny, with a steady temperature around 42."
    }
   ]
  },
