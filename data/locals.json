@@ -31,24 +31,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
-    "cond": "A Few Clouds",
-    "wind": "NW 15 mph",
-    "humidity": 71,
-    "obs": "28 Dec 17:52 pm EST"
+    "temp": 38,
+    "cond": "Fair",
+    "wind": "NW 8 mph",
+    "humidity": 79,
+    "obs": "28 Dec 21:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
+     "text": "Partly cloudy, with a low around 32. Northwest wind around 5 mph."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 49,
-     "text": "Mostly sunny, with a high near 49. Northwest wind 5 to 15 mph, with gusts as high as 25 mph."
+     "text": "Partly sunny, with a high near 49. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tuesday Night",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -101,18 +101,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Heavy Rain Fog/Mist and Windy",
-    "wind": "NNE 39 mph, gusts to 63 mph",
-    "humidity": 93,
-    "obs": "28 Dec 17:54 pm EST"
+    "temp": 50,
+    "cond": "Light Rain Fog/Mist",
+    "wind": "NE 15 mph",
+    "humidity": 96,
+    "obs": "28 Dec 21:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain and possibly a thunderstorm before 1am, then rain likely. Some of the storms could produce heavy rainfall.  Patchy fog. Low around 43. Breezy, with a northeast wind 19 to 24 mph becoming east 6 to 11 mph after midnight. Winds could gust as high as 45 mph.  Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible."
+     "text": "Rain and possibly a thunderstorm before 1am, then rain likely.  Patchy fog. Low around 43. East wind 6 to 11 mph becoming south after midnight. Winds could gust as high as 22 mph.  Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Tuesday",
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -169,6 +169,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "City Council again fails to pass budget as shutdown looms",
+    "b": "Chicago has one day left to avoid a possible government shutdown.",
+    "date": "2026-12-28",
+    "publisher": "WBEZ",
+    "title": "City Council again fails to pass budget with 1 day until possible government shutdown",
+    "url": "https://www.wbez.org/city-hall/2026/12/28/city-council-budget-vote-mayor-johnson-government-shutdown",
+    "published": "2026-12-29T00:22:35Z",
+    "updated": "2026-12-29T00:22:35Z",
+    "gathered": "2026-12-29T03:08:42Z"
+   },
    {
     "h": "Duckworth ready to take charge as Illinois' senior senator",
     "b": "She says she will carry on Dick Durbin's legacy as he retires.",
@@ -194,11 +205,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Mostly Cloudy",
-    "wind": "ENE 7 mph",
-    "humidity": 82,
-    "obs": "28 Dec 16:53 pm CST"
+    "temp": 36,
+    "cond": "Overcast",
+    "wind": "NNW 3 mph",
+    "humidity": 89,
+    "obs": "28 Dec 20:53 pm CST"
    },
    "periods": [
     {
@@ -251,7 +262,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -264,19 +275,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 50,
-    "cond": "A Few Clouds",
-    "wind": "NNE 5 mph",
-    "humidity": 12,
-    "obs": "28 Dec 14:58 pm MST"
+    "temp": 32,
+    "cond": "Mostly Cloudy",
+    "wind": "S 12 mph",
+    "humidity": 35,
+    "obs": "28 Dec 18:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "Sunny, with a high near 50. Light east southeast wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -305,7 +310,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Partly cloudy, with a low around 31."
+     "text": "Partly cloudy, with a low around 31. South southwest wind around 6 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 60,
+     "text": "Mostly sunny, with a high near 60."
     }
    ]
   },
@@ -321,7 +332,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -332,6 +343,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Rain, snow and dangerous surf to drench SoCal's New Year",
+    "b": "Back-to-back storms, wind and high surf are expected to hit simultaneously this week.",
+    "date": "2026-12-28",
+    "publisher": "LAist",
+    "title": "Heavy rain, snow and more to hit SoCal this week, drenching New Year’s festivities",
+    "url": "https://laist.com/news/climate-environment/heavy-rain-snow-socal-new-year",
+    "published": "2026-12-29T01:17:53Z",
+    "updated": "2026-12-29T01:29:19Z",
+    "gathered": "2026-12-29T03:08:42Z"
+   },
    {
     "h": "Newsom pushes back on Trump bid to weaken coastal protections",
     "b": "The administration is trying to curb states' power to review projects in federal waters.",
@@ -347,57 +369,53 @@
     "h": "California law lets people sue immigration agents",
     "b": "A US citizen's federal lawsuit cites a new state law letting people sue agents individually.",
     "date": "2026-12-28",
-    "publisher": "LAist",
-    "title": "California says you can sue an immigration agent who violates your rights",
     "url": "https://laist.com/news/california-says-you-can-sue-an-immigration-agent-who-violates-your-rights",
-    "published": "2026-12-28T18:00:00Z",
-    "updated": "2026-12-28T19:13:31Z",
     "gathered": "2026-12-28T20:15:05Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 71,
-    "wind": "Calm",
-    "humidity": 20,
-    "obs": "28 Dec 01:55 PM PST"
+    "temp": 60,
+    "wind": "NW 1 mph",
+    "humidity": 83,
+    "obs": "28 Dec 06:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 71,
-     "text": "Rain likely after 4pm.  Mostly cloudy, with a high near 71. Southeast wind around 5 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 50,
-     "text": "Rain, mainly before 4am.  Low around 50. South southwest wind around 5 mph becoming north after midnight.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly between 10pm and 4am.  Low around 50. South southwest wind around 5 mph becoming north after midnight.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 62,
-     "text": "A 20 percent chance of rain before 10am.  Mostly cloudy, with a high near 62. East northeast wind around 5 mph becoming calm."
+     "text": "A slight chance of rain before 10am, then a chance of rain after 4pm.  Mostly cloudy, with a high near 62. East northeast wind around 5 mph becoming calm.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 52,
-     "text": "Rain likely, mainly after 4am.  Cloudy, with a low around 52. East southeast wind 5 to 10 mph.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 52. East southeast wind 5 to 10 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 62,
-     "text": "Rain.  High near 62. South southeast wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
+     "text": "Rain.  High near 62. South southeast wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 54,
-     "text": "Rain.  Low around 54. Chance of precipitation is 100%."
+     "text": "Rain and possibly a thunderstorm.  Low around 54. South southeast wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 64,
+     "text": "Rain and possibly a thunderstorm before 1pm, then rain between 1pm and 4pm, then rain and possibly a thunderstorm after 4pm.  High near 64. Chance of precipitation is 100%."
     }
    ]
   },
@@ -413,7 +431,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -479,24 +497,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Light Rain",
-    "wind": "N 6 mph",
-    "humidity": 93,
-    "obs": "28 Dec 17:51 pm EST"
+    "temp": 41,
+    "cond": "Overcast",
+    "wind": "N 10 mph, gusts to 21 mph",
+    "humidity": 89,
+    "obs": "28 Dec 21:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 44,
-     "text": "Rain, mainly before 9pm.  Low around 44. Windy, with a north wind 18 to 28 mph becoming west after midnight.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 43,
+     "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 43. Breezy, with a northwest wind 15 to 21 mph, with gusts as high as 33 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday",
      "kind": "high",
      "temp": 48,
-     "text": "Mostly sunny, with a high near 48. West wind 13 to 17 mph."
+     "text": "Increasing clouds, with a high near 48. West wind 13 to 17 mph."
     },
     {
      "name": "Tuesday Night",
@@ -536,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -563,22 +581,14 @@
     "h": "Alsace introduces new tax on large vehicles",
     "b": "The R-Pass mainly targets foreign lorries in transit but could hit some campervans too.",
     "date": "2026-12-28",
-    "publisher": "The Local France",
-    "title": "French region introduces new tax on large vehicles",
     "url": "https://www.thelocal.fr/20261228/french-region-introduces-new-tax-on-large-vehicles",
-    "published": "2026-12-28T11:43:02Z",
-    "updated": "2026-12-28T11:43:03Z",
     "gathered": "2026-12-28T14:02:01Z"
    },
    {
     "h": "French tax office to open error-correction tool",
     "b": "From January 1, people can fix errors and omissions online without hefty penalties.",
     "date": "2026-12-28",
-    "publisher": "The Local France",
-    "title": "French tax office to open error-correction tool",
     "url": "https://www.thelocal.fr/20261228/french-tax-office-to-open-error-correction-tool",
-    "published": "2026-12-28T10:00:38Z",
-    "updated": "2026-12-28T10:00:39Z",
     "gathered": "2026-12-28T11:01:52Z"
    }
   ],
@@ -598,7 +608,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "goodnews": []
  },
  {
@@ -609,37 +619,38 @@
   },
   "local": [
    {
+    "h": "Seattle adds patrols as break-ins hit small businesses",
+    "b": "Mayor Katie Wilson urged owners to report break-ins to 911 amid a holiday-season wave.",
+    "date": "2026-12-28",
+    "publisher": "KUOW",
+    "title": "Seattle adds patrols as break-ins hit small businesses",
+    "url": "https://www.kuow.org/governing/2026-12-28/seattle-adds-patrols-as-break-ins-hit-small-businesses",
+    "published": "2026-12-29T00:33:43Z",
+    "updated": "2026-12-29T00:33:43Z",
+    "gathered": "2026-12-29T03:08:42Z"
+   },
+   {
     "h": "New Washington laws take effect Friday, including AI rules",
     "b": "Chatbot operators must clearly disclose that bots aren't human; tax and pregnancy accommodation changes also start.",
     "date": "2026-12-28",
-    "publisher": "KUOW",
-    "title": "These new Washington laws take effect Friday",
     "url": "https://www.kuow.org/governing/2026-12-28/these-new-washington-laws-take-effect-friday",
-    "published": "2026-12-28T16:30:13Z",
-    "updated": "2026-12-28T16:30:13Z",
     "gathered": "2026-12-28T17:01:37Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 53,
+    "temp": 48,
     "cond": "Overcast",
-    "wind": "Calm",
-    "humidity": 44,
-    "obs": "28 Dec 02:53 PM PST"
+    "wind": "S 5 mph",
+    "humidity": 81,
+    "obs": "28 Dec 06:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 50,
-     "text": "A 30 percent chance of rain, mainly after 4pm.  Cloudy, with a high near 50. South wind around 7 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 42,
-     "text": "Rain likely, mainly before 2am.  Cloudy, with a low around 42. Southeast wind 3 to 6 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain likely, mainly before 2am.  Cloudy, with a low around 42. Southeast wind 3 to 6 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday",
@@ -663,7 +674,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 38,
-     "text": "A 40 percent chance of rain before 10pm.  Mostly cloudy, with a low around 38."
+     "text": "A 40 percent chance of rain before 10pm.  Mostly cloudy, with a low around 38. South southeast wind 3 to 7 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 47,
+     "text": "A 20 percent chance of rain.  Partly sunny, with a high near 47."
     }
    ]
   },
@@ -679,7 +696,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T02:02:00Z",
+  "updatedAt": "2026-12-29T05:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
