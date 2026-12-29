@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:01:00Z",
+ "updatedAt": "2026-12-29T08:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Havana condemned the US strikes and vowed to prevail as the Trump administration warned against retaliation.",
    "date": "2026-12-29",
    "publisher": "Al Jazeera",
-   "title": "Cuba slams ‘imperial aggression’ after US strikes, vows no concessions",
+   "title": "Cuba vows no concessions as US strikes on Havana spark protests worldwide",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
    "gathered": "2026-12-29T03:08:42Z"
   },
@@ -28,8 +28,6 @@
    "h": "British couple jailed in Iran plead for international help",
    "b": "Craig and Lindsay Foreman, held since January 2025, appealed from Evin Prison while on hunger strike.",
    "date": "2026-12-28",
-   "publisher": "Al Jazeera",
-   "title": "British couple imprisoned in Iran plead for international help",
    "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
    "gathered": "2026-12-29T03:08:42Z"
   },
@@ -71,6 +69,15 @@
  ],
  "national": [
   {
+   "h": "East Coast storm kills at least three, strands drivers in snow",
+   "b": "Falling trees killed two in rural Virginia and a man in a New York City suburb as the storm downed power lines.",
+   "date": "2026-12-29",
+   "publisher": "Al Jazeera",
+   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
+   "gathered": "2026-12-29T05:01:53Z"
+  },
+  {
    "h": "Trump signs law boosting pay for medically retired veterans",
    "b": "The package raises compensation for about 58,000 veterans retired because of combat-related injuries.",
    "date": "2026-12-28",
@@ -85,13 +92,6 @@
    "date": "2026-12-28",
    "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
    "gathered": "2026-12-28T23:02:04Z"
-  },
-  {
-   "h": "Powerful storm brings snow, rain and wind to East Coast",
-   "b": "Heavy snow stranded drivers for hours in western Virginia as holiday travelers returned.",
-   "date": "2026-12-28",
-   "url": "https://www.pbs.org/newshour/nation/powerful-storms-bring-heavy-rain-snow-to-the-east-and-west-coasts",
-   "gathered": "2026-12-28T17:01:37Z"
   },
   {
    "h": "VA hospital investigation finds staff shortages after cuts",
@@ -126,6 +126,17 @@
  ],
  "international": [
   {
+   "h": "Two dead, several missing in German building collapse",
+   "b": "The four-storey building in Leverkusen collapsed early Monday, with residents reporting explosions.",
+   "date": "2026-12-29",
+   "place": "Leverkusen",
+   "tz": "Europe/Berlin",
+   "publisher": "Al Jazeera",
+   "title": "At least two dead, several missing in western Germany building collapse",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+   "gathered": "2026-12-29T05:01:53Z"
+  },
+  {
    "h": "Australia warns of 'catastrophic' bushfire risk in south",
    "b": "Total fire bans are in place across parts of Victoria and South Australia amid soaring heat and strong winds.",
    "date": "2026-12-29",
@@ -142,8 +153,6 @@
    "date": "2026-12-28",
    "place": "Zamfara",
    "tz": "Africa/Lagos",
-   "publisher": "Al Jazeera",
-   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
    "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
    "gathered": "2026-12-29T03:08:42Z"
   },
@@ -176,6 +185,15 @@
   }
  ],
  "business": [
+  {
+   "h": "UK watchdog warns against sharing bank logins with AI agents",
+   "b": "The FCA's warning follows research showing one in eight adults would let an AI agent invest money for them.",
+   "date": "2026-12-29",
+   "publisher": "Al Jazeera",
+   "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+   "gathered": "2026-12-29T05:01:53Z"
+  },
   {
    "h": "US markets dip after Cuba strike and chip export law",
    "b": "The Nasdaq fell 0.6 percent in early trading as tech stocks took a beating.",
@@ -322,16 +340,16 @@
   "now": {
    "temp": 41,
    "cond": "Overcast",
-   "wind": "N 10 mph, gusts to 21 mph",
-   "humidity": 89,
-   "obs": "28 Dec 21:51 pm EST"
+   "wind": "N 10 mph, gusts to 25 mph",
+   "humidity": 82,
+   "obs": "28 Dec 23:51 pm EST"
   },
   "periods": [
    {
-    "name": "Tonight",
+    "name": "Overnight",
     "kind": "low",
     "temp": 43,
-    "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 43. Breezy, with a northwest wind 15 to 21 mph, with gusts as high as 33 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+    "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 43. Northwest wind 15 to 17 mph, with gusts as high as 30 mph.  Chance of precipitation is 60%."
    },
    {
     "name": "Tuesday",

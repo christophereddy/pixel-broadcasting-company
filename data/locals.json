@@ -31,15 +31,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 36,
     "cond": "Fair",
     "wind": "NW 8 mph",
-    "humidity": 79,
-    "obs": "28 Dec 21:52 pm EST"
+    "humidity": 86,
+    "obs": "28 Dec 23:52 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 32,
      "text": "Partly cloudy, with a low around 32. Northwest wind around 5 mph."
@@ -48,7 +48,7 @@
      "name": "Tuesday",
      "kind": "high",
      "temp": 49,
-     "text": "Partly sunny, with a high near 49. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
+     "text": "Partly sunny, with a high near 49. Northwest wind 5 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tuesday Night",
@@ -60,13 +60,13 @@
      "name": "Wednesday",
      "kind": "high",
      "temp": 50,
-     "text": "Mostly sunny, with a high near 50. Northwest wind 5 to 10 mph."
+     "text": "Partly sunny, with a high near 50. Northwest wind around 5 mph."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 30,
-     "text": "Partly cloudy, with a low around 30. Northwest wind around 5 mph becoming calm  in the evening."
+     "text": "Mostly cloudy, with a low around 30. Northwest wind around 5 mph becoming calm  in the evening."
     },
     {
      "name": "Thursday",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -102,17 +102,17 @@
   "weather": {
    "now": {
     "temp": 50,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "NE 15 mph",
-    "humidity": 96,
-    "obs": "28 Dec 21:54 pm EST"
+    "cond": "Fog/Mist",
+    "wind": "ESE 14 mph",
+    "humidity": 100,
+    "obs": "28 Dec 23:54 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain and possibly a thunderstorm before 1am, then rain likely.  Patchy fog. Low around 43. East wind 6 to 11 mph becoming south after midnight. Winds could gust as high as 22 mph.  Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+     "text": "Rain and possibly a thunderstorm before 1am, then rain likely.  Patchy fog. Low around 43. East wind 6 to 8 mph becoming south.  Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
     },
     {
      "name": "Tuesday",
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -205,18 +205,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 38,
     "cond": "Overcast",
-    "wind": "NNW 3 mph",
-    "humidity": 89,
-    "obs": "28 Dec 20:53 pm CST"
+    "wind": "E 12 mph",
+    "humidity": 83,
+    "obs": "28 Dec 22:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 36,
-     "text": "Mostly cloudy, with a low around 36. East wind 5 to 10 mph."
+     "text": "Mostly cloudy, with a low around 36. East wind around 5 mph."
     },
     {
      "name": "Tuesday",
@@ -262,7 +262,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -275,11 +275,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 32,
+    "temp": 33,
     "cond": "Mostly Cloudy",
     "wind": "S 12 mph",
-    "humidity": 35,
-    "obs": "28 Dec 18:58 pm MST"
+    "humidity": 37,
+    "obs": "28 Dec 20:58 pm MST"
    },
    "periods": [
     {
@@ -332,7 +332,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -375,10 +375,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
-    "wind": "NW 1 mph",
-    "humidity": 83,
-    "obs": "28 Dec 06:55 PM PST"
+    "temp": 57,
+    "wind": "NNW 1 mph",
+    "humidity": 84,
+    "obs": "28 Dec 08:55 PM PST"
    },
    "periods": [
     {
@@ -431,7 +431,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -499,16 +499,16 @@
    "now": {
     "temp": 41,
     "cond": "Overcast",
-    "wind": "N 10 mph, gusts to 21 mph",
-    "humidity": 89,
-    "obs": "28 Dec 21:51 pm EST"
+    "wind": "N 10 mph, gusts to 25 mph",
+    "humidity": 82,
+    "obs": "28 Dec 23:51 pm EST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 43. Breezy, with a northwest wind 15 to 21 mph, with gusts as high as 33 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain likely, mainly before 1am.  Mostly cloudy, with a low around 43. Northwest wind 15 to 17 mph, with gusts as high as 30 mph.  Chance of precipitation is 60%."
     },
     {
      "name": "Tuesday",
@@ -554,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -581,14 +581,22 @@
     "h": "Alsace introduces new tax on large vehicles",
     "b": "The R-Pass mainly targets foreign lorries in transit but could hit some campervans too.",
     "date": "2026-12-28",
+    "publisher": "The Local France",
+    "title": "French region introduces new tax on large vehicles",
     "url": "https://www.thelocal.fr/20261228/french-region-introduces-new-tax-on-large-vehicles",
+    "published": "2026-12-28T11:43:02Z",
+    "updated": "2026-12-28T11:43:03Z",
     "gathered": "2026-12-28T14:02:01Z"
    },
    {
     "h": "French tax office to open error-correction tool",
     "b": "From January 1, people can fix errors and omissions online without hefty penalties.",
     "date": "2026-12-28",
+    "publisher": "The Local France",
+    "title": "French tax office to open error-correction tool",
     "url": "https://www.thelocal.fr/20261228/french-tax-office-to-open-error-correction-tool",
+    "published": "2026-12-28T10:00:38Z",
+    "updated": "2026-12-28T10:00:39Z",
     "gathered": "2026-12-28T11:01:52Z"
    }
   ],
@@ -608,7 +616,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "goodnews": []
  },
  {
@@ -623,10 +631,10 @@
     "b": "Mayor Katie Wilson urged owners to report break-ins to 911 amid a holiday-season wave.",
     "date": "2026-12-28",
     "publisher": "KUOW",
-    "title": "Seattle adds patrols as break-ins hit small businesses",
+    "title": "Seattle increases police patrols as small businesses face surge of break-ins",
     "url": "https://www.kuow.org/governing/2026-12-28/seattle-adds-patrols-as-break-ins-hit-small-businesses",
     "published": "2026-12-29T00:33:43Z",
-    "updated": "2026-12-29T00:33:43Z",
+    "updated": "2026-12-29T03:43:58Z",
     "gathered": "2026-12-29T03:08:42Z"
    },
    {
@@ -641,16 +649,16 @@
    "now": {
     "temp": 48,
     "cond": "Overcast",
-    "wind": "S 5 mph",
-    "humidity": 81,
-    "obs": "28 Dec 06:55 PM PST"
+    "wind": "S 6 mph",
+    "humidity": 86,
+    "obs": "28 Dec 08:53 PM PST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 42,
-     "text": "Rain likely, mainly before 2am.  Cloudy, with a low around 42. Southeast wind 3 to 6 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 45,
+     "text": "Rain likely, mainly before 2am.  Mostly cloudy, with a steady temperature around 45. Southeast wind 3 to 5 mph.  Chance of precipitation is 70%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday",
@@ -696,7 +704,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T05:01:00Z",
+  "updatedAt": "2026-12-29T08:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
