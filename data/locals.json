@@ -31,24 +31,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 42,
     "cond": "A Few Clouds",
-    "wind": "NW 16 mph",
-    "humidity": 58,
-    "obs": "28 Dec 14:52 pm EST"
+    "wind": "NW 15 mph",
+    "humidity": 71,
+    "obs": "28 Dec 17:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 51,
-     "text": "Sunny, with a high near 51. Northwest wind around 10 mph, with gusts as high as 20 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "Mostly clear, with a low around 32. Northwest wind around 5 mph, with gusts as high as 15 mph."
+     "text": "Mostly clear, with a low around 32. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Tuesday",
@@ -72,7 +66,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 30,
-     "text": "Partly cloudy, with a low around 30."
+     "text": "Partly cloudy, with a low around 30. Northwest wind around 5 mph becoming calm  in the evening."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Sunny, with a high near 54."
     }
    ]
   },
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -101,48 +101,48 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Light Rain Fog/Mist and Windy",
-    "wind": "NE 45 mph, gusts to 61 mph",
+    "temp": 46,
+    "cond": "Heavy Rain Fog/Mist and Windy",
+    "wind": "NNE 39 mph, gusts to 63 mph",
     "humidity": 93,
-    "obs": "28 Dec 14:54 pm EST"
+    "obs": "28 Dec 17:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 53,
-     "text": "Rain. The rain could be heavy at times.  Patchy fog. High near 53. Windy, with a northeast wind around 29 mph, with gusts as high as 50 mph.  Chance of precipitation is 100%. New precipitation amounts between three quarters and one inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 43,
-     "text": "Rain and possibly a thunderstorm before 1am, then rain likely. Some of the storms could produce heavy rainfall.  Patchy fog. Low around 43. Breezy, with a northeast wind 16 to 21 mph becoming east 6 to 11 mph after midnight. Winds could gust as high as 40 mph.  Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible."
+     "text": "Rain and possibly a thunderstorm before 1am, then rain likely. Some of the storms could produce heavy rainfall.  Patchy fog. Low around 43. Breezy, with a northeast wind 19 to 24 mph becoming east 6 to 11 mph after midnight. Winds could gust as high as 45 mph.  Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible."
     },
     {
      "name": "Tuesday",
      "kind": "high",
-     "temp": 48,
-     "text": "A chance of rain, mainly before 7am.  Patchy fog before 11am.  Otherwise, mostly cloudy, with a high near 48. West wind 10 to 13 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 49,
+     "text": "A chance of rain, mainly before 7am.  Patchy fog before 11am.  Otherwise, mostly cloudy, with a high near 49. West wind 10 to 13 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tuesday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly cloudy, with a low around 33. West wind 3 to 7 mph."
+     "text": "A slight chance of snow after 1am.  Mostly cloudy, with a low around 33. West wind 3 to 7 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 40,
-     "text": "A slight chance of snow before 1pm.  Partly sunny, with a high near 40. West wind 5 to 11 mph.  Chance of precipitation is 20%."
+     "temp": 38,
+     "text": "A chance of rain and snow before noon, then a slight chance of snow between noon and 1pm.  Cloudy, then gradually becoming mostly sunny, with a high near 38. West wind 5 to 11 mph, with gusts as high as 22 mph.  Chance of precipitation is 30%. New snow accumulation of less than a half inch possible."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 28,
-     "text": "Mostly clear, with a low around 28. West wind 6 to 8 mph."
+     "temp": 26,
+     "text": "Mostly clear, with a low around 26. West wind around 8 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 43,
+     "text": "Sunny, with a high near 43. West wind 6 to 9 mph."
     }
    ]
   },
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -169,6 +169,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Duckworth ready to take charge as Illinois' senior senator",
+    "b": "She says she will carry on Dick Durbin's legacy as he retires.",
+    "date": "2026-12-28",
+    "publisher": "WBEZ",
+    "title": "The Rundown: Duckworth takes charge as state’s senior senator",
+    "url": "https://www.wbez.org/wbez-newsletter/2026/12/28/the-rundown-duckworth-takes-charge-as-states-senior-senator",
+    "published": "2026-12-28T21:45:00Z",
+    "updated": "2026-12-28T21:45:02Z",
+    "gathered": "2026-12-28T23:02:04Z"
+   },
    {
     "h": "How WBEZ uncovered Taste of Chicago food safety lapses",
     "b": "Reporters sifted through more than 1,000 city documents on sanitation at this year's festival.",
@@ -183,19 +194,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 37,
     "cond": "Mostly Cloudy",
-    "wind": "E 8 mph",
-    "humidity": 67,
-    "obs": "28 Dec 13:53 pm CST"
+    "wind": "ENE 7 mph",
+    "humidity": 82,
+    "obs": "28 Dec 16:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 41,
-     "text": "Mostly cloudy, with a high near 41. East northeast wind 5 to 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -224,7 +229,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly clear, with a low around 33."
+     "text": "Mostly clear, with a low around 33. South southwest wind 5 to 10 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 45,
+     "text": "Mostly sunny, with a high near 45."
     }
    ]
   },
@@ -240,7 +251,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -253,11 +264,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 50,
     "cond": "A Few Clouds",
-    "wind": "ESE 5 mph",
-    "humidity": 13,
-    "obs": "28 Dec 12:58 pm MST"
+    "wind": "NNE 5 mph",
+    "humidity": 12,
+    "obs": "28 Dec 14:58 pm MST"
    },
    "periods": [
     {
@@ -310,7 +321,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -321,6 +332,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "Newsom pushes back on Trump bid to weaken coastal protections",
+    "b": "The administration is trying to curb states' power to review projects in federal waters.",
+    "date": "2026-12-28",
+    "publisher": "LAist",
+    "title": "As Trump moves to weaken coastal protections in California and nationwide, Newsom pushes back",
+    "url": "https://laist.com/news/climate-environment/trump-coastal-protections-california-newsom-pushes-back",
+    "published": "2026-12-28T21:57:11Z",
+    "updated": "2026-12-28T21:57:11Z",
+    "gathered": "2026-12-28T23:02:04Z"
+   },
    {
     "h": "California law lets people sue immigration agents",
     "b": "A US citizen's federal lawsuit cites a new state law letting people sue agents individually.",
@@ -336,9 +358,9 @@
   "weather": {
    "now": {
     "temp": 71,
-    "wind": "SE 1 mph",
-    "humidity": 22,
-    "obs": "28 Dec 12:10 PM PST"
+    "wind": "Calm",
+    "humidity": 20,
+    "obs": "28 Dec 01:55 PM PST"
    },
    "periods": [
     {
@@ -391,9 +413,21 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "los-angeles-ca",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Pasadena Humane waives fees for adult dog and cat adoptions",
+    "b": "Dozens of animals are awaiting homes during the shelter's holiday promotion.",
+    "date": "2026-12-28",
+    "publisher": "LAist",
+    "title": "Looking to add a dog or cat to the family before the new year? Pasadena Humane is waiving fees",
+    "url": "https://laist.com/news/pasadena-humane-waiving-fees-new-year",
+    "published": "2026-12-28T21:46:03Z",
+    "updated": "2026-12-28T21:46:03Z",
+    "gathered": "2026-12-28T23:02:04Z"
+   }
+  ]
  },
  {
   "location": {
@@ -441,48 +475,22 @@
     "url": "https://gothamist.com/news/building-the-plane-as-theyre-flying-it-advocates-urge-pause-on-ny-regents-overhaul",
     "published": "2026-12-28T11:00:00Z",
     "gathered": "2026-12-28T11:01:52Z"
-   },
-   {
-    "h": "Shoppers evacuated from American Dream mall after gunfire",
-    "b": "Police say one person fired at least one round inside the New Jersey mall Saturday night.",
-    "date": "2026-12-27",
-    "publisher": "Gothamist",
-    "title": "‘Pure chaos’ at American Dream mall in NJ after gunfire sends Boxing Day shoppers fleeing",
-    "url": "https://gothamist.com/news/boxing-day-shoppers-evacuated-from-american-dream-mall-in-nj-after-reports-of-shots-fired",
-    "published": "2026-12-27T16:06:00Z",
-    "gathered": "2026-12-27T17:28:11Z"
-   },
-   {
-    "h": "No minimum wage raise for NY workers on Jan. 1",
-    "b": "It's the first year since 2023 without a New Year's increase, though Gov. Hochul has proposed one for March.",
-    "date": "2026-12-27",
-    "publisher": "Gothamist",
-    "title": "No minimum wage increase set for NY workers for the first time in years",
-    "url": "https://gothamist.com/news/no-minimum-wage-increase-set-for-ny-workers-for-the-first-time-in-years",
-    "published": "2026-12-27T13:00:58Z",
-    "gathered": "2026-12-27T14:01:29Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 45,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "NE 10 mph, gusts to 23 mph",
+    "temp": 43,
+    "cond": "Light Rain",
+    "wind": "N 6 mph",
     "humidity": 93,
-    "obs": "28 Dec 14:51 pm EST"
+    "obs": "28 Dec 17:51 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "Rain.  High near 47. Windy, with a north wind 31 to 33 mph, with gusts as high as 49 mph.  Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 44,
-     "text": "Rain, mainly before 9pm.  Low around 44. Windy, with a north wind 18 to 26 mph becoming west after midnight.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly before 9pm.  Low around 44. Windy, with a north wind 18 to 28 mph becoming west after midnight.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tuesday",
@@ -506,7 +514,13 @@
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 34,
-     "text": "Mostly clear, with a low around 34."
+     "text": "Mostly clear, with a low around 34. Northwest wind 10 to 15 mph."
+    },
+    {
+     "name": "Thursday",
+     "kind": "high",
+     "temp": 45,
+     "text": "Sunny, with a high near 45."
     }
    ]
   },
@@ -522,9 +536,20 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "new-york-city",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "NYC STI rates fell sharply in 2025",
+    "b": "Syphilis rates dropped 30 percent, though disparities by race, age and neighborhood persist, the health department said.",
+    "date": "2026-12-28",
+    "publisher": "Gothamist",
+    "title": "NYC STI rates fell sharply in 2025, new data shows",
+    "url": "https://gothamist.com/news/nyc-sti-rates-fell-sharply-in-2025-new-data-shows",
+    "published": "2026-12-28T22:18:00Z",
+    "gathered": "2026-12-28T23:02:04Z"
+   }
+  ]
  },
  {
   "slug": "paris-france",
@@ -555,28 +580,6 @@
     "published": "2026-12-28T10:00:38Z",
     "updated": "2026-12-28T10:00:39Z",
     "gathered": "2026-12-28T11:01:52Z"
-   },
-   {
-    "h": "France names de Gaulle's home a historic monument",
-    "b": "La Boisserie in Colombey-les-Deux-Eglises will remain in the family, the culture ministry said.",
-    "date": "2026-12-27",
-    "publisher": "The Local France",
-    "title": "France designates de Gaulle home a historic monument",
-    "url": "https://www.thelocal.fr/20261227/france-designates-de-gaulle-home-a-historic-monument",
-    "published": "2026-12-27T15:46:32Z",
-    "updated": "2026-12-27T15:46:33Z",
-    "gathered": "2026-12-27T17:28:11Z"
-   },
-   {
-    "h": "Historic Paris department store BHV closes for good",
-    "b": "The landmark store shuts Sunday after 170 years of selling everything from pens to doorknobs.",
-    "date": "2026-12-27",
-    "publisher": "The Local France",
-    "title": "Historic Paris department store BHV shuts for good",
-    "url": "https://www.thelocal.fr/20261227/historic-paris-department-store-bhv-shuts-for-good",
-    "published": "2026-12-27T11:21:33Z",
-    "updated": "2026-12-27T14:57:21Z",
-    "gathered": "2026-12-27T14:01:29Z"
    }
   ],
   "weather": {
@@ -595,7 +598,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "goodnews": []
  },
  {
@@ -619,18 +622,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
+    "temp": 53,
     "cond": "Overcast",
-    "wind": "SSE 9 mph",
-    "humidity": 40,
-    "obs": "28 Dec 11:55 AM PST"
+    "wind": "Calm",
+    "humidity": 44,
+    "obs": "28 Dec 02:53 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 50,
-     "text": "A 30 percent chance of rain, mainly after 4pm.  Mostly cloudy, with a high near 50. South wind 5 to 7 mph."
+     "text": "A 30 percent chance of rain, mainly after 4pm.  Cloudy, with a high near 50. South wind around 7 mph."
     },
     {
      "name": "Tonight",
@@ -676,7 +679,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-28T23:01:00Z",
+  "updatedAt": "2026-12-29T02:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
