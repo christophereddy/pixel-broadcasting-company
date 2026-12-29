@@ -31,18 +31,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Fair",
-    "wind": "W 10 mph",
-    "humidity": 89,
-    "obs": "29 Dec 05:52 am EST"
+    "temp": 35,
+    "cond": "A Few Clouds",
+    "wind": "W 12 mph",
+    "humidity": 85,
+    "obs": "29 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 48,
-     "text": "Partly sunny, with a high near 48. Northwest wind 5 to 15 mph, with gusts as high as 25 mph."
+     "text": "Partly sunny, with a high near 48. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -102,17 +102,17 @@
   "weather": {
    "now": {
     "temp": 42,
-    "cond": "Light Rain Fog/Mist",
-    "wind": "NW 10 mph",
-    "humidity": 96,
-    "obs": "29 Dec 05:54 am EST"
+    "cond": "Fog/Mist",
+    "wind": "W 14 mph",
+    "humidity": 92,
+    "obs": "29 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 47,
-     "text": "A chance of rain, mainly before 8am.  Patchy fog before 10am.  Otherwise, cloudy, then gradually becoming mostly sunny, with a high near 47. West wind 8 to 13 mph, with gusts as high as 23 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A slight chance of rain before 10am.  Patchy fog before 10am.  Otherwise, cloudy, then gradually becoming mostly sunny, with a high near 47. West wind 9 to 13 mph, with gusts as high as 23 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Tonight",
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -169,6 +169,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Chicago's film office pushes studios to shoot in the city",
+    "b": "Deputy commissioner Natasha Parker Olguin is promoting local crews and scenery as productions move overseas.",
+    "date": "2026-12-29",
+    "publisher": "WBEZ",
+    "title": "Chicago’s film commissioner on a mission to ‘get our citizens back to work’ as Hollywood struggles",
+    "url": "https://www.wbez.org/movies-tv/2026/12/29/chicago-film-commissioner-natasha-parker-olguin-movies-tax-credit",
+    "published": "2026-12-29T11:35:00Z",
+    "updated": "2026-12-29T11:35:04Z",
+    "gathered": "2026-12-29T14:01:48Z"
+   },
    {
     "h": "City Council again fails to pass budget as shutdown looms",
     "b": "Chicago has one day left to avoid a possible government shutdown.",
@@ -205,11 +216,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
-    "cond": "Overcast",
-    "wind": "NE 3 mph",
+    "temp": 34,
+    "cond": "Mostly Cloudy",
+    "wind": "NNW 3 mph",
     "humidity": 85,
-    "obs": "29 Dec 04:53 am CST"
+    "obs": "29 Dec 07:53 am CST"
    },
    "periods": [
     {
@@ -262,7 +273,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -275,11 +286,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 29,
-    "cond": "Partly Cloudy",
-    "wind": "S 10 mph",
-    "humidity": 38,
-    "obs": "29 Dec 01:58 am MST"
+    "temp": 27,
+    "cond": "Mostly Cloudy",
+    "wind": "SSW 12 mph",
+    "humidity": 42,
+    "obs": "29 Dec 05:58 am MST"
    },
    "periods": [
     {
@@ -332,7 +343,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -358,11 +369,7 @@
     "h": "Newsom pushes back on Trump bid to weaken coastal protections",
     "b": "The administration is trying to curb states' power to review projects in federal waters.",
     "date": "2026-12-28",
-    "publisher": "LAist",
-    "title": "As Trump moves to weaken coastal protections in California and nationwide, Newsom pushes back",
     "url": "https://laist.com/news/climate-environment/trump-coastal-protections-california-newsom-pushes-back",
-    "published": "2026-12-28T21:57:11Z",
-    "updated": "2026-12-28T21:57:11Z",
     "gathered": "2026-12-28T23:02:04Z"
    },
    {
@@ -375,26 +382,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
+    "temp": 53,
     "wind": "Calm",
     "humidity": 95,
-    "obs": "29 Dec 03:25 AM PST"
+    "obs": "29 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 50,
-     "text": "Rain, mainly before 4am.  Low around 50. North wind around 5 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 62,
-     "text": "A slight chance of rain before 10am, then a chance of rain after 4pm.  Mostly cloudy, with a high near 62. East northeast wind around 5 mph becoming calm.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A slight chance of rain before 10am, then a chance of rain after 4pm.  Mostly cloudy, with a high near 62. Calm wind becoming east northeast around 5 mph.  Chance of precipitation is 30%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 52,
      "text": "Rain likely, mainly after 10pm.  Cloudy, with a low around 52. East southeast wind 5 to 10 mph.  Chance of precipitation is 60%. New precipitation amounts between a tenth and quarter of an inch possible."
@@ -415,7 +416,13 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm before 1pm, then rain between 1pm and 4pm, then rain and possibly a thunderstorm after 4pm.  High near 64. Chance of precipitation is 100%."
+     "text": "Rain and possibly a thunderstorm before 1pm, then rain between 1pm and 4pm, then rain and possibly a thunderstorm after 4pm.  High near 64. South wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 53,
+     "text": "Rain and possibly a thunderstorm.  Low around 53. Chance of precipitation is 100%."
     }
    ]
   },
@@ -431,7 +438,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -454,6 +461,17 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NYC may see its first snow of the season tonight",
+    "b": "Forecasters say flakes could fall late Tuesday or early Wednesday if the air stays cold enough, with little impact.",
+    "date": "2026-12-29",
+    "publisher": "Gothamist",
+    "title": "NYC may get its first snow of the season Tuesday",
+    "url": "https://gothamist.com/news/nyc-may-get-its-first-snowfall-of-the-season-tuesday",
+    "published": "2026-12-29T13:01:00Z",
+    "updated": "2026-12-29T13:56:00Z",
+    "gathered": "2026-12-29T14:01:48Z"
+   },
    {
     "h": "NYC canners push Albany for a raise on 5-cent deposits",
     "b": "Advocates estimate 10,000 people collect cans and bottles, but the deposit has not changed in decades.",
@@ -508,17 +526,17 @@
   "weather": {
    "now": {
     "temp": 41,
-    "cond": "Overcast",
-    "wind": "WNW 9 mph, gusts to 20 mph",
-    "humidity": 70,
-    "obs": "29 Dec 05:51 am EST"
+    "cond": "Partly Cloudy",
+    "wind": "W 6 mph, gusts to 17 mph",
+    "humidity": 65,
+    "obs": "29 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 47,
-     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 47. West wind 11 to 16 mph, with gusts as high as 26 mph."
+     "text": "Increasing clouds, with a high near 47. West wind 11 to 15 mph, with gusts as high as 25 mph."
     },
     {
      "name": "Tonight",
@@ -564,7 +582,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -617,7 +635,6 @@
     "title": "French region introduces new tax on large vehicles",
     "url": "https://www.thelocal.fr/20261228/french-region-introduces-new-tax-on-large-vehicles",
     "published": "2026-12-28T11:43:02Z",
-    "updated": "2026-12-28T11:43:03Z",
     "gathered": "2026-12-28T14:02:01Z"
    },
    {
@@ -647,7 +664,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "goodnews": []
  },
  {
@@ -657,6 +674,17 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "911 calls reveal ICE's reach in the Seattle area",
+    "b": "Callers described agents boxing in cars during arrests, including a father with his 5-year-old son.",
+    "date": "2026-12-29",
+    "publisher": "KUOW",
+    "title": "Dispatch: What 911 calls reveal about ICE’s reach in the Seattle area",
+    "url": "https://www.kuow.org/immigration/2026-12-29/dispatch-what-911-calls-reveal-about-ices-reach-in-the-seattle-area",
+    "published": "2026-12-29T14:00:00Z",
+    "updated": "2026-12-29T14:00:21Z",
+    "gathered": "2026-12-29T14:01:48Z"
+   },
    {
     "h": "Seattle adds patrols as break-ins hit small businesses",
     "b": "Mayor Katie Wilson urged owners to report break-ins to 911 amid a holiday-season wave.",
@@ -674,27 +702,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Overcast",
-    "wind": "SE 4 mph",
-    "humidity": 86,
-    "obs": "29 Dec 03:15 AM PST"
+    "temp": 44,
+    "cond": "Mostly Cloudy",
+    "wind": "Calm",
+    "humidity": 82,
+    "obs": "29 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 42,
-     "text": "A 40 percent chance of rain, mainly before 5am.  Mostly cloudy, with a low around 42. Southeast wind around 5 mph."
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
-     "text": "Rain, mainly after 1pm.  High near 51. Southeast wind 6 to 14 mph, with gusts as high as 21 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly after 1pm.  High near 51. East southeast wind 5 to 14 mph, with gusts as high as 21 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 40,
      "text": "Rain, mainly before 4am.  Low around 40. South southeast wind 5 to 9 mph becoming calm  after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
@@ -715,7 +737,13 @@
      "name": "Thursday",
      "kind": "high",
      "temp": 47,
-     "text": "A 30 percent chance of rain before 10am.  Partly sunny, with a high near 47."
+     "text": "A 30 percent chance of rain before 10am.  Partly sunny, with a high near 47. Light south southeast wind."
+    },
+    {
+     "name": "Thursday Night",
+     "kind": "low",
+     "temp": 37,
+     "text": "Mostly cloudy, with a low around 37."
     }
    ]
   },
@@ -731,7 +759,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T14:01:00Z",
+  "updatedAt": "2026-12-29T17:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
