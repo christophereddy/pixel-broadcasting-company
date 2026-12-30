@@ -19,15 +19,15 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
+    "temp": 46,
     "cond": "Mostly Cloudy",
-    "wind": "NNW 12 mph",
-    "humidity": 62,
-    "obs": "30 Dec 10:52 am EST"
+    "wind": "NNW 13 mph",
+    "humidity": 47,
+    "obs": "30 Dec 11:52 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 51,
      "text": "Partly sunny, with a high near 51. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
@@ -36,13 +36,13 @@
      "name": "Tonight",
      "kind": "low",
      "temp": 29,
-     "text": "Partly cloudy, with a low around 29. Northwest wind around 5 mph becoming calm  in the evening."
+     "text": "Partly cloudy, with a low around 29. Northwest wind around 5 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 54,
-     "text": "Sunny, with a high near 54. Calm wind becoming east around 5 mph."
+     "text": "Sunny, with a high near 54. Calm wind becoming northeast around 5 mph."
     },
     {
      "name": "Thursday Night",
@@ -60,7 +60,7 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 42,
-     "text": "Mostly cloudy, with a low around 42."
+     "text": "Partly cloudy, with a low around 42."
     }
    ]
   },
@@ -76,7 +76,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -89,18 +89,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 34,
-    "cond": "Light Snow",
-    "wind": "W 13 mph",
-    "humidity": 79,
-    "obs": "30 Dec 10:54 am EST"
+    "temp": 35,
+    "cond": "Light Snow and Breezy",
+    "wind": "WNW 21 mph, gusts to 30 mph",
+    "humidity": 72,
+    "obs": "30 Dec 11:54 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 35,
-     "text": "A chance of snow before 1pm.  Partly sunny, with a high near 35. West wind 11 to 13 mph.  Chance of precipitation is 50%. Total daytime snow accumulation of less than one inch possible."
+     "text": "A chance of snow before 1pm.  Partly sunny, with a high near 35. West wind 11 to 13 mph.  Chance of precipitation is 30%. Total daytime snow accumulation of less than one inch possible."
     },
     {
      "name": "Tonight",
@@ -146,7 +146,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -196,18 +196,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
+    "temp": 38,
     "cond": "Partly Cloudy",
-    "wind": "N 5 mph",
-    "humidity": 78,
-    "obs": "30 Dec 09:53 am CST"
+    "wind": "NE 3 mph",
+    "humidity": 73,
+    "obs": "30 Dec 10:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 42,
-     "text": "Patchy fog before 11am.  Otherwise, mostly sunny, with a high near 42. Northwest wind around 5 mph becoming south in the afternoon."
+     "text": "Mostly sunny, with a high near 42. Northwest wind around 5 mph becoming south in the afternoon."
     },
     {
      "name": "Tonight",
@@ -225,13 +225,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 37,
-     "text": "Mostly cloudy, with a low around 37. South southwest wind 5 to 10 mph, with gusts as high as 15 mph."
+     "text": "Mostly cloudy, with a low around 37. South southwest wind 5 to 15 mph."
     },
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 47,
-     "text": "Partly sunny, with a high near 47. South southwest wind around 5 mph becoming north in the afternoon."
+     "text": "Partly sunny, with a high near 47. South southwest wind around 5 mph becoming north northeast in the afternoon."
     },
     {
      "name": "Friday Night",
@@ -253,7 +253,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -323,7 +323,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -381,10 +381,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 54,
+    "temp": 55,
     "wind": "SSE 2 mph",
     "humidity": 94,
-    "obs": "30 Dec 08:10 AM PST"
+    "obs": "30 Dec 08:55 AM PST"
    },
    "periods": [
     {
@@ -437,7 +437,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -460,6 +460,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Feds strip $63 million from NJ flood protection project",
+    "b": "The money was shifted to a Florida reservoir, leaving flood-prone towns exposed, Democrats say.",
+    "date": "2026-12-30",
+    "publisher": "Gothamist",
+    "title": "Project was supposed to project NJ communities from floods. Feds stripped millions away.",
+    "url": "https://gothamist.com/news/project-was-supposed-to-project-nj-communities-from-floods-feds-stripped-millions-away",
+    "published": "2026-12-30T16:30:40Z",
+    "gathered": "2026-12-30T17:02:14Z"
+   },
    {
     "h": "Rikers death toll hits 15, matching last year",
     "b": "Dominique Tombeau, 25, died Tuesday night at the Otis Bantum Correctional Center.",
@@ -530,32 +540,21 @@
     "url": "https://gothamist.com/news/nyc-may-get-its-first-snowfall-of-the-season-tuesday",
     "published": "2026-12-29T13:56:00Z",
     "gathered": "2026-12-29T14:01:48Z"
-   },
-   {
-    "h": "NYC canners push Albany for a raise on 5-cent deposits",
-    "b": "Advocates estimate 10,000 people collect cans and bottles, but the deposit has not changed in decades.",
-    "date": "2026-12-29",
-    "publisher": "Gothamist",
-    "title": "Recycling workforce of NYC canners hope for a raise from Albany",
-    "url": "https://gothamist.com/news/recycling-workforce-of-nyc-canners-hope-for-a-raise-from-albany",
-    "published": "2026-12-29T11:00:00Z",
-    "gathered": "2026-12-29T11:29:01Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 40,
-    "cond": "A Few Clouds",
-    "wind": "WNW 13 mph, gusts to 21 mph",
-    "humidity": 60,
-    "obs": "30 Dec 10:51 am EST"
+    "temp": 42,
+    "cond": "Fair",
+    "humidity": 55,
+    "obs": "30 Dec 11:51 am EST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 45,
-     "text": "Sunny, with a high near 45. Northwest wind 13 to 17 mph."
+     "text": "Sunny, with a high near 45. Northwest wind 13 to 16 mph."
     },
     {
      "name": "Tonight",
@@ -601,7 +600,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -680,7 +679,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "goodnews": []
  },
  {
@@ -708,17 +707,17 @@
   "weather": {
    "now": {
     "temp": 37,
-    "cond": "Partly Cloudy",
+    "cond": "Mostly Cloudy",
     "wind": "Calm",
-    "humidity": 93,
-    "obs": "30 Dec 07:55 AM PST"
+    "humidity": 95,
+    "obs": "30 Dec 08:53 AM PST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 47,
-     "text": "A 50 percent chance of rain after 11am.  Mostly sunny through mid morning, then becoming cloudy, with a high near 47. Light and variable wind becoming south 5 to 8 mph in the afternoon. Winds could gust as high as 22 mph."
+     "text": "A 50 percent chance of rain after 11am.  Mostly cloudy, with a high near 47. Light and variable wind becoming south 5 to 8 mph in the afternoon. Winds could gust as high as 22 mph."
     },
     {
      "name": "Tonight",
@@ -764,7 +763,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T17:02:00Z",
+  "updatedAt": "2026-12-30T20:01:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {

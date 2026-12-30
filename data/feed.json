@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:02:00Z",
+ "updatedAt": "2026-12-30T20:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -30,20 +30,14 @@
    "h": "Russia and Ukraine swap 350 POWs each before holiday truce",
    "b": "The US and UAE helped broker the exchange in Belarus, hours after overnight bombardments.",
    "date": "2026-12-30",
-   "publisher": "PBS NewsHour",
-   "title": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-   "published": "2026-12-30T14:15:59Z",
    "gathered": "2026-12-30T16:24:46Z"
   },
   {
    "h": "Pentagon says China has sharpened its ability to take Taiwan",
    "b": "Its annual report says Beijing stepped up operations around the island last year.",
    "date": "2026-12-30",
-   "publisher": "PBS NewsHour",
-   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
    "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
-   "published": "2026-12-30T14:45:41Z",
    "gathered": "2026-12-30T16:24:46Z"
   },
   {
@@ -124,6 +118,16 @@
   }
  ],
  "politics": [
+  {
+   "h": "Trump makes Tulsa Race Massacre site a national monument",
+   "b": "The new law puts the Greenwood district under National Park Service protection.",
+   "date": "2026-12-30",
+   "publisher": "PBS NewsHour",
+   "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
+   "published": "2026-12-30T16:22:17Z",
+   "gathered": "2026-12-30T17:02:14Z"
+  },
   {
    "h": "Panel set to approve Trump's DC projects on New Year's Eve",
    "b": "The federal commission meets unless a lawsuit by the DC government prevails; hundreds plan to speak.",
@@ -218,6 +222,26 @@
  ],
  "business": [
   {
+   "h": "Kering CEO apologizes for saying Gucci 'milked' top spenders",
+   "b": "Luca de Meo acknowledged the company took its most loyal customers for granted.",
+   "date": "2026-12-30",
+   "publisher": "PBS NewsHour",
+   "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+   "url": "https://www.pbs.org/newshour/arts/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows",
+   "published": "2026-12-30T16:53:16Z",
+   "gathered": "2026-12-30T17:02:14Z"
+  },
+  {
+   "h": "Meta AI chief Alexandr Wang apologizes for using a slur",
+   "b": "Wang made the remarks during a talk with startup founders at a private retreat.",
+   "date": "2026-12-30",
+   "publisher": "PBS NewsHour",
+   "title": "Meta AI chief apologizes for using a slur at private event",
+   "url": "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event",
+   "published": "2026-12-30T16:33:00Z",
+   "gathered": "2026-12-30T17:02:14Z"
+  },
+  {
    "h": "Google says hackers stole code from two Gemini AI models",
    "b": "A hacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon using an employee's credentials.",
    "date": "2026-12-30",
@@ -292,6 +316,16 @@
  ],
  "local": [
   {
+   "h": "Feds strip $63 million from NJ flood protection project",
+   "b": "The money was shifted to a Florida reservoir, leaving flood-prone towns exposed, Democrats say.",
+   "date": "2026-12-30",
+   "publisher": "Gothamist",
+   "title": "Project was supposed to project NJ communities from floods. Feds stripped millions away.",
+   "url": "https://gothamist.com/news/project-was-supposed-to-project-nj-communities-from-floods-feds-stripped-millions-away",
+   "published": "2026-12-30T16:30:40Z",
+   "gathered": "2026-12-30T17:02:14Z"
+  },
+  {
    "h": "Rikers death toll hits 15, matching last year",
    "b": "Dominique Tombeau, 25, died Tuesday night at the Otis Bantum Correctional Center.",
    "date": "2026-12-30",
@@ -361,32 +395,21 @@
    "url": "https://gothamist.com/news/nyc-may-get-its-first-snowfall-of-the-season-tuesday",
    "published": "2026-12-29T13:56:00Z",
    "gathered": "2026-12-29T14:01:48Z"
-  },
-  {
-   "h": "NYC canners push Albany for a raise on 5-cent deposits",
-   "b": "Advocates estimate 10,000 people collect cans and bottles, but the deposit has not changed in decades.",
-   "date": "2026-12-29",
-   "publisher": "Gothamist",
-   "title": "Recycling workforce of NYC canners hope for a raise from Albany",
-   "url": "https://gothamist.com/news/recycling-workforce-of-nyc-canners-hope-for-a-raise-from-albany",
-   "published": "2026-12-29T11:00:00Z",
-   "gathered": "2026-12-29T11:29:01Z"
   }
  ],
  "weather": {
   "now": {
-   "temp": 40,
-   "cond": "A Few Clouds",
-   "wind": "WNW 13 mph, gusts to 21 mph",
-   "humidity": 60,
-   "obs": "30 Dec 10:51 am EST"
+   "temp": 42,
+   "cond": "Fair",
+   "humidity": 55,
+   "obs": "30 Dec 11:51 am EST"
   },
   "periods": [
    {
-    "name": "Today",
+    "name": "This Afternoon",
     "kind": "high",
     "temp": 45,
-    "text": "Sunny, with a high near 45. Northwest wind 13 to 17 mph."
+    "text": "Sunny, with a high near 45. Northwest wind 13 to 16 mph."
    },
    {
     "name": "Tonight",
