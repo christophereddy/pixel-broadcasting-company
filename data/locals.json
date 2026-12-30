@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 36,
     "cond": "A Few Clouds",
-    "wind": "NNW 7 mph",
-    "humidity": 67,
-    "obs": "29 Dec 19:52 pm EST"
+    "wind": "W 6 mph",
+    "humidity": 73,
+    "obs": "29 Dec 20:52 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "Partly cloudy, with a low around 32. Northwest wind around 5 mph, with gusts as high as 15 mph."
+     "text": "Partly cloudy, with a low around 32. Northwest wind around 5 mph."
     },
     {
      "name": "Wednesday",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,11 +78,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 38,
-    "cond": "Mostly Cloudy",
-    "wind": "WNW 14 mph",
-    "humidity": 60,
-    "obs": "29 Dec 19:54 pm EST"
+    "temp": 37,
+    "cond": "Fair",
+    "wind": "W 10 mph",
+    "humidity": 62,
+    "obs": "29 Dec 20:54 pm EST"
    },
    "periods": [
     {
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -184,9 +184,9 @@
    "now": {
     "temp": 36,
     "cond": "A Few Clouds",
-    "wind": "N 7 mph",
-    "humidity": 76,
-    "obs": "29 Dec 18:53 pm CST"
+    "wind": "N 9 mph",
+    "humidity": 73,
+    "obs": "29 Dec 19:53 pm CST"
    },
    "periods": [
     {
@@ -239,7 +239,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -252,18 +252,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 39,
+    "temp": 31,
     "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 25,
-    "obs": "29 Dec 16:58 pm MST"
+    "wind": "SSW 8 mph",
+    "humidity": 38,
+    "obs": "29 Dec 18:58 pm MST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 27. Light and variable wind becoming south southwest around 6 mph in the evening."
+     "text": "Partly cloudy, with a low around 27. South southwest wind 3 to 6 mph."
     },
     {
      "name": "Wednesday",
@@ -309,7 +309,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -320,6 +320,28 @@
    "tz": "America/Los_Angeles"
   },
   "local": [
+   {
+    "h": "LA adds emergency shelter beds ahead of major storm",
+    "b": "The city now has 182 beds, up from 54 during the first storm of December, with more opening Wednesday.",
+    "date": "2026-12-30",
+    "publisher": "LAist",
+    "title": "Ahead of major storm, LA increases its emergency shelter beds. More open by Wednesday",
+    "url": "https://laist.com/news/housing-homelessness/ahead-of-major-storm-la-increases-its-emergency-shelter-beds-more-open-by-wednesday",
+    "published": "2026-12-30T01:01:04Z",
+    "updated": "2026-12-30T01:01:04Z",
+    "gathered": "2026-12-30T02:04:46Z"
+   },
+   {
+    "h": "LA drops lion habitat label blocking Woodland Hills homes",
+    "b": "The change clears the way for nearly 400 homes on part of the Woodland Hills Country Club.",
+    "date": "2026-12-30",
+    "publisher": "LAist",
+    "title": "LA drops mountain lion habitat designation that blocked housing on Woodland Hills golf course",
+    "url": "https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing",
+    "published": "2026-12-30T00:52:26Z",
+    "updated": "2026-12-30T00:52:26Z",
+    "gathered": "2026-12-30T02:04:46Z"
+   },
    {
     "h": "Medi-Cal enrollees get until June 2027 to meet work rules",
     "b": "California is giving beneficiaries more time to comply with new Medicaid work requirements.",
@@ -334,23 +356,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
-    "wind": "SSE 1 mph",
-    "humidity": 69,
-    "obs": "29 Dec 04:40 PM PST"
+    "temp": 57,
+    "wind": "Calm",
+    "humidity": 84,
+    "obs": "29 Dec 05:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 62,
-     "text": "A 30 percent chance of rain.  Cloudy, with a high near 62. South wind around 5 mph.  New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 52,
-     "text": "A 50 percent chance of rain.  Cloudy, with a low around 52. East southeast wind 5 to 10 mph.  New precipitation amounts of less than a tenth of an inch possible."
+     "text": "A 50 percent chance of rain.  Cloudy, with a low around 52. South wind 5 to 10 mph becoming east southeast in the evening.  New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Wednesday",
@@ -374,7 +390,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 53,
-     "text": "Rain and possibly a thunderstorm.  Low around 53. Chance of precipitation is 100%."
+     "text": "Rain and possibly a thunderstorm.  Low around 53. East southeast wind 10 to 15 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
+    },
+    {
+     "name": "New Year's Day",
+     "kind": "high",
+     "temp": 63,
+     "text": "Rain and possibly a thunderstorm.  High near 63. Chance of precipitation is 100%."
     }
    ]
   },
@@ -390,7 +412,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -468,10 +490,10 @@
   "weather": {
    "now": {
     "temp": 40,
-    "cond": "A Few Clouds",
-    "wind": "W 5 mph",
+    "cond": "Overcast",
+    "wind": "W 3 mph",
     "humidity": 65,
-    "obs": "29 Dec 19:51 pm EST"
+    "obs": "29 Dec 20:51 pm EST"
    },
    "periods": [
     {
@@ -524,7 +546,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -575,7 +597,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "goodnews": []
  },
  {
@@ -606,24 +628,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 47,
     "cond": "Rain",
-    "wind": "SE 8 mph",
-    "humidity": 70,
-    "obs": "29 Dec 04:35 PM PST"
+    "wind": "SSE 9 mph",
+    "humidity": 79,
+    "obs": "29 Dec 05:53 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 51,
-     "text": "Rain.  High near 51. East southeast wind around 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 40,
-     "text": "Rain, mainly before 10pm.  Low around 40. South wind 5 to 7 mph becoming calm  after midnight.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly before 10pm.  Low around 40. South southeast wind 5 to 8 mph becoming calm  after midnight.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Wednesday",
@@ -647,7 +663,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 37,
-     "text": "Mostly cloudy, with a low around 37."
+     "text": "Mostly cloudy, with a low around 37. Light southeast wind."
+    },
+    {
+     "name": "New Year's Day",
+     "kind": "high",
+     "temp": 45,
+     "text": "Partly sunny, with a high near 45."
     }
    ]
   },
@@ -663,7 +685,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T02:02:00Z",
+  "updatedAt": "2026-12-30T05:01:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
@@ -674,7 +696,7 @@
     "title": "Seattle staff delivered safety to South Park during king tides, locals say",
     "url": "https://www.kuow.org/weather/2026-12-29/seattle-staff-delivered-safety-to-south-park-during-king-tides-locals-say",
     "published": "2026-12-30T00:18:14Z",
-    "updated": "2026-12-30T00:56:01Z",
+    "updated": "2026-12-30T01:00:08Z",
     "gathered": "2026-12-30T00:55:04Z"
    }
   ]
