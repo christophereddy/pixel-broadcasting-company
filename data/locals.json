@@ -5,45 +5,16 @@
    "short": "ATL",
    "tz": "America/New_York"
   },
-  "local": [
-   {
-    "h": "Georgia Supreme Court to hear Dillie disqualification appeal",
-    "b": "The court temporarily blocked the Republican incumbent from taking office following a lawsuit that disqualified the Democrat who beat him.",
-    "date": "2026-12-28",
-    "publisher": "WABE",
-    "title": "Georgia Supreme Court to hear Dillie disqualification appeal",
-    "url": "https://www.wabe.org/georgia-supreme-court-to-hear-dillie-disqualification-appeal/",
-    "published": "2026-12-28T17:28:56Z",
-    "updated": "2026-12-28T17:29:36Z",
-    "gathered": "2026-12-28T20:15:05Z"
-   },
-   {
-    "h": "New tool helps Georgians fight public records denials",
-    "b": "The Georgia First Amendment Foundation launched an open records case index.",
-    "date": "2026-12-28",
-    "publisher": "WABE",
-    "title": "New resource launched to help Georgians gain access to public records",
-    "url": "https://www.wabe.org/new-resource-launched-to-help-georgians-gain-access-to-public-records/",
-    "published": "2026-12-28T15:14:00Z",
-    "updated": "2026-12-28T15:14:04Z",
-    "gathered": "2026-12-28T17:01:37Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 48,
+    "temp": 39,
     "cond": "A Few Clouds",
-    "wind": "NW 16 mph, gusts to 29 mph",
-    "humidity": 46,
-    "obs": "29 Dec 14:52 pm EST"
+    "wind": "NNW 7 mph",
+    "humidity": 67,
+    "obs": "29 Dec 19:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 48,
-     "text": "Sunny, with a high near 48. Northwest wind around 15 mph, with gusts as high as 25 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -72,7 +43,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly clear, with a low around 33."
+     "text": "Mostly clear, with a low around 33. Calm wind."
+    },
+    {
+     "name": "New Year's Day",
+     "kind": "high",
+     "temp": 58,
+     "text": "Mostly sunny, with a high near 58."
     }
    ]
   },
@@ -88,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -101,24 +78,24 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 42,
+    "temp": 38,
     "cond": "Mostly Cloudy",
-    "wind": "WNW 14 mph, gusts to 28 mph",
-    "humidity": 71,
-    "obs": "29 Dec 14:54 pm EST"
+    "wind": "WNW 14 mph",
+    "humidity": 60,
+    "obs": "29 Dec 19:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 31,
-     "text": "Increasing clouds, with a low around 31. West wind 3 to 7 mph."
+     "text": "Mostly cloudy, with a low around 31. West wind 5 to 9 mph becoming light."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 39,
-     "text": "A chance of snow, mainly before 10am.  Partly sunny, with a high near 39. Northwest wind 7 to 11 mph, with gusts as high as 22 mph.  Chance of precipitation is 30%. Little or no snow accumulation expected."
+     "text": "Scattered snow showers before 1pm, then scattered rain showers between 1pm and 3pm.  Partly sunny, with a high near 39. Northwest wind 7 to 11 mph, with gusts as high as 22 mph.  Chance of precipitation is 30%. New snow accumulation of less than one inch possible."
     },
     {
      "name": "Wednesday Night",
@@ -158,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -170,15 +147,26 @@
   },
   "local": [
    {
-    "h": "Chicago aldermen offer budget compromise on shutdown deadline",
-    "b": "Opposition council members say they will meet Mayor Johnson halfway to pass a 2027 budget Tuesday.",
+    "h": "Chicago City Council narrowly passes $17.6 billion budget",
+    "b": "The vote came on the last day to avoid a city government shutdown.",
     "date": "2026-12-29",
     "publisher": "WBEZ",
-    "title": "Council members propose last-minute budget compromise on final day before government shutdown",
-    "url": "https://www.wbez.org/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson",
-    "published": "2026-12-29T14:39:57Z",
-    "updated": "2026-12-29T14:39:57Z",
-    "gathered": "2026-12-29T19:00:02Z"
+    "title": "The Rundown: City Council passes 2027 budget",
+    "url": "https://www.wbez.org/wbez-newsletter/2026/12/29/the-rundown-city-council-passes-2027-budget",
+    "published": "2026-12-29T21:45:00Z",
+    "updated": "2026-12-29T21:45:00Z",
+    "gathered": "2026-12-30T00:55:04Z"
+   },
+   {
+    "h": "Hearing officer says John Kelly can stay on mayoral ballot",
+    "b": "The officer found the challenge to Kelly's city residency failed to meet the burden of proof.",
+    "date": "2026-12-29",
+    "publisher": "WBEZ",
+    "title": "Hearing officer says John Kelly is a Chicago resident, recommends he remain on mayoral ballot",
+    "url": "https://www.wbez.org/politics/2026/12/29/hearing-officer-rules-john-kelly-is-a-chicago-resident-and-can-remain-on-mayoral-ballot",
+    "published": "2026-12-29T22:29:30Z",
+    "updated": "2026-12-29T22:32:18Z",
+    "gathered": "2026-12-30T00:55:04Z"
    },
    {
     "h": "Chicago's film office pushes studios to shoot in the city",
@@ -190,41 +178,17 @@
     "published": "2026-12-29T11:35:00Z",
     "updated": "2026-12-29T11:35:04Z",
     "gathered": "2026-12-29T14:01:48Z"
-   },
-   {
-    "h": "Duckworth ready to take charge as Illinois' senior senator",
-    "b": "She says she will carry on Dick Durbin's legacy as he retires.",
-    "date": "2026-12-28",
-    "publisher": "WBEZ",
-    "title": "The Rundown: Duckworth takes charge as state’s senior senator",
-    "url": "https://www.wbez.org/wbez-newsletter/2026/12/28/the-rundown-duckworth-takes-charge-as-states-senior-senator",
-    "published": "2026-12-28T21:45:00Z",
-    "updated": "2026-12-28T21:45:02Z",
-    "gathered": "2026-12-28T23:02:04Z"
-   },
-   {
-    "h": "How WBEZ uncovered Taste of Chicago food safety lapses",
-    "b": "Reporters sifted through more than 1,000 city documents on sanitation at this year's festival.",
-    "date": "2026-12-28",
-    "url": "https://www.wbez.org/year-in-review/2026/12/28/taste-of-chicago-investigation-food-safety-health-code-violations-cdph-inspections-festival-food-cyclospora",
-    "gathered": "2026-12-28T14:02:01Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 43,
-    "cond": "Mostly Cloudy",
-    "wind": "NNE 10 mph",
-    "humidity": 51,
-    "obs": "29 Dec 13:53 pm CST"
+    "temp": 36,
+    "cond": "A Few Clouds",
+    "wind": "N 7 mph",
+    "humidity": 76,
+    "obs": "29 Dec 18:53 pm CST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 42,
-     "text": "Partly sunny, with a high near 42. North wind around 10 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -253,7 +217,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 36,
-     "text": "Mostly cloudy, with a low around 36."
+     "text": "Mostly cloudy, with a low around 36. South southwest wind 5 to 10 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "New Year's Day",
+     "kind": "high",
+     "temp": 45,
+     "text": "Mostly cloudy, with a high near 45."
     }
    ]
   },
@@ -269,7 +239,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -282,24 +252,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 39,
     "cond": "Mostly Cloudy",
-    "wind": "W 7 mph",
-    "humidity": 20,
-    "obs": "29 Dec 11:58 am MST"
+    "wind": "Calm",
+    "humidity": 25,
+    "obs": "29 Dec 16:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 49,
-     "text": "Mostly cloudy, with a high near 49. Light north wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 27. South southwest wind 3 to 6 mph."
+     "text": "Mostly cloudy, then gradually becoming mostly clear, with a low around 27. Light and variable wind becoming south southwest around 6 mph in the evening."
     },
     {
      "name": "Wednesday",
@@ -323,7 +287,13 @@
      "name": "Thursday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Partly cloudy, with a low around 31."
+     "text": "Partly cloudy, with a low around 31. Southwest wind 3 to 5 mph."
+    },
+    {
+     "name": "New Year's Day",
+     "kind": "high",
+     "temp": 55,
+     "text": "Sunny, with a high near 55."
     }
    ]
   },
@@ -339,7 +309,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -351,47 +321,30 @@
   },
   "local": [
    {
-    "h": "Rain, snow and dangerous surf to drench SoCal's New Year",
-    "b": "Back-to-back storms, wind and high surf are expected to hit simultaneously this week.",
-    "date": "2026-12-28",
+    "h": "Medi-Cal enrollees get until June 2027 to meet work rules",
+    "b": "California is giving beneficiaries more time to comply with new Medicaid work requirements.",
+    "date": "2026-12-29",
     "publisher": "LAist",
-    "title": "Heavy rain, snow and more to hit SoCal this week, drenching New Year’s festivities",
-    "url": "https://laist.com/news/climate-environment/heavy-rain-snow-socal-new-year",
-    "published": "2026-12-29T01:17:53Z",
-    "updated": "2026-12-29T01:29:19Z",
-    "gathered": "2026-12-29T03:08:42Z"
-   },
-   {
-    "h": "Newsom pushes back on Trump bid to weaken coastal protections",
-    "b": "The administration is trying to curb states' power to review projects in federal waters.",
-    "date": "2026-12-28",
-    "publisher": "LAist",
-    "title": "As Trump moves to weaken coastal protections in California and nationwide, Newsom pushes back",
-    "url": "https://laist.com/news/climate-environment/trump-coastal-protections-california-newsom-pushes-back",
-    "published": "2026-12-28T21:57:11Z",
-    "gathered": "2026-12-28T23:02:04Z"
-   },
-   {
-    "h": "California law lets people sue immigration agents",
-    "b": "A US citizen's federal lawsuit cites a new state law letting people sue agents individually.",
-    "date": "2026-12-28",
-    "url": "https://laist.com/news/california-says-you-can-sue-an-immigration-agent-who-violates-your-rights",
-    "gathered": "2026-12-28T20:15:05Z"
+    "title": "Medi-Cal beneficiaries now have until June 2027 to comply with work rules",
+    "url": "https://laist.com/news/health/medical-medicaid-work-requirements-california-hold-harmless-june-2027",
+    "published": "2026-12-30T00:04:34Z",
+    "updated": "2026-12-30T00:04:34Z",
+    "gathered": "2026-12-30T00:55:04Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 60,
-    "wind": "NNW 1 mph",
-    "humidity": 73,
-    "obs": "29 Dec 11:25 AM PST"
+    "wind": "SSE 1 mph",
+    "humidity": 69,
+    "obs": "29 Dec 04:40 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 62,
-     "text": "A 20 percent chance of rain.  Cloudy, with a high near 62. Calm wind becoming south southwest around 5 mph."
+     "text": "A 30 percent chance of rain.  Cloudy, with a high near 62. South wind around 5 mph.  New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
@@ -437,17 +390,9 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "los-angeles-ca",
-  "goodnews": [
-   {
-    "h": "Pasadena Humane waives fees for adult dog and cat adoptions",
-    "b": "Dozens of animals are awaiting homes during the shelter's holiday promotion.",
-    "date": "2026-12-28",
-    "url": "https://laist.com/news/pasadena-humane-waiving-fees-new-year",
-    "gathered": "2026-12-28T23:02:04Z"
-   }
-  ]
+  "goodnews": []
  },
  {
   "location": {
@@ -464,6 +409,7 @@
     "title": "NYC experiencing a surge in listeria-related illnesses and deaths, health department says",
     "url": "https://gothamist.com/news/nyc-sees-surge-in-listeriosis-illnesses-and-deaths",
     "published": "2026-12-29T16:13:00Z",
+    "updated": "2026-12-29T20:36:00Z",
     "gathered": "2026-12-29T19:00:02Z"
    },
    {
@@ -493,8 +439,7 @@
     "publisher": "Gothamist",
     "title": "NYC may get its first snow of the season Tuesday",
     "url": "https://gothamist.com/news/nyc-may-get-its-first-snowfall-of-the-season-tuesday",
-    "published": "2026-12-29T13:01:00Z",
-    "updated": "2026-12-29T13:56:00Z",
+    "published": "2026-12-29T13:56:00Z",
     "gathered": "2026-12-29T14:01:48Z"
    },
    {
@@ -506,52 +451,22 @@
     "url": "https://gothamist.com/news/recycling-workforce-of-nyc-canners-hope-for-a-raise-from-albany",
     "published": "2026-12-29T11:00:00Z",
     "gathered": "2026-12-29T11:29:01Z"
-   },
-   {
-    "h": "Hochul orders heightened security across NY after Cuba attack",
-    "b": "The governor acted 'out of an abundance of caution' and criticized Trump for ordering the strike.",
-    "date": "2026-12-28",
-    "publisher": "Gothamist",
-    "title": "Gov. Hochul orders heightened security across NY after attack on Cuba",
-    "url": "https://gothamist.com/news/gov-hochul-orders-heightened-security-across-ny-after-attack-on-cuba",
-    "published": "2026-12-28T20:08:48Z",
-    "gathered": "2026-12-28T20:15:05Z"
-   },
-   {
-    "h": "Nor'easter floods NJ rivers, knocks out power to thousands",
-    "b": "New Jersey remained under a state of emergency with 1 to 4 inches of rain.",
-    "date": "2026-12-28",
-    "publisher": "Gothamist",
-    "title": "NJ rivers flooding, tens of thousands without power in Monday nor'easter",
-    "url": "https://gothamist.com/news/nj-rivers-flooding-tens-of-thousands-without-power-in-monday-noreaster",
-    "published": "2026-12-28T19:33:56Z",
-    "gathered": "2026-12-28T20:15:05Z"
-   },
-   {
-    "h": "NY's new social media rules for teens start Jan. 25",
-    "b": "Platforms must stop serving teens algorithm-driven feeds unless parents consent.",
-    "date": "2026-12-28",
-    "publisher": "Gothamist",
-    "title": "NY's new social media rules for teens take effect Jan. 25. Here's what to know.",
-    "url": "https://gothamist.com/news/nys-new-social-media-rules-for-teens-take-effect-jan-25-heres-what-to-know",
-    "published": "2026-12-28T16:00:47Z",
-    "gathered": "2026-12-28T17:01:37Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Overcast",
-    "wind": "WNW 9 mph, gusts to 21 mph",
-    "humidity": 55,
-    "obs": "29 Dec 14:51 pm EST"
+    "temp": 40,
+    "cond": "A Few Clouds",
+    "wind": "W 5 mph",
+    "humidity": 65,
+    "obs": "29 Dec 19:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 39,
-     "text": "Rain likely, mainly between 1am and 4am.  Mostly cloudy, with a low around 39. Northwest wind 7 to 10 mph.  Chance of precipitation is 70%."
+     "text": "Rain likely, mainly between 1am and 4am.  Mostly cloudy, with a low around 39. Northwest wind 7 to 9 mph.  Chance of precipitation is 70%."
     },
     {
      "name": "Wednesday",
@@ -597,20 +512,9 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "new-york-city",
-  "goodnews": [
-   {
-    "h": "NYC STI rates fell sharply in 2025",
-    "b": "Syphilis rates dropped 30 percent, though disparities by race, age and neighborhood persist, the health department said.",
-    "date": "2026-12-28",
-    "publisher": "Gothamist",
-    "title": "NYC STI rates fell sharply in 2025, new data shows",
-    "url": "https://gothamist.com/news/nyc-sti-rates-fell-sharply-in-2025-new-data-shows",
-    "published": "2026-12-28T22:18:00Z",
-    "gathered": "2026-12-28T23:02:04Z"
-   }
-  ]
+  "goodnews": []
  },
  {
   "slug": "paris-france",
@@ -641,26 +545,6 @@
     "published": "2026-12-29T07:59:20Z",
     "updated": "2026-12-29T07:59:20Z",
     "gathered": "2026-12-29T08:01:47Z"
-   },
-   {
-    "h": "Alsace introduces new tax on large vehicles",
-    "b": "The R-Pass mainly targets foreign lorries in transit but could hit some campervans too.",
-    "date": "2026-12-28",
-    "publisher": "The Local France",
-    "title": "French region introduces new tax on large vehicles",
-    "url": "https://www.thelocal.fr/20261228/french-region-introduces-new-tax-on-large-vehicles",
-    "published": "2026-12-28T11:43:02Z",
-    "gathered": "2026-12-28T14:02:01Z"
-   },
-   {
-    "h": "French tax office to open error-correction tool",
-    "b": "From January 1, people can fix errors and omissions online without hefty penalties.",
-    "date": "2026-12-28",
-    "publisher": "The Local France",
-    "title": "French tax office to open error-correction tool",
-    "url": "https://www.thelocal.fr/20261228/french-tax-office-to-open-error-correction-tool",
-    "published": "2026-12-28T10:00:38Z",
-    "gathered": "2026-12-28T11:01:52Z"
    }
   ],
   "weather": {
@@ -679,7 +563,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "goodnews": []
  },
  {
@@ -690,69 +574,62 @@
   },
   "local": [
    {
+    "h": "Court official rejects bid to let I-638 take effect",
+    "b": "The state Supreme Court commissioner denied an emergency motion by the initiative's backers.",
+    "date": "2026-12-29",
+    "publisher": "KUOW",
+    "title": "Washington Supreme Court official rejects bid to allow I-638 to take effect",
+    "url": "https://www.kuow.org/law/2026-12-29/washington-supreme-court-official-rejects-bid-to-allow-i-638-to-take-effect",
+    "published": "2026-12-29T22:31:20Z",
+    "updated": "2026-12-29T22:31:20Z",
+    "gathered": "2026-12-30T00:55:04Z"
+   },
+   {
     "h": "911 calls reveal ICE's reach in the Seattle area",
     "b": "Callers described agents boxing in cars during arrests, including a father with his 5-year-old son.",
     "date": "2026-12-29",
-    "publisher": "KUOW",
-    "title": "Dispatch: What 911 calls reveal about ICE’s reach in the Seattle area",
     "url": "https://www.kuow.org/immigration/2026-12-29/dispatch-what-911-calls-reveal-about-ices-reach-in-the-seattle-area",
-    "published": "2026-12-29T14:00:00Z",
-    "updated": "2026-12-29T19:41:41Z",
     "gathered": "2026-12-29T14:01:48Z"
-   },
-   {
-    "h": "Seattle adds patrols as break-ins hit small businesses",
-    "b": "Mayor Katie Wilson urged owners to report break-ins to 911 amid a holiday-season wave.",
-    "date": "2026-12-28",
-    "url": "https://www.kuow.org/governing/2026-12-28/seattle-adds-patrols-as-break-ins-hit-small-businesses",
-    "gathered": "2026-12-29T03:08:42Z"
-   },
-   {
-    "h": "New Washington laws take effect Friday, including AI rules",
-    "b": "Chatbot operators must clearly disclose that bots aren't human; tax and pregnancy accommodation changes also start.",
-    "date": "2026-12-28",
-    "url": "https://www.kuow.org/governing/2026-12-28/these-new-washington-laws-take-effect-friday",
-    "gathered": "2026-12-28T17:01:37Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 50,
-    "cond": "Overcast",
-    "wind": "S 3 mph",
-    "humidity": 58,
-    "obs": "29 Dec 11:53 AM PST"
+    "temp": 48,
+    "cond": "Rain",
+    "wind": "SE 8 mph",
+    "humidity": 70,
+    "obs": "29 Dec 04:35 PM PST"
    },
    "periods": [
     {
      "name": "This Afternoon",
      "kind": "high",
      "temp": 51,
-     "text": "Rain, mainly after 1pm.  High near 51. East wind 7 to 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain.  High near 51. East southeast wind around 9 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 40,
-     "text": "Rain, mainly before 4am.  Low around 40. South wind 5 to 7 mph becoming calm  after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain, mainly before 10pm.  Low around 40. South wind 5 to 7 mph becoming calm  after midnight.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Wednesday",
      "kind": "high",
-     "temp": 48,
-     "text": "Rain, mainly between 2pm and 4pm.  High near 48. Light and variable wind becoming south 5 to 8 mph in the afternoon.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "temp": 47,
+     "text": "A 50 percent chance of rain after 4pm.  Increasing clouds, with a high near 47. Light and variable wind becoming south 5 to 8 mph in the afternoon."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
-     "temp": 39,
-     "text": "A chance of rain before 10pm, then a chance of rain after 4am.  Mostly cloudy, with a low around 39. South southeast wind 5 to 9 mph.  Chance of precipitation is 30%."
+     "temp": 38,
+     "text": "A chance of rain before 10pm, then a chance of rain after 1am.  Mostly cloudy, with a low around 38. South southeast wind 5 to 9 mph.  Chance of precipitation is 40%."
     },
     {
      "name": "Thursday",
      "kind": "high",
-     "temp": 47,
-     "text": "A 30 percent chance of rain before 10am.  Partly sunny, with a high near 47. Light southeast wind."
+     "temp": 46,
+     "text": "A 30 percent chance of rain, mainly after 10am.  Mostly cloudy, with a high near 46. Light southeast wind."
     },
     {
      "name": "Thursday Night",
@@ -774,7 +651,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-29T23:01:00Z",
+  "updatedAt": "2026-12-30T02:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
