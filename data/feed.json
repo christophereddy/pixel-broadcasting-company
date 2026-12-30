@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:01:00Z",
+ "updatedAt": "2026-12-30T11:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -7,13 +7,13 @@
  },
  "world": [
   {
-   "h": "LIVE: Cuba slams 'imperial aggression,' vows no concessions",
-   "b": "Havana condemned the US strikes and vowed to prevail as the Trump administration warned against retaliation.",
-   "date": "2026-12-29",
+   "h": "LIVE: Cuba denies talks as Trump says Rubio sent with terms",
+   "b": "Trump says Rubio was 'dispatched' to give Havana US terms; Cuba's envoy denies any talks.",
+   "date": "2026-12-30",
    "publisher": "Al Jazeera",
-   "title": "Trump vows to ‘free’ Cuba, says Rubio having good talks with Cuban leaders",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-   "gathered": "2026-12-29T03:08:42Z"
+   "title": "Cuba envoy denies talks as Trump says Rubio ‘dispatched’ to give US terms",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+   "gathered": "2026-12-30T08:20:11Z"
   },
   {
    "h": "Houthis claim attacks on Saudi energy sites and an airport",
@@ -129,13 +129,22 @@
  "politics": [],
  "international": [
   {
+   "h": "North Korea stole a record $7bn in crypto in 2026, Seoul says",
+   "b": "South Korea's spy agency said the thefts included the Binance heist.",
+   "date": "2026-12-30",
+   "place": "Seoul",
+   "tz": "Asia/Seoul",
+   "publisher": "Al Jazeera",
+   "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+   "gathered": "2026-12-30T08:20:11Z"
+  },
+  {
    "h": "Muslims in German town lose prayer space after AfD resolution",
    "b": "Velten, near Berlin, declined to renew the lease on a centre used by about 40 Muslims.",
    "date": "2026-12-30",
    "place": "Velten",
    "tz": "Europe/Berlin",
-   "publisher": "Al Jazeera",
-   "title": "Muslims in German town to lose prayer space after AfD resolution",
    "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
    "gathered": "2026-12-30T05:01:32Z"
   },
@@ -195,18 +204,18 @@
    "tz": "Asia/Ulaanbaatar",
    "url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
    "gathered": "2026-12-29T19:00:02Z"
-  },
-  {
-   "h": "Avalanche kills four soldiers in Indian-administered Kashmir",
-   "b": "The Himalayan region faces its fiercest winter storm in more than half a century.",
-   "date": "2026-12-29",
-   "place": "Srinagar",
-   "tz": "Asia/Kolkata",
-   "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir",
-   "gathered": "2026-12-29T14:01:48Z"
   }
  ],
  "business": [
+  {
+   "h": "Google says hackers stole code from two Gemini AI models",
+   "b": "A hacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon using an employee's credentials.",
+   "date": "2026-12-30",
+   "publisher": "Al Jazeera",
+   "title": "Google says hackers stole code from Gemini AI models",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+   "gathered": "2026-12-30T08:20:11Z"
+  },
   {
    "h": "US expands Tesla door handle probe to 3.7 million vehicles",
    "b": "NHTSA widened the inquiry from 174,000 Model Ys over handles that could trap people inside.",
@@ -335,42 +344,42 @@
  ],
  "weather": {
   "now": {
-   "temp": 39,
-   "cond": "Overcast",
-   "wind": "W 7 mph",
-   "humidity": 67,
-   "obs": "29 Dec 23:51 pm EST"
+   "temp": 37,
+   "cond": "Light Rain",
+   "wind": "W 6 mph",
+   "humidity": 79,
+   "obs": "30 Dec 02:51 am EST"
   },
   "periods": [
    {
     "name": "Overnight",
     "kind": "low",
-    "temp": 39,
-    "text": "Rain likely, mainly between 1am and 4am.  Mostly cloudy, with a low around 39. Northwest wind around 9 mph.  Chance of precipitation is 70%."
+    "temp": 37,
+    "text": "Rain likely before 5am, then rain and snow likely.  Cloudy, with a low around 37. Northwest wind around 8 mph.  Chance of precipitation is 70%. Little or no snow accumulation expected."
    },
    {
     "name": "Wednesday",
     "kind": "high",
     "temp": 45,
-    "text": "A chance of rain and snow before 7am.  Mostly cloudy, then gradually becoming sunny, with a high near 45. Northwest wind 13 to 15 mph.  Chance of precipitation is 30%."
+    "text": "Snow likely before 7am.  Cloudy through mid morning, then gradual clearing, with a high near 45. Northwest wind 9 to 14 mph.  Chance of precipitation is 60%. Little or no snow accumulation expected."
    },
    {
     "name": "Wednesday Night",
     "kind": "low",
-    "temp": 36,
-    "text": "Mostly clear, with a low around 36. Northwest wind 7 to 13 mph."
+    "temp": 35,
+    "text": "Mostly clear, with a low around 35. Northwest wind 7 to 10 mph."
    },
    {
     "name": "Thursday",
     "kind": "high",
     "temp": 46,
-    "text": "Sunny, with a high near 46. Northwest wind 5 to 7 mph."
+    "text": "Partly sunny, then gradually becoming sunny, with a high near 46. Northwest wind 5 to 7 mph."
    },
    {
     "name": "Thursday Night",
     "kind": "low",
-    "temp": 37,
-    "text": "Mostly clear, with a low around 37. North wind 3 to 5 mph."
+    "temp": 35,
+    "text": "Mostly clear, with a low around 35. Light northwest wind."
    },
    {
     "name": "New Year's Day",
