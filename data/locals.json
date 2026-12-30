@@ -8,27 +8,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 33,
-    "cond": "Partly Cloudy",
-    "wind": "NW 8 mph",
+    "temp": 34,
+    "cond": "Mostly Cloudy",
+    "wind": "NW 9 mph",
     "humidity": 82,
-    "obs": "30 Dec 02:52 am EST"
+    "obs": "30 Dec 05:52 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 32,
-     "text": "Mostly cloudy, with a low around 32. Northwest wind around 5 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 51,
      "text": "Partly sunny, with a high near 51. Northwest wind 5 to 10 mph, with gusts as high as 15 mph."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 29,
      "text": "Partly cloudy, with a low around 29. Northwest wind around 5 mph becoming calm  in the evening."
@@ -49,7 +43,13 @@
      "name": "New Year's Day",
      "kind": "high",
      "temp": 57,
-     "text": "Mostly sunny, with a high near 57."
+     "text": "Mostly sunny, with a high near 57. Calm wind becoming southwest around 5 mph in the afternoon."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 42,
+     "text": "Mostly cloudy, with a low around 42."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -79,26 +79,20 @@
   "weather": {
    "now": {
     "temp": 34,
-    "cond": "Mostly Cloudy",
+    "cond": "Light Snow",
     "wind": "WNW 10 mph",
-    "humidity": 73,
-    "obs": "30 Dec 02:54 am EST"
+    "humidity": 70,
+    "obs": "30 Dec 05:54 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 29,
-     "text": "Mostly cloudy, with a low around 29. Northwest wind 3 to 5 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 36,
-     "text": "A chance of snow, mainly before 2pm.  Cloudy, then gradually becoming mostly sunny, with a high near 36. Northwest wind 7 to 11 mph, with gusts as high as 22 mph.  Chance of precipitation is 40%. New snow accumulation of less than a half inch possible."
+     "text": "A chance of snow, mainly before 2pm.  Cloudy, then gradually becoming mostly sunny, with a high near 36. Northwest wind 6 to 11 mph, with gusts as high as 22 mph.  Chance of precipitation is 40%. Total daytime snow accumulation of less than a half inch possible."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 26,
      "text": "Mostly clear, with a low around 26. Northwest wind 6 to 8 mph."
@@ -120,6 +114,12 @@
      "kind": "high",
      "temp": 40,
      "text": "Sunny, with a high near 40. Light and variable wind."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 30,
+     "text": "Mostly cloudy, with a low around 30. Calm wind."
     }
    ]
   },
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -182,27 +182,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 30,
-    "cond": "Mostly Cloudy",
-    "wind": "NNW 5 mph",
-    "humidity": 88,
-    "obs": "30 Dec 01:53 am CST"
+    "temp": 28,
+    "cond": "Overcast",
+    "wind": "NW 3 mph",
+    "humidity": 92,
+    "obs": "30 Dec 04:53 am CST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 34,
-     "text": "Mostly cloudy, with a steady temperature around 34. North northwest wind around 5 mph."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
-     "temp": 43,
-     "text": "Mostly sunny, with a high near 43. North northwest wind around 5 mph becoming calm."
+     "temp": 42,
+     "text": "Mostly sunny, with a high near 42. Calm wind becoming south around 5 mph in the afternoon."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 32,
      "text": "Mostly clear, with a low around 32. South southwest wind 5 to 10 mph."
@@ -223,7 +217,13 @@
      "name": "New Year's Day",
      "kind": "high",
      "temp": 47,
-     "text": "Partly sunny, with a high near 47."
+     "text": "Partly sunny, with a high near 47. South southwest wind around 5 mph becoming north in the afternoon."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 38,
+     "text": "Mostly cloudy, with a low around 38."
     }
    ]
   },
@@ -239,7 +239,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -252,18 +252,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 29,
-    "cond": "A Few Clouds",
-    "wind": "S 9 mph",
-    "humidity": 36,
-    "obs": "29 Dec 23:58 pm MST"
+    "temp": 30,
+    "cond": "Fair",
+    "wind": "S 10 mph",
+    "humidity": 34,
+    "obs": "30 Dec 02:58 am MST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 27,
-     "text": "Mostly clear, with a low around 27. South wind around 6 mph."
+     "text": "Mostly clear, with a low around 27. South southwest wind around 6 mph."
     },
     {
      "name": "Wednesday",
@@ -309,7 +309,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -356,10 +356,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 55,
-    "wind": "S 1 mph",
-    "humidity": 87,
-    "obs": "30 Dec 12:10 AM PST"
+    "temp": 54,
+    "wind": "SSE 2 mph",
+    "humidity": 90,
+    "obs": "30 Dec 02:55 AM PST"
    },
    "periods": [
     {
@@ -412,7 +412,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -435,6 +435,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "MTA plan for IBX train may require eminent domain",
+    "b": "The 14-mile light rail from Bay Ridge to Jackson Heights would link 17 subway lines.",
+    "date": "2026-12-30",
+    "publisher": "Gothamist",
+    "title": "New IBX train line could require noise barriers, use of eminent domain, MTA says",
+    "url": "https://gothamist.com/news/new-ibx-train-line-could-require-noise-barriers-use-of-eminent-domain-mta-says",
+    "published": "2026-12-30T11:00:58Z",
+    "gathered": "2026-12-30T11:01:41Z"
+   },
    {
     "h": "NYC sees surge in listeria illnesses and deaths",
     "b": "The health department reported 38 cases since Aug. 1, about 70% more than the same period last year.",
@@ -489,27 +499,21 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Light Rain",
-    "wind": "W 6 mph",
-    "humidity": 79,
-    "obs": "30 Dec 02:51 am EST"
+    "temp": 33,
+    "cond": "Light Snow Fog/Mist",
+    "wind": "WNW 5 mph",
+    "humidity": 96,
+    "obs": "30 Dec 05:51 am EST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 37,
-     "text": "Rain likely before 5am, then rain and snow likely.  Cloudy, with a low around 37. Northwest wind around 8 mph.  Chance of precipitation is 70%. Little or no snow accumulation expected."
-    },
-    {
-     "name": "Wednesday",
+     "name": "Today",
      "kind": "high",
      "temp": 45,
-     "text": "Snow likely before 7am.  Cloudy through mid morning, then gradual clearing, with a high near 45. Northwest wind 9 to 14 mph.  Chance of precipitation is 60%. Little or no snow accumulation expected."
+     "text": "Snow likely before 7am.  Cloudy through mid morning, then gradual clearing, with a high near 45. Northwest wind 8 to 14 mph.  Chance of precipitation is 60%. Little or no snow accumulation expected."
     },
     {
-     "name": "Wednesday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 35,
      "text": "Mostly clear, with a low around 35. Northwest wind 7 to 10 mph."
@@ -530,7 +534,13 @@
      "name": "New Year's Day",
      "kind": "high",
      "temp": 47,
-     "text": "Mostly sunny, with a high near 47."
+     "text": "Mostly sunny, with a high near 47. Light and variable wind becoming southwest around 5 mph in the afternoon."
+    },
+    {
+     "name": "Friday Night",
+     "kind": "low",
+     "temp": 39,
+     "text": "Mostly cloudy, with a low around 39."
     }
    ]
   },
@@ -546,7 +556,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -562,32 +572,21 @@
     "h": "Data of millions of French property owners stolen in hack",
     "b": "Over 35 million ID numbers may have been taken from the land registry site on Dec. 23-24.",
     "date": "2026-12-30",
-    "publisher": "The Local France",
-    "title": "Data of millions of France property-owners stolen in cyberattack",
     "url": "https://www.thelocal.fr/20261230/data-of-millions-of-france-property-owners-stolen-in-cyberattack",
-    "published": "2026-12-30T08:03:54Z",
-    "updated": "2026-12-30T08:03:55Z",
     "gathered": "2026-12-30T08:20:11Z"
    },
    {
     "h": "France's oldest woman dies aged 114",
     "b": "Madeleine Dellamonica, born in 1912, lived in Le Vésinet west of Paris, its mayor said.",
     "date": "2026-12-29",
-    "publisher": "The Local France",
-    "title": "France's oldest woman dies aged 114",
     "url": "https://www.thelocal.fr/20261229/frances-oldest-woman-dies-aged-114",
-    "published": "2026-12-29T08:25:20Z",
-    "updated": "2026-12-29T08:25:20Z",
     "gathered": "2026-12-29T11:29:01Z"
    },
    {
     "h": "Thousands rally in Paris and across France against Cuba strike",
     "b": "Protesters in Paris, Rennes and Toulouse carried banners reading 'Hands off Cuba!'",
     "date": "2026-12-29",
-    "publisher": "The Local France",
-    "title": "Thousands rally in France and across Europe against US strikes on Cuba",
     "url": "https://www.thelocal.fr/20261229/thousands-rally-in-france-and-across-europe-against-us-strikes-on-cuba",
-    "published": "2026-12-29T07:59:20Z",
     "gathered": "2026-12-29T08:01:47Z"
    }
   ],
@@ -607,7 +606,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "goodnews": []
  },
  {
@@ -638,42 +637,42 @@
   ],
   "weather": {
    "now": {
-    "temp": 46,
-    "cond": "Mostly Cloudy",
-    "wind": "ESE 4 mph",
-    "humidity": 87,
-    "obs": "29 Dec 11:55 PM PST"
+    "temp": 42,
+    "cond": "Partly Cloudy",
+    "wind": "S 5 mph",
+    "humidity": 91,
+    "obs": "30 Dec 02:53 AM PST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
-     "temp": 40,
-     "text": "A 40 percent chance of rain before 2am.  Mostly cloudy, with a low around 40. Southeast wind around 5 mph becoming calm."
+     "temp": 43,
+     "text": "Mostly cloudy, with a steady temperature around 43. Light south wind."
     },
     {
      "name": "Wednesday",
      "kind": "high",
      "temp": 47,
-     "text": "A 50 percent chance of rain after 11am.  Increasing clouds, with a high near 47. Calm wind becoming southwest 5 to 7 mph in the afternoon."
+     "text": "A 50 percent chance of rain after 11am.  Increasing clouds, with a high near 47. Light and variable wind becoming south 5 to 8 mph in the afternoon. Winds could gust as high as 22 mph."
     },
     {
      "name": "Wednesday Night",
      "kind": "low",
      "temp": 38,
-     "text": "A chance of rain before 3am, then a chance of rain after 4am.  Mostly cloudy, with a low around 38. South wind 7 to 10 mph.  Chance of precipitation is 50%."
+     "text": "A chance of rain before 3am, then a chance of rain after 4am.  Mostly cloudy, with a low around 38. South wind 5 to 9 mph, with gusts as high as 21 mph.  Chance of precipitation is 50%."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 46,
-     "text": "A chance of rain before 1pm, then a slight chance of rain after 4pm.  Mostly cloudy, with a high near 46. Light southeast wind.  Chance of precipitation is 30%."
+     "text": "A chance of rain before 1pm, then a slight chance of rain after 4pm.  Mostly cloudy, with a high near 46. Calm wind.  Chance of precipitation is 30%."
     },
     {
      "name": "Thursday Night",
      "kind": "low",
      "temp": 37,
-     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 37. Light south southeast wind."
+     "text": "A 20 percent chance of rain before 10pm.  Mostly cloudy, with a low around 37. Calm wind."
     },
     {
      "name": "New Year's Day",
@@ -695,7 +694,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-30T11:01:00Z",
+  "updatedAt": "2026-12-30T14:01:00Z",
   "slug": "seattle-wa",
   "goodnews": [
    {
