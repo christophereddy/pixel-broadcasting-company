@@ -31,18 +31,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 30,
-    "cond": "A Few Clouds",
-    "wind": "NW 8 mph",
-    "humidity": 82,
-    "obs": "31 Dec 05:52 am EST"
+    "temp": 35,
+    "cond": "Fair",
+    "wind": "NE 9 mph",
+    "humidity": 64,
+    "obs": "31 Dec 08:52 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 51,
-     "text": "Sunny, with a high near 51. Calm wind becoming north around 5 mph."
+     "text": "Sunny, with a high near 51. North wind around 5 mph becoming calm."
     },
     {
      "name": "Tonight",
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -101,18 +101,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 28,
-    "cond": "Fair",
-    "wind": "NW 9 mph",
-    "humidity": 56,
-    "obs": "31 Dec 05:54 am EST"
+    "temp": 30,
+    "cond": "A Few Clouds",
+    "wind": "NNW 9 mph",
+    "humidity": 51,
+    "obs": "31 Dec 08:54 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 39,
-     "text": "Increasing clouds, with a high near 39. Northwest wind 6 to 11 mph, with gusts as high as 24 mph."
+     "text": "Partly sunny, with a high near 39. Northwest wind 8 to 11 mph, with gusts as high as 24 mph."
     },
     {
      "name": "Tonight",
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -190,18 +190,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 29,
-    "cond": "Partly Cloudy",
-    "wind": "S 6 mph",
-    "humidity": 89,
-    "obs": "31 Dec 04:53 am CST"
+    "temp": 33,
+    "cond": "Overcast",
+    "wind": "S 9 mph",
+    "humidity": 78,
+    "obs": "31 Dec 07:53 am CST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 43,
-     "text": "Patchy fog before 9am. Patchy freezing fog before 9am.  Otherwise, mostly cloudy, with a high near 43. South southwest wind 5 to 15 mph, with gusts as high as 20 mph."
+     "text": "Patchy fog before 9am.  Otherwise, partly sunny, with a high near 43. South southwest wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Tonight",
@@ -247,9 +247,21 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "chicago-il",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Art Institute adds 1,000 works, including its first Rockwell",
+    "b": "The museum's first Rockwell, a 2026 acquisition, depicts the Chicago Cubs.",
+    "date": "2026-12-31",
+    "publisher": "WBEZ",
+    "title": "The Art Institute acquired more than 1,000 works in 2026, including its first Norman Rockwell",
+    "url": "https://www.wbez.org/museums/2026/12/31/art-institute-museum-acquisitions-norman-rockwell-cubs-robert-earl-paige-lavinia-fontana-paintings",
+    "published": "2026-12-31T11:30:00Z",
+    "updated": "2026-12-31T11:30:27Z",
+    "gathered": "2026-12-31T14:01:50Z"
+   }
+  ]
  },
  {
   "location": {
@@ -259,13 +271,7 @@
   },
   "local": [],
   "weather": {
-   "now": {
-    "temp": 41,
-    "cond": "Mostly Cloudy",
-    "wind": "SSW 10 mph",
-    "humidity": 38,
-    "obs": "31 Dec 02:58 am MST"
-   },
+   "now": null,
    "periods": [
     {
      "name": "Today",
@@ -317,7 +323,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -358,7 +364,6 @@
     "title": "Ahead of major storm, LA increases its emergency shelter beds. More open by Wednesday",
     "url": "https://laist.com/news/housing-homelessness/ahead-of-major-storm-la-increases-its-emergency-shelter-beds-more-open-by-wednesday",
     "published": "2026-12-30T01:01:04Z",
-    "updated": "2026-12-30T01:01:04Z",
     "gathered": "2026-12-30T02:04:46Z"
    },
    {
@@ -374,26 +379,20 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
-    "wind": "SSE 3 mph",
-    "humidity": 94,
-    "obs": "31 Dec 03:10 AM PST"
+    "temp": 59,
+    "wind": "SE 3 mph",
+    "humidity": 97,
+    "obs": "31 Dec 05:55 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 55,
-     "text": "Rain and possibly a thunderstorm.  Low around 55. South southwest wind around 10 mph.  Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch, except higher amounts possible in thunderstorms."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm.  High near 64. South southwest wind 10 to 15 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+     "text": "Rain and possibly a thunderstorm.  High near 64. South wind 10 to 15 mph.  Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 54,
      "text": "Rain, with thunderstorms also possible after 7pm.  Low around 54. Breezy, with a south wind 10 to 20 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
@@ -414,7 +413,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 63,
-     "text": "Sunny, with a high near 63."
+     "text": "Sunny, with a high near 63. Northwest wind 5 to 10 mph."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 44,
+     "text": "Mostly clear, with a low around 44."
     }
    ]
   },
@@ -430,7 +435,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -491,8 +496,7 @@
     "publisher": "Gothamist",
     "title": "Project was supposed to protect NJ communities from floods. Feds stripped millions away.",
     "url": "https://gothamist.com/news/project-was-supposed-to-project-nj-communities-from-floods-feds-stripped-millions-away",
-    "published": "2026-12-30T16:30:00Z",
-    "updated": "2026-12-30T18:40:00Z",
+    "published": "2026-12-30T18:40:00Z",
     "gathered": "2026-12-30T17:02:14Z"
    },
    {
@@ -528,18 +532,17 @@
   ],
   "weather": {
    "now": {
-    "temp": 34,
+    "temp": 35,
     "cond": "Fair",
-    "wind": "W 6 mph",
     "humidity": 59,
-    "obs": "31 Dec 05:51 am EST"
+    "obs": "31 Dec 08:51 am EST"
    },
    "periods": [
     {
      "name": "Today",
      "kind": "high",
      "temp": 46,
-     "text": "Mostly cloudy through mid morning, then gradual clearing, with a high near 46. Northwest wind 5 to 7 mph."
+     "text": "Mostly cloudy early, then gradual clearing, with a high near 46. Northwest wind 5 to 7 mph."
     },
     {
      "name": "Tonight",
@@ -585,9 +588,20 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "new-york-city",
-  "goodnews": []
+  "goodnews": [
+   {
+    "h": "Rogue artists replace missing NYC subway tiles with mosaics",
+    "b": "Artists like Kevin Coduto quietly fill gaps in station walls that sat empty for months.",
+    "date": "2026-12-31",
+    "publisher": "Gothamist",
+    "title": "Meet the rogue artists replacing missing NYC subway tiles with mosaic art",
+    "url": "https://gothamist.com/news/meet-the-rogue-artists-replacing-missing-nyc-subway-tiles-with-mosaic-art",
+    "published": "2026-12-31T11:30:59Z",
+    "gathered": "2026-12-31T14:01:50Z"
+   }
+  ]
  },
  {
   "slug": "paris-france",
@@ -598,11 +612,22 @@
   },
   "local": [
    {
+    "h": "France takes tax website offline over cyberattack fears",
+    "b": "The tax office suspended its online portal as a precaution after a surge in attacks.",
+    "date": "2026-12-31",
+    "publisher": "The Local France",
+    "title": "France takes tax website offline over cyberattack fears",
+    "url": "https://www.thelocal.fr/20261231/france-takes-tax-website-offline-over-cyberattack-fears",
+    "published": "2026-12-31T11:35:09Z",
+    "updated": "2026-12-31T11:35:09Z",
+    "gathered": "2026-12-31T14:01:50Z"
+   },
+   {
     "h": "France deploys 93,000 police to head off NYE disorder",
     "b": "The interior minister promised 'zero tolerance' for violence on New Year's Eve.",
     "date": "2026-12-31",
     "publisher": "The Local France",
-    "title": "BREAKING: France to deploy 93,000 police officers to prevent New Year's Eve disorder",
+    "title": "France to deploy 93,000 police officers to prevent New Year's Eve disorder",
     "url": "https://www.thelocal.fr/20261231/france-to-deploy-93000-police-officers-to-prevent-new-years-eve-disorder",
     "published": "2026-12-31T10:01:39Z",
     "updated": "2026-12-31T10:01:40Z",
@@ -627,7 +652,7 @@
     "title": "LATEST: Storm Eric set to hit France with 56 départements placed on orange alert",
     "url": "https://www.thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
     "published": "2026-12-30T12:55:25Z",
-    "updated": "2026-12-31T08:46:18Z",
+    "updated": "2026-12-31T09:28:12Z",
     "gathered": "2026-12-30T16:24:46Z"
    },
    {
@@ -657,7 +682,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "goodnews": []
  },
  {
@@ -669,27 +694,21 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 39,
-    "cond": "Clear",
+    "temp": 40,
+    "cond": "Mostly Cloudy",
     "wind": "Calm",
-    "humidity": 80,
-    "obs": "31 Dec 02:55 AM PST"
+    "humidity": 89,
+    "obs": "31 Dec 05:53 AM PST"
    },
    "periods": [
     {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 41,
-     "text": "Mostly cloudy, with a steady temperature around 41. Light south wind."
-    },
-    {
-     "name": "Thursday",
+     "name": "Today",
      "kind": "high",
      "temp": 46,
      "text": "A 30 percent chance of rain before 9am.  Mostly cloudy, with a high near 46. Calm wind becoming south southwest around 6 mph."
     },
     {
-     "name": "Thursday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 37,
      "text": "Increasing clouds, with a low around 37. Calm wind."
@@ -710,7 +729,13 @@
      "name": "Saturday",
      "kind": "high",
      "temp": 44,
-     "text": "Partly sunny, with a high near 44."
+     "text": "Partly sunny, with a high near 44. Light south wind."
+    },
+    {
+     "name": "Saturday Night",
+     "kind": "low",
+     "temp": 37,
+     "text": "Rain after 10pm, mixing with snow after 1am.  Low around 37. Chance of precipitation is 80%. Little or no snow accumulation expected."
     }
    ]
   },
@@ -726,7 +751,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T14:01:00Z",
+  "updatedAt": "2026-12-31T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
