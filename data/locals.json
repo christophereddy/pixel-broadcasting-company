@@ -31,11 +31,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 43,
+    "temp": 37,
     "cond": "Mostly Cloudy",
-    "wind": "NW 8 mph",
-    "humidity": 40,
-    "obs": "30 Dec 17:52 pm EST"
+    "wind": "NW 7 mph",
+    "humidity": 59,
+    "obs": "30 Dec 21:52 pm EST"
    },
    "periods": [
     {
@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -101,24 +101,24 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Mostly Cloudy",
-    "wind": "WNW 16 mph, gusts to 26 mph",
-    "humidity": 62,
-    "obs": "30 Dec 17:54 pm EST"
+    "temp": 33,
+    "cond": "Fair",
+    "wind": "WNW 16 mph, gusts to 25 mph",
+    "humidity": 64,
+    "obs": "30 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 26,
-     "text": "Mostly clear, with a low around 26. West wind 6 to 8 mph."
+     "text": "Clear, with a low around 26. Northwest wind 8 to 10 mph, with gusts as high as 24 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 40,
-     "text": "Increasing clouds, with a high near 40. Northwest wind 6 to 8 mph."
+     "text": "Increasing clouds, with a high near 40. Northwest wind 6 to 11 mph, with gusts as high as 23 mph."
     },
     {
      "name": "Thursday Night",
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -190,24 +190,24 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 31,
     "cond": "Fair",
-    "wind": "E 7 mph",
-    "humidity": 82,
-    "obs": "30 Dec 16:53 pm CST"
+    "wind": "Calm",
+    "humidity": 89,
+    "obs": "30 Dec 20:53 pm CST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly clear, with a low around 31. South southwest wind 5 to 10 mph."
+     "text": "Patchy dense fog after midnight.  Otherwise, partly cloudy, with a low around 31. South southwest wind 5 to 10 mph."
     },
     {
      "name": "Thursday",
      "kind": "high",
      "temp": 45,
-     "text": "Mostly sunny, with a high near 45. South wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "Patchy dense fog before 9am.  Otherwise, partly sunny, with a high near 45. South wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Thursday Night",
@@ -247,7 +247,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "chicago-il",
   "goodnews": []
  },
@@ -260,19 +260,13 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 55,
+    "temp": 39,
     "cond": "Mostly Cloudy",
-    "wind": "ESE 6 mph",
-    "humidity": 17,
-    "obs": "30 Dec 14:58 pm MST"
+    "wind": "Calm",
+    "humidity": 34,
+    "obs": "30 Dec 18:58 pm MST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 57,
-     "text": "Mostly cloudy, with a high near 57. Light west wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -301,7 +295,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 30,
-     "text": "Mostly clear, with a low around 30."
+     "text": "Mostly clear, with a low around 30. South southwest wind 3 to 5 mph."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 55,
+     "text": "Partly sunny, with a high near 55."
     }
    ]
   },
@@ -317,7 +317,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -329,6 +329,17 @@
   },
   "local": [
    {
+    "h": "Rose Parade won't happen on New Year's Day due to storm",
+    "b": "Organizers postponed the 138th parade as a massive storm approaches Southern California.",
+    "date": "2026-12-31",
+    "publisher": "LAist",
+    "title": "Rose Parade will not take place on New Year’s Day due to massive storm",
+    "url": "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement",
+    "published": "2026-12-31T00:08:07Z",
+    "updated": "2026-12-31T02:30:24Z",
+    "gathered": "2026-12-31T02:55:31Z"
+   },
+   {
     "h": "El Niño-fueled storm to bring heavy rain and snow for NYE",
     "b": "Officials warn of dangerous conditions across Southern California through the holiday weekend.",
     "date": "2026-12-30",
@@ -336,7 +347,7 @@
     "title": "A huge El Niño-fueled storm system is moving in SoCal. Here's the latest",
     "url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
     "published": "2026-12-30T13:00:00Z",
-    "updated": "2026-12-30T22:05:04Z",
+    "updated": "2026-12-31T02:55:24Z",
     "gathered": "2026-12-30T16:24:46Z"
    },
    {
@@ -358,29 +369,22 @@
     "title": "LA drops mountain lion habitat designation that blocked housing on Woodland Hills golf course",
     "url": "https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing",
     "published": "2026-12-30T00:52:26Z",
-    "updated": "2026-12-30T00:52:26Z",
     "gathered": "2026-12-30T02:04:46Z"
    }
   ],
   "weather": {
    "now": {
     "temp": 59,
-    "wind": "SE 2 mph",
+    "wind": "SSE 4 mph",
     "humidity": 95,
-    "obs": "30 Dec 02:55 PM PST"
+    "obs": "30 Dec 06:40 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 63,
-     "text": "Rain.  High near 63. South wind around 15 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 55,
-     "text": "Rain, with thunderstorms also possible after 1am.  Low around 55. South southwest wind 10 to 15 mph.  Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+     "text": "Rain, with thunderstorms also possible after 1am.  Low around 55. South southwest wind 10 to 15 mph, with gusts as high as 20 mph.  Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
      "name": "Thursday",
@@ -404,7 +408,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 47,
-     "text": "Rain, mainly before 4am.  Low around 47. Chance of precipitation is 100%."
+     "text": "Rain, mainly before 4am.  Low around 47. South wind 10 to 15 mph becoming west northwest 5 to 10 mph after midnight. Winds could gust as high as 25 mph.  Chance of precipitation is 100%. New precipitation amounts between a quarter and half of an inch possible."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 63,
+     "text": "A 30 percent chance of rain before 10am.  Sunny, with a high near 63."
     }
    ]
   },
@@ -420,7 +430,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -431,6 +441,7 @@
     "title": "Fabled Route 66 inspired songs and road trips. Now it’s won designation as a national historic trail",
     "url": "https://laist.com/news/route-66-designation-national-historic-trail",
     "published": "2026-12-30T23:00:00Z",
+    "updated": "2026-12-30T23:19:51Z",
     "gathered": "2026-12-30T23:01:53Z"
    }
   ]
@@ -442,6 +453,17 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Hochul, Mamdani fund legal aid for New Yorkers held by ICE",
+    "b": "The $1.9 million effort trains volunteer lawyers to represent detained immigrants.",
+    "date": "2026-12-31",
+    "publisher": "Gothamist",
+    "title": "Hochul, Mamdani fund legal aid for New Yorkers detained by ICE",
+    "url": "https://gothamist.com/news/hochul-mamdani-fund-legal-aid-for-new-yorkers-detained-by-ice",
+    "published": "2026-12-31T00:06:00Z",
+    "updated": "2026-12-31T01:15:00Z",
+    "gathered": "2026-12-31T02:55:31Z"
+   },
    {
     "h": "St. John's Episcopal CEO out amid state investigation",
     "b": "The probe follows reports of mistreatment of pregnant patients at the Queens hospital.",
@@ -506,18 +528,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 40,
+    "temp": 36,
     "cond": "Fair",
-    "wind": "W 6 mph",
-    "humidity": 41,
-    "obs": "30 Dec 17:51 pm EST"
+    "wind": "W 3 mph",
+    "humidity": 48,
+    "obs": "30 Dec 21:51 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 35,
-     "text": "Mostly clear, with a low around 35. Northwest wind 8 to 13 mph."
+     "text": "Mostly clear, with a low around 35. Northwest wind 8 to 11 mph, with gusts as high as 21 mph."
     },
     {
      "name": "Thursday",
@@ -563,7 +585,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "new-york-city",
   "goodnews": []
  },
@@ -579,21 +601,33 @@
     "h": "French PM blames AI for hacks after parliament site hit",
     "b": "Lecornu warned of an 'unprecedented wave' after the National Assembly site was defaced.",
     "date": "2026-12-30",
+    "publisher": "The Local France",
+    "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
     "url": "https://www.thelocal.fr/20261230/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit",
+    "published": "2026-12-30T14:52:38Z",
+    "updated": "2026-12-30T14:52:39Z",
     "gathered": "2026-12-30T16:24:46Z"
    },
    {
     "h": "Storm Eric could hit France on New Year's Day",
     "b": "Météo-France warns of winds up to 120 km/h on the Atlantic coast plus rain and snow.",
     "date": "2026-12-30",
+    "publisher": "The Local France",
+    "title": "FORECAST: Storms to hit France on New Year's Day with winds to top 100km/h",
     "url": "https://www.thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
+    "published": "2026-12-30T12:55:25Z",
+    "updated": "2026-12-30T12:55:26Z",
     "gathered": "2026-12-30T16:24:46Z"
    },
    {
     "h": "Data of millions of French property owners stolen in hack",
     "b": "Over 35 million ID numbers may have been taken from the land registry site on Dec. 23-24.",
     "date": "2026-12-30",
+    "publisher": "The Local France",
+    "title": "Data of millions of property-owners in France stolen in cyberattack",
     "url": "https://www.thelocal.fr/20261230/data-of-millions-of-france-property-owners-stolen-in-cyberattack",
+    "published": "2026-12-30T08:03:54Z",
+    "updated": "2026-12-30T08:30:48Z",
     "gathered": "2026-12-30T08:20:11Z"
    }
   ],
@@ -613,7 +647,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "goodnews": []
  },
  {
@@ -625,24 +659,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 47,
-    "cond": "Rain",
-    "wind": "N 3 mph",
-    "humidity": 79,
-    "obs": "30 Dec 02:53 PM PST"
+    "temp": 46,
+    "cond": "Overcast",
+    "wind": "S 11 mph",
+    "humidity": 70,
+    "obs": "30 Dec 06:35 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 47,
-     "text": "A 30 percent chance of rain.  Mostly cloudy, with a high near 47. South wind around 8 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 38,
-     "text": "A 30 percent chance of rain, mainly between 1am and 3am.  Mostly cloudy, with a low around 38. South wind 5 to 9 mph becoming light  after midnight."
+     "text": "A 30 percent chance of rain, mainly between 1am and 3am.  Mostly cloudy, with a low around 38. South wind 5 to 10 mph becoming light  after midnight."
     },
     {
      "name": "Thursday",
@@ -666,7 +694,13 @@
      "name": "Friday Night",
      "kind": "low",
      "temp": 36,
-     "text": "Mostly cloudy, with a low around 36."
+     "text": "Mostly cloudy, with a low around 36. Calm wind."
+    },
+    {
+     "name": "Saturday",
+     "kind": "high",
+     "temp": 44,
+     "text": "Partly sunny, with a high near 44."
     }
    ]
   },
@@ -682,7 +716,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T02:01:00Z",
+  "updatedAt": "2026-12-31T05:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
