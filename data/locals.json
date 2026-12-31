@@ -88,7 +88,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -158,7 +158,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -247,7 +247,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -272,18 +272,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 57,
-    "cond": "Partly Cloudy",
-    "wind": "SSW 15 mph",
-    "humidity": 17,
-    "obs": "31 Dec 10:58 am MST"
+    "temp": 60,
+    "cond": "Mostly Cloudy",
+    "wind": "WSW 6 mph",
+    "humidity": 15,
+    "obs": "31 Dec 11:58 am MST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
-     "temp": 62,
-     "text": "Partly sunny, with a high near 62. South southwest wind around 6 mph becoming calm  in the afternoon."
+     "temp": 61,
+     "text": "Mostly cloudy, with a high near 61. West southwest wind around 5 mph becoming light and variable."
     },
     {
      "name": "Tonight",
@@ -295,25 +295,25 @@
      "name": "New Year's Day",
      "kind": "high",
      "temp": 61,
-     "text": "Mostly sunny, with a high near 61. Southwest wind around 6 mph becoming light and variable."
+     "text": "Mostly sunny, with a high near 61. South southwest wind around 6 mph becoming light and variable."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 31,
-     "text": "Mostly clear, with a low around 31. South southwest wind 3 to 6 mph."
+     "text": "Increasing clouds, with a low around 31. South southwest wind 3 to 6 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 57,
-     "text": "Partly sunny, with a high near 57. Light south wind increasing to 8 to 13 mph in the afternoon. Winds could gust as high as 24 mph."
+     "temp": 59,
+     "text": "Partly sunny, with a high near 59. Breezy, with a south southwest wind 6 to 16 mph, with gusts as high as 32 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 34,
-     "text": "A chance of rain before 8pm, then a chance of rain and snow.  Mostly cloudy, with a low around 34. Chance of precipitation is 30%."
+     "temp": 35,
+     "text": "A slight chance of rain and snow before 11pm.  Mostly cloudy, with a low around 35. Chance of precipitation is 20%."
     }
    ]
   },
@@ -329,7 +329,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -441,7 +441,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": [
    {
@@ -501,7 +501,7 @@
     "publisher": "Gothamist",
     "title": "Hochul, Mamdani fund legal aid for New Yorkers detained by ICE",
     "url": "https://gothamist.com/news/hochul-mamdani-fund-legal-aid-for-new-yorkers-detained-by-ice",
-    "published": "2026-12-31T01:15:00Z",
+    "published": "2026-12-31T19:11:00Z",
     "gathered": "2026-12-31T02:55:31Z"
    },
    {
@@ -604,9 +604,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
+   {
+    "h": "New York shelters must offer high-speed internet under new law",
+    "b": "All 450 shelters must provide Wi-Fi to residents by the end of 2027.",
+    "date": "2026-12-31",
+    "publisher": "Gothamist",
+    "title": "New York shelters must provide residents with high-speed internet in 2027 under new law",
+    "url": "https://gothamist.com/news/new-york-shelters-must-provide-residents-with-high-speed-internet-in-2027-under-new-law",
+    "published": "2026-12-31T19:48:57Z",
+    "gathered": "2026-12-31T20:01:38Z"
+   },
    {
     "h": "Rogue artists replace missing NYC subway tiles with mosaics",
     "b": "Artists like Kevin Coduto quietly fill gaps in station walls that sat empty for months.",
@@ -631,28 +641,44 @@
     "h": "France takes tax website offline over cyberattack fears",
     "b": "The tax office suspended its online portal as a precaution after a surge in attacks.",
     "date": "2026-12-31",
+    "publisher": "The Local France",
+    "title": "France takes tax website offline over cyberattack fears",
     "url": "https://www.thelocal.fr/20261231/france-takes-tax-website-offline-over-cyberattack-fears",
+    "published": "2026-12-31T11:35:09Z",
+    "updated": "2026-12-31T11:35:09Z",
     "gathered": "2026-12-31T14:01:50Z"
    },
    {
     "h": "France deploys 93,000 police to head off NYE disorder",
     "b": "The interior minister promised 'zero tolerance' for violence on New Year's Eve.",
     "date": "2026-12-31",
+    "publisher": "The Local France",
+    "title": "France to deploy 93,000 police officers to prevent New Year's Eve disorder",
     "url": "https://www.thelocal.fr/20261231/france-to-deploy-93000-police-officers-to-prevent-new-years-eve-disorder",
+    "published": "2026-12-31T10:01:39Z",
+    "updated": "2026-12-31T10:01:40Z",
     "gathered": "2026-12-31T11:25:53Z"
    },
    {
     "h": "French PM blames AI for hacks after parliament site hit",
     "b": "Lecornu warned of an 'unprecedented wave' after the National Assembly site was defaced.",
     "date": "2026-12-30",
+    "publisher": "The Local France",
+    "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
     "url": "https://www.thelocal.fr/20261230/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit",
+    "published": "2026-12-30T14:52:38Z",
+    "updated": "2026-12-30T14:52:39Z",
     "gathered": "2026-12-30T16:24:46Z"
    },
    {
     "h": "Storm Eric could hit France on New Year's Day",
     "b": "Météo-France warns of winds up to 120 km/h on the Atlantic coast plus rain and snow.",
     "date": "2026-12-30",
+    "publisher": "The Local France",
+    "title": "LATEST: Storm Eric set to hit France with 56 départements placed on orange alert",
     "url": "https://www.thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
+    "published": "2026-12-30T12:55:25Z",
+    "updated": "2026-12-31T09:28:12Z",
     "gathered": "2026-12-30T16:24:46Z"
    },
    {
@@ -679,7 +705,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "goodnews": []
  },
  {
@@ -748,7 +774,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T20:01:00Z",
+  "updatedAt": "2026-12-31T23:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
