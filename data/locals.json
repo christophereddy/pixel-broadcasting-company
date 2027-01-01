@@ -8,11 +8,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 41,
     "cond": "A Few Clouds",
     "wind": "Calm",
-    "humidity": 47,
-    "obs": "31 Dec 19:52 pm EST"
+    "humidity": 55,
+    "obs": "31 Dec 20:52 pm EST"
    },
    "periods": [
     {
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 36,
-    "cond": "Fair",
-    "wind": "NNW 8 mph",
-    "humidity": 46,
-    "obs": "31 Dec 18:54 pm EST"
+    "temp": 35,
+    "cond": "A Few Clouds",
+    "wind": "NW 12 mph",
+    "humidity": 48,
+    "obs": "31 Dec 20:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 26,
-     "text": "Mostly clear, with a low around 26. Northwest wind 5 to 8 mph."
+     "text": "Partly cloudy, with a low around 26. Northwest wind 5 to 7 mph."
     },
     {
      "name": "New Year's Day",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -161,10 +161,10 @@
   "weather": {
    "now": {
     "temp": 38,
-    "cond": "Mostly Cloudy",
-    "wind": "S 10 mph",
-    "humidity": 68,
-    "obs": "31 Dec 17:53 pm CST"
+    "cond": "Overcast",
+    "wind": "S 8 mph",
+    "humidity": 70,
+    "obs": "31 Dec 19:53 pm CST"
    },
    "periods": [
     {
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -241,7 +241,13 @@
   },
   "local": [],
   "weather": {
-   "now": null,
+   "now": {
+    "temp": 47,
+    "cond": "Mostly Cloudy",
+    "wind": "ESE 7 mph",
+    "humidity": 30,
+    "obs": "31 Dec 17:58 pm MST"
+   },
    "periods": [
     {
      "name": "Tonight",
@@ -293,7 +299,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -328,29 +334,23 @@
   ],
   "weather": {
    "now": {
-    "temp": 60,
-    "wind": "SSE 2 mph",
-    "humidity": 93,
-    "obs": "31 Dec 04:40 PM PST"
+    "temp": 59,
+    "wind": "SE 1 mph",
+    "humidity": 94,
+    "obs": "31 Dec 05:55 PM PST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 64,
-     "text": "Rain.  High near 64. South southwest wind around 5 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 54,
-     "text": "Rain, with thunderstorms also possible after 7pm.  Low around 54. South wind around 10 mph, with gusts as high as 15 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
+     "text": "Rain, with thunderstorms also possible after 7pm.  Low around 54. South wind 5 to 15 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
     },
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm.  High near 64. South wind around 15 mph, with gusts as high as 25 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
+     "text": "Rain and possibly a thunderstorm.  High near 64. Breezy, with a south wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
     },
     {
      "name": "Friday Night",
@@ -368,7 +368,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 44,
-     "text": "Mostly clear, with a low around 44."
+     "text": "Mostly clear, with a low around 44. North wind 5 to 10 mph."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 62,
+     "text": "A 20 percent chance of rain after 10am.  Partly sunny, with a high near 62."
     }
    ]
   },
@@ -384,7 +390,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -448,11 +454,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 42,
+    "temp": 41,
     "cond": "Fair",
     "wind": "Calm",
-    "humidity": 41,
-    "obs": "31 Dec 19:51 pm EST"
+    "humidity": 43,
+    "obs": "31 Dec 20:51 pm EST"
    },
    "periods": [
     {
@@ -505,7 +511,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -587,7 +593,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "goodnews": []
  },
  {
@@ -613,9 +619,9 @@
    "now": {
     "temp": 45,
     "cond": "Overcast",
-    "wind": "S 3 mph",
-    "humidity": 81,
-    "obs": "31 Dec 04:35 PM PST"
+    "wind": "Calm",
+    "humidity": 85,
+    "obs": "31 Dec 05:53 PM PST"
    },
    "periods": [
     {
@@ -668,7 +674,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T02:02:00Z",
+  "updatedAt": "2027-01-01T05:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }

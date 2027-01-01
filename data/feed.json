@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:02:00Z",
+ "updatedAt": "2027-01-01T05:02:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -75,10 +75,7 @@
    "h": "Massive storm drenches Southern California on New Year's Eve",
    "b": "Flood, mudslide and evacuation warnings spread as mountains faced blizzard conditions.",
    "date": "2026-12-31",
-   "publisher": "PBS NewsHour",
-   "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
    "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
-   "published": "2026-12-31T18:16:15Z",
    "gathered": "2026-12-31T18:55:52Z"
   },
   {
@@ -90,6 +87,16 @@
   }
  ],
  "politics": [
+  {
+   "h": "Trump invokes 1954 anti-communist law over Cuba support",
+   "b": "He ordered officials to identify people or groups backing Cuba's government for possible prosecution.",
+   "date": "2027-01-01",
+   "publisher": "PBS NewsHour",
+   "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+   "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+   "published": "2027-01-01T01:48:42Z",
+   "gathered": "2027-01-01T02:04:36Z"
+  },
   {
    "h": "Planning panel approves Trump's East Potomac Park overhaul",
    "b": "The vote came after nearly five hours of public dissent; legal hurdles remain.",
@@ -131,6 +138,18 @@
   }
  ],
  "international": [
+  {
+   "h": "Macron says 'history will judge' him in final NYE address",
+   "b": "Macron, barred from a third term, hands over power to his successor in May.",
+   "date": "2027-01-01",
+   "place": "Paris",
+   "tz": "Europe/Paris",
+   "publisher": "PBS NewsHour",
+   "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+   "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+   "published": "2027-01-01T01:37:12Z",
+   "gathered": "2027-01-01T02:04:36Z"
+  },
   {
    "h": "Pakistan says 23 soldiers and 45 fighters killed in clashes",
    "b": "Eighteen soldiers died when fighters with armed quadcopters attacked a post in Balochistan.",
@@ -213,10 +232,7 @@
    "h": "Jobless claims rise to 188,000 but stay near historic lows",
    "b": "Layoffs remain uncommon, with claims just above the lowest level since 1969.",
    "date": "2026-12-31",
-   "publisher": "PBS NewsHour",
-   "title": "Unemployment benefit applications rise slightly but stay near historic lows",
    "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
-   "published": "2026-12-31T18:39:13Z",
    "gathered": "2026-12-31T18:55:52Z"
   },
   {
@@ -237,6 +253,15 @@
   }
  ],
  "sports": [
+  {
+   "h": "McCaffrey expected to miss 49ers-Eagles game with kidney issue",
+   "b": "San Francisco listed the star running back as a non-participant at Thursday's practice.",
+   "date": "2027-01-01",
+   "publisher": "CBS Sports",
+   "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+   "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+   "gathered": "2027-01-01T02:04:36Z"
+  },
   {
    "h": "Falcons release James Pearce Jr. after practice fight",
    "b": "The former first-round pick reportedly fought teammate Za'Darius Smith at practice.",
@@ -331,11 +356,11 @@
  ],
  "weather": {
   "now": {
-   "temp": 42,
+   "temp": 41,
    "cond": "Fair",
    "wind": "Calm",
-   "humidity": 41,
-   "obs": "31 Dec 19:51 pm EST"
+   "humidity": 43,
+   "obs": "31 Dec 20:51 pm EST"
   },
   "periods": [
    {
