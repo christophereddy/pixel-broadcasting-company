@@ -8,18 +8,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 34,
-    "cond": "A Few Clouds",
-    "wind": "ENE 5 mph",
-    "humidity": 70,
-    "obs": "1 Jan 05:52 am EST"
+    "temp": 35,
+    "cond": "Mostly Cloudy",
+    "wind": "Calm",
+    "humidity": 76,
+    "obs": "1 Jan 08:52 am EST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 55,
-     "text": "Increasing clouds, with a high near 55. Calm wind becoming southwest around 5 mph."
+     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 55. Calm wind becoming southwest around 5 mph."
     },
     {
      "name": "Tonight",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,11 +78,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 30,
-    "cond": "A Few Clouds",
-    "wind": "NW 9 mph",
-    "humidity": 54,
-    "obs": "1 Jan 05:54 am EST"
+    "temp": 32,
+    "cond": "Fair",
+    "wind": "NW 6 mph",
+    "humidity": 50,
+    "obs": "1 Jan 08:54 am EST"
    },
    "periods": [
     {
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -160,18 +160,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 37,
     "cond": "Mostly Cloudy",
-    "wind": "SSW 5 mph",
-    "humidity": 76,
-    "obs": "1 Jan 04:53 am CST"
+    "wind": "Calm",
+    "humidity": 79,
+    "obs": "1 Jan 07:53 am CST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
-     "temp": 42,
-     "text": "Partly sunny, with a high near 42. South southwest wind 5 to 15 mph becoming north northeast in the afternoon."
+     "temp": 43,
+     "text": "Partly sunny, with a high near 43. West northwest wind 5 to 15 mph becoming north northeast in the afternoon."
     },
     {
      "name": "Tonight",
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -242,11 +242,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 37,
+    "temp": 39,
     "cond": "A Few Clouds",
-    "wind": "S 10 mph",
-    "humidity": 40,
-    "obs": "1 Jan 02:58 am MST"
+    "wind": "SSW 12 mph",
+    "humidity": 32,
+    "obs": "1 Jan 05:58 am MST"
    },
    "periods": [
     {
@@ -299,7 +299,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -322,6 +322,17 @@
   },
   "local": [
    {
+    "h": "El Niño rains could bring surge of deadly death cap mushrooms",
+    "b": "State health officials urge Californians to be on high alert for toxic wild mushrooms.",
+    "date": "2027-01-01",
+    "publisher": "LAist",
+    "title": "El Niño rains could prompt a deadly mushroom surge. Here’s what to know about death caps",
+    "url": "https://laist.com/news/climate-environment/el-nino-rains-could-prompt-a-deadly-mushroom-surge-heres-what-to-know-about-death-caps",
+    "published": "2027-01-01T13:00:00Z",
+    "updated": "2027-01-01T13:00:00Z",
+    "gathered": "2027-01-01T14:01:54Z"
+   },
+   {
     "h": "Calif. high court rejects Newsom's death row commutations",
     "b": "The court denied his request to commute hundreds of death sentences to life without parole.",
     "date": "2027-01-01",
@@ -340,6 +351,7 @@
     "title": "Newsom opts California into federal school choice program, dividing Democrats",
     "url": "https://laist.com/news/education/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
     "published": "2027-01-01T00:45:46Z",
+    "updated": "2027-01-01T00:45:46Z",
     "gathered": "2027-01-01T00:52:43Z"
    },
    {
@@ -350,24 +362,17 @@
     "title": "Rose Parade is on for Saturday after massive storm postpones it for first time in history",
     "url": "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement",
     "published": "2026-12-31T00:08:07Z",
-    "updated": "2026-12-31T21:50:45Z",
     "gathered": "2026-12-31T02:55:31Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "SE 3 mph",
-    "humidity": 91,
-    "obs": "01 Jan 02:55 AM PST"
+    "temp": 59,
+    "wind": "SE 4 mph",
+    "humidity": 97,
+    "obs": "01 Jan 05:55 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 54,
-     "text": "Rain and possibly a thunderstorm.  Low around 54. South wind around 15 mph.  Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
-    },
     {
      "name": "New Year's Day",
      "kind": "high",
@@ -375,7 +380,7 @@
      "text": "Rain and possibly a thunderstorm.  High near 64. Breezy, with a south wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 48,
      "text": "Rain and possibly a thunderstorm.  Low around 48. South wind 5 to 10 mph becoming west after midnight.  Chance of precipitation is 100%. New precipitation amounts between a half and three quarters of an inch possible."
@@ -396,7 +401,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 62,
-     "text": "Partly sunny, with a high near 62."
+     "text": "Partly sunny, with a high near 62. North northeast wind around 5 mph becoming south in the afternoon."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 50,
+     "text": "Rain.  Low around 50. Chance of precipitation is 90%."
     }
    ]
   },
@@ -412,7 +423,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -423,6 +434,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "NY plans to reopen striped bass to commercial fishing",
+    "b": "Experts warn the prized fish is in an alarming population decline.",
+    "date": "2027-01-01",
+    "publisher": "Gothamist",
+    "title": "NY plans to open striped bass to commercial fishing as alarm grows over fish’s future",
+    "url": "https://gothamist.com/news/ny-plans-to-open-striped-bass-to-commercial-fishing-as-alarm-grows-over-fishs-future",
+    "published": "2027-01-01T14:00:57Z",
+    "gathered": "2027-01-01T14:01:54Z"
+   },
    {
     "h": "Teen, 16, charged in American Dream mall shooting",
     "b": "He faces attempted murder charges over Saturday's shooting in East Rutherford.",
@@ -476,11 +497,11 @@
   ],
   "weather": {
    "now": {
-    "temp": 35,
+    "temp": 36,
     "cond": "Fair",
     "wind": "Calm",
-    "humidity": 57,
-    "obs": "1 Jan 05:51 am EST"
+    "humidity": 55,
+    "obs": "1 Jan 08:51 am EST"
    },
    "periods": [
     {
@@ -533,7 +554,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -622,7 +643,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "goodnews": []
  },
  {
@@ -646,19 +667,13 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 37,
     "cond": "Overcast",
     "wind": "Calm",
-    "humidity": 92,
-    "obs": "01 Jan 02:53 AM PST"
+    "humidity": 93,
+    "obs": "01 Jan 05:35 AM PST"
    },
    "periods": [
-    {
-     "name": "Overnight",
-     "kind": "low",
-     "temp": 37,
-     "text": "Mostly cloudy, with a low around 37. Calm wind."
-    },
     {
      "name": "New Year's Day",
      "kind": "high",
@@ -666,7 +681,7 @@
      "text": "Mostly cloudy, with a high near 46. Calm wind."
     },
     {
-     "name": "Friday Night",
+     "name": "Tonight",
      "kind": "low",
      "temp": 36,
      "text": "Mostly cloudy, with a low around 36. Calm wind."
@@ -687,7 +702,13 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 45,
-     "text": "Rain.  High near 45. Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  High near 45. Southeast wind around 6 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Sunday Night",
+     "kind": "low",
+     "temp": 38,
+     "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 38. Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -703,7 +724,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T14:01:00Z",
+  "updatedAt": "2027-01-01T17:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
