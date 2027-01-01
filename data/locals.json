@@ -8,24 +8,24 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 35,
-    "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 76,
-    "obs": "1 Jan 08:52 am EST"
+    "temp": 50,
+    "cond": "Partly Cloudy",
+    "wind": "SSW 6 mph",
+    "humidity": 44,
+    "obs": "1 Jan 11:52 am EST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 55,
-     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 55. Calm wind becoming southwest around 5 mph."
+     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 55. Southwest wind around 5 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 41,
-     "text": "Partly cloudy, with a low around 41. Calm wind."
+     "text": "Partly cloudy, with a low around 41. Calm wind becoming west around 5 mph."
     },
     {
      "name": "Saturday",
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,18 +78,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 32,
-    "cond": "Fair",
-    "wind": "NW 6 mph",
-    "humidity": 50,
-    "obs": "1 Jan 08:54 am EST"
+    "temp": 40,
+    "cond": "A Few Clouds",
+    "wind": "W 3 mph",
+    "humidity": 40,
+    "obs": "1 Jan 11:54 am EST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 42,
-     "text": "Sunny, with a high near 42. Light northwest wind."
+     "text": "Sunny, with a high near 42. Calm wind."
     },
     {
      "name": "Tonight",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -146,6 +146,17 @@
    "tz": "America/Chicago"
   },
   "local": [
+   {
+    "h": "Juliana Stratton ready to make history in the US Senate",
+    "b": "She will be one of three Black women serving in the Senate at once, a first.",
+    "date": "2027-01-01",
+    "publisher": "WBEZ",
+    "title": "Juliana Stratton is ready to make history in the U.S. Senate — 'This is what Black women have done'",
+    "url": "https://www.wbez.org/politics/2027/01/01/juliana-stratton-us-senate-illinois-dick-durbin-replacement-making-history",
+    "published": "2027-01-01T14:56:14Z",
+    "updated": "2027-01-01T14:56:14Z",
+    "gathered": "2027-01-01T17:38:54Z"
+   },
    {
     "h": "Council deal could cost CPS $50 million, critics say",
     "b": "The school district would give up nearly half of $110 million in added 2027 budget money.",
@@ -160,36 +171,36 @@
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Mostly Cloudy",
-    "wind": "Calm",
-    "humidity": 79,
-    "obs": "1 Jan 07:53 am CST"
+    "temp": 42,
+    "cond": "Overcast",
+    "wind": "N 7 mph",
+    "humidity": 68,
+    "obs": "1 Jan 10:53 am CST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
-     "temp": 43,
-     "text": "Partly sunny, with a high near 43. West northwest wind 5 to 15 mph becoming north northeast in the afternoon."
+     "temp": 42,
+     "text": "Mostly cloudy, with a high near 42. North northeast wind 5 to 15 mph."
     },
     {
      "name": "Tonight",
      "kind": "low",
-     "temp": 39,
-     "text": "Mostly cloudy, with a steady temperature around 39. North northeast wind 10 to 15 mph."
+     "temp": 37,
+     "text": "Mostly cloudy, with a low around 37. North northeast wind 10 to 15 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 40,
-     "text": "Mostly sunny, with a high near 40. East wind 10 to 15 mph."
+     "text": "Mostly sunny, with a high near 40. East wind around 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 34,
-     "text": "Partly cloudy, with a low around 34. Southeast wind around 15 mph, with gusts as high as 20 mph."
+     "text": "Partly cloudy, with a low around 34. Southeast wind 10 to 15 mph, with gusts as high as 20 mph."
     },
     {
      "name": "Sunday",
@@ -217,18 +228,14 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
     "h": "Art Institute adds 1,000 works, including its first Rockwell",
     "b": "The museum's first Rockwell, a 2026 acquisition, depicts the Chicago Cubs.",
     "date": "2026-12-31",
-    "publisher": "WBEZ",
-    "title": "The Art Institute acquired more than 1,000 works in 2026, including its first Norman Rockwell",
     "url": "https://www.wbez.org/museums/2026/12/31/art-institute-museum-acquisitions-norman-rockwell-cubs-robert-earl-paige-lavinia-fontana-paintings",
-    "published": "2026-12-31T11:30:00Z",
-    "updated": "2026-12-31T11:30:27Z",
     "gathered": "2026-12-31T14:01:50Z"
    }
   ]
@@ -242,18 +249,18 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 39,
-    "cond": "A Few Clouds",
-    "wind": "SSW 12 mph",
-    "humidity": 32,
-    "obs": "1 Jan 05:58 am MST"
+    "temp": 50,
+    "cond": "Mostly Cloudy",
+    "wind": "S 9 mph",
+    "humidity": 16,
+    "obs": "1 Jan 09:58 am MST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 61,
-     "text": "Mostly sunny, with a high near 61. South southwest wind around 6 mph becoming calm."
+     "text": "Mostly sunny, with a high near 61. Calm wind becoming north around 5 mph in the afternoon."
     },
     {
      "name": "Tonight",
@@ -299,7 +306,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -329,7 +336,7 @@
     "title": "El Niño rains could prompt a deadly mushroom surge. Here’s what to know about death caps",
     "url": "https://laist.com/news/climate-environment/el-nino-rains-could-prompt-a-deadly-mushroom-surge-heres-what-to-know-about-death-caps",
     "published": "2027-01-01T13:00:00Z",
-    "updated": "2027-01-01T13:00:00Z",
+    "updated": "2027-01-01T15:42:58Z",
     "gathered": "2027-01-01T14:01:54Z"
    },
    {
@@ -337,10 +344,10 @@
     "b": "The court denied his request to commute hundreds of death sentences to life without parole.",
     "date": "2027-01-01",
     "publisher": "LAist",
-    "title": "Calif. Supreme Court rejects Gov. Gavin Newsom’s request to commute hundreds of death row sentences",
+    "title": "California Supreme Court rejects Newsom’s request to commute hundreds of death row sentences",
     "url": "https://laist.com/news/politics/calif-supreme-court-rejects-gov-gavin-newsoms-request-to-commute-hundreds-of-death-row-sentences",
     "published": "2027-01-01T02:56:02Z",
-    "updated": "2027-01-01T03:05:16Z",
+    "updated": "2027-01-01T16:06:40Z",
     "gathered": "2027-01-01T05:02:36Z"
    },
    {
@@ -367,10 +374,10 @@
   ],
   "weather": {
    "now": {
-    "temp": 59,
-    "wind": "SE 4 mph",
-    "humidity": 97,
-    "obs": "01 Jan 05:55 AM PST"
+    "temp": 57,
+    "wind": "NNE 2 mph",
+    "humidity": 96,
+    "obs": "01 Jan 09:25 AM PST"
    },
    "periods": [
     {
@@ -423,7 +430,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -434,6 +441,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "MTA and PATH fares and tolls going up in 2027",
+    "b": "Subway and bus fares are set to rise about 4% in March.",
+    "date": "2027-01-01",
+    "publisher": "Gothamist",
+    "title": "Tolls for drivers, fares for MTA and PATH riders going up in 2027",
+    "url": "https://gothamist.com/news/tolls-for-drivers-fares-for-mta-and-path-riders-going-up-in-2027",
+    "published": "2027-01-01T16:00:56Z",
+    "gathered": "2027-01-01T17:38:54Z"
+   },
    {
     "h": "NY plans to reopen striped bass to commercial fishing",
     "b": "Experts warn the prized fish is in an alarming population decline.",
@@ -497,18 +514,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 42,
     "cond": "Fair",
-    "wind": "Calm",
-    "humidity": 55,
-    "obs": "1 Jan 08:51 am EST"
+    "wind": "W 5 mph",
+    "humidity": 43,
+    "obs": "1 Jan 11:51 am EST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 45,
-     "text": "Sunny, with a high near 45. North wind around 5 mph becoming calm  in the morning."
+     "text": "Sunny, with a high near 45. Light and variable wind."
     },
     {
      "name": "Tonight",
@@ -554,9 +571,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "new-york-city",
   "goodnews": [
+   {
+    "h": "Andy Cohen and Bill de Blasio hug it out in Times Square",
+    "b": "Five years after Cohen's on-air rant, the pair made peace on CNN's New Year's Eve show.",
+    "date": "2027-01-01",
+    "publisher": "Gothamist",
+    "title": "Andy Cohen and Bill de Blasio hug it out in Times Square 5 years after TV rant",
+    "url": "https://gothamist.com/news/andy-cohen-and-bill-de-blasio-hug-it-out-in-times-square-5-years-after-tv-rant",
+    "published": "2027-01-01T16:44:06Z",
+    "gathered": "2027-01-01T17:38:54Z"
+   },
    {
     "h": "NYC added 800 slow zones around schools in 2026",
     "b": "The city now has 1,300 low-speed school zones and plans one at every eligible school.",
@@ -576,16 +603,6 @@
     "url": "https://gothamist.com/news/new-york-shelters-must-provide-residents-with-high-speed-internet-in-2027-under-new-law",
     "published": "2026-12-31T19:48:57Z",
     "gathered": "2026-12-31T20:01:38Z"
-   },
-   {
-    "h": "Rogue artists replace missing NYC subway tiles with mosaics",
-    "b": "Artists like Kevin Coduto quietly fill gaps in station walls that sat empty for months.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "Meet the rogue artists replacing missing NYC subway tiles with mosaic art",
-    "url": "https://gothamist.com/news/meet-the-rogue-artists-replacing-missing-nyc-subway-tiles-with-mosaic-art",
-    "published": "2026-12-31T11:30:59Z",
-    "gathered": "2026-12-31T14:01:50Z"
    }
   ]
  },
@@ -597,6 +614,17 @@
    "tz": "Europe/Paris"
   },
   "local": [
+   {
+    "h": "EU ban on Russian LNG imports takes effect",
+    "b": "The bloc ended imports as it moves to fully wean itself off Russian energy.",
+    "date": "2027-01-01",
+    "publisher": "The Local France",
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "url": "https://www.thelocal.fr/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "published": "2027-01-01T15:23:11Z",
+    "updated": "2027-01-01T15:23:14Z",
+    "gathered": "2027-01-01T17:38:54Z"
+   },
    {
     "h": "New Year bonfire blast north of Paris injures 23",
     "b": "The explosion in Montataire shattered windows; six people are in critical condition.",
@@ -643,7 +671,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "goodnews": []
  },
  {
@@ -657,21 +685,17 @@
     "h": "Bellingham church calls for release of pastor held by ICE",
     "b": "Worship pastor Ivelice Cuenca Melendez led services on Christmas night before her arrest.",
     "date": "2026-12-31",
-    "publisher": "KUOW",
-    "title": "Bellingham church calls for release of pastor arrested by ICE",
     "url": "https://www.kuow.org/immigration/2026-12-31/bellingham-church-calls-for-release-of-pastor-arrested-by-ice",
-    "published": "2027-01-01T00:04:31Z",
-    "updated": "2027-01-01T00:20:10Z",
     "gathered": "2027-01-01T00:52:43Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 37,
-    "cond": "Overcast",
+    "temp": 39,
+    "cond": "Partly Cloudy",
     "wind": "Calm",
     "humidity": 93,
-    "obs": "01 Jan 05:35 AM PST"
+    "obs": "01 Jan 09:15 AM PST"
    },
    "periods": [
     {
@@ -696,19 +720,19 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 37,
-     "text": "Rain after 10pm.  Low around 37. Light southeast wind.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain.  Low around 37. Calm wind becoming east southeast around 5 mph after midnight.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 45,
-     "text": "Rain.  High near 45. Southeast wind around 6 mph.  Chance of precipitation is 80%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain, mainly before 4pm.  High near 45. South southeast wind around 6 mph.  Chance of precipitation is 90%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 38,
-     "text": "Rain likely, mainly after 4am.  Mostly cloudy, with a low around 38. Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
+     "temp": 37,
+     "text": "A chance of rain before 10pm, then a chance of rain after 4am.  Mostly cloudy, with a low around 37. Chance of precipitation is 50%."
     }
    ]
   },
@@ -724,7 +748,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T17:01:00Z",
+  "updatedAt": "2027-01-01T20:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
