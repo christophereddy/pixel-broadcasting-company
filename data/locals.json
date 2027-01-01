@@ -5,62 +5,33 @@
    "short": "ATL",
    "tz": "America/New_York"
   },
-  "local": [
-   {
-    "h": "Detainees moved to Irwin County allege lack of medical care",
-    "b": "Federal defenders say problems they warned about are happening after the transfer.",
-    "date": "2026-12-30",
-    "publisher": "WABE",
-    "title": "Detainees allege lack of medical care after Irwin County transfer",
-    "url": "https://www.wabe.org/detainees-allege-lack-of-medical-care-sleep-after-irwin-county-transfer/",
-    "published": "2026-12-30T17:27:00Z",
-    "updated": "2026-12-30T22:16:25Z",
-    "gathered": "2026-12-30T22:19:26Z"
-   },
-   {
-    "h": "Jonesboro council removes city's first Black woman mayor",
-    "b": "The council voted to remove Donya Sartor after a nearly 12-hour hearing on misconduct charges.",
-    "date": "2026-12-30",
-    "publisher": "WABE",
-    "title": "Jonesboro's first Black woman mayor removed from office",
-    "url": "https://www.wabe.org/jonesboros-first-black-woman-mayor-removed-from-office-after-investigative-hearing/",
-    "published": "2026-12-30T15:00:00Z",
-    "updated": "2026-12-30T17:35:38Z",
-    "gathered": "2026-12-30T16:24:46Z"
-   }
-  ],
+  "local": [],
   "weather": {
    "now": {
-    "temp": 50,
-    "cond": "Fair",
-    "wind": "ENE 3 mph",
-    "humidity": 33,
-    "obs": "31 Dec 13:52 pm EST"
+    "temp": 44,
+    "cond": "A Few Clouds",
+    "wind": "Calm",
+    "humidity": 47,
+    "obs": "31 Dec 19:52 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 51,
-     "text": "Sunny, with a high near 51. East wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 30,
-     "text": "Mostly clear, with a low around 30. Calm wind."
+     "text": "Increasing clouds, with a low around 30. Calm wind."
     },
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 56,
-     "text": "Partly sunny, with a high near 56. Calm wind becoming southwest around 5 mph."
+     "text": "Mostly sunny, with a high near 56. Calm wind becoming southwest around 5 mph."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 41,
-     "text": "Partly cloudy, with a low around 41. Calm wind."
+     "text": "Partly cloudy, with a low around 41. Calm wind becoming west around 5 mph."
     },
     {
      "name": "Saturday",
@@ -72,7 +43,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 46,
-     "text": "Mostly cloudy, with a low around 46."
+     "text": "Mostly cloudy, with a low around 46. Calm wind becoming east around 5 mph after midnight."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 54,
+     "text": "Mostly cloudy, with a high near 54."
     }
    ]
   },
@@ -88,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -101,48 +78,48 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "Mostly Cloudy",
-    "wind": "NW 13 mph",
-    "humidity": 33,
-    "obs": "31 Dec 13:54 pm EST"
+    "temp": 36,
+    "cond": "Fair",
+    "wind": "NNW 8 mph",
+    "humidity": 46,
+    "obs": "31 Dec 18:54 pm EST"
    },
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 39,
-     "text": "Mostly sunny, with a high near 39. Northwest wind 8 to 10 mph, with gusts as high as 21 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 26,
-     "text": "Partly cloudy, with a low around 26. Northwest wind around 6 mph becoming calm  after midnight."
+     "text": "Mostly clear, with a low around 26. Northwest wind 5 to 8 mph."
     },
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 42,
-     "text": "Mostly sunny, with a high near 42. Calm wind."
+     "text": "Sunny, with a high near 42. Northwest wind around 5 mph becoming calm  in the morning."
     },
     {
      "name": "Friday Night",
      "kind": "low",
      "temp": 29,
-     "text": "Mostly cloudy, with a low around 29. Calm wind."
+     "text": "Increasing clouds, with a low around 29. Calm wind."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 41,
-     "text": "A slight chance of snow before 10am, then a chance of rain.  Mostly cloudy, with a high near 41. Calm wind becoming north 5 to 7 mph in the morning.  Chance of precipitation is 30%. Little or no snow accumulation expected."
+     "text": "A slight chance of snow between 10am and 1pm.  Cloudy, then gradually becoming mostly sunny, with a high near 41. North wind 3 to 8 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 26,
-     "text": "A slight chance of snow before 10pm.  Partly cloudy, with a low around 26. North wind 6 to 8 mph.  Chance of precipitation is 20%."
+     "temp": 24,
+     "text": "Mostly clear, with a low around 24. North wind around 7 mph."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 39,
+     "text": "Sunny, with a high near 39. North wind 5 to 8 mph."
     }
    ]
   },
@@ -158,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -170,56 +147,43 @@
   },
   "local": [
    {
-    "h": "Mayor Johnson has enough signatures to stay on ballot",
-    "b": "Challenger Willie Wilson's campaign had questioned about 25,000 of the mayor's signatures.",
-    "date": "2026-12-30",
+    "h": "Council deal could cost CPS $50 million, critics say",
+    "b": "The school district would give up nearly half of $110 million in added 2027 budget money.",
+    "date": "2026-12-31",
     "publisher": "WBEZ",
-    "title": "Mayor Brandon Johnson has enough signatures to stay on ballot, hearing officer says",
-    "url": "https://www.wbez.org/politics/2026/12/30/mayor-brandon-johnson-signatures-to-stay-on-ballot",
-    "published": "2026-12-30T20:00:30Z",
-    "updated": "2026-12-30T20:00:30Z",
-    "gathered": "2026-12-30T22:19:26Z"
-   },
-   {
-    "h": "Illinois immigrants held for months in ICE detention",
-    "b": "Advocates say bleak conditions are used to push detainees to self-deport.",
-    "date": "2026-12-30",
-    "url": "https://www.wbez.org/immigration/2026/12/30/illinois-immigrants-prolonged-ice-detention",
-    "gathered": "2026-12-30T16:24:46Z"
+    "title": "City Council and incoming school board president face criticism over deal that could cost CPS $50 million",
+    "url": "https://www.wbez.org/education/2026/12/31/city-council-and-incoming-school-board-president-face-criticism-over-deal-that-could-cost-cps-50-million",
+    "published": "2026-12-31T22:50:42Z",
+    "updated": "2026-12-31T22:50:42Z",
+    "gathered": "2027-01-01T00:52:43Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 42,
+    "temp": 38,
     "cond": "Mostly Cloudy",
-    "wind": "SSW 13 mph, gusts to 26 mph",
-    "humidity": 58,
-    "obs": "31 Dec 12:53 pm CST"
+    "wind": "S 10 mph",
+    "humidity": 68,
+    "obs": "31 Dec 17:53 pm CST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 44,
-     "text": "Mostly sunny, with a high near 44. South southwest wind 10 to 15 mph, with gusts as high as 25 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 35,
-     "text": "Partly cloudy, with a low around 35. South southwest wind 5 to 15 mph."
+     "temp": 34,
+     "text": "Mostly cloudy, with a low around 34. South southwest wind 5 to 15 mph."
     },
     {
      "name": "New Year's Day",
      "kind": "high",
-     "temp": 45,
-     "text": "Partly sunny, with a high near 45. South southwest wind 5 to 10 mph becoming north northeast in the afternoon."
+     "temp": 41,
+     "text": "Increasing clouds, with a high near 41. South southwest wind 5 to 10 mph becoming north northeast in the afternoon."
     },
     {
      "name": "Friday Night",
      "kind": "low",
-     "temp": 38,
-     "text": "Mostly cloudy, with a low around 38. Northeast wind around 10 mph, with gusts as high as 15 mph."
+     "temp": 36,
+     "text": "Mostly cloudy, with a low around 36. Northeast wind around 10 mph, with gusts as high as 15 mph."
     },
     {
      "name": "Saturday",
@@ -230,8 +194,14 @@
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 35,
-     "text": "Partly cloudy, with a low around 35."
+     "temp": 34,
+     "text": "Partly cloudy, with a low around 34. Southeast wind 10 to 15 mph, with gusts as high as 20 mph."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 46,
+     "text": "Partly sunny, with a high near 46."
     }
    ]
   },
@@ -247,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -271,25 +241,13 @@
   },
   "local": [],
   "weather": {
-   "now": {
-    "temp": 60,
-    "cond": "Mostly Cloudy",
-    "wind": "WSW 6 mph",
-    "humidity": 15,
-    "obs": "31 Dec 11:58 am MST"
-   },
+   "now": null,
    "periods": [
-    {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 61,
-     "text": "Mostly cloudy, with a high near 61. West southwest wind around 5 mph becoming light and variable."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 32,
-     "text": "Partly cloudy, with a low around 32. South southwest wind 3 to 5 mph."
+     "text": "Partly cloudy, with a low around 32. Light and variable wind becoming southwest around 5 mph in the evening."
     },
     {
      "name": "New Year's Day",
@@ -313,7 +271,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 35,
-     "text": "A slight chance of rain and snow before 11pm.  Mostly cloudy, with a low around 35. Chance of precipitation is 20%."
+     "text": "A slight chance of rain and snow before 11pm.  Mostly cloudy, with a low around 35. Southwest wind 6 to 8 mph, with gusts as high as 17 mph.  Chance of precipitation is 20%."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 51,
+     "text": "Mostly sunny, with a high near 51."
     }
    ]
   },
@@ -329,7 +293,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "denver-co",
   "goodnews": []
  },
@@ -341,61 +305,40 @@
   },
   "local": [
    {
+    "h": "Newsom opts California into federal school choice program",
+    "b": "The move by the potential presidential candidate divides Democrats.",
+    "date": "2026-12-31",
+    "publisher": "LAist",
+    "title": "Newsom opts California into federal school choice program, dividing Democrats",
+    "url": "https://laist.com/news/education/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
+    "published": "2027-01-01T00:45:46Z",
+    "gathered": "2027-01-01T00:52:43Z"
+   },
+   {
     "h": "Rose Parade won't happen on New Year's Day due to storm",
     "b": "Organizers postponed the 138th parade as a massive storm approaches Southern California.",
     "date": "2026-12-31",
     "publisher": "LAist",
-    "title": "Rose Parade planned for Saturday after massive storm postpones it for first time in history",
+    "title": "Rose Parade is on for Saturday after massive storm postpones it for first time in history",
     "url": "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement",
     "published": "2026-12-31T00:08:07Z",
-    "updated": "2026-12-31T17:54:05Z",
+    "updated": "2026-12-31T21:50:45Z",
     "gathered": "2026-12-31T02:55:31Z"
-   },
-   {
-    "h": "El Niño-fueled storm to bring heavy rain and snow for NYE",
-    "b": "Officials warn of dangerous conditions across Southern California through the holiday weekend.",
-    "date": "2026-12-30",
-    "publisher": "LAist",
-    "title": "A huge El Niño-fueled storm system is drenching SoCal. Here's the latest",
-    "url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
-    "published": "2026-12-30T13:00:00Z",
-    "updated": "2026-12-31T18:19:10Z",
-    "gathered": "2026-12-30T16:24:46Z"
-   },
-   {
-    "h": "LA adds emergency shelter beds ahead of major storm",
-    "b": "The city now has 182 beds, up from 54 during the first storm of December, with more opening Wednesday.",
-    "date": "2026-12-30",
-    "publisher": "LAist",
-    "title": "Ahead of major storm, LA increases its emergency shelter beds. More open by Wednesday",
-    "url": "https://laist.com/news/housing-homelessness/ahead-of-major-storm-la-increases-its-emergency-shelter-beds-more-open-by-wednesday",
-    "published": "2026-12-30T01:01:04Z",
-    "gathered": "2026-12-30T02:04:46Z"
-   },
-   {
-    "h": "LA drops lion habitat label blocking Woodland Hills homes",
-    "b": "The change clears the way for nearly 400 homes on part of the Woodland Hills Country Club.",
-    "date": "2026-12-30",
-    "publisher": "LAist",
-    "title": "LA drops mountain lion habitat designation that blocked housing on Woodland Hills golf course",
-    "url": "https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing",
-    "published": "2026-12-30T00:52:26Z",
-    "gathered": "2026-12-30T02:04:46Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 62,
-    "wind": "SSE 4 mph",
-    "humidity": 88,
-    "obs": "31 Dec 10:40 AM PST"
+    "temp": 60,
+    "wind": "SSE 2 mph",
+    "humidity": 93,
+    "obs": "31 Dec 04:40 PM PST"
    },
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm.  High near 64. South wind 10 to 15 mph.  Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+     "text": "Rain.  High near 64. South southwest wind around 5 mph.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
@@ -441,21 +384,9 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "los-angeles-ca",
-  "goodnews": [
-   {
-    "h": "Route 66 wins designation as a national historic trail",
-    "b": "Federal legislation to recognize and preserve the famous highway has become law.",
-    "date": "2026-12-30",
-    "publisher": "LAist",
-    "title": "Fabled Route 66 inspired songs and road trips. Now it’s won designation as a national historic trail",
-    "url": "https://laist.com/news/route-66-designation-national-historic-trail",
-    "published": "2026-12-30T23:00:00Z",
-    "updated": "2026-12-30T23:19:51Z",
-    "gathered": "2026-12-30T23:01:53Z"
-   }
-  ]
+  "goodnews": []
  },
  {
   "location": {
@@ -464,6 +395,16 @@
    "tz": "America/New_York"
   },
   "local": [
+   {
+    "h": "Teen, 16, charged in American Dream mall shooting",
+    "b": "He faces attempted murder charges over Saturday's shooting in East Rutherford.",
+    "date": "2026-12-31",
+    "publisher": "Gothamist",
+    "title": "16-year-old charged in shooting at American Dream mall in NJ",
+    "url": "https://gothamist.com/news/16-year-old-charged-in-shooting-at-american-dream-mall-in-nj",
+    "published": "2026-12-31T22:42:00Z",
+    "gathered": "2027-01-01T00:52:43Z"
+   },
    {
     "h": "Boy, 10, dies after 32-story fall from Queens high-rise",
     "b": "Police found the child at a Long Island City building on Center Boulevard Thursday morning.",
@@ -503,68 +444,22 @@
     "url": "https://gothamist.com/news/hochul-mamdani-fund-legal-aid-for-new-yorkers-detained-by-ice",
     "published": "2026-12-31T19:11:00Z",
     "gathered": "2026-12-31T02:55:31Z"
-   },
-   {
-    "h": "St. John's Episcopal CEO out amid state investigation",
-    "b": "The probe follows reports of mistreatment of pregnant patients at the Queens hospital.",
-    "date": "2026-12-30",
-    "publisher": "Gothamist",
-    "title": "CEO is out amid state investigation of troubled St. John's Episcopal Hospital in Queens",
-    "url": "https://gothamist.com/news/ceo-is-out-amid-state-investigation-of-troubled-st-johns-episcopal-hospital-in-queens",
-    "published": "2026-12-30T22:12:18Z",
-    "gathered": "2026-12-30T22:19:26Z"
-   },
-   {
-    "h": "Times Square braces for NYE with dry, mild weather expected",
-    "b": "Mayor Mamdani will join the countdown as the city sets security plans for the crowds.",
-    "date": "2026-12-30",
-    "publisher": "Gothamist",
-    "title": "NYC sets security preparations ahead of New Year's Eve: What to know",
-    "url": "https://gothamist.com/news/nyc-sets-security-preparations-ahead-of-new-years-eve-what-to-know",
-    "published": "2026-12-30T19:13:40Z",
-    "gathered": "2026-12-30T22:19:26Z"
-   },
-   {
-    "h": "Feds strip $63 million from NJ flood protection project",
-    "b": "The money was shifted to a Florida reservoir, leaving flood-prone towns exposed, Democrats say.",
-    "date": "2026-12-30",
-    "publisher": "Gothamist",
-    "title": "Project was supposed to protect NJ communities from floods. Feds stripped millions away.",
-    "url": "https://gothamist.com/news/project-was-supposed-to-project-nj-communities-from-floods-feds-stripped-millions-away",
-    "published": "2026-12-30T18:40:00Z",
-    "gathered": "2026-12-30T17:02:14Z"
-   },
-   {
-    "h": "Rikers death toll hits 15, matching last year",
-    "b": "Dominique Tombeau, 25, died Tuesday night at the Otis Bantum Correctional Center.",
-    "date": "2026-12-30",
-    "publisher": "Gothamist",
-    "title": "25-year-old dies on Rikers: Death toll matches last year's despite promises of reform",
-    "url": "https://gothamist.com/news/25-year-old-dies-on-rikers-death-toll-matches-last-years-despite-promises-of-reform",
-    "published": "2026-12-30T16:25:48Z",
-    "gathered": "2026-12-30T16:24:46Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 45,
+    "temp": 42,
     "cond": "Fair",
-    "wind": "W 3 mph",
-    "humidity": 35,
-    "obs": "31 Dec 13:51 pm EST"
+    "wind": "Calm",
+    "humidity": 41,
+    "obs": "31 Dec 19:51 pm EST"
    },
    "periods": [
     {
-     "name": "This Afternoon",
-     "kind": "high",
-     "temp": 46,
-     "text": "Sunny, with a high near 46. Northwest wind around 8 mph."
-    },
-    {
      "name": "Tonight",
      "kind": "low",
-     "temp": 35,
-     "text": "Mostly clear, with a low around 35. North wind 3 to 6 mph."
+     "temp": 30,
+     "text": "Clear, with a low around 30. North wind 3 to 5 mph."
     },
     {
      "name": "New Year's Day",
@@ -588,7 +483,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 33,
-     "text": "Mostly clear, with a low around 33."
+     "text": "Mostly clear, with a low around 33. North wind around 16 mph."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 43,
+     "text": "Sunny, with a high near 43."
     }
    ]
   },
@@ -604,9 +505,19 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
+   {
+    "h": "NYC added 800 slow zones around schools in 2026",
+    "b": "The city now has 1,300 low-speed school zones and plans one at every eligible school.",
+    "date": "2026-12-31",
+    "publisher": "Gothamist",
+    "title": "NYC installed 800 low-speed zones around schools in 2026, Mamdani says",
+    "url": "https://gothamist.com/news/nyc-installed-800-low-speed-zones-around-schools-in-2026-mamdani-says",
+    "published": "2026-12-31T20:52:00Z",
+    "gathered": "2027-01-01T00:52:43Z"
+   },
    {
     "h": "New York shelters must offer high-speed internet under new law",
     "b": "All 450 shelters must provide Wi-Fi to residents by the end of 2027.",
@@ -658,35 +569,6 @@
     "published": "2026-12-31T10:01:39Z",
     "updated": "2026-12-31T10:01:40Z",
     "gathered": "2026-12-31T11:25:53Z"
-   },
-   {
-    "h": "French PM blames AI for hacks after parliament site hit",
-    "b": "Lecornu warned of an 'unprecedented wave' after the National Assembly site was defaced.",
-    "date": "2026-12-30",
-    "publisher": "The Local France",
-    "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
-    "url": "https://www.thelocal.fr/20261230/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit",
-    "published": "2026-12-30T14:52:38Z",
-    "updated": "2026-12-30T14:52:39Z",
-    "gathered": "2026-12-30T16:24:46Z"
-   },
-   {
-    "h": "Storm Eric could hit France on New Year's Day",
-    "b": "Météo-France warns of winds up to 120 km/h on the Atlantic coast plus rain and snow.",
-    "date": "2026-12-30",
-    "publisher": "The Local France",
-    "title": "LATEST: Storm Eric set to hit France with 56 départements placed on orange alert",
-    "url": "https://www.thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
-    "published": "2026-12-30T12:55:25Z",
-    "updated": "2026-12-31T09:28:12Z",
-    "gathered": "2026-12-30T16:24:46Z"
-   },
-   {
-    "h": "Data of millions of French property owners stolen in hack",
-    "b": "Over 35 million ID numbers may have been taken from the land registry site on Dec. 23-24.",
-    "date": "2026-12-30",
-    "url": "https://www.thelocal.fr/20261230/data-of-millions-of-france-property-owners-stolen-in-cyberattack",
-    "gathered": "2026-12-30T08:20:11Z"
    }
   ],
   "weather": {
@@ -705,7 +587,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "goodnews": []
  },
  {
@@ -714,22 +596,28 @@
    "short": "SEA",
    "tz": "America/Los_Angeles"
   },
-  "local": [],
+  "local": [
+   {
+    "h": "Bellingham church calls for release of pastor held by ICE",
+    "b": "Worship pastor Ivelice Cuenca Melendez led services on Christmas night before her arrest.",
+    "date": "2026-12-31",
+    "publisher": "KUOW",
+    "title": "Bellingham church calls for release of pastor arrested by ICE",
+    "url": "https://www.kuow.org/immigration/2026-12-31/bellingham-church-calls-for-release-of-pastor-arrested-by-ice",
+    "published": "2027-01-01T00:04:31Z",
+    "updated": "2027-01-01T00:20:10Z",
+    "gathered": "2027-01-01T00:52:43Z"
+   }
+  ],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "Partly Cloudy",
-    "wind": "Calm",
-    "humidity": 86,
-    "obs": "31 Dec 10:10 AM PST"
+    "temp": 45,
+    "cond": "Overcast",
+    "wind": "S 3 mph",
+    "humidity": 81,
+    "obs": "31 Dec 04:35 PM PST"
    },
    "periods": [
-    {
-     "name": "Today",
-     "kind": "high",
-     "temp": 46,
-     "text": "Mostly cloudy, with a high near 46. Calm wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -758,7 +646,13 @@
      "name": "Saturday Night",
      "kind": "low",
      "temp": 37,
-     "text": "Rain likely after 10pm.  Mostly cloudy, with a low around 37. Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain likely after 10pm.  Mostly cloudy, with a low around 37. Southeast wind 3 to 5 mph.  Chance of precipitation is 70%. New precipitation amounts between a tenth and quarter of an inch possible."
+    },
+    {
+     "name": "Sunday",
+     "kind": "high",
+     "temp": 45,
+     "text": "Rain.  High near 45. Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     }
    ]
   },
@@ -774,7 +668,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2026-12-31T23:01:00Z",
+  "updatedAt": "2027-01-01T02:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
