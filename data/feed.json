@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:01:00Z",
+ "updatedAt": "2027-01-01T14:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -11,7 +11,7 @@
    "b": "Tehran warned of an 'immediate and unlimited response' as Trump weighs new strikes.",
    "date": "2027-01-01",
    "publisher": "Al Jazeera",
-   "title": "Iran to host six-nation talks, as Trump says no attack ‘imminent’",
+   "title": "Two tankers reported hit in Hormuz; Tehran says will host six-nation talks",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
    "gathered": "2027-01-01T00:52:43Z"
   },
@@ -370,19 +370,13 @@
  ],
  "weather": {
   "now": {
-   "temp": 36,
+   "temp": 35,
    "cond": "Fair",
-   "wind": "NE 3 mph",
-   "humidity": 55,
-   "obs": "1 Jan 02:51 am EST"
+   "wind": "Calm",
+   "humidity": 57,
+   "obs": "1 Jan 05:51 am EST"
   },
   "periods": [
-   {
-    "name": "Overnight",
-    "kind": "low",
-    "temp": 34,
-    "text": "Clear, with a low around 34. North wind 3 to 5 mph."
-   },
    {
     "name": "New Year's Day",
     "kind": "high",
@@ -390,7 +384,7 @@
     "text": "Sunny, with a high near 45. North wind around 5 mph becoming calm  in the morning."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "kind": "low",
     "temp": 39,
     "text": "A 20 percent chance of rain after 4am.  Increasing clouds, with a low around 39. Calm wind becoming north around 5 mph after midnight."
@@ -411,7 +405,13 @@
     "name": "Sunday",
     "kind": "high",
     "temp": 43,
-    "text": "Sunny, with a high near 43."
+    "text": "Sunny, with a high near 43. North wind 11 to 14 mph."
+   },
+   {
+    "name": "Sunday Night",
+    "kind": "low",
+    "temp": 35,
+    "text": "Clear, with a low around 35."
    }
   ]
  },
