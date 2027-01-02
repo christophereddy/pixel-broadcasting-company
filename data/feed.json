@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:02:00Z",
+ "updatedAt": "2027-01-02T05:01:00Z",
  "location": {
   "name": "New York City",
   "short": "NYC",
@@ -7,13 +7,22 @@
  },
  "world": [
   {
-   "h": "LIVE: Iran vows 'unlimited response' as Trump mulls strikes",
-   "b": "Tehran warned of an 'immediate and unlimited response' as Trump weighs new strikes.",
-   "date": "2027-01-01",
+   "h": "LIVE: US, Israel launch air strikes as blasts rock Iran",
+   "b": "Iran's state TV says its forces began firing missiles toward Israel after the joint attack.",
+   "date": "2027-01-02",
    "publisher": "Al Jazeera",
-   "title": "Explosions heard in Tehran and Mashhad",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-   "gathered": "2027-01-01T00:52:43Z"
+   "title": "US, Israel launch air strikes on Iran as blasts rock several cities",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+   "gathered": "2027-01-02T02:04:41Z"
+  },
+  {
+   "h": "Iran fires missiles at Israel after joint U.S.-Israeli attack",
+   "b": "Explosions were heard in Jerusalem and Tel Aviv; Israel calls it Operation True Alliance.",
+   "date": "2027-01-02",
+   "publisher": "Al Jazeera",
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+   "gathered": "2027-01-02T02:04:41Z"
   },
   {
    "h": "U.S. and Israel launch heavy new strikes on Iran",
@@ -70,15 +79,6 @@
    "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
    "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
    "gathered": "2027-01-01T20:02:19Z"
-  },
-  {
-   "h": "Israeli attacks kill 20 in Gaza in deadly start to new year",
-   "b": "It was the deadliest day since Gadi Eisenkot replaced Netanyahu as prime minister on Dec. 10.",
-   "date": "2027-01-01",
-   "publisher": "Al Jazeera",
-   "title": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
-   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
-   "gathered": "2027-01-01T17:38:54Z"
   }
  ],
  "national": [
@@ -139,10 +139,7 @@
    "h": "Mike Waltz becomes White House press secretary",
    "b": "He takes the podium as Trump weighs escalation in Cuba and Iran.",
    "date": "2027-01-01",
-   "publisher": "PBS NewsHour",
-   "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
    "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
-   "published": "2027-01-01T19:56:35Z",
    "gathered": "2027-01-01T20:02:19Z"
   },
   {
@@ -275,11 +272,7 @@
    "h": "'The Joy of Cooking' enters the public domain",
    "b": "The 1931 cookbook, with more than 20 million copies sold, is now free for anyone to use.",
    "date": "2027-01-01",
-   "publisher": "KUOW",
-   "title": "'The Joy of Cooking' enters the public domain — with banter and Prohibition-era cocktails",
    "url": "https://www.kuow.org/npr-news/2027-01-01/the-joy-of-cooking-enters-the-public-domain-with-banter-and-prohibition-era-cocktails",
-   "published": "2027-01-01T12:00:00Z",
-   "updated": "2027-01-01T13:14:04Z",
    "gathered": "2027-01-01T14:01:54Z"
   }
  ],
@@ -317,18 +310,18 @@
  ],
  "weather": {
   "now": {
-   "temp": 41,
-   "cond": "Overcast",
-   "wind": "NE 3 mph",
-   "humidity": 49,
-   "obs": "1 Jan 18:51 pm EST"
+   "temp": 40,
+   "cond": "Fair",
+   "wind": "NW 3 mph",
+   "humidity": 53,
+   "obs": "1 Jan 20:51 pm EST"
   },
   "periods": [
    {
     "name": "Tonight",
     "kind": "low",
-    "temp": 36,
-    "text": "Snow likely after 4am.  Increasing clouds, with a low around 36. Light and variable wind becoming north around 6 mph after midnight.  Chance of precipitation is 60%. Total nighttime snow accumulation of less than a half inch possible."
+    "temp": 38,
+    "text": "Snow likely after 4am.  Increasing clouds, with a low around 38. North wind 3 to 6 mph.  Chance of precipitation is 60%. Total nighttime snow accumulation of less than a half inch possible."
    },
    {
     "name": "Saturday",
