@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,11 +78,11 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 34,
-    "cond": "Partly Cloudy",
-    "wind": "NNW 5 mph",
-    "humidity": 76,
-    "obs": "2 Jan 01:54 am EST"
+    "temp": 32,
+    "cond": "Mostly Cloudy",
+    "wind": "NNW 6 mph",
+    "humidity": 69,
+    "obs": "2 Jan 02:54 am EST"
    },
    "periods": [
     {
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -164,14 +164,14 @@
     "cond": "Overcast",
     "wind": "ENE 9 mph",
     "humidity": 68,
-    "obs": "2 Jan 00:53 am CST"
+    "obs": "2 Jan 01:53 am CST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 36,
-     "text": "Mostly cloudy, with a low around 36. East northeast wind 10 to 15 mph, with gusts as high as 20 mph."
+     "text": "Mostly cloudy, with a low around 36. East northeast wind 10 to 15 mph."
     },
     {
      "name": "Saturday",
@@ -217,7 +217,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "chicago-il",
   "goodnews": [
    {
@@ -242,42 +242,42 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 41,
+    "temp": 44,
     "cond": "A Few Clouds",
-    "wind": "S 17 mph",
-    "humidity": 34,
-    "obs": "1 Jan 22:58 pm MST"
+    "wind": "S 16 mph",
+    "humidity": 30,
+    "obs": "1 Jan 23:58 pm MST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 31,
-     "text": "Partly cloudy, with a low around 31. South wind 3 to 6 mph."
+     "text": "Partly cloudy, with a low around 31. South southwest wind around 6 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
-     "temp": 59,
-     "text": "Partly sunny, with a high near 59. Breezy, with a south wind 5 to 15 mph, with gusts as high as 24 mph."
+     "temp": 60,
+     "text": "Partly sunny, with a high near 60. Breezy, with a south wind 6 to 11 mph increasing to 16 to 21 mph in the afternoon. Winds could gust as high as 24 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
-     "temp": 36,
-     "text": "Mostly cloudy, with a low around 36. South southwest wind 6 to 9 mph, with gusts as high as 15 mph."
+     "temp": 35,
+     "text": "Mostly cloudy, with a low around 35. South wind 5 to 7 mph becoming calm. Winds could gust as high as 15 mph."
     },
     {
      "name": "Sunday",
      "kind": "high",
-     "temp": 51,
-     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 51. Southwest wind 7 to 10 mph becoming northwest in the morning. Winds could gust as high as 16 mph."
+     "temp": 52,
+     "text": "Mostly sunny, with a high near 52. West northwest wind 7 to 10 mph, with gusts as high as 24 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
-     "temp": 29,
-     "text": "Partly cloudy, with a low around 29. South southwest wind 5 to 7 mph."
+     "temp": 28,
+     "text": "Partly cloudy, with a low around 28. Southwest wind 5 to 7 mph."
     },
     {
      "name": "Monday",
@@ -299,7 +299,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -346,14 +346,14 @@
   ],
   "weather": {
    "now": {
-    "temp": 52,
-    "wind": "SSE 1 mph",
+    "temp": 50,
+    "wind": "Calm",
     "humidity": 97,
-    "obs": "01 Jan 10:40 PM PST"
+    "obs": "01 Jan 11:55 PM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 46,
      "text": "Rain likely.  Cloudy, then gradually becoming partly cloudy, with a low around 46. West northwest wind around 5 mph.  Chance of precipitation is 60%. New precipitation amounts of less than a tenth of an inch possible."
@@ -402,7 +402,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -446,18 +446,18 @@
   ],
   "weather": {
    "now": {
-    "temp": 38,
+    "temp": 39,
     "cond": "Overcast",
-    "wind": "NE 5 mph",
-    "humidity": 73,
-    "obs": "2 Jan 01:51 am EST"
+    "wind": "NE 9 mph",
+    "humidity": 67,
+    "obs": "2 Jan 02:51 am EST"
    },
    "periods": [
     {
      "name": "Overnight",
      "kind": "low",
      "temp": 34,
-     "text": "A slight chance of rain and snow before 4am, then a chance of snow.  Cloudy, with a low around 34. Northeast wind 5 to 7 mph.  Chance of precipitation is 30%."
+     "text": "A slight chance of rain and snow before 4am, then a chance of snow.  Cloudy, with a low around 34. Northeast wind around 7 mph.  Chance of precipitation is 30%."
     },
     {
      "name": "Saturday",
@@ -503,7 +503,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -576,7 +576,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "goodnews": []
  },
  {
@@ -600,36 +600,36 @@
   ],
   "weather": {
    "now": {
-    "temp": 36,
+    "temp": 35,
     "cond": "Clear",
-    "wind": "Calm",
-    "humidity": 93,
-    "obs": "01 Jan 10:35 PM PST"
+    "wind": "SSE 3 mph",
+    "humidity": 95,
+    "obs": "01 Jan 11:53 PM PST"
    },
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "kind": "low",
      "temp": 36,
-     "text": "Mostly cloudy, with a low around 36. Calm wind."
+     "text": "Mostly cloudy, with a low around 36. Light and variable wind."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 44,
-     "text": "Partly sunny, with a high near 44. South wind 3 to 5 mph."
+     "text": "Partly sunny, with a high near 44. South wind 3 to 6 mph."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 38,
-     "text": "Rain.  Low around 38. Calm wind becoming east southeast around 5 mph after midnight.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
+     "text": "Rain.  Low around 38. Calm wind becoming east southeast 5 to 8 mph after midnight.  Chance of precipitation is 90%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Sunday",
      "kind": "high",
      "temp": 45,
-     "text": "Rain.  High near 45. South southeast wind around 6 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
+     "text": "Rain.  High near 45. South wind 7 to 13 mph.  Chance of precipitation is 80%. New precipitation amounts of less than a tenth of an inch possible."
     },
     {
      "name": "Sunday Night",
@@ -657,7 +657,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-02T08:01:00Z",
+  "updatedAt": "2027-01-02T11:01:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
