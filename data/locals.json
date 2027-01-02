@@ -8,30 +8,24 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 56,
+    "temp": 53,
     "cond": "Mostly Cloudy",
-    "wind": "SW 3 mph",
-    "humidity": 33,
-    "obs": "1 Jan 14:52 pm EST"
+    "wind": "Calm",
+    "humidity": 41,
+    "obs": "1 Jan 18:52 pm EST"
    },
    "periods": [
-    {
-     "name": "New Year's Day",
-     "kind": "high",
-     "temp": 55,
-     "text": "Mostly sunny, with a high near 55. Southwest wind around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 42,
-     "text": "Partly cloudy, with a low around 42. Calm wind becoming west around 5 mph."
+     "text": "A 10 percent chance of showers before 10pm.  Mostly cloudy, with a low around 42. Calm wind becoming west around 5 mph."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 60,
-     "text": "Partly sunny, with a high near 60. West wind around 5 mph."
+     "text": "Partly sunny, with a high near 60. Northwest wind around 5 mph."
     },
     {
      "name": "Saturday Night",
@@ -49,7 +43,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 37,
-     "text": "Mostly cloudy, with a low around 37."
+     "text": "Mostly cloudy, with a low around 37. East wind 5 to 10 mph, with gusts as high as 15 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 49,
+     "text": "A 20 percent chance of showers after 1pm.  Mostly cloudy, with a high near 49."
     }
    ]
   },
@@ -65,7 +65,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "atlanta-ga",
   "goodnews": []
  },
@@ -78,30 +78,30 @@
   "local": [],
   "weather": {
    "now": {
-    "temp": 41,
-    "cond": "A Few Clouds",
-    "wind": "SE 5 mph",
-    "humidity": 53,
-    "obs": "1 Jan 14:54 pm EST"
+    "temp": 37,
+    "cond": "Mostly Cloudy",
+    "wind": "SE 6 mph",
+    "humidity": 76,
+    "obs": "1 Jan 18:54 pm EST"
    },
    "periods": [
     {
      "name": "Tonight",
      "kind": "low",
      "temp": 30,
-     "text": "Increasing clouds, with a low around 30. Calm wind."
+     "text": "Mostly cloudy, with a low around 30. Light and variable wind."
     },
     {
      "name": "Saturday",
      "kind": "high",
      "temp": 40,
-     "text": "A slight chance of snow between 11am and 1pm.  Cloudy, then gradually becoming mostly sunny, with a high near 40. Light north wind increasing to 5 to 9 mph in the morning.  Chance of precipitation is 20%."
+     "text": "A slight chance of snow between 11am and 1pm.  Cloudy, then gradually becoming mostly sunny, with a high near 40. North wind 5 to 10 mph.  Chance of precipitation is 20%."
     },
     {
      "name": "Saturday Night",
      "kind": "low",
      "temp": 27,
-     "text": "Partly cloudy, with a low around 27. North wind 5 to 8 mph."
+     "text": "Partly cloudy, with a low around 27. North wind 6 to 10 mph."
     },
     {
      "name": "Sunday",
@@ -135,7 +135,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "boston-ma",
   "goodnews": []
  },
@@ -156,34 +156,17 @@
     "published": "2027-01-01T14:56:14Z",
     "updated": "2027-01-01T14:56:14Z",
     "gathered": "2027-01-01T17:38:54Z"
-   },
-   {
-    "h": "Council deal could cost CPS $50 million, critics say",
-    "b": "The school district would give up nearly half of $110 million in added 2027 budget money.",
-    "date": "2026-12-31",
-    "publisher": "WBEZ",
-    "title": "City Council and incoming school board president face criticism over deal that could cost CPS $50 million",
-    "url": "https://www.wbez.org/education/2026/12/31/city-council-and-incoming-school-board-president-face-criticism-over-deal-that-could-cost-cps-50-million",
-    "published": "2026-12-31T22:50:42Z",
-    "updated": "2026-12-31T22:50:42Z",
-    "gathered": "2027-01-01T00:52:43Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 44,
-    "cond": "Overcast with Haze",
-    "wind": "NNE 10 mph",
-    "humidity": 76,
-    "obs": "1 Jan 13:53 pm CST"
+    "temp": 40,
+    "cond": "Overcast",
+    "wind": "NNE 16 mph",
+    "humidity": 77,
+    "obs": "1 Jan 17:53 pm CST"
    },
    "periods": [
-    {
-     "name": "New Year's Day",
-     "kind": "high",
-     "temp": 43,
-     "text": "Mostly cloudy, with a high near 43. North northeast wind 10 to 15 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -212,7 +195,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 40,
-     "text": "A 30 percent chance of rain after midnight.  Mostly cloudy, with a low around 40. Breezy."
+     "text": "A 30 percent chance of rain after midnight.  Mostly cloudy, with a low around 40. Breezy, with a southeast wind around 20 mph, with gusts as high as 25 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 50,
+     "text": "Rain, mainly before noon.  High near 50. Chance of precipitation is 80%."
     }
    ]
   },
@@ -228,17 +217,9 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "chicago-il",
-  "goodnews": [
-   {
-    "h": "Art Institute adds 1,000 works, including its first Rockwell",
-    "b": "The museum's first Rockwell, a 2026 acquisition, depicts the Chicago Cubs.",
-    "date": "2026-12-31",
-    "url": "https://www.wbez.org/museums/2026/12/31/art-institute-museum-acquisitions-norman-rockwell-cubs-robert-earl-paige-lavinia-fontana-paintings",
-    "gathered": "2026-12-31T14:01:50Z"
-   }
-  ]
+  "goodnews": []
  },
  {
   "location": {
@@ -250,18 +231,12 @@
   "weather": {
    "now": {
     "temp": 57,
-    "cond": "Mostly Cloudy",
-    "wind": "S 12 mph",
+    "cond": "A Few Clouds",
+    "wind": "E 10 mph",
     "humidity": 10,
-    "obs": "1 Jan 11:58 am MST"
+    "obs": "1 Jan 15:58 pm MST"
    },
    "periods": [
-    {
-     "name": "New Year's Day",
-     "kind": "high",
-     "temp": 60,
-     "text": "Mostly sunny, with a high near 60. Calm wind becoming northeast around 5 mph."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -284,13 +259,19 @@
      "name": "Sunday",
      "kind": "high",
      "temp": 51,
-     "text": "Mostly sunny, with a high near 51. Southwest wind 7 to 10 mph becoming northwest in the morning. Winds could gust as high as 16 mph."
+     "text": "Mostly cloudy, then gradually becoming sunny, with a high near 51. Southwest wind 7 to 10 mph becoming northwest in the morning. Winds could gust as high as 16 mph."
     },
     {
      "name": "Sunday Night",
      "kind": "low",
      "temp": 29,
-     "text": "Partly cloudy, with a low around 29."
+     "text": "Partly cloudy, with a low around 29. South southwest wind 5 to 7 mph."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 52,
+     "text": "Mostly sunny, with a high near 52."
     }
    ]
   },
@@ -306,7 +287,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "denver-co",
   "goodnews": [
    {
@@ -349,42 +330,21 @@
     "published": "2027-01-01T02:56:02Z",
     "updated": "2027-01-01T16:06:40Z",
     "gathered": "2027-01-01T05:02:36Z"
-   },
-   {
-    "h": "Newsom opts California into federal school choice program",
-    "b": "The move by the potential presidential candidate divides Democrats.",
-    "date": "2026-12-31",
-    "publisher": "LAist",
-    "title": "Newsom opts California into federal school choice program, dividing Democrats",
-    "url": "https://laist.com/news/education/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
-    "published": "2027-01-01T00:45:46Z",
-    "updated": "2027-01-01T00:45:46Z",
-    "gathered": "2027-01-01T00:52:43Z"
-   },
-   {
-    "h": "Rose Parade won't happen on New Year's Day due to storm",
-    "b": "Organizers postponed the 138th parade as a massive storm approaches Southern California.",
-    "date": "2026-12-31",
-    "publisher": "LAist",
-    "title": "Rose Bowl game between Texas and Wake Forest postponed to Saturday",
-    "url": "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement",
-    "published": "2026-12-31T00:08:07Z",
-    "gathered": "2026-12-31T02:55:31Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 59,
-    "wind": "SE 6 mph",
+    "temp": 56,
+    "wind": "SSE 1 mph",
     "humidity": 96,
-    "obs": "01 Jan 11:55 AM PST"
+    "obs": "01 Jan 03:40 PM PST"
    },
    "periods": [
     {
      "name": "New Year's Day",
      "kind": "high",
      "temp": 64,
-     "text": "Rain and possibly a thunderstorm. Some of the storms could be severe.  High near 64. Breezy, with a south wind 15 to 20 mph, with gusts as high as 30 mph.  Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+     "text": "Rain.  High near 64. East southeast wind around 10 mph.  Chance of precipitation is 100%. New precipitation amounts between a tenth and quarter of an inch possible."
     },
     {
      "name": "Tonight",
@@ -430,7 +390,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "los-angeles-ca",
   "goodnews": []
  },
@@ -470,65 +430,15 @@
     "url": "https://gothamist.com/news/ny-plans-to-open-striped-bass-to-commercial-fishing-as-alarm-grows-over-fishs-future",
     "published": "2027-01-01T14:00:57Z",
     "gathered": "2027-01-01T14:01:54Z"
-   },
-   {
-    "h": "Teen, 16, charged in American Dream mall shooting",
-    "b": "He faces attempted murder charges over Saturday's shooting in East Rutherford.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "16-year-old charged in shooting at American Dream mall in NJ",
-    "url": "https://gothamist.com/news/16-year-old-charged-in-shooting-at-american-dream-mall-in-nj",
-    "published": "2026-12-31T22:42:00Z",
-    "gathered": "2027-01-01T00:52:43Z"
-   },
-   {
-    "h": "Boy, 10, dies after 32-story fall from Queens high-rise",
-    "b": "Police found the child at a Long Island City building on Center Boulevard Thursday morning.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "10-year-old boy dies after falling 32 stories from Queens high-rise, NYPD says",
-    "url": "https://gothamist.com/news/10-year-old-boy-dies-after-falling-32-stories-from-queens-high-rise-nypd-says",
-    "published": "2026-12-31T18:28:53Z",
-    "gathered": "2026-12-31T18:55:52Z"
-   },
-   {
-    "h": "Port Liberté ferry to Manhattan ends as subsidies run out",
-    "b": "Jersey City's mayor said he can't spend $1 million a year on a route with about 150 daily riders.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "Ferry between Manhattan, Port Liberté ends with New Year, as Jersey City subsidies dry up",
-    "url": "https://gothamist.com/news/ferry-between-manhattan-port-libert%C3%A9-ends-with-new-year-as-jersey-city-subsidies-dry-up",
-    "published": "2026-12-31T15:37:05Z",
-    "gathered": "2026-12-31T18:55:52Z"
-   },
-   {
-    "h": "NJ Turnpike and Parkway tolls rise 3% on New Year's Day",
-    "b": "The money helps pay for projects including replacing the Newark Bay Bridge.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "NJ Turnpike, Garden State Parkway tolls go up Friday for the New Year",
-    "url": "https://gothamist.com/news/nj-turnpike-garden-state-parkway-tolls-go-up-friday",
-    "published": "2026-12-31T14:41:00Z",
-    "gathered": "2026-12-31T18:55:52Z"
-   },
-   {
-    "h": "Hochul, Mamdani fund legal aid for New Yorkers held by ICE",
-    "b": "The $1.9 million effort trains volunteer lawyers to represent detained immigrants.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "Hochul, Mamdani fund legal aid for New Yorkers detained by ICE",
-    "url": "https://gothamist.com/news/hochul-mamdani-fund-legal-aid-for-new-yorkers-detained-by-ice",
-    "published": "2026-12-31T19:11:00Z",
-    "gathered": "2026-12-31T02:55:31Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 44,
+    "temp": 41,
     "cond": "Overcast",
-    "wind": "NE 5 mph",
-    "humidity": 35,
-    "obs": "1 Jan 14:51 pm EST"
+    "wind": "NE 3 mph",
+    "humidity": 49,
+    "obs": "1 Jan 18:51 pm EST"
    },
    "periods": [
     {
@@ -581,7 +491,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "new-york-city",
   "goodnews": [
    {
@@ -593,26 +503,6 @@
     "url": "https://gothamist.com/news/andy-cohen-and-bill-de-blasio-hug-it-out-in-times-square-5-years-after-tv-rant",
     "published": "2027-01-01T16:44:06Z",
     "gathered": "2027-01-01T17:38:54Z"
-   },
-   {
-    "h": "NYC added 800 slow zones around schools in 2026",
-    "b": "The city now has 1,300 low-speed school zones and plans one at every eligible school.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "NYC installed 800 low-speed zones around schools in 2026, Mamdani says",
-    "url": "https://gothamist.com/news/nyc-installed-800-low-speed-zones-around-schools-in-2026-mamdani-says",
-    "published": "2026-12-31T20:52:00Z",
-    "gathered": "2027-01-01T00:52:43Z"
-   },
-   {
-    "h": "New York shelters must offer high-speed internet under new law",
-    "b": "All 450 shelters must provide Wi-Fi to residents by the end of 2027.",
-    "date": "2026-12-31",
-    "publisher": "Gothamist",
-    "title": "New York shelters must provide residents with high-speed internet in 2027 under new law",
-    "url": "https://gothamist.com/news/new-york-shelters-must-provide-residents-with-high-speed-internet-in-2027-under-new-law",
-    "published": "2026-12-31T19:48:57Z",
-    "gathered": "2026-12-31T20:01:38Z"
    }
   ]
  },
@@ -628,41 +518,15 @@
     "h": "EU ban on Russian LNG imports takes effect",
     "b": "The bloc ended imports as it moves to fully wean itself off Russian energy.",
     "date": "2027-01-01",
-    "publisher": "The Local France",
-    "title": "EU ban on Russian LNG imports comes into effect",
     "url": "https://www.thelocal.fr/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
-    "published": "2027-01-01T15:23:11Z",
-    "updated": "2027-01-01T15:23:14Z",
     "gathered": "2027-01-01T17:38:54Z"
    },
    {
     "h": "New Year bonfire blast north of Paris injures 23",
     "b": "The explosion in Montataire shattered windows; six people are in critical condition.",
     "date": "2027-01-01",
-    "publisher": "The Local France",
-    "title": "France New Year bonfire blast injures 23: authorities",
     "url": "https://www.thelocal.fr/20270101/france-new-year-bonfire-blast-injures-23-authorities",
-    "published": "2027-01-01T09:30:35Z",
-    "updated": "2027-01-01T09:30:36Z",
     "gathered": "2027-01-01T11:01:57Z"
-   },
-   {
-    "h": "France takes tax website offline over cyberattack fears",
-    "b": "The tax office suspended its online portal as a precaution after a surge in attacks.",
-    "date": "2026-12-31",
-    "publisher": "The Local France",
-    "title": "France takes tax website offline over cyberattack fears",
-    "url": "https://www.thelocal.fr/20261231/france-takes-tax-website-offline-over-cyberattack-fears",
-    "published": "2026-12-31T11:35:09Z",
-    "updated": "2026-12-31T11:35:09Z",
-    "gathered": "2026-12-31T14:01:50Z"
-   },
-   {
-    "h": "France deploys 93,000 police to head off NYE disorder",
-    "b": "The interior minister promised 'zero tolerance' for violence on New Year's Eve.",
-    "date": "2026-12-31",
-    "url": "https://www.thelocal.fr/20261231/france-to-deploy-93000-police-officers-to-prevent-new-years-eve-disorder",
-    "gathered": "2026-12-31T11:25:53Z"
    }
   ],
   "weather": {
@@ -681,7 +545,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "goodnews": []
  },
  {
@@ -696,35 +560,22 @@
     "b": "The state joined 37 attorneys general in a $337 million deal with Snap Inc.",
     "date": "2027-01-01",
     "publisher": "KUOW",
-    "title": "Washington AG secures $9.6M in Snapchat settlement",
+    "title": "Snapchat to pay Washington $9.6M in multi-state lawsuit settlement",
     "url": "https://www.kuow.org/law/2027-01-01/washington-ag-secures-9-6m-in-337m-snapchat-settlement",
     "published": "2027-01-01T20:03:09Z",
-    "updated": "2027-01-01T20:03:31Z",
+    "updated": "2027-01-01T20:07:48Z",
     "gathered": "2027-01-01T20:02:19Z"
-   },
-   {
-    "h": "Bellingham church calls for release of pastor held by ICE",
-    "b": "Worship pastor Ivelice Cuenca Melendez led services on Christmas night before her arrest.",
-    "date": "2026-12-31",
-    "url": "https://www.kuow.org/immigration/2026-12-31/bellingham-church-calls-for-release-of-pastor-arrested-by-ice",
-    "gathered": "2027-01-01T00:52:43Z"
    }
   ],
   "weather": {
    "now": {
-    "temp": 48,
-    "cond": "Partly Cloudy",
-    "wind": "Calm",
-    "humidity": 60,
-    "obs": "01 Jan 11:53 AM PST"
+    "temp": 46,
+    "cond": "Clear",
+    "wind": "NW 3 mph",
+    "humidity": 70,
+    "obs": "01 Jan 03:15 PM PST"
    },
    "periods": [
-    {
-     "name": "New Year's Day",
-     "kind": "high",
-     "temp": 46,
-     "text": "Mostly cloudy, with a high near 46. Calm wind."
-    },
     {
      "name": "Tonight",
      "kind": "low",
@@ -753,7 +604,13 @@
      "name": "Sunday Night",
      "kind": "low",
      "temp": 37,
-     "text": "A chance of rain before 10pm, then a chance of rain after 4am.  Mostly cloudy, with a low around 37. Chance of precipitation is 50%."
+     "text": "A chance of rain before 10pm, then a chance of rain after 4am.  Mostly cloudy, with a low around 37. Southeast wind 3 to 5 mph.  Chance of precipitation is 50%."
+    },
+    {
+     "name": "Monday",
+     "kind": "high",
+     "temp": 46,
+     "text": "Rain, mainly after 10am.  High near 46. Chance of precipitation is 90%. New precipitation amounts between a quarter and half of an inch possible."
     }
    ]
   },
@@ -769,7 +626,7 @@
     "desk": "local"
    }
   ],
-  "updatedAt": "2027-01-01T23:01:00Z",
+  "updatedAt": "2027-01-02T02:02:00Z",
   "slug": "seattle-wa",
   "goodnews": []
  }
